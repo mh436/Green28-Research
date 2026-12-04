@@ -1,0 +1,18 @@
+Green28R06.fair_through_twenty_one : Green28R02.FairThrough 21
+def Green28R02.FairThrough : ℕ → Prop :=
+fun K => ∀ (F : Green28.Poly), Green28.Binary F → natDegree F ≤ K → Green28.Fair F
+def Green28.Fair : Green28.Poly → Prop :=
+fun F =>
+  ∀ (A B : Green28.Poly),
+    Monic A → Monic B → Green28.Nonneg A → Green28.Nonneg B → A * B = F → Green28.Binary A ∧ Green28.Binary B
+def Green28.Binary : Green28.Poly → Prop :=
+fun F => ∀ (n : ℕ), coeff F n = 0 ∨ coeff F n = 1
+def Green28.Nonneg : Green28.Poly → Prop :=
+fun F => ∀ (n : ℕ), 0 ≤ coeff F n
+Green28R06.fair_through_twenty_one : Green28R02.FairThrough 21
+Green28R06.third_two_blocks_k (V W : Green28.Poly) (k : ℕ) (hk : 4 ≤ k) (dv : natDegree V = 2 * k - 3)
+  (dw : natDegree W = 2 * k - 3) (bv : Green28.Binary V) (bw : Green28.Binary W) (v0 : coeff V 0 = 1)
+  (w0 : coeff W 0 = 1) (one : Green28.Fair V ∨ Green28.Fair W) (front : Green28.Fair (Green28.cut V fun x => x ≤ k))
+  (back : Green28.Fair (Green28.down W (k - 3))) : Green28.Fair (V + X ^ (3 * k - 6) * W)
+'Green28R06.fair_through_twenty_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R06.third_two_blocks_k' depends on axioms: [propext, Classical.choice, Quot.sound]

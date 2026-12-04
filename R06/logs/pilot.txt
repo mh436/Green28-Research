@@ -1,0 +1,13 @@
+def Green28R06.Solves : ℕ → ℕ → Prop :=
+fun m n =>
+  ∀ (A B : Green28.Poly),
+    Green28R06.Normalized A B →
+      Polynomial.natDegree A = m → Polynomial.natDegree B = n → Green28.Binary A ∧ Green28.Binary B
+Green28R06.pilot_seven_thirteen : Green28R06.Solves 7 13
+'Green28R06.leaf07x13_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R06.leaf07x13_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R06.leaf07x13_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R06.leaf07x13_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R06.Pair07x13.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R06.Pair07x13.decoded' does not depend on any axioms
+'Green28R06.pilot_seven_thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
