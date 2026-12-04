@@ -1,0 +1,24 @@
+{
+  "comparison": "Two separate Windows runs with the same pinned toolchain and dependency caches",
+  "lean_sources": 7,
+  "replay_outputs": 5,
+  "modules_per_run": {
+    "baseline": 32,
+    "r08": 5,
+    "r09": 7
+  },
+  "byte_equal_sha256": {
+    "lean/AuditR09.lean": "e6821b2a648f7105164e85315152cda316beaac5d778d2673528548532e24a07",
+    "lean/CoefficientRuns.lean": "3ab82a7739d1a8de0d3936ffc14acbed0cc5a1833d2b7784e70853c14a355694",
+    "lean/FourthConditional.lean": "19c266a8f564292413cff936a2f006d61f93a5b48ac4aba683a9b344cc0426cf",
+    "lean/MixedChecks.lean": "07edf818e0b3efcfc29108a21c3498a230407fd7cb6250fa24cb0ec1622baa3d",
+    "lean/NarrowFourth.lean": "07a6553418ada6102cf03ddf80985973ce528ec74b59a309d51efe3f75744e6b",
+    "lean/WideDiagonals.lean": "99edd5677d27caee3a94b1aba39d7b2559d9504e45afab0817fdf07ed8348fc5",
+    "lean/WideEnd.lean": "2c18ebd8b5710ddf369f2662d217752ab59150aedf75af3fca12c5e2fb71059b",
+    "logs/audit.txt": "1fe1c559e697cb6c825ee512051f58b2d2c2394cad9b37442dee481ed73ad7d7",
+    "logs/build.txt": "461e2bae7c4fa12ad16ed0a832f199c5bd0cd75fdb0f20cdb0c7c3076d535f2d",
+    "logs/rebuild.json": "535f36ea00e5e0b2f05594a4baf22915e4f1ffe0d2badb31b26ed459667e2437",
+    "logs/support-checks.json": "95eca927d1f57fa808dd3353a298bf08c76ccceb7d91bcffdcc800797b459093",
+    "logs/external-degree28.json": "a63a03156e0056e1291ceb121664ece09e454779454abd490f19cce42dc65559"
+  }
+}

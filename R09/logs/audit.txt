@@ -1,0 +1,159 @@
+@[reducible] def Green28.Poly : Type :=
+ℝ[X]
+def Green28.Fair : Poly → Prop :=
+fun F => ∀ (A B : Poly), Monic A → Monic B → Nonneg A → Nonneg B → A * B = F → Binary A ∧ Binary B
+def Green28R02.FairThrough : ℕ → Prop :=
+fun K => ∀ (F : Poly), Binary F → natDegree F ≤ K → Fair F
+structure Green28R04.BandFrame : Poly → Poly → ℕ → ℕ → ℕ → Prop
+number of parameters: 5
+constructor:
+Green28R04.BandFrame.mk : ∀ {A B : Poly} {g h p : ℕ},
+  Monic A →
+    Monic B →
+      Nonneg A →
+        Nonneg B →
+          Binary (A * B) →
+            coeff A 0 = 1 →
+              coeff B 0 = 1 →
+                natDegree A = 3 * g + h + p →
+                  natDegree B + p = 2 * g + h →
+                    (∀ (n : ℕ), coeff (A * B) n ≠ 0 → n ≤ 2 * g + h ∨ 3 * g + h ≤ n) → BandFrame A B g h p
+fields:
+ma : Monic A
+mb : Monic B
+ha : Nonneg A
+hb : Nonneg B
+bf : Binary (A * B)
+a0 : coeff A 0 = 1
+b0 : coeff B 0 = 1
+da : natDegree A = 3 * g + h + p
+db : natDegree B + p = 2 * g + h
+gap : ∀ (n : ℕ), coeff (A * B) n ≠ 0 → n ≤ 2 * g + h ∨ 3 * g + h ≤ n
+structure Green28R04.BandGeometry : Poly → Poly → ℕ → ℕ → ℕ → ℕ → ℕ → Prop
+number of parameters: 7
+constructor:
+Green28R04.BandGeometry.mk : ∀ {A B : Poly} {g h p s q : ℕ},
+  s + q = 2 * g + h →
+    p + q ≤ g + h →
+      coeff A s ≠ 0 →
+        (∀ (i : ℕ), coeff A i ≠ 0 → i ≤ p ∨ g + p ≤ i ∧ i ≤ s ∨ 3 * g + h ≤ i) →
+          (∀ (j : ℕ), coeff B j ≠ 0 → j ≤ q ∨ g + q ≤ j) → BandGeometry A B g h p s q
+fields:
+sq : s + q = 2 * g + h
+budget : p + q ≤ g + h
+aS : coeff A s ≠ 0
+aBand : ∀ (i : ℕ), coeff A i ≠ 0 → i ≤ p ∨ g + p ≤ i ∧ i ≤ s ∨ 3 * g + h ≤ i
+bBand : ∀ (j : ℕ), coeff B j ≠ 0 → j ≤ q ∨ g + q ≤ j
+def Green28R04.BandCrossing : Poly → Poly → ℕ → ℕ → Prop :=
+fun A B g h => ∃ i, coeff A i ≠ 0 ∧ i ≤ 2 * g + h ∧ 3 * g + h ≤ i + natDegree B
+def Green28R09.actualWidth : Poly → ℕ → ℕ :=
+fun A d => d - natDegree (cut A fun x => x ≤ d)
+Green28R09.binary_prefix_cofactor {A B : Poly} (ha : Nonneg A) (hb : Nonneg B) (bits : Binary (A * B))
+  (a0 : coeff A 0 = 1) {n : ℕ} (prefixA : ∀ i ≤ n, Bit (coeff A i)) (j : ℕ) : j ≤ n → Bit (coeff B j)
+'Green28R09.binary_prefix_cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.binary_suffix_cofactor {A B : Poly} (c : Normalized A B) {s j : ℕ}
+  (tailA : ∀ (i : ℕ), s < i → Bit (coeff A i)) (rangeB : s + natDegree B < natDegree A + j) : Bit (coeff B j)
+'Green28R09.binary_suffix_cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.linear_run_fraction {A B : Poly} (c : Normalized A B) {n : ℕ} (hn : 0 < n) (fraction : ¬Bit (coeff A 1))
+  (holes : ∀ (i : ℕ), 2 ≤ i → i ≤ n → coeff A i = 0) : ¬Bit (coeff B n)
+'Green28R09.linear_run_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.upper_rectangle {A B : Poly} {g p s q : ℕ} (c : BandFrame A B g 4 p) (f : BandGeometry A B g 4 p s q)
+  (hg : 5 ≤ g) (wide : g ≤ q) : down (A * B) (3 * g + 4 + (g + q)) = down A (3 * g + 4) * down B (g + q)
+'Green28R09.upper_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.upper_suffix_bits {A B : Poly} {g p s q : ℕ} (c : BandFrame A B g 4 p) (f : BandGeometry A B g 4 p s q)
+  (hg : 5 ≤ g) (wide : g ≤ q) : Binary (down A (3 * g + 4)) ∧ Binary (down B (g + q))
+'Green28R09.upper_suffix_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.wide_tail_bits {A B : Poly} {g p s q : ℕ} (c : BandFrame A B g 4 p) (f : BandGeometry A B g 4 p s q)
+  (hg : 5 ≤ g) (wide : g ≤ q) {t : ℕ} (widths : p + q + t = g + 4) (j : ℕ) : t < p + j → Bit (coeff B j)
+'Green28R09.wide_tail_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.fourth_wide_end {A B : Poly} {g p s q : ℕ} (c : BandFrame A B g 4 p) (f : BandGeometry A B g 4 p s q)
+  (hg : 5 ≤ g) (wide : g ≤ q) : Binary A ∧ Binary B
+'Green28R09.fourth_wide_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.geometry_width {A B : Poly} {g p s q h : ℕ} (f : BandGeometry A B g h p s q) (hg : 0 < g) :
+  actualWidth A (2 * g + h) = q
+'Green28R09.geometry_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.fourth_wide_either {A B : Poly} {g p : ℕ} (c : BandFrame A B g 4 p) (cross : BandCrossing A B g 4)
+  (hg : 5 ≤ g) (wide : g ≤ actualWidth A (2 * g + 4) ∨ g ≤ actualWidth (reverse A) (2 * g + 4)) : Binary A ∧ Binary B
+'Green28R09.fourth_wide_either' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.mixed_diagonal {A B : Poly} {g p s q t m : ℕ} (c : BandFrame A B g 4 p) (f : BandGeometry A B g 4 p s q)
+  (hg : 5 ≤ g) (wide : g ≤ q) (widths : p + q + t = g + 4) (hm : m ≤ t) :
+  coeff (A * B) (3 * g + 4 + m) =
+    coeff (down A (3 * g + 4) * cut B fun x => x ≤ q) m +
+      coeff ((cut (down A (g + p)) fun x => x ≤ t) * down B (g + q)) (t + m)
+'Green28R09.mixed_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.mixed_diagonal_sum {A B : Poly} {g p s q t m : ℕ} (c : BandFrame A B g 4 p) (f : BandGeometry A B g 4 p s q)
+  (hg : 5 ≤ g) (wide : g ≤ q) (widths : p + q + t = g + 4) (hm : m ≤ t) :
+  coeff (A * B) (3 * g + 4 + m) =
+    coeff (down A (3 * g + 4) * cut B fun x => x ≤ q) m +
+      ∑ ij ∈ Finset.filter (fun ij => ij.1 ≤ t ∧ ij.2 ≤ t) (Finset.antidiagonal (t + m)),
+        coeff A (g + p + ij.1) * coeff B (g + q + ij.2)
+'Green28R09.mixed_diagonal_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.unit_kills_middle {A B : Poly} {g p h : ℕ} (c : BandFrame A B g h p) (positive : 0 < natDegree B) (i : ℕ)
+  (unit : coeff A (3 * g + h + i) = 1) : coeff A (g + p + i) = 0
+'Green28R09.unit_kills_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.mixed_last_D_zero {A B : Poly} {g p s q t : ℕ} (c : BandFrame A B g 4 p) (f : BandGeometry A B g 4 p s q)
+  (hg : 5 ≤ g) (wide : g ≤ q) (widths : p + q + t = g + 4) : coeff (down A (3 * g + 4)) t = 0
+'Green28R09.mixed_last_D_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.mixed_equal_impossible {A B : Poly} {g p s q : ℕ} (c : BandFrame A B g 4 p) (f : BandGeometry A B g 4 p s q)
+  (hg : 5 ≤ g) (wide : g ≤ q) (widths : p + q + p = g + 4) : False
+'Green28R09.mixed_equal_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.reviewer_three_one_zero {A B : Poly} {g : ℕ} (c : BandFrame A B g 4 3) (f : BandGeometry A B g 4 3 (g + 4) g)
+  (hg : 5 ≤ g) : coeff (down A (3 * g + 4) * cut B fun x => x ≤ g) 1 = 0
+'Green28R09.reviewer_three_one_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.wide_last_zero {A B : Poly} {g p s q t : ℕ} (c : BandFrame A B g 4 p) (f : BandGeometry A B g 4 p s q)
+  (hg : 5 ≤ g) (wide : g ≤ q) (widths : p + q + t = g + 4) : coeff (down A (3 * g + 4) * cut B fun x => x ≤ q) t = 0
+'Green28R09.wide_last_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.six_mixed_sites (p r t m : ℕ) (budget : p + r + t = 4) (hp : 0 < p) (hm : 0 < m) (inside : m ≤ t)
+  (away : m ≠ p) :
+  p = 2 ∧ r = 0 ∧ t = 2 ∧ m = 1 ∨
+    p = 3 ∧ r = 0 ∧ t = 1 ∧ m = 1 ∨
+      p = 1 ∧ r = 0 ∧ t = 3 ∧ m = 2 ∨
+        p = 1 ∧ r = 0 ∧ t = 3 ∧ m = 3 ∨ p = 1 ∧ r = 1 ∧ t = 2 ∧ m = 2 ∨ p = 2 ∧ r = 1 ∧ t = 1 ∧ m = 1
+'Green28R09.six_mixed_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.wide_H_binary {A B : Poly} {g p s q : ℕ} (c : BandFrame A B g 4 p) (f : BandGeometry A B g 4 p s q)
+  (hg : 5 ≤ g) (wide : g ≤ q) : Binary (down A (3 * g + 4) * cut B fun x => x ≤ q)
+'Green28R09.wide_H_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.H_at_p {A B : Poly} {g p : ℕ} (c : BandFrame A B g 4 p) (q : ℕ) :
+  coeff (down A (3 * g + 4) * cut B fun x => x ≤ q) p = 1
+'Green28R09.H_at_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.H_after_mix {A B : Poly} {g p s q t m : ℕ} (c : BandFrame A B g 4 p) (f : BandGeometry A B g 4 p s q)
+  (hg : 5 ≤ g) (wide : g ≤ q) (widths : p + q + t = g + 4) (pure : t < m) (bound : m ≤ p + q) :
+  coeff (A * B) (3 * g + 4 + m) = coeff (down A (3 * g + 4) * cut B fun x => x ≤ q) m
+'Green28R09.H_after_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.two_one_kills_first {A B : Poly} {g : ℕ} (c : BandFrame A B g 4 2)
+  (f : BandGeometry A B g 4 2 (g + 3) (g + 1)) (hg : 5 ≤ g) (d0 : coeff A (3 * g + 4) = 1) : coeff B 1 = 0
+'Green28R09.two_one_kills_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.two_one_equations {A B : Poly} {g : ℕ} (c : BandFrame A B g 4 2) (f : BandGeometry A B g 4 2 (g + 3) (g + 1))
+  (hg : 5 ≤ g) (d0 : coeff A (3 * g + 4) = 1) :
+  coeff (A * B) (g + 3) = coeff A (g + 3) + coeff A 2 * coeff B (g + 1) ∧
+    coeff (A * B) (g + 3) = 1 ∧
+      coeff (A * B) (3 * g + 4 + 1) = coeff A (g + 3) + coeff B 1 ∧ coeff (A * B) (3 * g + 4 + 1) = 1
+'Green28R09.two_one_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.narrow_prefix {A B : Poly} {g p s q : ℕ} (c : BandFrame A B g 4 p) (f : BandGeometry A B g 4 p s q)
+  (pg : p < g) (qg : q < g) (front : 4 < p → 4 < q → Fair (cut (A * B) fun x => x ≤ g + 4)) :
+  Binary (cut B fun x => x ≤ q)
+'Green28R09.narrow_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.fourth_narrow_ends {A B : Poly} {g p s q sr qr : ℕ} (c : BandFrame A B g 4 p)
+  (f : BandGeometry A B g 4 p s q) (v : BandGeometry (reverse A) (reverse B) g 4 p sr qr) (pg : p < g) (qg : q < g)
+  (rg : qr < g) (ends : ∀ (j : ℕ), coeff B j ≠ 0 → j ≤ q ∨ natDegree B - j ≤ qr)
+  (front : Fair (cut (A * B) fun x => x ≤ g + 4)) (back : Fair (down (A * B) (4 * g + 4))) : Binary A ∧ Binary B
+'Green28R09.fourth_narrow_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.fractional_central_necessary {A B : Poly} {g p s q sr qr : ℕ} (c : BandFrame A B g 4 p)
+  (f : BandGeometry A B g 4 p s q) (v : BandGeometry (reverse A) (reverse B) g 4 p sr qr) (hg : 5 ≤ g)
+  (front : Fair (cut (A * B) fun x => x ≤ g + 4)) (back : Fair (down (A * B) (4 * g + 4)))
+  (fail : ¬(Binary A ∧ Binary B)) : p < g ∧ q < g ∧ qr < g ∧ ∃ u, q ≤ u ∧ p + u + qr ≤ 4 ∧ ¬Bit (coeff B (g + u))
+'Green28R09.fractional_central_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.fourth_crossing_of_finite {A B : Poly} {g p : ℕ} (c : BandFrame A B g 4 p) (cross : BandCrossing A B g 4)
+  (front : Fair (cut (A * B) fun x => x ≤ g + 4)) (back : Fair (down (A * B) (4 * g + 4))) (finite : FairThrough 28) :
+  Binary A ∧ Binary B
+'Green28R09.fourth_crossing_of_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.fourth_two_blocks_of_finite (V W : Poly) (g : ℕ) (sep : 0 < g) (dv : natDegree V = 2 * g + 4)
+  (dw : natDegree W = 2 * g + 4) (bv : Binary V) (bw : Binary W) (v0 : coeff V 0 = 1) (w0 : coeff W 0 = 1)
+  (one : Fair V ∨ Fair W) (front : Fair (cut V fun x => x ≤ g + 4)) (back : Fair (down W g)) (finite : FairThrough 28) :
+  Fair (V + X ^ (3 * g + 4) * W)
+'Green28R09.fourth_two_blocks_of_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R09.fourth_two_blocks_k_of_finite (V W : Poly) (k : ℕ) (hk : 5 ≤ k) (dv : natDegree V = 2 * k - 4)
+  (dw : natDegree W = 2 * k - 4) (bv : Binary V) (bw : Binary W) (v0 : coeff V 0 = 1) (w0 : coeff W 0 = 1)
+  (one : Fair V ∨ Fair W) (front : Fair (cut V fun x => x ≤ k)) (back : Fair (down W (k - 4)))
+  (finite : FairThrough 28) : Fair (V + X ^ (3 * k - 8) * W)
+'Green28R09.fourth_two_blocks_k_of_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
