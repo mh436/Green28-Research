@@ -1,0 +1,15 @@
+.tools/
+.venv/
+__pycache__/
+*.olean
+*.ilean
+*.profraw
+.lake/
+
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+checked-*.json
+checked-*.txt

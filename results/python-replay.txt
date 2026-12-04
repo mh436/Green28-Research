@@ -1,0 +1,23 @@
+{"clash": 3759, "direct": 338, "normalized_products": 1024, "ordered_pairs": 4097, "unresolved": 0}
+{
+  "max_product_degree": 10,
+  "normalized_products_scanned": 1024,
+  "including_monomial_shifts": 2047,
+  "with_positive_degree_binary_split": 149,
+  "ordered_pairs_verified": 4097,
+  "direct": 338,
+  "clash": 3759,
+  "certificate_sha256": "d49febe314847ca067fa1bd88a76445cc40d8611524ac3a0c5115b806a58be61"
+}
+{'middle_exponent': 1, 'degree': 2, 'products': 1022, 'interior_divisor_roots': 46}
+{'middle_exponent': 2, 'degree': 5, 'products': 1008, 'interior_divisor_roots': 0}
+Crossing supports checked: 728
+At 2k=d the unmatched bottom and top pairs are [(0, 2)] [(8, 0)]
+d49febe314847ca067fa1bd88a76445cc40d8611524ac3a0c5115b806a58be61 support-certificates.jsonl
+e42165bb5ee95b2551de595cfcc38443781a924bbce78c717c3ac9b45da7f527 support-summary.json
+25a3531a180582d07a56304d3257202477901697c4a52874b5db70ce789f3841 support-audit.json
+ced38957e18cc0b5f60a80b0c1fd83483c4496ee9d8c80ac5c073526e4010f37 algebraic-trinomials.json
+4a3e0a34d992c6dde8d0d665f0d55da1eca5ac18f54ba967117cf6b5b8fb2cc6 windows.json
+All five regenerated files match.
+Rejected missing row: missing ordered factor supports
+Rejected false anchor: unoccupied term at row 1

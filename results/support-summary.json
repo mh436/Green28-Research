@@ -1,0 +1,100 @@
+{
+  "max_product_degree": 10,
+  "by_degree": [
+    {
+      "degree": 0,
+      "normalized_products": 1,
+      "ordered_pairs": 0,
+      "direct": 0,
+      "clash": 0,
+      "unresolved": 0
+    },
+    {
+      "degree": 1,
+      "normalized_products": 1,
+      "ordered_pairs": 0,
+      "direct": 0,
+      "clash": 0,
+      "unresolved": 0
+    },
+    {
+      "degree": 2,
+      "normalized_products": 2,
+      "ordered_pairs": 1,
+      "direct": 0,
+      "clash": 1,
+      "unresolved": 0
+    },
+    {
+      "degree": 3,
+      "normalized_products": 4,
+      "ordered_pairs": 4,
+      "direct": 2,
+      "clash": 2,
+      "unresolved": 0
+    },
+    {
+      "degree": 4,
+      "normalized_products": 8,
+      "ordered_pairs": 12,
+      "direct": 2,
+      "clash": 10,
+      "unresolved": 0
+    },
+    {
+      "degree": 5,
+      "normalized_products": 16,
+      "ordered_pairs": 32,
+      "direct": 8,
+      "clash": 24,
+      "unresolved": 0
+    },
+    {
+      "degree": 6,
+      "normalized_products": 32,
+      "ordered_pairs": 80,
+      "direct": 14,
+      "clash": 66,
+      "unresolved": 0
+    },
+    {
+      "degree": 7,
+      "normalized_products": 64,
+      "ordered_pairs": 192,
+      "direct": 30,
+      "clash": 162,
+      "unresolved": 0
+    },
+    {
+      "degree": 8,
+      "normalized_products": 128,
+      "ordered_pairs": 448,
+      "direct": 42,
+      "clash": 406,
+      "unresolved": 0
+    },
+    {
+      "degree": 9,
+      "normalized_products": 256,
+      "ordered_pairs": 1024,
+      "direct": 96,
+      "clash": 928,
+      "unresolved": 0
+    },
+    {
+      "degree": 10,
+      "normalized_products": 512,
+      "ordered_pairs": 2304,
+      "direct": 144,
+      "clash": 2160,
+      "unresolved": 0
+    }
+  ],
+  "totals": {
+    "normalized_products": 1024,
+    "ordered_pairs": 4097,
+    "direct": 338,
+    "clash": 3759,
+    "unresolved": 0
+  }
+}

@@ -1,0 +1,35 @@
+# Green28-Research
+
+This repository documents an exploratory AI-assisted mathematical research project on Ben Green's Problem 28.
+
+Mathematical exploration, proof development, implementation, and internal verification were conducted primarily by AI systems, with human project coordination and resource allocation. Selected results have been checked using Lean 4 or exact computational certificates. The scope of verification is documented separately for each result.
+
+**The general conjecture remains open.** The originality and mathematical significance of these results have not been independently established through professional human peer review. Corrections, counterexamples, independent verification, and relevant references are welcome through GitHub Issues.
+
+## The question
+
+If independent integer-valued random variables with finite supports have a sum that is uniform on its support, must each variable be uniform on its own support? Gaps in all three supports are allowed. Equivalently, if a polynomial with coefficients in $\{0,1\}$ is a product of two monic polynomials with nonnegative **real** coefficients, must both factors have coefficients in $\{0,1\}$? We call a binary polynomial **fair** when all its factorizations of this kind have binary factors. The two formulations are equivalent by normalizing the probability generating polynomials at their leading coefficients. [Green's problem list, p. 16](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf) · [Proof of equivalence](proofs/equivalence.md)
+
+## A result for separated blocks
+
+Let $V,W$ be binary polynomials of the same degree $d>0$, both with constant coefficient 1. Assume **at least one of the two blocks is fair**. For nonnegative integers $K,L$, suppose every binary polynomial of degree at most $K$ is fair. Then
+
+$$d\ge 2K,\quad L\ge 2d-K\quad\Longrightarrow\quad V+x^LW\ \text{is fair}.$$
+
+The local argument uses the first and last few coefficients. At $d=2k,\ L=3k$, the expected identities between short products and truncated windows can fail. Four possible extra convolution pairs account for the discrepancy. This gives a proof at the boundary and an explicit family of arbitrarily large degrees. [Paper and proof in English](R02/paper/green28-r02.pdf) · [LaTeX](R02/paper/green28-r02.tex) · [Detailed proof and failed identities](R02/proofs/critical-and-transfer.md)
+
+| Input | Consequence with the block assumptions above | Evidence |
+|---|---|---|
+| Fairness through degree 10 | $d\ge20,\ L\ge2d-10$ | Both the finite result and the structural implication have Lean proofs. |
+| Fairness through degree 32 | $d\ge64,\ L\ge2d-32$ | Lean checks the implication. A separate exact Python verifier checks the finite input over all real weights. Degree 26 is also covered. |
+| Reported fairness through degree 66 | $d\ge132,\ L\ge2d-66$ **conditional on that finite input** | Zhang reported the computation. This project independently verified the finite range through 32. [Zhang's report](https://mathoverflow.net/questions/339137) |
+
+Hasanbegović proved a gap criterion implying $L\ge2d$ in equal degrees. Cairn C-64 reached $2d-1$ with a fair lower block. These are previous results. The computational technique using polynomial identities positive on an open cube follows Zhang. [Hasanbegović, Theorem 4](https://arxiv.org/html/2611.14596v1#S4) · [Cairn C-64](https://cairn-commons.com/claims/C-64) · [Literature and priority review](R02/NOVELTY_REVIEW.md)
+
+## Verify and explore
+
+- Check the complete degree-32 certificate with Python's standard library using `python -S R02/repro/check_finite.py R02/evidence/finite32-certificates.zip --max-degree 32`. It covers 256 possible degree splits, 2,762 candidate pairs of coefficient types and 122,325 checked propositional proof steps. [What the certificate proves](R02/proofs/finite-certification.md)
+- Build the pinned Lean project and inspect its exact statements and axiom lists. [Reproduction instructions](VERIFY.md) · [R01 source](lean/Green28) · [R02 source](R02/lean/Green28R02.lean) · [Verification report](R02/LEAN_VERIFICATION.md)
+- Read the historical research reports in Chinese. Both rounds include failed approaches, exact boundary examples and limits on their claims. [R01](REPORT.md) · [R02](R02/R02_REPORT.md) · [Internal review](R02/REFEREE_REPORT.md)
+
+The public history starts with a curated snapshot of the R01 and R02 results. The original internal revision identifiers are recorded in the historical reports. [Licenses and attribution](LICENSE.md)

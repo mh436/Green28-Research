@@ -1,0 +1,10 @@
+{
+  "max_product_degree": 10,
+  "normalized_products_scanned": 1024,
+  "including_monomial_shifts": 2047,
+  "with_positive_degree_binary_split": 149,
+  "ordered_pairs_verified": 4097,
+  "direct": 338,
+  "clash": 3759,
+  "certificate_sha256": "d49febe314847ca067fa1bd88a76445cc40d8611524ac3a0c5115b806a58be61"
+}

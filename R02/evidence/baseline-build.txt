@@ -1,0 +1,20 @@
+ℹ [1030/1038] Built Green28.CoefficientWindows
+info: .\.\.\.\Green28\CoefficientWindows.lean:36:0: 'Green28.degree_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Green28\CoefficientWindows.lean:37:0: 'Green28.deficit_budget' depends on axioms: [propext, Quot.sound]
+info: .\.\.\.\Green28\CoefficientWindows.lean:38:0: 'Green28.isolate_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1031/1038] Built Green28.RealWindows
+info: .\.\.\.\Green28\RealWindows.lean:130:0: 'Green28.real_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1032/1038] Built Green28.Fairness
+info: .\.\.\.\Green28\Fairness.lean:197:0: 'Green28.fair_of_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1033/1038] Built Green28.TwoBlocks
+info: .\.\.\.\Green28\TwoBlocks.lean:65:0: 'Green28.fair_two_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Green28\TwoBlocks.lean:89:0: 'Green28.fair_two_blocks_small_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1034/1038] Built Green28.FiniteSupports
+info: .\.\.\.\Green28\FiniteSupports.lean:35:0: 'Green28.SupportCheck.through_ten' does not depend on any axioms
+ℹ [1035/1038] Built Green28.SmallDegree
+info: .\.\.\.\Green28\SmallDegree.lean:160:0: 'Green28.fair_degree_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1036/1038] Built Green28.Corollaries
+info: .\.\.\.\Green28\Corollaries.lean:57:0: 'Green28.fair_equal_blocks_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Green28\Corollaries.lean:58:0: 'Green28.fair_equal_blocks_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [1037/1038] Built Green28
+Build completed successfully.

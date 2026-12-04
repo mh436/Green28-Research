@@ -1,0 +1,152 @@
+{
+  "crossing_support_tests": [
+    {
+      "d": 3,
+      "k": 1,
+      "support_pairs": 9,
+      "all_unit_binary_pairs": 1
+    },
+    {
+      "d": 4,
+      "k": 1,
+      "support_pairs": 9,
+      "all_unit_binary_pairs": 1
+    },
+    {
+      "d": 5,
+      "k": 1,
+      "support_pairs": 9,
+      "all_unit_binary_pairs": 1
+    },
+    {
+      "d": 5,
+      "k": 2,
+      "support_pairs": 50,
+      "all_unit_binary_pairs": 5
+    },
+    {
+      "d": 6,
+      "k": 1,
+      "support_pairs": 9,
+      "all_unit_binary_pairs": 1
+    },
+    {
+      "d": 6,
+      "k": 2,
+      "support_pairs": 50,
+      "all_unit_binary_pairs": 5
+    },
+    {
+      "d": 7,
+      "k": 1,
+      "support_pairs": 9,
+      "all_unit_binary_pairs": 1
+    },
+    {
+      "d": 7,
+      "k": 2,
+      "support_pairs": 50,
+      "all_unit_binary_pairs": 5
+    },
+    {
+      "d": 7,
+      "k": 3,
+      "support_pairs": 237,
+      "all_unit_binary_pairs": 31
+    },
+    {
+      "d": 8,
+      "k": 1,
+      "support_pairs": 9,
+      "all_unit_binary_pairs": 1
+    },
+    {
+      "d": 8,
+      "k": 2,
+      "support_pairs": 50,
+      "all_unit_binary_pairs": 5
+    },
+    {
+      "d": 8,
+      "k": 3,
+      "support_pairs": 237,
+      "all_unit_binary_pairs": 31
+    }
+  ],
+  "total": 728,
+  "degree_80_example": {
+    "d": 30,
+    "L": 50,
+    "A": [
+      0,
+      28,
+      29,
+      30,
+      50,
+      51,
+      52,
+      53
+    ],
+    "B": [
+      0,
+      27
+    ],
+    "V": [
+      0,
+      27,
+      28,
+      29,
+      30
+    ],
+    "W": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      27,
+      28,
+      29,
+      30
+    ],
+    "bottom_mismatches": [],
+    "top_mismatches": []
+  },
+  "threshold_equality_failure": {
+    "d": 4,
+    "L": 6,
+    "A": [
+      0,
+      4,
+      8
+    ],
+    "B": [
+      0,
+      2
+    ],
+    "V": [
+      0,
+      2,
+      4
+    ],
+    "W": [
+      0,
+      2,
+      4
+    ],
+    "bottom_mismatches": [
+      [
+        0,
+        2
+      ]
+    ],
+    "top_mismatches": [
+      [
+        8,
+        0
+      ]
+    ]
+  }
+}

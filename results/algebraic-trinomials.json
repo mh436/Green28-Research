@@ -1,0 +1,527 @@
+{
+  "sympy": "1.14.0",
+  "max_product_degree": 10,
+  "families": [
+    {
+      "middle_exponent": 1,
+      "degree": 2,
+      "products": 1022,
+      "interior_divisor_roots": 46,
+      "negative_cofactors": [
+        {
+          "product_mask": 33,
+          "minpoly": "t**2 + t - 1",
+          "isolating_interval": [
+            "3/5",
+            "5/8"
+          ],
+          "index": 1,
+          "coefficient_mod_minpoly": "-t",
+          "upper_bound": "-3/5"
+        },
+        {
+          "product_mask": 99,
+          "minpoly": "t**2 + t - 1",
+          "isolating_interval": [
+            "3/5",
+            "5/8"
+          ],
+          "index": 2,
+          "coefficient_mod_minpoly": "-2*t",
+          "upper_bound": "-6/5"
+        },
+        {
+          "product_mask": 107,
+          "minpoly": "t**3 - t**2 - 3*t + 1",
+          "isolating_interval": [
+            "3/10",
+            "1/3"
+          ],
+          "index": 2,
+          "coefficient_mod_minpoly": "t**2 - t - 1",
+          "upper_bound": "-6/5"
+        },
+        {
+          "product_mask": 127,
+          "minpoly": "t**3 - t**2 - 2*t + 1",
+          "isolating_interval": [
+            "4/9",
+            "1/2"
+          ],
+          "index": 2,
+          "coefficient_mod_minpoly": "t**2 - t",
+          "upper_bound": "-2/9"
+        },
+        {
+          "product_mask": 165,
+          "minpoly": "t**2 + t - 1",
+          "isolating_interval": [
+            "3/5",
+            "5/8"
+          ],
+          "index": 1,
+          "coefficient_mod_minpoly": "-t",
+          "upper_bound": "-3/5"
+        },
+        {
+          "product_mask": 231,
+          "minpoly": "t**2 + t - 1",
+          "isolating_interval": [
+            "3/5",
+            "5/8"
+          ],
+          "index": 2,
+          "coefficient_mod_minpoly": "1 - 2*t",
+          "upper_bound": "-1/5"
+        },
+        {
+          "product_mask": 257,
+          "minpoly": "t**4 - 4*t**2 + 2",
+          "isolating_interval": [
+            "3/4",
+            "4/5"
+          ],
+          "index": 1,
+          "coefficient_mod_minpoly": "-t",
+          "upper_bound": "-3/4"
+        },
+        {
+          "product_mask": 297,
+          "minpoly": "t**2 + t - 1",
+          "isolating_interval": [
+            "3/5",
+            "5/8"
+          ],
+          "index": 1,
+          "coefficient_mod_minpoly": "-t",
+          "upper_bound": "-3/5"
+        },
+        {
+          "product_mask": 313,
+          "minpoly": "t**4 - 4*t**2 - t + 3",
+          "isolating_interval": [
+            "4/5",
+            "5/6"
+          ],
+          "index": 1,
+          "coefficient_mod_minpoly": "-t",
+          "upper_bound": "-4/5"
+        },
+        {
+          "product_mask": 341,
+          "minpoly": "t**2 + t - 1",
+          "isolating_interval": [
+            "3/5",
+            "5/8"
+          ],
+          "index": 1,
+          "coefficient_mod_minpoly": "-t",
+          "upper_bound": "-3/5"
+        },
+        {
+          "product_mask": 363,
+          "minpoly": "t**2 + t - 1",
+          "isolating_interval": [
+            "3/5",
+            "5/8"
+          ],
+          "index": 2,
+          "coefficient_mod_minpoly": "-2*t",
+          "upper_bound": "-6/5"
+        },
+        {
+          "product_mask": 381,
+          "minpoly": "t**3 - t**2 - 2*t + 1",
+          "isolating_interval": [
+            "4/9",
+            "1/2"
+          ],
+          "index": 1,
+          "coefficient_mod_minpoly": "-t",
+          "upper_bound": "-4/9"
+        },
+        {
+          "product_mask": 429,
+          "minpoly": "t**2 + t - 1",
+          "isolating_interval": [
+            "3/5",
+            "5/8"
+          ],
+          "index": 1,
+          "coefficient_mod_minpoly": "-t",
+          "upper_bound": "-3/5"
+        },
+        {
+          "product_mask": 495,
+          "minpoly": "t**2 + t - 1",
+          "isolating_interval": [
+            "3/5",
+            "5/8"
+          ],
+          "index": 2,
+          "coefficient_mod_minpoly": "1 - 2*t",
+          "upper_bound": "-1/5"
+        },
+        {
+          "product_mask": 513,
+          "minpoly": "t**3 - 3*t + 1",
+          "isolating_interval": [
+            "1/3",
+            "5/14"
+          ],
+          "index": 1,
+          "coefficient_mod_minpoly": "-t",
+          "upper_bound": "-1/3"
+        },
+        {
+          "product_mask": 561,
+          "minpoly": "t**2 + t - 1",
+          "isolating_interval": [
+            "3/5",
+            "5/8"
+          ],
+          "index": 1,
+          "coefficient_mod_minpoly": "-t",
+          "upper_bound": "-3/5"
+        },
+        {
+          "product_mask": 627,
+          "minpoly": "t**2 + t - 1",
+          "isolating_interval": [
+            "3/5",
+            "5/8"
+          ],
+          "index": 2,
+          "coefficient_mod_minpoly": "-2*t",
+          "upper_bound": "-6/5"
+        },
+        {
+          "product_mask": 633,
+          "minpoly": "t**4 + t**3 - 3*t**2 - 3*t + 1",
+          "isolating_interval": [
+            "1/4",
+            "2/7"
+          ],
+          "index": 1,
+          "coefficient_mod_minpoly": "-t",
+          "upper_bound": "-1/4"
+        },
+        {
+          "product_mask": 635,
+          "minpoly": "t**3 - t**2 - 2*t + 1",
+          "isolating_interval": [
+            "4/9",
+            "1/2"
+          ],
+          "index": 2,
+          "coefficient_mod_minpoly": "t**2 - t - 1",
+          "upper_bound": "-11/9"
+        },
+        {
+          "product_mask": 693,
+          "minpoly": "t**2 + t - 1",
+          "isolating_interval": [
+            "3/5",
+            "5/8"
+          ],
+          "index": 1,
+          "coefficient_mod_minpoly": "-t",
+          "upper_bound": "-3/5"
+        },
+        {
+          "product_mask": 759,
+          "minpoly": "t**2 + t - 1",
+          "isolating_interval": [
+            "3/5",
+            "5/8"
+          ],
+          "index": 2,
+          "coefficient_mod_minpoly": "1 - 2*t",
+          "upper_bound": "-1/5"
+        },
+        {
+          "product_mask": 771,
+          "minpoly": "t**4 - 4*t**2 + 2",
+          "isolating_interval": [
+            "3/4",
+            "4/5"
+          ],
+          "index": 2,
+          "coefficient_mod_minpoly": "t**2 - t - 1",
+          "upper_bound": "-23/20"
+        },
+        {
+          "product_mask": 825,
+          "minpoly": "t**2 + t - 1",
+          "isolating_interval": [
+            "3/5",
+            "5/8"
+          ],
+          "index": 1,
+          "coefficient_mod_minpoly": "-t",
+          "upper_bound": "-3/5"
+        },
+        {
+          "product_mask": 843,
+          "minpoly": "t**4 - 4*t**2 - t + 1",
+          "isolating_interval": [
+            "3/8",
+            "2/5"
+          ],
+          "index": 2,
+          "coefficient_mod_minpoly": "t**2 - t - 1",
+          "upper_bound": "-49/40"
+        },
+        {
+          "product_mask": 889,
+          "minpoly": "t**3 - t**2 - 2*t + 1",
+          "isolating_interval": [
+            "4/9",
+            "1/2"
+          ],
+          "index": 1,
+          "coefficient_mod_minpoly": "-t",
+          "upper_bound": "-4/9"
+        },
+        {
+          "product_mask": 891,
+          "minpoly": "t**2 + t - 1",
+          "isolating_interval": [
+            "3/5",
+            "5/8"
+          ],
+          "index": 2,
+          "coefficient_mod_minpoly": "-2*t",
+          "upper_bound": "-6/5"
+        },
+        {
+          "product_mask": 957,
+          "minpoly": "t**2 + t - 1",
+          "isolating_interval": [
+            "3/5",
+            "5/8"
+          ],
+          "index": 1,
+          "coefficient_mod_minpoly": "-t",
+          "upper_bound": "-3/5"
+        },
+        {
+          "product_mask": 1023,
+          "minpoly": "t**2 + t - 1",
+          "isolating_interval": [
+            "3/5",
+            "5/8"
+          ],
+          "index": 2,
+          "coefficient_mod_minpoly": "1 - 2*t",
+          "upper_bound": "-1/5"
+        },
+        {
+          "product_mask": 1057,
+          "minpoly": "t**4 + t**3 - 4*t**2 - 4*t + 1",
+          "isolating_interval": [
+            "1/5",
+            "1/4"
+          ],
+          "index": 1,
+          "coefficient_mod_minpoly": "-t",
+          "upper_bound": "-1/5"
+        },
+        {
+          "product_mask": 1137,
+          "minpoly": "t**5 - 5*t**3 + 6*t - 1",
+          "isolating_interval": [
+            "1/6",
+            "1/5"
+          ],
+          "index": 1,
+          "coefficient_mod_minpoly": "-t",
+          "upper_bound": "-1/6"
+        },
+        {
+          "product_mask": 1143,
+          "minpoly": "t**3 - t**2 - 2*t + 1",
+          "isolating_interval": [
+            "4/9",
+            "1/2"
+          ],
+          "index": 2,
+          "coefficient_mod_minpoly": "t**2 - t",
+          "upper_bound": "-2/9"
+        },
+        {
+          "product_mask": 1285,
+          "minpoly": "t**4 - 4*t**2 + 2",
+          "isolating_interval": [
+            "3/4",
+            "4/5"
+          ],
+          "index": 1,
+          "coefficient_mod_minpoly": "-t",
+          "upper_bound": "-3/4"
+        },
+        {
+          "product_mask": 1397,
+          "minpoly": "t**2 + t - 1",
+          "isolating_interval": [
+            "3/5",
+            "5/8"
+          ],
+          "index": 1,
+          "coefficient_mod_minpoly": "-t",
+          "upper_bound": "-3/5"
+        },
+        {
+          "product_mask": 1397,
+          "minpoly": "t**3 - t**2 - 2*t + 1",
+          "isolating_interval": [
+            "4/9",
+            "1/2"
+          ],
+          "index": 1,
+          "coefficient_mod_minpoly": "-t",
+          "upper_bound": "-4/9"
+        },
+        {
+          "product_mask": 1453,
+          "minpoly": "t**5 - 4*t**3 - t**2 + 2*t + 1",
+          "isolating_interval": [
+            "5/6",
+            "6/7"
+          ],
+          "index": 1,
+          "coefficient_mod_minpoly": "-t",
+          "upper_bound": "-5/6"
+        },
+        {
+          "product_mask": 1539,
+          "minpoly": "t**3 - 3*t + 1",
+          "isolating_interval": [
+            "1/3",
+            "5/14"
+          ],
+          "index": 2,
+          "coefficient_mod_minpoly": "t**2 - t - 1",
+          "upper_bound": "-17/14"
+        },
+        {
+          "product_mask": 1571,
+          "minpoly": "t**5 - t**4 - 5*t**3 + 4*t**2 + 5*t - 3",
+          "isolating_interval": [
+            "1/2",
+            "5/9"
+          ],
+          "index": 2,
+          "coefficient_mod_minpoly": "t**2 - t - 1",
+          "upper_bound": "-11/9"
+        },
+        {
+          "product_mask": 1619,
+          "minpoly": "t**5 - t**4 - 5*t**3 + 4*t**2 + 6*t - 2",
+          "isolating_interval": [
+            "2/7",
+            "3/10"
+          ],
+          "index": 2,
+          "coefficient_mod_minpoly": "t**2 - t - 1",
+          "upper_bound": "-6/5"
+        },
+        {
+          "product_mask": 1651,
+          "minpoly": "t**3 - t**2 - 2*t + 1",
+          "isolating_interval": [
+            "4/9",
+            "1/2"
+          ],
+          "index": 2,
+          "coefficient_mod_minpoly": "t**2 - t - 1",
+          "upper_bound": "-11/9"
+        },
+        {
+          "product_mask": 1707,
+          "minpoly": "t**4 - 2*t**3 - 3*t**2 + 6*t - 1",
+          "isolating_interval": [
+            "1/6",
+            "1/5"
+          ],
+          "index": 2,
+          "coefficient_mod_minpoly": "t**2 - t - 1",
+          "upper_bound": "-17/15"
+        },
+        {
+          "product_mask": 1787,
+          "minpoly": "t**5 - t**4 - 5*t**3 + 3*t**2 + 6*t - 1",
+          "isolating_interval": [
+            "1/7",
+            "1/6"
+          ],
+          "index": 2,
+          "coefficient_mod_minpoly": "t**2 - t - 1",
+          "upper_bound": "-47/42"
+        },
+        {
+          "product_mask": 1799,
+          "minpoly": "t**4 - 4*t**2 + 2",
+          "isolating_interval": [
+            "3/4",
+            "4/5"
+          ],
+          "index": 2,
+          "coefficient_mod_minpoly": "t**2 - t",
+          "upper_bound": "-3/20"
+        },
+        {
+          "product_mask": 1879,
+          "minpoly": "t**5 - t**4 - 4*t**3 + 4*t**2 + 3*t - 2",
+          "isolating_interval": [
+            "1/2",
+            "7/13"
+          ],
+          "index": 2,
+          "coefficient_mod_minpoly": "t**2 - t",
+          "upper_bound": "-3/13"
+        },
+        {
+          "product_mask": 1905,
+          "minpoly": "t**3 - t**2 - 2*t + 1",
+          "isolating_interval": [
+            "4/9",
+            "1/2"
+          ],
+          "index": 1,
+          "coefficient_mod_minpoly": "-t",
+          "upper_bound": "-4/9"
+        },
+        {
+          "product_mask": 1967,
+          "minpoly": "t**4 - 4*t**2 - t + 1",
+          "isolating_interval": [
+            "3/8",
+            "2/5"
+          ],
+          "index": 2,
+          "coefficient_mod_minpoly": "t**2 - t",
+          "upper_bound": "-9/40"
+        },
+        {
+          "product_mask": 2047,
+          "minpoly": "t**5 - t**4 - 4*t**3 + 3*t**2 + 3*t - 1",
+          "isolating_interval": [
+            "1/4",
+            "2/7"
+          ],
+          "index": 2,
+          "coefficient_mod_minpoly": "t**2 - t",
+          "upper_bound": "-5/28"
+        }
+      ]
+    },
+    {
+      "middle_exponent": 2,
+      "degree": 5,
+      "products": 1008,
+      "interior_divisor_roots": 0,
+      "negative_cofactors": []
+    }
+  ]
+}

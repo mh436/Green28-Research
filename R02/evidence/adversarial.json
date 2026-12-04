@@ -1,0 +1,6 @@
+{
+  "complete_trit_assignments_checked": 1008,
+  "rejected_empty_algebraic_identity": "incorrect polynomial identity",
+  "rejected_missing_profile": "a satisfied clause cannot propagate",
+  "rejected_unsupported_empty_clause": "no conflict under negation of the new clause"
+}

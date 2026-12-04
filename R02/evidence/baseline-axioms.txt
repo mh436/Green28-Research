@@ -1,0 +1,24 @@
+Green28.fair_two_blocks (V W : Green28.Poly) (d L k : ℕ) (hL : L + k = 2 * d ∨ 2 * d < L) (sep : 2 * k < d)
+  (dv : Polynomial.natDegree V = d) (dw : Polynomial.natDegree W = d) (bv : Green28.Binary V) (bw : Green28.Binary W)
+  (v0 : Polynomial.coeff V 0 = 1) (w0 : Polynomial.coeff W 0 = 1) (lv : Green28.Fair V)
+  (low : Green28.Fair (Green28.cut V fun x => x ≤ k)) (top : Green28.Fair (Green28.down W (d - k))) :
+  Green28.Fair (V + Polynomial.X ^ L * W)
+'Green28.fair_two_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28.fair_degree_ten (F : Green28.Poly) (bf : Green28.Binary F) (hd : Polynomial.natDegree F ≤ 10) : Green28.Fair F
+'Green28.fair_degree_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28.fair_two_blocks_small_deficit (V W : Green28.Poly) (d L k : ℕ) (hL : L + k = 2 * d) (sep : 2 * k < d)
+  (short : k ≤ 2) (dv : Polynomial.natDegree V = d) (dw : Polynomial.natDegree W = d) (bv : Green28.Binary V)
+  (bw : Green28.Binary W) (v0 : Polynomial.coeff V 0 = 1) (w0 : Polynomial.coeff W 0 = 1) (lv : Green28.Fair V) :
+  Green28.Fair (V + Polynomial.X ^ L * W)
+'Green28.fair_two_blocks_small_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28.fair_equal_blocks_ten (V W : Green28.Poly) (d L : ℕ) (large : 21 ≤ d) (spacing : 2 * d ≤ L + 10)
+  (dv : Polynomial.natDegree V = d) (dw : Polynomial.natDegree W = d) (bv : Green28.Binary V) (bw : Green28.Binary W)
+  (v0 : Polynomial.coeff V 0 = 1) (w0 : Polynomial.coeff W 0 = 1) (lv : Green28.Fair V) :
+  Green28.Fair (V + Polynomial.X ^ L * W)
+'Green28.fair_equal_blocks_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28.fair_equal_blocks_two (V W : Green28.Poly) (d L : ℕ) (large : 3 ≤ d) (spacing : 2 * d ≤ L + 2)
+  (dv : Polynomial.natDegree V = d) (dw : Polynomial.natDegree W = d) (bv : Green28.Binary V) (bw : Green28.Binary W)
+  (v0 : Polynomial.coeff V 0 = 1) (w0 : Polynomial.coeff W 0 = 1) (lv : Green28.Fair V) :
+  Green28.Fair (V + Polynomial.X ^ L * W)
+'Green28.fair_equal_blocks_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28.SupportCheck.through_ten' does not depend on any axioms

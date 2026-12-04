@@ -1,0 +1,161 @@
+% Public research draft. Works with Tectonic or pdfLaTeX.
+\documentclass[11pt]{article}
+\usepackage[margin=1.02in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Fk}{\mathcal F}
+\newcommand{\coef}[2]{[x^{#1}]#2}
+\newcommand{\supp}{\operatorname{supp}}
+\title{Improved Gap Bounds for Two-Block Polynomials\\
+in the Unfair 0--1 Polynomial Conjecture}
+\author{}
+\date{4 December 2026 \enspace$\cdot$\enspace Public research draft}
+\begin{document}
+\maketitle
+\begin{abstract}
+Call a binary polynomial fair if its monic factorizations over the nonnegative real coefficients have binary factors. Let $V,W$ be binary of degree $d$ with constant coefficient one, and suppose $V$ is fair. For $3d/2\le L\le2d$ we prove that $V+x^LW$ is fair if its first and last $2d-L+1$ coefficients, viewed as two short polynomials, are fair. At equality the expected product identities can fail. We classify all extra convolution pairs and show that either their weights vanish or the relevant part of a factor is already determined. Consequently, fairness through degree $K$ gives a gap bound $L\ge2d-K$ for $d\ge2K$, $d>0$. An independent exact certificate through degree $32$ yields $L\ge2d-32$ for $d\ge64$. Lean verifies the structural theorems. The degree-$32$ input has a separate rational and propositional proof certificate.
+\end{abstract}
+
+\section{Introduction}
+
+A polynomial is \emph{binary} if every coefficient belongs to $\{0,1\}$. For binary $F$ call $F$ \emph{fair} if, whenever $F=AB$ with $A,B\in\R[x]$ monic and coefficientwise nonnegative, both $A$ and $B$ are binary. The unfair 0--1 polynomial conjecture asserts that every binary polynomial is fair. It is equivalent to Green's problem 28 on independent, finitely supported integer-valued random variables \cite{Green,MO,Ghidelli}.
+
+Indeed, translate the two marginal supports to start at zero. Write their probability generating polynomials as $P,Q$, with leading coefficients $u,v$. The largest sum has a unique representation. If the sum is uniform on its support, its common positive mass is $uv$. Then $P/u$ and $Q/v$ are monic and their product is binary. Conversely a factorization $F=AB$ as above yields independent variables with generating polynomials $A/A(1)$ and $B/B(1)$. Their sum gives mass $1/F(1)$ to each exponent of $F$. Uniformity of either marginal makes all its positive, unnormalized coefficients equal to its leading coefficient, one. Both arguments allow gaps.
+
+Hasanbegovi\'c \cite[Theorem 4]{Hasan} obtained a gap criterion from fairness of the lower block. With block degrees $v,w$ and upper block starting at $L$, the stated condition becomes $L\ge\max(2v,w)$. For equal degrees it gives $L\ge2d$. Cairn claim C-64 \cite{Cairn} reaches $L=2d-1$ by inspecting endpoint collisions. We study what happens when the low-degree part of one factor multiplies into the upper block. Two short products at opposite ends then control the smaller factor. Known results about a prescribed factor degree or a trinomial factor \cite{Hare,Baravelli} have different hypotheses. Large-gap irreducibility over $\mathbb Q$ \cite{Sawin} concerns a different coefficient field and factorization property.
+
+\section{A two-ended criterion}
+
+For $F=\sum_{h=0}^n f_hx^h$ and $0\le k\le n$ put
+\[
+ P_k(F)=\sum_{h=0}^k f_hx^h,\qquad
+ Q_k(F)=\sum_{h=0}^k f_{n-k+h}x^h .
+\]
+The latter definition retains all $k+1$ positions even if its constant term vanishes.
+
+\begin{theorem}\label{thm:local}
+Let $V,W$ be binary polynomials of degree $d\ge1$ with $V(0)=W(0)=1$. Suppose $V$ is fair. For an integer $3d/2\le L\le2d$, set $F=V+x^LW$ and $k=2d-L$. If $P_k(F)$ and $Q_k(F)$ are fair, then $F$ is fair. For $L>2d$, fairness of $V$ suffices.
+\end{theorem}
+
+\begin{proof}
+In any admissible factorization $F=AB$ the coefficients lie in $[0,1]$. Indeed, each coefficient multiplied by the opposite leading coefficient contributes to a binary coefficient of $F$. The constant coefficients multiply to one and hence both equal one. Thus $\supp A,\supp B\subseteq\supp F$, and the sum of any occupied pair is occupied. Since $2d<L+d<2L$, exactly one factor reaches degree $L$. Denote it by $A$ and write
+\[
+ b=\deg B,\quad p=d-b,\quad M=\deg A=L+p,\qquad
+ U=A_{\le d},\quad s=\deg U,\quad q=d-s.
+\]
+Here a subscript on a polynomial retains the specified exponents at their original positions. If $s+b<L$, then $UB=V$. Indeed $UB$ agrees with $F$ below $L$ and vanishes from $L$ onwards. Since $B,V$ are monic, so is $U$. Fairness of $V$ gives a binary $B$. Monic division of $F$ by $B$ in $\Z[x]$ gives an integral $A$, whose coefficients already lie in $[0,1]$. This also proves the assertion for $L>2d$.
+
+Suppose $s+b\ge L$, put $r=p+q$, and note $r\le k$. For $i\in\supp A$ and $j\in\supp B$, neither $i+b$ nor $s+j$ lies in $(d,L)$. The possible positions lie in the following intervals.
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+ & Factor $A$ & Factor $B$\\
+\midrule
+Low & $A_0:\ [0,p]$ & $B_0:\ [0,q]$\\
+Middle & $[L-b,s]$ & \\
+High & $A_2:\ [L,L+p]$ & $B_1:\ [L-s,b]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+In particular $B=B_0+B_1$. If $2k<d$, the entire product $A_0B_0$ ends by degree $r\le k$. Every other pair starts at degree at least $d-k>k$. At the other end $A_2B_1$ starts at or above $2L-s\ge n-k$, where $n=L+d$. An unselected pair has $i\le s$ or $j\le q$ and consequently $i+j\le\max(s+b,L+p+q)\le2d<n-k$. Thus
+\[
+ P_k(F)=A_0B_0,\qquad
+ Q_k(F)=(x^{-L}A_2)(x^{-(L-d)}B_1).
+\]
+The shifts produce ordinary polynomials. The two nonzero low pieces have leading coefficients at most one with product one. The high pieces retain the leading coefficients of $A$ and $B$. Both identities therefore give admissible monic factorizations. Fairness at the two ends gives binary $B_0,B_1$, and integer division finishes.
+
+It remains to handle $d=2k$, when $L=3k$, $n=5k$ and $k>0$. The two entire local products still fit inside their respective windows. A pair outside $A_0B_0$ that reaches $i+j\le k$ must be one of
+\begin{equation}\label{eq:bottom}
+ (i,j)=(k,0)\text{ with }p=0,\qquad
+ (i,j)=(0,k)\text{ with }q=0 .
+\end{equation}
+Indeed $i>p$ forces $i\ge k+p$ and $j>q$ forces $j\ge k+q$. At $i+j\ge4k$, an unselected pair must be one of
+\begin{equation}\label{eq:top}
+ (i,j)=(2k,2k)\text{ with }r=0,\qquad
+ (i,j)=(M,q)\text{ with }r=k .
+\end{equation}
+If $i\le s$ then $i+j\le4k-r$, and if $j\le q$ then $i+j\le3k+r$. Both equalities force their respective endpoints.
+
+The case $r=0$ cannot occur. It would give $s=b=2k$, with contributions $a_0b_b=1$ and $a_sb_0>0$ at the same degree. If $p=0$ then $a_k=0$, since $a_Mb_0=1$ already occupies degree $M=3k=k+b$. If $q>0$, both exceptions in \eqref{eq:bottom} are now excluded, so fairness of $P_k(F)=A_0B_0$ gives binary $B_0$. If $q=0$, then $B_0=1$ directly.
+
+If $r=k$ then $b=k+q=L-s$ and $B_1=x^b$. For $0<r<k$ both alternatives in \eqref{eq:top} disappear. Since $q<k$, the part of $B$ at or above $k$ is precisely $B_1$. We again have $Q_k(F)=(x^{-3k}A_2)(x^{-k}B_1)$, and its fairness makes $B_1$ binary. Thus $B$ is binary in all cases, and division gives the result.
+\end{proof}
+
+\section{Finite input and explicit families}
+
+Write $\Fk(K)$ for fairness of every binary polynomial of degree at most $K$, including those with zero constant coefficient.
+
+\begin{corollary}\label{cor:transfer}
+Let $V,W$ be binary of the same degree $d>0$, with $V(0)=W(0)=1$. Suppose at least one of them is fair. For nonnegative integers $K,L$, if $\Fk(K)$ holds, $d\ge2K$ and $L\ge2d-K$, then $V+x^LW$ is fair.
+\end{corollary}
+\begin{proof}
+For $L\le2d$, both end polynomials have degree at most $k=2d-L\le K$, and $2k\le d$. Apply Theorem~\ref{thm:local} if $V$ is fair. For $L>2d$ use its last assertion. To use a fair $W$, write $H^*(x)=x^{\deg H}H(1/x)$. In an admissible factorization of binary $H$ with $H(0)=1$, both factors have constant one. Thus reversal preserves monicity, nonnegativity, binarity and fairness. The reverse of the proposed product is $W^*+x^LV^*$.
+\end{proof}
+
+The accompanying exact finite verification gives $\Fk(32)$, hence also $\Fk(26)$. At $K=10$ the finite input has a separate Lean proof. The three resulting sufficient ranges are $d\ge20,\ L\ge2d-10$, $d\ge52,\ L\ge2d-26$, and $d\ge64,\ L\ge2d-32$. In particular the last one adds 31 integer shifts to the equal-degree bound in \cite{Cairn} for every $d\ge64$. The constants in these sufficient conditions are not asserted optimal. Zhang's reported computation through degree 66 \cite{Zhang} would give $d\ge132,\ L\ge2d-66$ with that finite input. Our certificates stop at 32.
+
+\begin{example}
+For any $k\ge5$ let
+\[
+ V=1+x^{2k-1}+x^{2k},\qquad
+ W=1+x^{k-2}+x^{2k-2}+x^{2k-1}+x^{2k}.
+\]
+In a factorization of $V$ both supports must lie in $\supp V$. Two positive factor degrees would sum to at least $4k-2>2k$. Thus $V$ is fair. At $L=3k$ the end polynomials are $1$ and $x^{k-2}(1+x+x^2)$, both fair by removing a monomial and using the degree-two case. Theorem~\ref{thm:local} applies for unbounded $k$ without a universal finite-degree input. The product has a next-to-leading term and no linear term. Its support contains $2k-1,4k-2$, and its reversed support contains $1,2$.
+\end{example}
+
+A concrete instance illustrates the difference between gap criteria. Let the two factors have unit coefficients on $\{0,29,30,52,53\}$ and $\{0,21,25,27\}$ respectively. All twenty sums are distinct. At $d=30$, $L=50$ the low block has positive exponents $21,25,27,29,30$, so two nonconstant admissible factors of this block would have degrees summing to at least $42$. Thus the low block is fair. The end windows have degrees at most ten. The product has degree $80$, beyond the reported total degree $66$. In either orientation, list its support in increasing order. At no adjacent pair $(v,j)$ does $j\ge\max(2v,80-j)$ hold, and no pair satisfies both $v=80-j\ge2$ and $j\ge2v-1$. These finite checks, recorded with the supplementary data, exclude a direct application of the earlier two-block criteria even using a different cut.
+
+\section{Finite certificates and formal verification}
+
+Alekseyev reported the bound 26 in 2019 and Mueller reported an exact Gr\"obner-basis computation through 32 \cite{MO}. We independently rechecked these ranges. Remove the lowest powers of $x$ from the factors and exchange them so $1\le m=\deg A\le n=\deg B$. Constant factors cause no difficulty. Each coefficient is zero, one or strictly between them. An unfair factorization has a fractional coefficient on both sides by monic integer division. Encode positivity and equality to one as Boolean variables. A sole positive summand in an antidiagonal forces both coordinates to equal one. A unit times a unit excludes every other positive summand in that antidiagonal.
+
+The algebraic method follows Zhang's open-cube certificates, including the choice of multipliers from the side with fewer unknowns \cite{Zhang}. We generate the type words and their coverage proofs separately. For each surviving pair of type words give every fractional coefficient its own coordinate $z_i\in(0,1)$. At each occupied degree $h$ the equation $E_h(z)=0$ states that the antidiagonal sum is one. Each archived algebraic certificate expands to the zero polynomial in the form
+\[
+ \sum_{h,\nu}\lambda_{h,\nu}z^\nu E_h(z)+\sum_j\mu_j H_j(z)=0 .
+\]
+The multipliers are rational, $\mu_j\ge0$, and some $\mu_j>0$. Each $H_j$ is a product of coordinates and their complements, hence is strictly positive on the open cube. Any putative solution gives a contradiction. After forbidding each such pair of type words, a separate propositional certificate derives the empty clause for each pair $(m,n)$ by reverse unit propagation. Its proof checker and the polynomial identity checker require only the Python standard library.
+
+Through total degree 32 there are 256 degree pairs and 2,762 candidate pairs of type words. Reversal, exchange and reuse of identical equations give 1,381 algebraic templates. Of these, 1,351 require only constant multiples of the convolution equations, and 30 use linear multipliers. The logical certificates contain 122,325 checked clause additions. This computation independently certifies a previously reported finite range. It also makes the degree-$32$ application of Corollary~\ref{cor:transfer} reproducible without appealing to the larger external computation.
+
+The strict-gap criterion and the finite theorem through degree 10 were rebuilt from the fixed project revision \texttt{ff5b20d}. Lean 4.12.0 with pinned Mathlib verifies the critical-pair classification, Theorem~\ref{thm:local} at equality, Corollary~\ref{cor:transfer}, and its application at $K=10$. The audit finds only propositional extensionality, classical choice and quotient soundness in the real-polynomial results. The numerical applications at $K=26,32$ combine the formal implication with the separately checked finite certificates.
+
+\section{Limitations and open questions}
+
+For $0<b<d$ take $L=d+b$, $A=1+x^d+x^{2d}$ and $B=1+x^b$. All six sums are distinct. If $b=d/2$, the pairs $(0,b)$ and $(2d,0)$ hit the inner endpoints of the two windows. If $b<d/2$, both enter their interiors. This example disproves extension of the uncorrected window identities, while its factors are binary. A next case is $d=2k-1$, where one must control the weights in a layer of positive width.
+
+Dropping all block-fairness input would reach the general conjecture. Any hypothetical unfair binary $V=AB$ can be normalized to have constant one, with $A$ nonbinary. Dilation $x\mapsto x^h$ preserves that witness and raises the degree. Taking $W=V$ and $L=2\deg V$ gives the binary product $V(1+x^L)=A[B(1+x^L)]$ with the same witness. This explains the role of the block hypothesis without presupposing an unfair example.
+
+\section*{AI contribution disclosure}
+Codex conducted the literature search, derived the arguments, wrote the programs and Lean files, and prepared this draft. The structural argument and the finite computation have different verification records, as described above. No human authorship, affiliation or referee endorsement is asserted. Priority and publication decisions await human mathematical review.
+
+\begin{thebibliography}{9}
+\bibitem{Green} B. Green, \emph{100 Open Problems}, problem 28, p.~16.
+\href{https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf}{Author's problem list}.
+\bibitem{MO} Sil, \emph{Why do polynomials with coefficients $0,1$ like to have only factors with $0,1$ coefficients?} MathOverflow, 25 August 2019.
+\href{https://mathoverflow.net/questions/339137}{Discussion}. Comments by
+\href{https://mathoverflow.net/questions/339137#comment850582_339137}{M. Alekseyev, 4 September 2019}, and
+\href{https://mathoverflow.net/questions/339137#comment851510_339137}{P. Mueller, 8 September 2019}.
+\bibitem{Ghidelli} L. Ghidelli, \emph{Progress on the unfair 0--1-polynomials conjecture using linear recurrences and numerical analysis}, 2022.
+\href{https://arxiv.org/abs/2209.09843}{arXiv:2209.09843}.
+\bibitem{Hare} K. G. Hare, \emph{Computational progress on the unfair 0--1 polynomial conjecture}, Experimental Mathematics, published online 15 July 2025.
+\href{https://doi.org/10.1080/10586458.2025.2527786}{doi:10.1080/10586458.2025.2527786}.
+\bibitem{Hasan} E. Hasanbegovi\'c, \emph{Structural results on the unfair 0--1 polynomial conjecture}, 10 November 2026, Theorem~4.
+\href{https://arxiv.org/abs/2611.14596v1}{arXiv:2611.14596v1}.
+\bibitem{Cairn} likc1606, \emph{A one-step improvement for equal-degree blocks in the unfair 0--1 polynomial conjecture}, verified Cairn Commons claim, 28 November 2026.
+\href{https://cairn-commons.com/claims/C-64}{C-64}.
+\bibitem{Zhang} D. K. Zhang, \href{https://mathoverflow.net/questions/339137}{MathOverflow computation report}, 16 June 2026.
+\href{https://github.com/dzhang314/ZeroOnePolynomials/tree/6bf4b497db2ed0c2aa9fd5e5e6ff809e823f7507}{ZeroOnePolynomials, inspected revision}.
+\bibitem{Baravelli} A. Baravelli, contributor, \emph{The unfair 0--1 polynomial conjecture for trinomial factors}, Hexagon, 20 November 2026.
+\href{https://hexagonmath.org/2611.00674v2}{2611.00674v2}.
+\bibitem{Sawin} W. Sawin, M. Shusterman and M. Stoll, \emph{Irreducibility of polynomials with a large gap}, Acta Arithmetica \textbf{192} (2020), 111--139.
+\href{https://arxiv.org/abs/1803.10811}{arXiv:1803.10811}.
+\end{thebibliography}
+\end{document}
