@@ -1,0 +1,35 @@
+Lean (version 4.12.0, x86_64-w64-windows-gnu, commit dc2533473114, Release)
+Green28R03.unequal_boundary_pairs (v w L b s M p q i j : ℕ) (sep : v < L) (leftBound : 3 * v ≤ 2 * L)
+  (rightBound : 2 * v + w ≤ 2 * L) (bp : b + p = v) (sq : s + q = v) (deg : M + b = L + w) (cross : L ≤ s + b)
+  (im : i ≤ M) (jb : j ≤ b) (side : i ≤ s ∨ L ≤ i) (left : i ≤ p ∨ L - v + p ≤ i) (right : j ≤ q ∨ L - v + q ≤ j) :
+  (i + j ≤ 2 * v - L ∧ ¬(i ≤ p ∧ j ≤ q) → 3 * v = 2 * L ∧ (p = 0 ∧ i = L - v ∧ j = 0 ∨ q = 0 ∧ i = 0 ∧ j = L - v)) ∧
+    (L + (L - v) ≤ i + j ∧ ¬(L ≤ i ∧ L - v ≤ j) →
+      3 * v = 2 * L ∧ p + q = 0 ∧ i = s ∧ j = b ∨ 2 * v + w = 2 * L ∧ p + q = 2 * v - L ∧ i = M ∧ j = q)
+'Green28R03.unequal_boundary_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R03.unequal_intrinsic_weak (F : Green28.Poly) (v w L : ℕ) (sep : v < L) (above : 2 * v ≤ L + w) (upper : w ≤ L)
+  (leftBound : 3 * v ≤ 2 * L) (rightBound : 2 * v + w ≤ 2 * L) (bf : Green28.Binary F) (unit : Polynomial.coeff F 0 = 1)
+  (degree : Polynomial.natDegree F = L + w) (gap : ∀ (n : ℕ), Polynomial.coeff F n ≠ 0 → n ≤ v ∨ L ≤ n)
+  (low : Green28.Fair (Green28.cut F fun x => x ≤ v)) (front : Green28.Fair (Green28.cut F fun x => x ≤ 2 * v - L))
+  (back : Green28.Fair (Green28.down F (L + (L - v)))) : Green28.Fair F
+'Green28R03.unequal_intrinsic_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R03.unequal_intrinsic_closed (F : Green28.Poly) (v w L : ℕ) (above : 2 * v < L + w) (upper : w < L)
+  (leftBound : 3 * v ≤ 2 * L) (rightBound : 2 * v + w ≤ 2 * L) (bf : Green28.Binary F) (unit : Polynomial.coeff F 0 = 1)
+  (degree : Polynomial.natDegree F = L + w) (gap : ∀ (n : ℕ), Polynomial.coeff F n ≠ 0 → n ≤ v ∨ L ≤ n)
+  (low : Green28.Fair (Green28.cut F fun x => x ≤ v)) (front : Green28.Fair (Green28.cut F fun x => x ≤ 2 * v - L))
+  (back : Green28.Fair (Green28.down F (L + (L - v)))) : Green28.Fair F
+'Green28R03.unequal_intrinsic_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R03.unequal_transfer_closed (V W : Green28.Poly) (v w L K : ℕ) (base : Green28R02.FairThrough K)
+  (positive : 0 < v) (large : 2 * K ≤ v) (upperLarge : K ≤ w) (left : 2 * v ≤ L + K) (right : v + w ≤ L + K)
+  (dv : Polynomial.natDegree V = v) (dw : Polynomial.natDegree W = w) (bv : Green28.Binary V) (bw : Green28.Binary W)
+  (v0 : Polynomial.coeff V 0 = 1) (w0 : Polynomial.coeff W 0 = 1) (fv : Green28.Fair V) :
+  Green28.Fair (V + Polynomial.X ^ L * W)
+'Green28R03.unequal_transfer_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R03.successive_blocks_closed (K : ℕ) (base : Green28R02.FairThrough K) (F W : ℕ → Green28.Poly) (L : ℕ → ℕ)
+  (initial : Green28.Fair (F 0)) (b0 : Green28.Binary (F 0)) (u0 : Polynomial.coeff (F 0) 0 = 1)
+  (positive : 0 < Polynomial.natDegree (F 0)) (bw : ∀ (i : ℕ), Green28.Binary (W i))
+  (uw : ∀ (i : ℕ), Polynomial.coeff (W i) 0 = 1) (step : ∀ (i : ℕ), F (i + 1) = F i + Polynomial.X ^ L i * W i)
+  (large : ∀ (i : ℕ), 2 * K ≤ Polynomial.natDegree (F i)) (upperLarge : ∀ (i : ℕ), K ≤ Polynomial.natDegree (W i))
+  (left : ∀ (i : ℕ), 2 * Polynomial.natDegree (F i) ≤ L i + K)
+  (right : ∀ (i : ℕ), Polynomial.natDegree (F i) + Polynomial.natDegree (W i) ≤ L i + K) (i : ℕ) :
+  Green28.Binary (F i) ∧ Polynomial.coeff (F i) 0 = 1 ∧ Green28.Fair (F i)
+'Green28R03.successive_blocks_closed' depends on axioms: [propext, Classical.choice, Quot.sound]

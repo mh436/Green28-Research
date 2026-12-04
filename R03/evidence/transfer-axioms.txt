@@ -1,0 +1,16 @@
+Lean (version 4.12.0, x86_64-w64-windows-gnu, commit dc2533473114, Release)
+Green28R03.transfer_one_step (V W : Green28.Poly) (d L K : ℕ) (base : Green28R02.FairThrough K) (positive : 0 < d)
+  (gap : d < L) (large : 2 * K ≤ d + 1) (spacing : 2 * d ≤ L + K) (dv : Polynomial.natDegree V = d)
+  (dw : Polynomial.natDegree W = d) (bv : Green28.Binary V) (bw : Green28.Binary W) (v0 : Polynomial.coeff V 0 = 1)
+  (w0 : Polynomial.coeff W 0 = 1) (fv : Green28.Fair V) : Green28.Fair (V + Polynomial.X ^ L * W)
+'Green28R03.transfer_one_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R03.transfer_one_step_either (V W : Green28.Poly) (d L K : ℕ) (base : Green28R02.FairThrough K)
+  (positive : 0 < d) (gap : d < L) (large : 2 * K ≤ d + 1) (spacing : 2 * d ≤ L + K) (dv : Polynomial.natDegree V = d)
+  (dw : Polynomial.natDegree W = d) (bv : Green28.Binary V) (bw : Green28.Binary W) (v0 : Polynomial.coeff V 0 = 1)
+  (w0 : Polynomial.coeff W 0 = 1) (choice : Green28.Fair V ∨ Green28.Fair W) : Green28.Fair (V + Polynomial.X ^ L * W)
+'Green28R03.transfer_one_step_either' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R03.nineteen_ten (V W : Green28.Poly) (d L : ℕ) (large : 19 ≤ d) (spacing : 2 * d ≤ L + 10)
+  (dv : Polynomial.natDegree V = d) (dw : Polynomial.natDegree W = d) (bv : Green28.Binary V) (bw : Green28.Binary W)
+  (v0 : Polynomial.coeff V 0 = 1) (w0 : Polynomial.coeff W 0 = 1) (choice : Green28.Fair V ∨ Green28.Fair W) :
+  Green28.Fair (V + Polynomial.X ^ L * W)
+'Green28R03.nineteen_ten' depends on axioms: [propext, Classical.choice, Quot.sound]

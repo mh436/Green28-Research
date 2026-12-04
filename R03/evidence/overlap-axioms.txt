@@ -1,0 +1,44 @@
+Lean (version 4.12.0, x86_64-w64-windows-gnu, commit dc2533473114, Release)
+Green28R03.zero_deficit {A B : Green28.Poly} {h s q : ℕ} (c : Green28R03.Frame A B h 0) (hh : 2 ≤ h)
+  (g : Green28R03.Bands A B h 0 s q) : Green28.Binary B
+'Green28R03.zero_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R03.thin_corner {A B : Green28.Poly} {h s : ℕ} (c : Green28R03.Frame A B h 1) (hh : 2 ≤ h)
+  (g : Green28R03.Bands A B h 1 s h) : Green28.Binary B
+'Green28R03.thin_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R03.low_band {A B : Green28.Poly} {h p s q : ℕ} (c : Green28R03.Frame A B h p) (hh : 2 ≤ h) (hp : 0 < p)
+  (g : Green28R03.Bands A B h p s q) (lo : Green28.Fair (Green28.cut (A * B) fun x => x ≤ h + 1)) (j : ℕ) :
+  j ≤ q → Green28R03.Bit (Polynomial.coeff B j)
+'Green28R03.low_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R03.fair_from_reflected (F : Green28.Poly) (t : ℕ) (bf : Green28.Binary F) (u : Polynomial.coeff F 0 = 1)
+  (deg : Polynomial.natDegree F ≤ t) (hr : Green28.Fair (Polynomial.reflect t F)) : Green28.Fair F
+'Green28R03.fair_from_reflected' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R03.Frame.reflected_crossing {A B : Green28.Poly} {h p : ℕ} (c : Green28R03.Frame A B h p)
+  (cross : Green28R03.Crossing A B h) : Green28R03.Crossing (Polynomial.reverse A) (Polynomial.reverse B) h
+'Green28R03.Frame.reflected_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R03.Frame.crossing_binary {A B : Green28.Poly} {h p : ℕ} (c : Green28R03.Frame A B h p) (hh : 2 ≤ h)
+  (cross : Green28R03.Crossing A B h) (lo : Green28.Fair (Green28.cut (A * B) fun x => x ≤ h + 1))
+  (hi : Green28.Fair (Green28.down (A * B) (4 * h + 1))) : Green28.Binary B
+'Green28R03.Frame.crossing_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R03.one_step_intrinsic (F : Green28.Poly) (h : ℕ) (bf : Green28.Binary F) (unit : Polynomial.coeff F 0 = 1)
+  (deg : Polynomial.natDegree F = 5 * h + 2) (gap : ∀ (n : ℕ), Polynomial.coeff F n ≠ 0 → n ≤ 2 * h + 1 ∨ 3 * h + 1 ≤ n)
+  (low : Green28.Fair (Green28.cut F fun x => x ≤ 2 * h + 1)) (lo : Green28.Fair (Green28.cut F fun x => x ≤ h + 1))
+  (hi : Green28.Fair (Green28.down F (4 * h + 1))) : Green28.Fair F
+'Green28R03.one_step_intrinsic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R03.one_step_two_blocks (V W : Green28.Poly) (k : ℕ) (hk : 2 ≤ k) (dv : Polynomial.natDegree V = 2 * k - 1)
+  (dw : Polynomial.natDegree W = 2 * k - 1) (bv : Green28.Binary V) (bw : Green28.Binary W)
+  (v0 : Polynomial.coeff V 0 = 1) (w0 : Polynomial.coeff W 0 = 1) (fv : Green28.Fair V)
+  (lo : Green28.Fair (Green28.cut V fun x => x ≤ k)) (hi : Green28.Fair (Green28.down W (k - 1))) :
+  Green28.Fair (V + Polynomial.X ^ (3 * k - 2) * W)
+'Green28R03.one_step_two_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R03.fair_of_reverse_any (F : Green28.Poly) (bf : Green28.Binary F) (hr : Green28.Fair (Polynomial.reverse F)) :
+  Green28.Fair F
+'Green28R03.fair_of_reverse_any' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R03.fair_fixed_reflect_iff (F : Green28.Poly) (t : ℕ) (bf : Green28.Binary F) (f0 : Polynomial.coeff F 0 = 1)
+  (degree : Polynomial.natDegree F ≤ t) : Green28.Fair (Polynomial.reflect t F) ↔ Green28.Fair F
+'Green28R03.fair_fixed_reflect_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R03.one_step_two_blocks_either (V W : Green28.Poly) (k : ℕ) (hk : 2 ≤ k)
+  (dv : Polynomial.natDegree V = 2 * k - 1) (dw : Polynomial.natDegree W = 2 * k - 1) (bv : Green28.Binary V)
+  (bw : Green28.Binary W) (v0 : Polynomial.coeff V 0 = 1) (w0 : Polynomial.coeff W 0 = 1)
+  (choice : Green28.Fair V ∨ Green28.Fair W) (lo : Green28.Fair (Green28.cut V fun x => x ≤ k))
+  (hi : Green28.Fair (Green28.down W (k - 1))) : Green28.Fair (V + Polynomial.X ^ (3 * k - 2) * W)
+'Green28R03.one_step_two_blocks_either' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -10,7 +10,22 @@ Mathematical exploration, proof development, implementation, and internal verifi
 
 If independent integer-valued random variables with finite supports have a sum that is uniform on its support, must each variable be uniform on its own support? Gaps in all three supports are allowed. Equivalently, if a polynomial with coefficients in $\{0,1\}$ is a product of two monic polynomials with nonnegative **real** coefficients, must both factors have coefficients in $\{0,1\}$? We call a binary polynomial **fair** when all its factorizations of this kind have binary factors. The two formulations are equivalent by normalizing the probability generating polynomials at their leading coefficients. [Green's problem list, p. 16](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf) · [Proof of equivalence](proofs/equivalence.md)
 
-## A result for separated blocks
+## R03 results
+
+For equal-degree binary blocks $V,W$ of degree $d>0$ with constant terms one, assume **at least one block is fair**. Write $\mathcal F(K)$ for fairness of every binary polynomial of degree at most $K$. We prove
+
+$$
+\mathcal F(K),\qquad d<L,\qquad 2K\le d+1,\qquad L\ge2d-K
+\quad\Longrightarrow\quad V+x^LW\ \text{is fair}.
+$$
+
+The new boundary is $d=2k-1,\ L=3k-2$ for $k\ge2$. At that boundary fairness of the actual first and last $k+1$ coefficient windows suffices in place of $\mathcal F(k)$. At $K=32$ the improved degree threshold is $d\ge63$. Lean verifies the structural implication, and a separate exact Python certificate supplies the degree-32 input. The degree-ten specialization is entirely in Lean. [Theorems with all hypotheses](R03/NEW_THEOREMS.md) · [Kernel and certificate checks](R03/REPRODUCE.md)
+
+The unequal-degree criterion uses a fair lower block and two windows of different lengths. One example has degree 143 and an unconditional Lean proof. Its support excludes the previously compared large-gap criteria in both orientations. A separate short proof of this particular example follows from Hasanbegović's double-pair theorem. The research paper and review document this distinction. [Current paper](R03/paper/green28-r03.pdf) · [LaTeX](R03/paper/green28-r03.tex) · [Literature and priority](R03/NOVELTY_REVIEW.md)
+
+For blocks of degrees $v,w$ with constant terms one, the finite-input form assumes $V$ is fair and $\mathcal F(K)$. It gives fairness for $v>0$, $2K\le v$, $K\le w$ and $L\ge v+\max(v,w)-K$. Iterating this bound gives a result for arbitrarily many successive blocks. [Unequal-degree theorem and endpoint cases](R03/proofs/unequal-closed.md)
+
+## Earlier equal-degree result
 
 Let $V,W$ be binary polynomials of the same degree $d>0$, both with constant coefficient 1. Assume **at least one of the two blocks is fair**. For nonnegative integers $K,L$, suppose every binary polynomial of degree at most $K$ is fair. Then
 

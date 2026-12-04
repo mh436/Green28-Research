@@ -1,0 +1,13 @@
+{
+  "observed_utc": "2026-12-04T10:30:15.118148+00:00",
+  "url": "https://github.com/mh436/Green28-Research",
+  "visibility": "public",
+  "issues": true,
+  "default_branch": "main",
+  "commit": "d5cfb6ca389cf34cc026ee599704624648b857e2",
+  "exact_public_blobs": 68,
+  "git_tree": "f5efb846a5eb96dfa1f30ba57e7b92eb17c1f2b3",
+  "finite_certificate_sha256": "26cb1e329c15771a84f6f80a8003b973c3f445afa7eb80ef1c4231b35d000ad4",
+  "anonymous_check": true,
+  "method": "GitHub HTML and Issues HTTP 200, live Git refs, fsck and an exact tree comparison of the independent clone"
+}

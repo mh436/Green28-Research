@@ -1,0 +1,27 @@
+Lean (version 4.12.0, x86_64-w64-windows-gnu, commit dc2533473114, Release)
+Green28R03.witness143_factorization :
+  Green28R03.witness143 =
+    Green28R03.supportPolynomial {0, 1, 2, 65, 98, 99, 100} * Green28R03.supportPolynomial {0, 36, 39, 43}
+'Green28R03.witness143_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R03.witness143_binary : Green28.Binary Green28R03.witness143
+'Green28R03.witness143_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R03.witness143_windows :
+  (Green28.cut Green28R03.witness143 fun x => x ≤ 32) = Green28R03.supportPolynomial {0, 1, 2} ∧
+    Green28.down Green28R03.witness143 131 = Polynomial.X ^ 3 * Green28R03.supportPolynomial {0, 1, 2, 3, 4, 5, 7, 8, 9}
+'Green28R03.witness143_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R03.witness143_geometry :
+  Polynomial.natDegree Green28R03.witness143 = 143 ∧
+    Polynomial.natDegree (Green28.cut Green28R03.witness143 fun x => x ≤ 65) = 65 ∧
+      Polynomial.natDegree (Green28.cut Green28R03.witness143 fun x => x ≤ 32) = 2 ∧
+        Polynomial.natDegree (Green28.down Green28R03.witness143 131) = 12 ∧
+          Polynomial.natTrailingDegree (Green28.down Green28R03.witness143 131) = 3
+'Green28R03.witness143_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R03.witness143_top_reverse_degree : (Polynomial.reverse (Green28.down Green28R03.witness143 131)).natDegree = 9
+'Green28R03.witness143_top_reverse_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R03.fair_of_unsplit_degree (F : Green28.Poly) (bf : Green28.Binary F) (unit : Polynomial.coeff F 0 = 1)
+  (no_split :
+    ∀ (i j : ℕ), Polynomial.coeff F i ≠ 0 → Polynomial.coeff F j ≠ 0 → i + j = Polynomial.natDegree F → i = 0 ∨ j = 0) :
+  Green28.Fair F
+'Green28R03.fair_of_unsplit_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R03.witness143_fair : Green28.Fair Green28R03.witness143
+'Green28R03.witness143_fair' depends on axioms: [propext, Classical.choice, Quot.sound]

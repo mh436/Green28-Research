@@ -1,0 +1,679 @@
+{
+  "sparse112": {
+    "degree": 112,
+    "adjacent_cuts": 39,
+    "unsplit": [
+      1,
+      28,
+      34,
+      40,
+      45,
+      67
+    ],
+    "doubles": [
+      1,
+      34,
+      35,
+      36
+    ],
+    "surviving": [],
+    "hasan_gap_hits": [],
+    "c64_hits": [],
+    "midpoint_cuts": [
+      [
+        45,
+        67
+      ]
+    ]
+  },
+  "obstructing_pairs_t_e": [
+    [
+      1,
+      45
+    ],
+    [
+      34,
+      28
+    ],
+    [
+      35,
+      28
+    ],
+    [
+      36,
+      1
+    ]
+  ],
+  "dense112": {
+    "parameters": [
+      45,
+      45,
+      67
+    ],
+    "window_degrees": [
+      23,
+      23
+    ],
+    "orientations": [
+      {
+        "adjacent_cuts": 90,
+        "unsplit": [
+          1
+        ],
+        "midpoint_cut": [
+          45,
+          67
+        ],
+        "double_pair_candidate_one_survives": true
+      },
+      {
+        "adjacent_cuts": 90,
+        "unsplit": [
+          1
+        ],
+        "midpoint_cut": [
+          45,
+          67
+        ],
+        "double_pair_candidate_one_survives": true
+      }
+    ]
+  },
+  "dense143": {
+    "parameters": [
+      65,
+      45,
+      98
+    ],
+    "window_degrees": [
+      32,
+      12
+    ],
+    "orientations": [
+      {
+        "adjacent_cuts": 110,
+        "unsplit": [
+          1
+        ],
+        "midpoint_cut": [
+          65,
+          98
+        ],
+        "double_pair_candidate_one_survives": true
+      },
+      {
+        "adjacent_cuts": 110,
+        "unsplit": [
+          1
+        ],
+        "midpoint_cut": [
+          45,
+          78
+        ],
+        "double_pair_candidate_one_survives": true
+      }
+    ]
+  },
+  "dense_weak_boundary_r1_through_16": [
+    {
+      "parameters": [
+        64,
+        45,
+        96
+      ],
+      "window_degrees": [
+        32,
+        13
+      ],
+      "orientations": [
+        {
+          "adjacent_cuts": 109,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            64,
+            96
+          ],
+          "double_pair_candidate_one_survives": true
+        },
+        {
+          "adjacent_cuts": 109,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            45,
+            77
+          ],
+          "double_pair_candidate_one_survives": true
+        }
+      ]
+    },
+    {
+      "parameters": [
+        128,
+        90,
+        192
+      ],
+      "window_degrees": [
+        64,
+        26
+      ],
+      "orientations": [
+        {
+          "adjacent_cuts": 218,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            128,
+            192
+          ],
+          "double_pair_candidate_one_survives": true
+        },
+        {
+          "adjacent_cuts": 218,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            90,
+            154
+          ],
+          "double_pair_candidate_one_survives": true
+        }
+      ]
+    },
+    {
+      "parameters": [
+        192,
+        135,
+        288
+      ],
+      "window_degrees": [
+        96,
+        39
+      ],
+      "orientations": [
+        {
+          "adjacent_cuts": 327,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            192,
+            288
+          ],
+          "double_pair_candidate_one_survives": true
+        },
+        {
+          "adjacent_cuts": 327,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            135,
+            231
+          ],
+          "double_pair_candidate_one_survives": true
+        }
+      ]
+    },
+    {
+      "parameters": [
+        256,
+        180,
+        384
+      ],
+      "window_degrees": [
+        128,
+        52
+      ],
+      "orientations": [
+        {
+          "adjacent_cuts": 436,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            256,
+            384
+          ],
+          "double_pair_candidate_one_survives": true
+        },
+        {
+          "adjacent_cuts": 436,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            180,
+            308
+          ],
+          "double_pair_candidate_one_survives": true
+        }
+      ]
+    },
+    {
+      "parameters": [
+        320,
+        225,
+        480
+      ],
+      "window_degrees": [
+        160,
+        65
+      ],
+      "orientations": [
+        {
+          "adjacent_cuts": 545,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            320,
+            480
+          ],
+          "double_pair_candidate_one_survives": true
+        },
+        {
+          "adjacent_cuts": 545,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            225,
+            385
+          ],
+          "double_pair_candidate_one_survives": true
+        }
+      ]
+    },
+    {
+      "parameters": [
+        384,
+        270,
+        576
+      ],
+      "window_degrees": [
+        192,
+        78
+      ],
+      "orientations": [
+        {
+          "adjacent_cuts": 654,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            384,
+            576
+          ],
+          "double_pair_candidate_one_survives": true
+        },
+        {
+          "adjacent_cuts": 654,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            270,
+            462
+          ],
+          "double_pair_candidate_one_survives": true
+        }
+      ]
+    },
+    {
+      "parameters": [
+        448,
+        315,
+        672
+      ],
+      "window_degrees": [
+        224,
+        91
+      ],
+      "orientations": [
+        {
+          "adjacent_cuts": 763,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            448,
+            672
+          ],
+          "double_pair_candidate_one_survives": true
+        },
+        {
+          "adjacent_cuts": 763,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            315,
+            539
+          ],
+          "double_pair_candidate_one_survives": true
+        }
+      ]
+    },
+    {
+      "parameters": [
+        512,
+        360,
+        768
+      ],
+      "window_degrees": [
+        256,
+        104
+      ],
+      "orientations": [
+        {
+          "adjacent_cuts": 872,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            512,
+            768
+          ],
+          "double_pair_candidate_one_survives": true
+        },
+        {
+          "adjacent_cuts": 872,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            360,
+            616
+          ],
+          "double_pair_candidate_one_survives": true
+        }
+      ]
+    },
+    {
+      "parameters": [
+        576,
+        405,
+        864
+      ],
+      "window_degrees": [
+        288,
+        117
+      ],
+      "orientations": [
+        {
+          "adjacent_cuts": 981,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            576,
+            864
+          ],
+          "double_pair_candidate_one_survives": true
+        },
+        {
+          "adjacent_cuts": 981,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            405,
+            693
+          ],
+          "double_pair_candidate_one_survives": true
+        }
+      ]
+    },
+    {
+      "parameters": [
+        640,
+        450,
+        960
+      ],
+      "window_degrees": [
+        320,
+        130
+      ],
+      "orientations": [
+        {
+          "adjacent_cuts": 1090,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            640,
+            960
+          ],
+          "double_pair_candidate_one_survives": true
+        },
+        {
+          "adjacent_cuts": 1090,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            450,
+            770
+          ],
+          "double_pair_candidate_one_survives": true
+        }
+      ]
+    },
+    {
+      "parameters": [
+        704,
+        495,
+        1056
+      ],
+      "window_degrees": [
+        352,
+        143
+      ],
+      "orientations": [
+        {
+          "adjacent_cuts": 1199,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            704,
+            1056
+          ],
+          "double_pair_candidate_one_survives": true
+        },
+        {
+          "adjacent_cuts": 1199,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            495,
+            847
+          ],
+          "double_pair_candidate_one_survives": true
+        }
+      ]
+    },
+    {
+      "parameters": [
+        768,
+        540,
+        1152
+      ],
+      "window_degrees": [
+        384,
+        156
+      ],
+      "orientations": [
+        {
+          "adjacent_cuts": 1308,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            768,
+            1152
+          ],
+          "double_pair_candidate_one_survives": true
+        },
+        {
+          "adjacent_cuts": 1308,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            540,
+            924
+          ],
+          "double_pair_candidate_one_survives": true
+        }
+      ]
+    },
+    {
+      "parameters": [
+        832,
+        585,
+        1248
+      ],
+      "window_degrees": [
+        416,
+        169
+      ],
+      "orientations": [
+        {
+          "adjacent_cuts": 1417,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            832,
+            1248
+          ],
+          "double_pair_candidate_one_survives": true
+        },
+        {
+          "adjacent_cuts": 1417,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            585,
+            1001
+          ],
+          "double_pair_candidate_one_survives": true
+        }
+      ]
+    },
+    {
+      "parameters": [
+        896,
+        630,
+        1344
+      ],
+      "window_degrees": [
+        448,
+        182
+      ],
+      "orientations": [
+        {
+          "adjacent_cuts": 1526,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            896,
+            1344
+          ],
+          "double_pair_candidate_one_survives": true
+        },
+        {
+          "adjacent_cuts": 1526,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            630,
+            1078
+          ],
+          "double_pair_candidate_one_survives": true
+        }
+      ]
+    },
+    {
+      "parameters": [
+        960,
+        675,
+        1440
+      ],
+      "window_degrees": [
+        480,
+        195
+      ],
+      "orientations": [
+        {
+          "adjacent_cuts": 1635,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            960,
+            1440
+          ],
+          "double_pair_candidate_one_survives": true
+        },
+        {
+          "adjacent_cuts": 1635,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            675,
+            1155
+          ],
+          "double_pair_candidate_one_survives": true
+        }
+      ]
+    },
+    {
+      "parameters": [
+        1024,
+        720,
+        1536
+      ],
+      "window_degrees": [
+        512,
+        208
+      ],
+      "orientations": [
+        {
+          "adjacent_cuts": 1744,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            1024,
+            1536
+          ],
+          "double_pair_candidate_one_survives": true
+        },
+        {
+          "adjacent_cuts": 1744,
+          "unsplit": [
+            1
+          ],
+          "midpoint_cut": [
+            720,
+            1232
+          ],
+          "double_pair_candidate_one_survives": true
+        }
+      ]
+    }
+  ]
+}

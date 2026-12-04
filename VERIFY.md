@@ -2,6 +2,10 @@
 
 Run the commands from a clone of this public repository. Use Python 3.12 for the recorded run and Lean 4.12.0 for the pinned Lean project. New outputs can be written in a separate scratch directory.
 
+## R03
+
+[Rebuild the three rounds, check the overlapping windows, and verify the unequal-degree witness](R03/REPRODUCE.md).
+
 ## The finite certificate
 
 ```sh
