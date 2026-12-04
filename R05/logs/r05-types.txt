@@ -1,0 +1,73 @@
+Green28R05.cubic_prefix {A B : Green28.Poly} {g p : ℕ} (c : Green28R04.BandFrame A B g 3 p) {r t m : ℕ} (short : t ≤ 3)
+  (eq : (Green28.cut (A * B) fun x => x ≤ m) = (Green28.cut A fun x => x ≤ r) * Green28.cut B fun x => x ≤ t) :
+  Green28.Binary (Green28.cut B fun x => x ≤ t)
+Green28R05.reflected_entry (P : Green28.Poly) {j : ℕ} (bound : j ≤ Polynomial.natDegree P) :
+  (Polynomial.reverse P).coeff (Polynomial.natDegree P - j) = Polynomial.coeff P j
+Green28R05.edge_bit_prefix {A B : Green28.Poly} {g : ℕ} (c : Green28R04.BandFrame A B g 3 g) (hg : 4 ≤ g) {r : ℕ}
+  (small : r ≤ 3) (band : ∀ (j : ℕ), Polynomial.coeff B j ≠ 0 → j ≤ r ∨ g + r ≤ j)
+  (edge : Green28R03.Bit (Polynomial.coeff B (g + r))) : Green28.Binary (Green28.cut B fun x => x ≤ r)
+Green28R05.width_one_prefix {A B : Green28.Poly} {g : ℕ} (c : Green28R04.BandFrame A B g 3 g) (hg : 4 ≤ g)
+  (band : ∀ (j : ℕ), Polynomial.coeff B j ≠ 0 → j ≤ 1 ∨ g + 1 ≤ j) : Green28R03.Bit (Polynomial.coeff B 1)
+Green28R05.small_end_first {A B : Green28.Poly} {g : ℕ} (c : Green28R04.BandFrame A B g 3 g) (hg : 4 ≤ g) {r : ℕ}
+  (small : r ≤ 1) (band : ∀ (j : ℕ), Polynomial.coeff B j ≠ 0 → j ≤ r ∨ g + r ≤ j) : Green28.Binary B
+Green28R05.deficit_equal {A B : Green28.Poly} {g s q : ℕ} (c : Green28R04.BandFrame A B g 3 g)
+  (f : Green28R04.BandGeometry A B g 3 g s q) (hg : 4 ≤ g) : Green28.Binary B
+Green28R05.fractional_impossible {A B : Green28.Poly} {g : ℕ} (c : Green28R04.BandFrame A B g 3 (g + 1)) (hg : 4 ≤ g) :
+  ¬Green28R04.FractionalSecond B
+Green28R05.deficit_successor {A B : Green28.Poly} {g s q : ℕ} (c : Green28R04.BandFrame A B g 3 (g + 1))
+  (f : Green28R04.BandGeometry A B g 3 (g + 1) s q) (hg : 4 ≤ g) : Green28.Binary B
+Green28R05.top_rectangle_zero {A B : Green28.Poly} {g p s : ℕ} (c : Green28R04.BandFrame A B g 3 p) {l t : ℕ}
+  (sum : s + Polynomial.natDegree B = l + t) (before : s < l) (unit : Polynomial.coeff A s = 1) (q : ℕ) :
+  Polynomial.coeff (Green28.down A l * Green28.cut B fun x => x ≤ q) t = 0
+Green28R05.wide_end {A B : Green28.Poly} {g p s q : ℕ} (c : Green28R04.BandFrame A B g 3 p)
+  (f : Green28R04.BandGeometry A B g 3 p s q) (hg : 4 ≤ g) (wide : g ≤ q) : Green28.Binary B
+Green28R05.third_peripheral {A B : Green28.Poly} {g p : ℕ} (c : Green28R04.BandFrame A B g 3 p) {s q sr qr : ℕ}
+  (f : Green28R04.BandGeometry A B g 3 p s q)
+  (v : Green28R04.BandGeometry (Polynomial.reverse A) (Polynomial.reverse B) g 3 p sr qr) (hg : 4 ≤ g)
+  (ends : p < g → q < g → qr < g → ∀ (j : ℕ), Polynomial.coeff B j ≠ 0 → j ≤ q ∨ Polynomial.natDegree B - j ≤ qr)
+  (front : Green28.Fair (Green28.cut (A * B) fun x => x ≤ g + 3))
+  (back : Green28.Fair (Green28.down (A * B) (4 * g + 3))) : Green28.Binary B
+Green28R05.third_crossing {A B : Green28.Poly} {g p : ℕ} (c : Green28R04.BandFrame A B g 3 p)
+  (cross : Green28R04.BandCrossing A B g 3) (front : Green28.Fair (Green28.cut (A * B) fun x => x ≤ g + 3))
+  (back : Green28.Fair (Green28.down (A * B) (4 * g + 3))) (finite : Green28R02.FairThrough 21) : Green28.Binary B
+Green28R05.third_oriented (A B : Green28.Poly) (g : ℕ) (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bf : Green28.Binary (A * B)) (unit : Polynomial.coeff (A * B) 0 = 1)
+  (degree : Polynomial.natDegree A + Polynomial.natDegree B = 5 * g + 6) (small : Polynomial.natDegree B ≤ 2 * g + 3)
+  (gap : ∀ (n : ℕ), Polynomial.coeff (A * B) n ≠ 0 → n ≤ 2 * g + 3 ∨ 3 * g + 3 ≤ n)
+  (low : Green28.Fair (Green28.cut (A * B) fun x => x ≤ 2 * g + 3))
+  (front : Green28.Fair (Green28.cut (A * B) fun x => x ≤ g + 3))
+  (back : Green28.Fair (Green28.down (A * B) (4 * g + 3))) (finite : Green28R02.FairThrough 21) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R05.third_intrinsic (F : Green28.Poly) (g : ℕ) (bf : Green28.Binary F) (unit : Polynomial.coeff F 0 = 1)
+  (degree : Polynomial.natDegree F = 5 * g + 6)
+  (gap : ∀ (n : ℕ), Polynomial.coeff F n ≠ 0 → n ≤ 2 * g + 3 ∨ 3 * g + 3 ≤ n)
+  (low : Green28.Fair (Green28.cut F fun x => x ≤ 2 * g + 3)) (front : Green28.Fair (Green28.cut F fun x => x ≤ g + 3))
+  (back : Green28.Fair (Green28.down F (4 * g + 3))) (finite : Green28R02.FairThrough 21) : Green28.Fair F
+Green28R05.original_window_identities (V W : Green28.Poly) (g : ℕ) (sep : 0 < g)
+  (dv : Polynomial.natDegree V = 2 * g + 3) :
+  ((Green28.cut (V + Polynomial.X ^ (3 * g + 3) * W) fun x => x ≤ g + 3) = Green28.cut V fun x => x ≤ g + 3) ∧
+    Green28.down (V + Polynomial.X ^ (3 * g + 3) * W) (4 * g + 3) = Green28.down W g
+Green28R05.third_lower (V W : Green28.Poly) (g : ℕ) (sep : 0 < g) (dv : Polynomial.natDegree V = 2 * g + 3)
+  (dw : Polynomial.natDegree W = 2 * g + 3) (bv : Green28.Binary V) (bw : Green28.Binary W)
+  (v0 : Polynomial.coeff V 0 = 1) (w0 : Polynomial.coeff W 0 = 1) (low : Green28.Fair V)
+  (front : Green28.Fair (Green28.cut V fun x => x ≤ g + 3)) (back : Green28.Fair (Green28.down W g))
+  (finite : Green28R02.FairThrough 21) : Green28.Fair (V + Polynomial.X ^ (3 * g + 3) * W)
+Green28R05.third_two_blocks (V W : Green28.Poly) (g : ℕ) (sep : 0 < g) (dv : Polynomial.natDegree V = 2 * g + 3)
+  (dw : Polynomial.natDegree W = 2 * g + 3) (bv : Green28.Binary V) (bw : Green28.Binary W)
+  (v0 : Polynomial.coeff V 0 = 1) (w0 : Polynomial.coeff W 0 = 1) (one : Green28.Fair V ∨ Green28.Fair W)
+  (front : Green28.Fair (Green28.cut V fun x => x ≤ g + 3)) (back : Green28.Fair (Green28.down W g))
+  (finite : Green28R02.FairThrough 21) : Green28.Fair (V + Polynomial.X ^ (3 * g + 3) * W)
+Green28R05.third_two_blocks_k (V W : Green28.Poly) (k : ℕ) (hk : 4 ≤ k) (dv : Polynomial.natDegree V = 2 * k - 3)
+  (dw : Polynomial.natDegree W = 2 * k - 3) (bv : Green28.Binary V) (bw : Green28.Binary W)
+  (v0 : Polynomial.coeff V 0 = 1) (w0 : Polynomial.coeff W 0 = 1) (one : Green28.Fair V ∨ Green28.Fair W)
+  (front : Green28.Fair (Green28.cut V fun x => x ≤ k)) (back : Green28.Fair (Green28.down W (k - 3)))
+  (finite : Green28R02.FairThrough 21) : Green28.Fair (V + Polynomial.X ^ (3 * k - 6) * W)
+Green28R05.third_transfer (V W : Green28.Poly) (d L K : ℕ) (finite : Green28R02.FairThrough 21)
+  (base : Green28R02.FairThrough K) (pos : 0 < d) (sep : d < L) (large : 2 * K ≤ d + 3) (spacing : 2 * d ≤ L + K)
+  (dv : Polynomial.natDegree V = d) (dw : Polynomial.natDegree W = d) (bv : Green28.Binary V) (bw : Green28.Binary W)
+  (v0 : Polynomial.coeff V 0 = 1) (w0 : Polynomial.coeff W 0 = 1) (one : Green28.Fair V ∨ Green28.Fair W) :
+  Green28.Fair (V + Polynomial.X ^ L * W)
+Green28R05.leaf_identification {a b c f g : ℝ} (hb : 0 < b) (hg : g < 1) (ab : a + b = 1) (ac : a + c = 1)
+  (cf : c + f = 1) (bg : b * g + f = 1) : False
+Green28R05.leaf_contraction {a d c f : ℝ} (ha : 0 < a) (hd : 0 < d) (hc : c < 1) (hf : f < 1) (unit : a + d ≤ 1)
+  (other : a * f + c * d = 1) : False

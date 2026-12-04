@@ -1,0 +1,527 @@
+{
+  "finite_leaves": [
+    {
+      "degrees": [
+        7,
+        13
+      ],
+      "words": [
+        "1000f0f1",
+        "1010f000f0fff1"
+      ],
+      "lemma": "leaf_contraction",
+      "diagonals": [
+        6,
+        14
+      ],
+      "unit_weights": [
+        "a4",
+        "a6"
+      ],
+      "contracted_terms": [
+        [
+          "a4",
+          "b10"
+        ],
+        [
+          "a6",
+          "b8"
+        ]
+      ],
+      "second_proof": {
+        "lemma": "leaf_identification",
+        "diagonals": [
+          6,
+          4,
+          11,
+          18
+        ],
+        "identified": [
+          "a6",
+          "b4"
+        ],
+        "contracted_term": [
+          "a6",
+          "b12"
+        ]
+      }
+    },
+    {
+      "degrees": [
+        7,
+        13
+      ],
+      "words": [
+        "100f0ff1",
+        "100f0f000f0ff1"
+      ],
+      "lemma": "leaf_contraction",
+      "diagonals": [
+        3,
+        8
+      ],
+      "unit_weights": [
+        "b3",
+        "a3"
+      ],
+      "contracted_terms": [
+        [
+          "a5",
+          "b3"
+        ],
+        [
+          "a3",
+          "b5"
+        ]
+      ]
+    },
+    {
+      "degrees": [
+        7,
+        13
+      ],
+      "words": [
+        "1f0f0001",
+        "1fff0f000f0101"
+      ],
+      "lemma": "leaf_contraction",
+      "diagonals": [
+        1,
+        4
+      ],
+      "unit_weights": [
+        "b1",
+        "a1"
+      ],
+      "contracted_terms": [
+        [
+          "a3",
+          "b1"
+        ],
+        [
+          "a1",
+          "b3"
+        ]
+      ],
+      "second_proof": {
+        "lemma": "leaf_identification",
+        "diagonals": [
+          14,
+          16,
+          9,
+          2
+        ],
+        "identified": [
+          "a1",
+          "b9"
+        ],
+        "contracted_term": [
+          "a1",
+          "b1"
+        ]
+      }
+    },
+    {
+      "degrees": [
+        7,
+        13
+      ],
+      "words": [
+        "1ff0f001",
+        "1ff0f000f0f001"
+      ],
+      "lemma": "leaf_contraction",
+      "diagonals": [
+        1,
+        3
+      ],
+      "unit_weights": [
+        "b1",
+        "a1"
+      ],
+      "contracted_terms": [
+        [
+          "a2",
+          "b1"
+        ],
+        [
+          "a1",
+          "b2"
+        ]
+      ]
+    },
+    {
+      "degrees": [
+        9,
+        11
+      ],
+      "words": [
+        "10000f0ff1",
+        "10000f0ff0f1"
+      ],
+      "lemma": "leaf_contraction",
+      "diagonals": [
+        5,
+        12
+      ],
+      "unit_weights": [
+        "b5",
+        "a5"
+      ],
+      "contracted_terms": [
+        [
+          "a7",
+          "b5"
+        ],
+        [
+          "a5",
+          "b7"
+        ]
+      ]
+    },
+    {
+      "degrees": [
+        9,
+        11
+      ],
+      "words": [
+        "1ff0f00001",
+        "1f0ff0f00001"
+      ],
+      "lemma": "leaf_contraction",
+      "diagonals": [
+        12,
+        7
+      ],
+      "unit_weights": [
+        "a1",
+        "b3"
+      ],
+      "contracted_terms": [
+        [
+          "a1",
+          "b6"
+        ],
+        [
+          "a4",
+          "b3"
+        ]
+      ]
+    },
+    {
+      "degrees": [
+        7,
+        14
+      ],
+      "words": [
+        "100f0ff1",
+        "100f0ff000f0ff1"
+      ],
+      "lemma": "leaf_contraction",
+      "diagonals": [
+        3,
+        8
+      ],
+      "unit_weights": [
+        "b3",
+        "a3"
+      ],
+      "contracted_terms": [
+        [
+          "a5",
+          "b3"
+        ],
+        [
+          "a3",
+          "b5"
+        ]
+      ]
+    },
+    {
+      "degrees": [
+        7,
+        14
+      ],
+      "words": [
+        "1ff0f001",
+        "1ff0f000ff0f001"
+      ],
+      "lemma": "leaf_contraction",
+      "diagonals": [
+        1,
+        3
+      ],
+      "unit_weights": [
+        "b1",
+        "a1"
+      ],
+      "contracted_terms": [
+        [
+          "a2",
+          "b1"
+        ],
+        [
+          "a1",
+          "b2"
+        ]
+      ]
+    }
+  ],
+  "interfaces": [
+    {
+      "g": 4,
+      "edge_cuts": [
+        {
+          "p": 4,
+          "q": 0,
+          "qr": 3,
+          "inequality_at": 4,
+          "full_coefficient": 1,
+          "rectangle_coefficient": 0
+        },
+        {
+          "p": 4,
+          "q": 1,
+          "qr": 2,
+          "inequality_at": 5,
+          "full_coefficient": 1,
+          "rectangle_coefficient": 0
+        }
+      ],
+      "reflected_widths": {
+        "A": [
+          0,
+          8,
+          10,
+          19
+        ],
+        "B": [
+          0,
+          1,
+          7
+        ],
+        "q": 1,
+        "z": 2,
+        "qr": 0
+      },
+      "wide_corner": {
+        "m": 1,
+        "full": 1,
+        "rectangle": 0
+      },
+      "binomial_high_window_support": [
+        7
+      ]
+    },
+    {
+      "g": 5,
+      "edge_cuts": [
+        {
+          "p": 5,
+          "q": 0,
+          "qr": 3,
+          "inequality_at": 5,
+          "full_coefficient": 1,
+          "rectangle_coefficient": 0
+        },
+        {
+          "p": 5,
+          "q": 1,
+          "qr": 2,
+          "inequality_at": 6,
+          "full_coefficient": 1,
+          "rectangle_coefficient": 0
+        }
+      ],
+      "reflected_widths": {
+        "A": [
+          0,
+          10,
+          12,
+          23
+        ],
+        "B": [
+          0,
+          1,
+          8
+        ],
+        "q": 1,
+        "z": 2,
+        "qr": 0
+      },
+      "wide_corner": {
+        "m": 1,
+        "full": 1,
+        "rectangle": 0
+      },
+      "binomial_high_window_support": [
+        8
+      ]
+    },
+    {
+      "g": 6,
+      "edge_cuts": [
+        {
+          "p": 6,
+          "q": 0,
+          "qr": 3,
+          "inequality_at": 6,
+          "full_coefficient": 1,
+          "rectangle_coefficient": 0
+        },
+        {
+          "p": 6,
+          "q": 1,
+          "qr": 2,
+          "inequality_at": 7,
+          "full_coefficient": 1,
+          "rectangle_coefficient": 0
+        }
+      ],
+      "reflected_widths": {
+        "A": [
+          0,
+          12,
+          14,
+          27
+        ],
+        "B": [
+          0,
+          1,
+          9
+        ],
+        "q": 1,
+        "z": 2,
+        "qr": 0
+      },
+      "wide_corner": {
+        "m": 1,
+        "full": 1,
+        "rectangle": 0
+      },
+      "binomial_high_window_support": [
+        9
+      ]
+    },
+    {
+      "g": 13,
+      "edge_cuts": [
+        {
+          "p": 13,
+          "q": 0,
+          "qr": 3,
+          "inequality_at": 13,
+          "full_coefficient": 1,
+          "rectangle_coefficient": 0
+        },
+        {
+          "p": 13,
+          "q": 1,
+          "qr": 2,
+          "inequality_at": 14,
+          "full_coefficient": 1,
+          "rectangle_coefficient": 0
+        }
+      ],
+      "reflected_widths": {
+        "A": [
+          0,
+          26,
+          28,
+          55
+        ],
+        "B": [
+          0,
+          1,
+          16
+        ],
+        "q": 1,
+        "z": 2,
+        "qr": 0
+      },
+      "wide_corner": {
+        "m": 1,
+        "full": 1,
+        "rectangle": 0
+      },
+      "binomial_high_window_support": [
+        16
+      ]
+    }
+  ],
+  "optimized_transfers": [
+    {
+      "K": 10,
+      "new_corners": 7,
+      "last": [
+        17,
+        24
+      ],
+      "total_above_32": 2,
+      "total_above_66": 0
+    },
+    {
+      "K": 21,
+      "new_corners": 18,
+      "last": [
+        39,
+        57
+      ],
+      "total_above_32": 13,
+      "total_above_66": 6
+    },
+    {
+      "K": 26,
+      "new_corners": 23,
+      "last": [
+        49,
+        72
+      ],
+      "total_above_32": 18,
+      "total_above_66": 11
+    },
+    {
+      "K": 32,
+      "new_corners": 29,
+      "last": [
+        61,
+        90
+      ],
+      "total_above_32": 24,
+      "total_above_66": 17
+    },
+    {
+      "K": 66,
+      "new_corners": 63,
+      "last": [
+        129,
+        192
+      ],
+      "total_above_32": 58,
+      "total_above_66": 51
+    }
+  ],
+  "other_cuts": [
+    {
+      "g": 13,
+      "d": 29,
+      "L": 42,
+      "degree": 71,
+      "oriented_cuts": 116
+    },
+    {
+      "g": 14,
+      "d": 31,
+      "L": 45,
+      "degree": 76,
+      "oriented_cuts": 124
+    },
+    {
+      "g": 21,
+      "d": 45,
+      "L": 66,
+      "degree": 111,
+      "oriented_cuts": 180
+    }
+  ]
+}

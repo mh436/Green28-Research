@@ -1,0 +1,110 @@
+{
+  "max_degree": 21,
+  "degree_pairs": 110,
+  "patterns": 8,
+  "algebraic_templates": 4,
+  "rup_additions": 17336,
+  "bundle_sha256": "26cb1e329c15771a84f6f80a8003b973c3f445afa7eb80ef1c4231b35d000ad4",
+  "by_degree": [
+    {
+      "degree": 2,
+      "patterns": 0,
+      "rup_additions": 7
+    },
+    {
+      "degree": 3,
+      "patterns": 0,
+      "rup_additions": 7
+    },
+    {
+      "degree": 4,
+      "patterns": 0,
+      "rup_additions": 26
+    },
+    {
+      "degree": 5,
+      "patterns": 0,
+      "rup_additions": 29
+    },
+    {
+      "degree": 6,
+      "patterns": 0,
+      "rup_additions": 52
+    },
+    {
+      "degree": 7,
+      "patterns": 0,
+      "rup_additions": 87
+    },
+    {
+      "degree": 8,
+      "patterns": 0,
+      "rup_additions": 135
+    },
+    {
+      "degree": 9,
+      "patterns": 0,
+      "rup_additions": 220
+    },
+    {
+      "degree": 10,
+      "patterns": 0,
+      "rup_additions": 277
+    },
+    {
+      "degree": 11,
+      "patterns": 0,
+      "rup_additions": 422
+    },
+    {
+      "degree": 12,
+      "patterns": 0,
+      "rup_additions": 544
+    },
+    {
+      "degree": 13,
+      "patterns": 0,
+      "rup_additions": 700
+    },
+    {
+      "degree": 14,
+      "patterns": 0,
+      "rup_additions": 840
+    },
+    {
+      "degree": 15,
+      "patterns": 0,
+      "rup_additions": 1094
+    },
+    {
+      "degree": 16,
+      "patterns": 0,
+      "rup_additions": 1257
+    },
+    {
+      "degree": 17,
+      "patterns": 0,
+      "rup_additions": 1560
+    },
+    {
+      "degree": 18,
+      "patterns": 0,
+      "rup_additions": 1849
+    },
+    {
+      "degree": 19,
+      "patterns": 0,
+      "rup_additions": 2316
+    },
+    {
+      "degree": 20,
+      "patterns": 6,
+      "rup_additions": 2591
+    },
+    {
+      "degree": 21,
+      "patterns": 2,
+      "rup_additions": 3323
+    }
+  ]
+}

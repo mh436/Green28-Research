@@ -1,0 +1,44 @@
+Lean (version 4.12.0, x86_64-w64-windows-gnu, commit dc2533473114, Release)
+Compiled Green28.CoefficientWindows
+Compiled Green28.FiniteSupports
+Compiled Green28.RealWindows
+Compiled Green28.Fairness
+Compiled Green28.SmallDegree
+Compiled Green28.TwoBlocks
+Compiled Green28.Corollaries
+Compiled Green28
+Compiled Green28R02
+Compiled ProofBase
+Compiled ProofPrefix
+Compiled ProofReverse
+Compiled Unequal
+Compiled Compression
+Compiled Overlap
+Compiled SmallFactor
+Compiled UnequalClosed
+Compiled ProofEither
+Compiled ThinEnds
+Compiled ProofTransfer
+Compiled Witness143
+Compiled BandFrame
+Compiled LayerBase
+Compiled ThinGeometry
+Compiled ThinTwo
+Compiled BandSparse
+Compiled BandTight
+Compiled CentralGrid
+Compiled MixedPairs
+Compiled LayerCorners
+Compiled EndApplications
+Compiled BandPacking
+Compiled LayerPrefix
+Compiled ThirdLayerCheck
+Compiled LayerTwo
+Compiled ThirdEnds
+Compiled ThirdLeaves
+Compiled ThirdWide
+Compiled LayerTransfer
+Compiled ThirdLayer
+Compiled ThirdTransfer
+Baseline 88 queries, byte match 74d45b41dcf428ef5c1e3d6300a3260a8b68a19cbf46d2d050b7b1dbd36abab7
+R05 21 queries; review 3 counted separately
