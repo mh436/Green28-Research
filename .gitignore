@@ -17,3 +17,4 @@ checked-*.txt
 /.replay/
 /R06/.build/
 /R05/.build/
+/R08/.build/

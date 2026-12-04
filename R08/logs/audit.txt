@@ -1,0 +1,118 @@
+@[reducible] def Green28.Poly : Type :=
+ℝ[X]
+def Green28.Nonneg : Poly → Prop :=
+fun F => ∀ (n : ℕ), 0 ≤ coeff F n
+def Green28.Binary : Poly → Prop :=
+fun F => ∀ (n : ℕ), coeff F n = 0 ∨ coeff F n = 1
+def Green28.Fair : Poly → Prop :=
+fun F => ∀ (A B : Poly), Monic A → Monic B → Nonneg A → Nonneg B → A * B = F → Binary A ∧ Binary B
+structure Green28R06.Normalized : Poly → Poly → Prop
+number of parameters: 2
+constructor:
+Green28R06.Normalized.mk : ∀ {A B : Poly},
+  Monic A → Monic B → Nonneg A → Nonneg B → Binary (A * B) → coeff A 0 = 1 → coeff B 0 = 1 → Normalized A B
+fields:
+ma : Monic A
+mb : Monic B
+ha : Nonneg A
+hb : Nonneg B
+bits : Binary (A * B)
+a0 : coeff A 0 = 1
+b0 : coeff B 0 = 1
+structure Green28R04.BandFrame : Poly → Poly → ℕ → ℕ → ℕ → Prop
+number of parameters: 5
+constructor:
+Green28R04.BandFrame.mk : ∀ {A B : Poly} {g h p : ℕ},
+  Monic A →
+    Monic B →
+      Nonneg A →
+        Nonneg B →
+          Binary (A * B) →
+            coeff A 0 = 1 →
+              coeff B 0 = 1 →
+                natDegree A = 3 * g + h + p →
+                  natDegree B + p = 2 * g + h →
+                    (∀ (n : ℕ), coeff (A * B) n ≠ 0 → n ≤ 2 * g + h ∨ 3 * g + h ≤ n) → BandFrame A B g h p
+fields:
+ma : Monic A
+mb : Monic B
+ha : Nonneg A
+hb : Nonneg B
+bf : Binary (A * B)
+a0 : coeff A 0 = 1
+b0 : coeff B 0 = 1
+da : natDegree A = 3 * g + h + p
+db : natDegree B + p = 2 * g + h
+gap : ∀ (n : ℕ), coeff (A * B) n ≠ 0 → n ≤ 2 * g + h ∨ 3 * g + h ≤ n
+def Green28R04.BandCrossing : Poly → Poly → ℕ → ℕ → Prop :=
+fun A B g h => ∃ i, coeff A i ≠ 0 ∧ i ≤ 2 * g + h ∧ 3 * g + h ≤ i + natDegree B
+Green28ReviewR07.second_end_bit {A B : Poly} (c : Normalized A B) (size : 2 ≤ natDegree B) :
+  Bit (coeff B 2) ∨ Bit (coeff B (natDegree B - 2))
+'Green28ReviewR07.second_end_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28ReviewR07.fourth_balanced_ends {A B : Poly} {g : ℕ} (c : BandFrame A B g 4 g) (hg : 3 ≤ g)
+  (band : ∀ (j : ℕ), coeff B j ≠ 0 → j ≤ 2 ∨ g + 2 ≤ j) : Binary A ∧ Binary B
+'Green28ReviewR07.fourth_balanced_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R08.normalized_reverse {A B : Poly} (c : Normalized A B) : Normalized (reverse A) (reverse B)
+'Green28R08.normalized_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R08.separated_linear_end_bit {A B : Poly} (c : Normalized A B) {z : ℕ} (sep : 2 * z < natDegree B)
+  (band : ∀ (j : ℕ), coeff B j ≠ 0 → j ≤ 1 ∨ natDegree B ≤ j + z) : Bit (coeff B 1)
+'Green28R08.separated_linear_end_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R08.quartic_factor {A B : Poly} (c : Normalized A B) (small : natDegree B ≤ 4) : Binary B
+'Green28R08.quartic_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R08.rectangle_prefix {A B : Poly} {g h p r t : ℕ} (c : BandFrame A B g h p) (I : ℕ → Prop) (small : t ≤ 4)
+  (eq : cut (A * B) I = (cut A fun x => x ≤ r) * cut B fun x => x ≤ t) : Binary (cut B fun x => x ≤ t)
+'Green28R08.rectangle_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R08.reverse_cover {B : Poly} {g q z : ℕ} (degree : natDegree B = g + q + z)
+  (band : ∀ (j : ℕ), coeff B j ≠ 0 → j ≤ q ∨ g + q ≤ j) (j : ℕ) : (reverse B).coeff j ≠ 0 → j ≤ z ∨ g + z ≤ j
+'Green28R08.reverse_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R08.join_binary_ends {B : Poly} {g q z : ℕ} (degree : natDegree B = g + q + z)
+  (band : ∀ (j : ℕ), coeff B j ≠ 0 → j ≤ q ∨ g + q ≤ j) (low : ∀ j ≤ q, Bit (coeff B j))
+  (high : Binary (cut (reverse B) fun x => x ≤ z)) : Binary B
+'Green28R08.join_binary_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R08.linear_prefix_bits {A B : Poly} {g h p q z : ℕ} (c : BandFrame A B g h p) (degree : natDegree B = g + q + z)
+  (sep : z < g) (small : q ≤ 1) (band : ∀ (j : ℕ), coeff B j ≠ 0 → j ≤ q ∨ g + q ≤ j) (j : ℕ) : j ≤ q → Bit (coeff B j)
+'Green28R08.linear_prefix_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R08.first_A_band {A B : Poly} {g h p : ℕ} (c : BandFrame A B g h p) (i : ℕ) (ai : coeff A i ≠ 0) :
+  i ≤ p ∨ g + p ≤ i
+'Green28R08.first_A_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R08.equal_edge_prefix {A B : Poly} {g q : ℕ} (c : BandFrame A B g 4 g) (hg : 5 ≤ g) (small : q ≤ 4)
+  (band : ∀ (j : ℕ), coeff B j ≠ 0 → j ≤ q ∨ g + q ≤ j) (edge : Bit (coeff B (g + q))) : Binary (cut B fun x => x ≤ q)
+'Green28R08.equal_edge_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R08.fourth_equal {A B : Poly} {g q : ℕ} (c : BandFrame A B g 4 g) (hg : 5 ≤ g) (small : q ≤ 4)
+  (band : ∀ (j : ℕ), coeff B j ≠ 0 → j ≤ q ∨ g + q ≤ j) : Binary B
+'Green28R08.fourth_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R08.successor_two_prefix {A B : Poly} {g : ℕ} (c : BandFrame A B g 4 (g + 1)) (hg : 5 ≤ g)
+  (band : ∀ (j : ℕ), coeff B j ≠ 0 → j ≤ 2 ∨ g + 2 ≤ j) (edge : Bit (coeff B (g + 2))) : Binary (cut B fun x => x ≤ 2)
+'Green28R08.successor_two_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R08.successor_top_hole {A B : Poly} {g : ℕ} (c : BandFrame A B g 4 (g + 1)) (hg : 5 ≤ g)
+  (band : ∀ (j : ℕ), coeff B j ≠ 0 → j ≤ 3 ∨ g + 3 ≤ j) (frac : ¬Bit (coeff A 1)) : coeff A (g + 1) = 0
+'Green28R08.successor_top_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R08.successor_cubic_mask {A B : Poly} {g : ℕ} (c : BandFrame A B g 4 (g + 1)) (hg : 5 ≤ g)
+  (band : ∀ (j : ℕ), coeff B j ≠ 0 → j ≤ 3 ∨ g + 3 ≤ j) :
+  (cut (A * B) fun n => n < g + 3 ∨ n = g + 4 ∧ coeff A 1 = 0) = (cut A fun x => x ≤ g + 1) * cut B fun x => x ≤ 3
+'Green28R08.successor_cubic_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R08.fourth_successor {A B : Poly} {g q : ℕ} (c : BandFrame A B g 4 (g + 1)) (hg : 5 ≤ g) (small : q ≤ 3)
+  (band : ∀ (j : ℕ), coeff B j ≠ 0 → j ≤ q ∨ g + q ≤ j) : Binary B
+'Green28R08.fourth_successor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R08.fourth_fractional_impossible {A B : Poly} {g : ℕ} (c : BandFrame A B g 4 (g + 2)) (hg : 5 ≤ g) :
+  ¬FractionalSecond B
+'Green28R08.fourth_fractional_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R08.fourth_double_successor {A B : Poly} {g q : ℕ} (c : BandFrame A B g 4 (g + 2)) (hg : 5 ≤ g) (small : q ≤ 2)
+  (band : ∀ (j : ℕ), coeff B j ≠ 0 → j ≤ q ∨ g + q ≤ j) : Binary B
+'Green28R08.fourth_double_successor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R08.fourth_with_cover {A B : Poly} {g p q : ℕ} (c : BandFrame A B g 4 p) (hg : 5 ≤ g) (large : g ≤ p)
+  (budget : p + q ≤ g + 4) (band : ∀ (j : ℕ), coeff B j ≠ 0 → j ≤ q ∨ g + q ≤ j) : Binary A ∧ Binary B
+'Green28R08.fourth_with_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R08.fourth_large_deficit {A B : Poly} {g p : ℕ} (c : BandFrame A B g 4 p) (cross : BandCrossing A B g 4)
+  (hg : 5 ≤ g) (large : g ≤ p) : Binary A ∧ Binary B
+'Green28R08.fourth_large_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R08.fourth_crossing_blocks {A B V W : Poly} {g : ℕ} (hg : 5 ≤ g) (dv : natDegree V = 2 * g + 4)
+  (dw : natDegree W = 2 * g + 4) (bv : Binary V) (bw : Binary W) (v0 : coeff V 0 = 1) (w0 : coeff W 0 = 1)
+  (ma : Monic A) (mb : Monic B) (ha : Nonneg A) (hb : Nonneg B) (eq : A * B = V + X ^ (3 * g + 4) * W)
+  (short : natDegree B ≤ g + 4) (cross : BandCrossing A B g 4) : Binary A ∧ Binary B
+'Green28R08.fourth_crossing_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R08.fourth_short_factor {A B V W : Poly} {g : ℕ} (hg : 5 ≤ g) (dv : natDegree V = 2 * g + 4)
+  (dw : natDegree W = 2 * g + 4) (bv : Binary V) (bw : Binary W) (v0 : coeff V 0 = 1) (w0 : coeff W 0 = 1)
+  (one : Fair V ∨ Fair W) (ma : Monic A) (mb : Monic B) (ha : Nonneg A) (hb : Nonneg B)
+  (eq : A * B = V + X ^ (3 * g + 4) * W) (short : natDegree B ≤ g + 4) : Binary A ∧ Binary B
+'Green28R08.fourth_short_factor' depends on axioms: [propext, Classical.choice, Quot.sound]

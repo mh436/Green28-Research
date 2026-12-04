@@ -1,0 +1,187 @@
+{
+  "actual_crossing_examples": 2204,
+  "actual_crossing_examples_by_p_minus_g": {
+    "0": 1340,
+    "1": 549,
+    "2": 198,
+    "3": 90,
+    "4": 27
+  },
+  "arithmetic": "exact integer support convolution",
+  "checks": {
+    "actual_two_blocks": 806,
+    "adjacent_diagonal_pairs": 1099,
+    "cubic_mask": 280,
+    "discarded_nonsimple_sums": 3601,
+    "equal_prefix": 2680,
+    "quadratic_prefix": 270,
+    "specified_endpoints": 135
+  },
+  "g4_local_identity_counterexample": {
+    "A": [
+      0,
+      9,
+      21
+    ],
+    "B": [
+      0,
+      3,
+      7
+    ],
+    "F": [
+      0,
+      3,
+      7,
+      9,
+      12,
+      16,
+      21,
+      24,
+      28
+    ],
+    "actual_crossing": true,
+    "g": 4,
+    "opposite_cover": 0,
+    "p": 5,
+    "q_actual": 3,
+    "q_actual_reverse": 0
+  },
+  "noninterval_mask_example": {
+    "A": [
+      0,
+      6,
+      19,
+      25
+    ],
+    "B": [
+      0,
+      3,
+      8
+    ],
+    "F": [
+      0,
+      3,
+      6,
+      8,
+      9,
+      14,
+      19,
+      22,
+      25,
+      27,
+      28,
+      33
+    ],
+    "actual_crossing": false,
+    "g": 5,
+    "opposite_cover": null,
+    "p": 6,
+    "q_actual": null,
+    "q_actual_reverse": null
+  },
+  "reflected_width_example": {
+    "A": [
+      0,
+      10,
+      14,
+      24
+    ],
+    "B": [
+      0,
+      9
+    ],
+    "F": [
+      0,
+      9,
+      10,
+      14,
+      19,
+      23,
+      24,
+      33
+    ],
+    "actual_crossing": true,
+    "g": 5,
+    "opposite_cover": 4,
+    "p": 5,
+    "q_actual": 0,
+    "q_actual_reverse": 0
+  },
+  "sampled_g": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    12,
+    25,
+    64,
+    257
+  ],
+  "smaller_deficit_example": {
+    "A": [
+      0,
+      14,
+      27
+    ],
+    "B": [
+      0,
+      2,
+      8,
+      11
+    ],
+    "F": [
+      0,
+      2,
+      8,
+      11,
+      14,
+      16,
+      22,
+      25,
+      27,
+      29,
+      35,
+      38
+    ],
+    "actual_crossing": true,
+    "g": 6,
+    "opposite_cover": 3,
+    "p": 5,
+    "q_actual": 2,
+    "q_actual_reverse": 3
+  },
+  "smaller_deficit_wide_end_example": {
+    "A": [
+      0,
+      9,
+      20
+    ],
+    "B": [
+      0,
+      5,
+      10,
+      13
+    ],
+    "F": [
+      0,
+      5,
+      9,
+      10,
+      13,
+      14,
+      19,
+      20,
+      22,
+      25,
+      30,
+      33
+    ],
+    "actual_crossing": true,
+    "g": 5,
+    "opposite_cover": 3,
+    "p": 1,
+    "q_actual": 5,
+    "q_actual_reverse": 3
+  }
+}

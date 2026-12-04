@@ -1,0 +1,13 @@
+{
+  "clean_kernel_builds": 2,
+  "modules_per_build": 36,
+  "relocated_outputs_byte_identical": {
+    "audit.txt": "cb8465a0598c19f53ba23bd0f1f8a5a8277311177e91ba916cc2d5c8ccb77293",
+    "rebuild.json": "df6a1d497f369227f975ef5008d81f973752525814e349de47c12b5cbed12e88",
+    "support-checks.json": "1117596d0cb4bdcf630a05188122a722a675ad9e3acfd6903208c07638341609"
+  },
+  "restored_checkout": "2d2b2e5cbd53312a44c588608fc52abb88e67502",
+  "restored_checkout_clean": true,
+  "matching_restored_upstream_sources": 29,
+  "comparison_scope": "Same Windows installation and upstream dependencies. Separate empty project object directories."
+}

@@ -1,0 +1,192 @@
+{
+  "lean": "Lean (version 4.12.0, x86_64-w64-windows-gnu, commit dc2533473114, Release)",
+  "baseline": "2d2b2e5cbd53312a44c588608fc52abb88e67502",
+  "packages": {
+    "batteries": "4756e0fc48acce0cc808df0ad149de5973240df6",
+    "Qq": "2c8ae451ce9ffc83554322b14437159c1a9703f9",
+    "aesop": "28fa80508edc97d96ed6342c9a771a67189e0baa",
+    "proofwidgets": "eb08eee94098fe530ccd6d8751a86fe405473d4c",
+    "Cli": "2cf1030dc2ae6b3632c84a09350b675ef3e347d0",
+    "importGraph": "e285a7ade149c551c17a4b24f127e1ef782e4bb1",
+    "LeanSearchClient": "2ba60fa2c384a94735454db11a2d523612eaabff",
+    "mathlib": "809c3fb3b5c8f5d7dace56e200b426187516535a"
+  },
+  "root": "Audit",
+  "empty_objects_at_start": true,
+  "modules": [
+    {
+      "module": "Encoding",
+      "sha256": "88ef92ca18fa8f8295b4bb1fd41bd72b4524edc8a7ee7d568eb5e908eee630cc",
+      "upstream": "R06/lean/Encoding.lean"
+    },
+    {
+      "module": "Green28.CoefficientWindows",
+      "sha256": "787e36a195dd721d1e3fe5ced54fbede22e4768bc326c14b244990e1245cb82a",
+      "upstream": "lean/Green28/CoefficientWindows.lean"
+    },
+    {
+      "module": "Green28.RealWindows",
+      "sha256": "3b679832a38199d895e8b393500987e15db91b6169986e91350757b57a827e6d",
+      "upstream": "lean/Green28/RealWindows.lean"
+    },
+    {
+      "module": "Green28.Fairness",
+      "sha256": "79345243cc22e18598301a9caaf943e5d2ac0dcf627d113270d9aaa1761511d4",
+      "upstream": "lean/Green28/Fairness.lean"
+    },
+    {
+      "module": "Green28.TwoBlocks",
+      "sha256": "a17535a9e3a28812c87ac7755beec7d031f9e018169d56d4b9be81e40d3be643",
+      "upstream": "lean/Green28/TwoBlocks.lean"
+    },
+    {
+      "module": "Green28.FiniteSupports",
+      "sha256": "635f89a9b074cae28dc431f88b6f9ae6c66d5ebda0abdc39a190d61f2cec751e",
+      "upstream": "lean/Green28/FiniteSupports.lean"
+    },
+    {
+      "module": "Green28.SmallDegree",
+      "sha256": "261d599cf07ddfbfd63f5d102c10d66b50ab2bd3b776b38865fa8e6f9a889299",
+      "upstream": "lean/Green28/SmallDegree.lean"
+    },
+    {
+      "module": "Green28.Corollaries",
+      "sha256": "c568e3885289b56e4cd312ea15a4337b516191eba6ef57de9087cd3caf36dd73",
+      "upstream": "lean/Green28/Corollaries.lean"
+    },
+    {
+      "module": "Green28",
+      "sha256": "8c8df76ad66740443488fa02740053e25359dfaf330da6854f59048657e2a200",
+      "upstream": "lean/Green28.lean"
+    },
+    {
+      "module": "Green28R02",
+      "sha256": "0c3f289959a9a7e1cabd8e9380566c21cbd9a5334b11daa32aa42c390a6d46af",
+      "upstream": "R02/lean/Green28R02.lean"
+    },
+    {
+      "module": "ProofBase",
+      "sha256": "513d494709c0f0947fee020ef5b8e51c6419d6af887c501803c95a6b52b53d82",
+      "upstream": "R03/lean/ProofBase.lean"
+    },
+    {
+      "module": "Unequal",
+      "sha256": "d4f830ce90763e69afd83742e3ec8a5b469b9d718f65b376f3b795754b90f2cc",
+      "upstream": "R03/lean/Unequal.lean"
+    },
+    {
+      "module": "UnequalClosed",
+      "sha256": "36fa877283a42246dd54c4d0fde8accb1e721c001c829f4db20cd17ffb0e7bec",
+      "upstream": "R03/lean/UnequalClosed.lean"
+    },
+    {
+      "module": "ProofPrefix",
+      "sha256": "6163d32a01972294bf49a725e800cbf16947ed3d4d2cc9dfdef0ef46d27f8427",
+      "upstream": "R03/lean/ProofPrefix.lean"
+    },
+    {
+      "module": "ProofReverse",
+      "sha256": "18953abfea9b1005e0e944b8570b6d4822be109da219628783e37af85d9af099",
+      "upstream": "R03/lean/ProofReverse.lean"
+    },
+    {
+      "module": "Overlap",
+      "sha256": "acc8bbd5299d846bd6e299d9140125eee99ab2c6cf2d734a05073a1849eb1c4a",
+      "upstream": "R03/lean/Overlap.lean"
+    },
+    {
+      "module": "ProofEither",
+      "sha256": "ab2b66ec774b6d9900e2faa8a1c6942430897fdc7fef7f7adf7bdd98f00a8801",
+      "upstream": "R03/lean/ProofEither.lean"
+    },
+    {
+      "module": "ThinGeometry",
+      "sha256": "37fb77587321c69f95391a71c0175816ab026281aa918c2812ecdc5b9b65b0e5",
+      "upstream": "R04/lean/ThinGeometry.lean"
+    },
+    {
+      "module": "SmallFactor",
+      "sha256": "01084989e9fd69086f6b54b65a9cbd2e9e617fe8db5fa6f639ced9418597f69e",
+      "upstream": "R04/lean/SmallFactor.lean"
+    },
+    {
+      "module": "ThinEnds",
+      "sha256": "9e6a088b36c97968f9061e17dc3f90f13dfd6f032533c5dbda4da1d7782b8204",
+      "upstream": "R04/lean/ThinEnds.lean"
+    },
+    {
+      "module": "ThinTwo",
+      "sha256": "3ac06de1d8ef8a5c13b0404d4a8f7895d3787be7bc7c145c44376a1d6dfff2c8",
+      "upstream": "R04/lean/ThinTwo.lean"
+    },
+    {
+      "module": "BandFrame",
+      "sha256": "0258450acb429058dccba664fd67417c4d7e0aa3a9bb23855315cfbb30737f16",
+      "upstream": "R04/lean/BandFrame.lean"
+    },
+    {
+      "module": "BandSparse",
+      "sha256": "ad9a9c42ee75383fb17fe13c6b646a447dc93dba4c175469434ca541e1adab4f",
+      "upstream": "R04/lean/BandSparse.lean"
+    },
+    {
+      "module": "EndApplications",
+      "sha256": "3fdd0aa568c970044889aa638ac1f006067ee8aebc7fbcb71c70039bb47c211b",
+      "upstream": "R04/lean/EndApplications.lean"
+    },
+    {
+      "module": "ThirdLayerCheck",
+      "sha256": "537908fd6f3363d7b9c1786f7480e9ccc81a08f86391a18a09df7a7dc29e6836",
+      "upstream": "R05/review/ThirdLayerCheck.lean"
+    },
+    {
+      "module": "ThirdLeaves",
+      "sha256": "e7badaca7eb43a7a127dab9dfc0a6fe53172be68d1315413fe551e98013803e5",
+      "upstream": "R05/lean/ThirdLeaves.lean"
+    },
+    {
+      "module": "RealEncoding",
+      "sha256": "2bdc0d3c5468e87585eb5160372c7d1d835ef14d5c233e7c3eed56e4adae56d1",
+      "upstream": "R06/lean/RealEncoding.lean"
+    },
+    {
+      "module": "LeafCases",
+      "sha256": "cddcc87d09fa07ab3e1621d88e4105280064c1a270cc7b7397ffc87d39aebeeb",
+      "upstream": "R06/lean/LeafCases.lean"
+    },
+    {
+      "module": "ThirdEnds",
+      "sha256": "34469011a73dcb1d9969a4ac8bb17d19ad987767ea1be96e219c5c20be4d0e92",
+      "upstream": "R05/lean/ThirdEnds.lean"
+    },
+    {
+      "module": "FourthLayerSeed",
+      "sha256": "ca085e959ddb2fcd630e7fcecd3c8d9e3ed21e07d775c4b8ac3728fae81a85e3"
+    },
+    {
+      "module": "FourthLocal",
+      "sha256": "23c34787912eeda491ede77dbff23c4d303aa8adffa538bc08eadfe78b79cfee"
+    },
+    {
+      "module": "FourthEqual",
+      "sha256": "f4e752747e003a94b71c339b24def044337c7dc564de7e0745888b79c1ccac09"
+    },
+    {
+      "module": "FourthSuccessor",
+      "sha256": "c7c860c58e7d5fe7b61b39b263b8d24ed05e4ed7bfa3505b9fd6832d7e939c85"
+    },
+    {
+      "module": "FourthPeripheral",
+      "sha256": "505351922cffaf8cda013b078991ea50c4149e59bbc0ae9b5c07ca212dc1d194"
+    },
+    {
+      "module": "FourthBlocks",
+      "sha256": "71473c2e4d567ca0ec8b07b6048a2315503f3d17adbd359e274416b765bc8586"
+    },
+    {
+      "module": "Audit",
+      "sha256": "e83bc05e54ec883035db47830f719750b0dfdc32002f3022add89c6ed8994e52"
+    }
+  ],
+  "audit_sha256": "cb8465a0598c19f53ba23bd0f1f8a5a8277311177e91ba916cc2d5c8ccb77293"
+}
