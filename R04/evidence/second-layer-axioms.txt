@@ -1,0 +1,56 @@
+Lean (version 4.12.0, x86_64-w64-windows-gnu, commit dc2533473114, Release)
+Green28R04.layer_zero_deficit {A B : Green28.Poly} {h s q : ℕ} (c : Green28R04.LayerFrame A B h 0) (hh : 2 ≤ h)
+  (g : Green28R04.LayerBands A B h 0 s q) : Green28.Binary B
+'Green28R04.layer_zero_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R04.layer_large_p {A B : Green28.Poly} {h p s q : ℕ} (c : Green28R04.LayerFrame A B h p) (hh : 2 ≤ h)
+  (hp : h ≤ p) (hq : 0 < q) (g : Green28R04.LayerBands A B h p s q) (j : ℕ) :
+  j ≤ q → Green28R03.Bit (Polynomial.coeff B j)
+'Green28R04.layer_large_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R04.layer_large_q {A B : Green28.Poly} {h p s q : ℕ} (c : Green28R04.LayerFrame A B h p) (hh : 2 ≤ h)
+  (hp : 0 < p) (ph : p < h) (hq : h ≤ q) (g : Green28R04.LayerBands A B h p s q) :
+  Green28.Binary (Green28.cut B fun x => x ≤ q)
+'Green28R04.layer_large_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R04.layer_low_band {A B : Green28.Poly} {h p s q : ℕ} (c : Green28R04.LayerFrame A B h p) (hh : 2 ≤ h)
+  (hp : 0 < p) (g : Green28R04.LayerBands A B h p s q) (front : Green28.Fair (Green28.cut (A * B) fun x => x ≤ h + 2))
+  (j : ℕ) : j ≤ q → Green28R03.Bit (Polynomial.coeff B j)
+'Green28R04.layer_low_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R04.layer_center {A B : Green28.Poly} {h p : ℕ} (c : Green28R04.LayerFrame A B h p) (hh : 2 ≤ h) (hp : 0 < p)
+  (ps : p ≤ 2) (cross : Green28R04.LayerCrossing A B h)
+  (front : Green28.Fair (Green28.cut (A * B) fun x => x ≤ h + 2)) : Green28R03.Bit (Polynomial.coeff B h)
+'Green28R04.layer_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R04.LayerFrame.crossing_binary {A B : Green28.Poly} {h p : ℕ} (c : Green28R04.LayerFrame A B h p) (hh : 2 ≤ h)
+  (cross : Green28R04.LayerCrossing A B h) (front : Green28.Fair (Green28.cut (A * B) fun x => x ≤ h + 2))
+  (back : Green28.Fair (Green28.down (A * B) (4 * h + 2))) : Green28.Binary B
+'Green28R04.LayerFrame.crossing_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R04.second_layer_intrinsic (F : Green28.Poly) (h : ℕ) (bf : Green28.Binary F) (unit : Polynomial.coeff F 0 = 1)
+  (deg : Polynomial.natDegree F = 5 * h + 4) (gap : ∀ (n : ℕ), Polynomial.coeff F n ≠ 0 → n ≤ 2 * h + 2 ∨ 3 * h + 2 ≤ n)
+  (low : Green28.Fair (Green28.cut F fun x => x ≤ 2 * h + 2)) (lo : Green28.Fair (Green28.cut F fun x => x ≤ h + 2))
+  (hi : Green28.Fair (Green28.down F (4 * h + 2))) : Green28.Fair F
+'Green28R04.second_layer_intrinsic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R04.second_layer_two_blocks (V W : Green28.Poly) (k : ℕ) (hk : 3 ≤ k) (dv : Polynomial.natDegree V = 2 * k - 2)
+  (dw : Polynomial.natDegree W = 2 * k - 2) (bv : Green28.Binary V) (bw : Green28.Binary W)
+  (v0 : Polynomial.coeff V 0 = 1) (w0 : Polynomial.coeff W 0 = 1) (fv : Green28.Fair V)
+  (lo : Green28.Fair (Green28.cut V fun x => x ≤ k)) (hi : Green28.Fair (Green28.down W (k - 2))) :
+  Green28.Fair (V + Polynomial.X ^ (3 * k - 4) * W)
+'Green28R04.second_layer_two_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R04.second_layer_two_blocks_either (V W : Green28.Poly) (k : ℕ) (hk : 3 ≤ k)
+  (dv : Polynomial.natDegree V = 2 * k - 2) (dw : Polynomial.natDegree W = 2 * k - 2) (bv : Green28.Binary V)
+  (bw : Green28.Binary W) (v0 : Polynomial.coeff V 0 = 1) (w0 : Polynomial.coeff W 0 = 1)
+  (choice : Green28.Fair V ∨ Green28.Fair W) (lo : Green28.Fair (Green28.cut V fun x => x ≤ k))
+  (hi : Green28.Fair (Green28.down W (k - 2))) : Green28.Fair (V + Polynomial.X ^ (3 * k - 4) * W)
+'Green28R04.second_layer_two_blocks_either' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R04.second_layer_transfer_either (V W : Green28.Poly) (d L K : ℕ) (base : Green28R02.FairThrough K)
+  (positive : 0 < d) (sep : d < L) (large : 2 * K ≤ d + 2) (spacing : 2 * d ≤ L + K) (dv : Polynomial.natDegree V = d)
+  (dw : Polynomial.natDegree W = d) (bv : Green28.Binary V) (bw : Green28.Binary W) (v0 : Polynomial.coeff V 0 = 1)
+  (w0 : Polynomial.coeff W 0 = 1) (choice : Green28.Fair V ∨ Green28.Fair W) : Green28.Fair (V + Polynomial.X ^ L * W)
+'Green28R04.second_layer_transfer_either' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R04.second_layer_transfer (V W : Green28.Poly) (d L K : ℕ) (base : Green28R02.FairThrough K) (positive : 0 < d)
+  (sep : d < L) (large : 2 * K ≤ d + 2) (spacing : 2 * d ≤ L + K) (dv : Polynomial.natDegree V = d)
+  (dw : Polynomial.natDegree W = d) (bv : Green28.Binary V) (bw : Green28.Binary W) (v0 : Polynomial.coeff V 0 = 1)
+  (w0 : Polynomial.coeff W 0 = 1) (fairV : Green28.Fair V) : Green28.Fair (V + Polynomial.X ^ L * W)
+'Green28R04.second_layer_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R04.eighteen_ten (V W : Green28.Poly) (d L : ℕ) (large : 18 ≤ d) (spacing : 2 * d ≤ L + 10)
+  (dv : Polynomial.natDegree V = d) (dw : Polynomial.natDegree W = d) (bv : Green28.Binary V) (bw : Green28.Binary W)
+  (v0 : Polynomial.coeff V 0 = 1) (w0 : Polynomial.coeff W 0 = 1) (choice : Green28.Fair V ∨ Green28.Fair W) :
+  Green28.Fair (V + Polynomial.X ^ L * W)
+'Green28R04.eighteen_ten' depends on axioms: [propext, Classical.choice, Quot.sound]

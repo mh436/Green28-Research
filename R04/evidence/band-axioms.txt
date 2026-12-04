@@ -1,0 +1,74 @@
+Lean (version 4.12.0, x86_64-w64-windows-gnu, commit dc2533473114, Release)
+Green28R04.SparseFactorThrough (m : ℕ) : Prop
+Green28R04.band_outer_sparsity {A B : Green28.Poly} {g h p s q : ℕ} (c : Green28R04.BandFrame A B g h p)
+  (u : Green28R04.BandGeometry A B g h p s q) :
+  (g ≤ p → (Polynomial.support B).card ≤ h + 2) ∧ (g ≤ q → (Polynomial.support A).card ≤ 2 * h + 3)
+'Green28R04.band_outer_sparsity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R04.band_central_sparsity {A B : Green28.Poly} {g h p s q : ℕ} (c : Green28R04.BandFrame A B g h p)
+  (u : Green28R04.BandGeometry A B g h p s q) {sr qr : ℕ}
+  (v : Green28R04.BandGeometry (Polynomial.reverse A) (Polynomial.reverse B) g h p sr qr) (small : p + q + qr ≤ h) :
+  (Polynomial.support B).card ≤ h - p + 3
+'Green28R04.band_central_sparsity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R04.band_crossing_transfer {A B : Green28.Poly} {g h p : ℕ} (c : Green28R04.BandFrame A B g h p)
+  (cross : Green28R04.BandCrossing A B g h) (front : Green28.Fair (Green28.cut (A * B) fun x => x ≤ g + h))
+  (back : Green28.Fair (Green28.down (A * B) (4 * g + h))) (sparse : Green28R04.SparseFactorThrough (2 * h + 3)) :
+  Green28.Binary B
+'Green28R04.band_crossing_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R04.band_sparse_intrinsic (F : Green28.Poly) (g h : ℕ) (bf : Green28.Binary F) (unit : Polynomial.coeff F 0 = 1)
+  (degree : Polynomial.natDegree F = 5 * g + 2 * h)
+  (gap : ∀ (n : ℕ), Polynomial.coeff F n ≠ 0 → n ≤ 2 * g + h ∨ 3 * g + h ≤ n)
+  (low : Green28.Fair (Green28.cut F fun x => x ≤ 2 * g + h)) (front : Green28.Fair (Green28.cut F fun x => x ≤ g + h))
+  (back : Green28.Fair (Green28.down F (4 * g + h))) (sparse : Green28R04.SparseFactorThrough (2 * h + 3)) :
+  Green28.Fair F
+'Green28R04.band_sparse_intrinsic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R04.band_sparse_two_blocks (V W : Green28.Poly) (k h : ℕ) (hk : h < k) (dv : Polynomial.natDegree V = 2 * k - h)
+  (dw : Polynomial.natDegree W = 2 * k - h) (bv : Green28.Binary V) (bw : Green28.Binary W)
+  (v0 : Polynomial.coeff V 0 = 1) (w0 : Polynomial.coeff W 0 = 1) (fv : Green28.Fair V)
+  (front : Green28.Fair (Green28.cut V fun x => x ≤ k)) (back : Green28.Fair (Green28.down W (k - h)))
+  (sparse : Green28R04.SparseFactorThrough (2 * h + 3)) : Green28.Fair (V + Polynomial.X ^ (3 * k - 2 * h) * W)
+'Green28R04.band_sparse_two_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R04.band_full_margin (h p q qr u a b i j : ℕ) (room : p + q + qr ≤ h) (ha : Green28R04.TightA h p q qr u a i)
+  (hb : Green28R04.TightB h p q qr b j) : i + j ≤ 2 * h
+'Green28R04.band_full_margin' depends on axioms: [propext, Quot.sound]
+Green28R04.band_adjacent_margin (h p q qr u a b c d i j v w : ℕ) (uq : q ≤ u) (room : u + p + qr ≤ h)
+  (ai : Green28R04.TightA h p q qr u a i) (bj : Green28R04.TightB h p q qr b j) (cv : Green28R04.TightA h p q qr u c v)
+  (dw : Green28R04.TightB h p q qr d w) (neighbor : a + b + 1 = c + d) :
+  i + j ≤ v + w + h ∧
+    (0 < p + q ∧ 0 < p + qr ∧ i + j = v + w + h → q = 0 ∧ p + qr = h ∧ u = 0 ∨ qr = 0 ∧ p + q = h ∧ u = q)
+'Green28R04.band_adjacent_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R04.band_middle_endpoint_impossible (A B : Green28.Poly) (g h p : ℕ) (gh : h < g) (pos : 0 < h) (ph : p ≤ h)
+  (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bf : Green28.Binary (A * B))
+  (a0 : Polynomial.coeff A 0 = 1) (b0 : Polynomial.coeff B 0 = 1) (db : Polynomial.natDegree B + p = 2 * g + h)
+  (amin : Polynomial.coeff A (g + h) ≠ 0) (amax : Polynomial.coeff A (2 * g + h) ≠ 0)
+  (middle : Polynomial.coeff B g ≠ 0)
+  (aBand : ∀ (i : ℕ), Polynomial.coeff A i ≠ 0 → i ≤ p ∨ i = g + h ∨ i = 2 * g + h ∨ 3 * g + h ≤ i)
+  (bBand : ∀ (j : ℕ), Polynomial.coeff B j ≠ 0 → j = 0 ∨ j = g ∨ 2 * g ≤ j) : False
+'Green28R04.band_middle_endpoint_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R04.irregular_pack_property (P : Green28R04.Columns) (s : ℕ) (faith : Green28R04.RowFaithful P s) (S : ℝ → Prop)
+  (zero : S 0) :
+  (∀ (n : ℕ), S (Polynomial.coeff (Green28R04.packColumns s P) n)) ↔
+    ∀ (i r : ℕ), S (Polynomial.coeff (Polynomial.coeff P i) r)
+'Green28R04.irregular_pack_property' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R04.irregular_pack_transfer (P Q : Green28R04.Columns) (g t K : ℕ) (gp : Green28R04.RowFaithful P g)
+  (gq : Green28R04.RowFaithful Q g) (gf : Green28R04.RowFaithful (P * Q) g) (tp : Green28R04.RowFaithful P t)
+  (tq : Green28R04.RowFaithful Q t) (tf : Green28R04.RowFaithful (P * Q) t)
+  (size : ∀ (i r : ℕ), Polynomial.coeff (Polynomial.coeff (P * Q) i) r ≠ 0 → t * i + r ≤ K)
+  (base : Green28R02.FairThrough K) (ma : Polynomial.Monic (Green28R04.packColumns g P))
+  (mb : Polynomial.Monic (Green28R04.packColumns g Q)) (ha : Green28.Nonneg (Green28R04.packColumns g P))
+  (hb : Green28.Nonneg (Green28R04.packColumns g Q))
+  (bf : Green28.Binary (Green28R04.packColumns g P * Green28R04.packColumns g Q)) :
+  Green28.Binary (Green28R04.packColumns g P) ∧ Green28.Binary (Green28R04.packColumns g Q)
+'Green28R04.irregular_pack_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R04.band_tight_packing (A B : Green28.Poly) (g h p q qr u : ℕ) (hg : h ≤ g) (qu : q ≤ u) (room : u + p + qr ≤ h)
+  (pos : 0 < p + q ∧ 0 < p + qr) (no : ¬(q = 0 ∧ p + qr = h ∧ u = 0 ∨ qr = 0 ∧ p + q = h ∧ u = q))
+  (ac : ∀ (n : ℕ), Polynomial.coeff A n ≠ 0 → ∃ i r, Green28R04.TightA h p q qr u i r ∧ g * i + r = n)
+  (bc : ∀ (n : ℕ), Polynomial.coeff B n ≠ 0 → ∃ i r, Green28R04.TightB h p q qr i r ∧ g * i + r = n)
+  (base : Green28R02.FairThrough (7 * h)) (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A)
+  (hb : Green28.Nonneg B) (bf : Green28.Binary (A * B)) : Green28.Binary A ∧ Green28.Binary B
+'Green28R04.band_tight_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R04.band_central_finite_seven {A B : Green28.Poly} {g h p s q sr qr : ℕ} (c : Green28R04.BandFrame A B g h p)
+  (f : Green28R04.BandGeometry A B g h p s q)
+  (v : Green28R04.BandGeometry (Polynomial.reverse A) (Polynomial.reverse B) g h p sr qr) (pos : 0 < h) (j : ℕ)
+  (middle : Polynomial.coeff B j ≠ 0) (offlow : q < j) (offhigh : qr < Polynomial.natDegree B - j)
+  (base : Green28R02.FairThrough (7 * h)) : Green28.Binary A ∧ Green28.Binary B
+'Green28R04.band_central_finite_seven' depends on axioms: [propext, Classical.choice, Quot.sound]

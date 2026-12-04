@@ -1,0 +1,267 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.02in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Fk}{\mathcal F}
+\newcommand{\Sk}{\mathcal S}
+\newcommand{\bits}{\{0,1\}}
+\setlength{\emergencystretch}{1.3em}
+\raggedbottom
+\title{Overlap and fairness in factorizations\\of two-block binary polynomials}
+\author{\href{https://github.com/mh436/Green28-Research}{Green28-Research}}
+\date{4 December 2026 \enspace$\cdot$\enspace Research draft R04}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let \(F=V+x^LW\) consist of two binary blocks of degree \(d\), each with constant term one. We prove that if \(d=2k-2\), \(L=3k-4\) and \(k\ge3\), then fairness of either block and of the first and last \(k+1\) coefficient windows implies fairness of \(F\). Fairness quantifies all factorizations into monic polynomials over the nonnegative reals. The proof recovers the smaller factor from the two ends, treating the central coefficients by saturation. A finite input through degree \(K\) now gives the range \(2K\le d+2\), \(2d\le L+K\). We also prove a criterion without end windows for unequal block degrees and give a conditional reduction for arbitrarily many layers of overlap.
+\end{abstract}
+
+\section{The question and the local theorem}
+
+A polynomial is \emph{binary} if all its coefficients belong to \(\bits\). An \emph{admissible factorization} is a product \(AB\) of monic real polynomials with coefficientwise nonnegative coefficients. A binary polynomial is \emph{fair} if every admissible factorization has binary factors. Green's Problem~28 asks whether two independent, finitely supported integer-valued random variables must each be uniform on their support when their sum is uniform on its support. Shifting both supports and normalizing the leading terms of their generating polynomials gives exactly the question whether every binary polynomial is fair \cite{Green,MO}.
+
+Write \(f_i=[x^i]F\), \(F_{\le t}=\sum_{i=0}^t f_i x^i\) and \(F_{\ge t}=\sum_{i\ge t} f_i x^i\). If \(n=\deg F\) and \(0\le k\le n\), its two end windows are
+\begin{equation}\label{eq:windows}
+ P=F_{\le k},\qquad Q=x^{-(n-k)}F_{\ge n-k}.
+\end{equation}
+In particular \(Q\) retains all initial zeros of the last \(k+1\) coefficients. Throughout the equal-degree setting, \(V,W\) are binary of degree \(d>0\), \(V(0)=W(0)=1\), and \(F=V+x^LW\) with \(L>d\). The degrees \(d,L\) are both occupied.
+
+\begin{theorem}[Second overlap layer]\label{thm:second}
+Let \(k\ge3\), \(d=2k-2\) and \(L=3k-4\). If either \(V\) or \(W\) is fair, and both windows in \eqref{eq:windows} are fair, then \(F\) is fair.
+\end{theorem}
+
+For orientation, Hasanbegovi\'c proved a lower-block criterion that in the equal-degree case applies when \(L\ge2d\). A subsequent result gives \(L\ge2d-1\) \cite{Hasan,Cairn}. The preceding project manuscript introduced the local windows above and covered the first overlap layer \(d=2k-1,\ L=3k-2\) \cite{R03}. On both layers \(k=2d-L\). Decreasing \(d\) to \(2k-2\) at fixed \(k\) allows extra summands to enter both windows. We retain the original windows and account for those summands.
+
+\section{Determining the smaller factor}\label{sec:proof}
+
+In an admissible factorization \(F=AB\), write \(a_i=[x^i]A\), \(b_j=[x^j]B\). Each belongs to \([0,1]\), since multiplication by the other leading coefficient gives a contribution to a coefficient of \(F\). If \(F(0)=1\), both constant coefficients are one. An ordered pair \((i,j)\) with \(a_i b_j=1\) exhausts \(f_{i+j}\). Every distinct pair at that degree then has zero contribution. We call this \emph{saturation}. Once one factor is binary, monic division over \(\mathbb Z\) makes the other factor integral, hence binary by its coefficient bounds.
+
+\begin{lemma}\label{lem:short}
+If an admissible binary product has a factor of degree at most two, both factors are binary.
+\end{lemma}
+\begin{proof}
+First suppose that the product has constant term one. A monic factor of degree at most one is then binary. A quadratic factor has the form \(1+\alpha x+x^2\). For \(\alpha>0\) the unit contribution at degree two forces the other factor's linear coefficient to vanish, so \(\alpha\) is the linear coefficient of the product. Thus \(\alpha\in\bits\), and monic division finishes. In general the lowest nonzero coefficients of the two factors are both one, since they lie in \([0,1]\) and their product is one. Removing their respective powers of \(x\) reduces to the case just proved.
+\end{proof}
+
+For \(\deg H\le t\), put \(R_tH=x^tH(x^{-1})\), and write \(H^*=R_{\deg H}H\) for a nonzero \(H\). Fairness is invariant under multiplication by powers of \(x\) and under reversal of a binary polynomial with unit constant term. For the first assertion, extract the exact powers of \(x\) from both factors. For the second, reverse both factors at their actual degrees. Their endpoints are units, so this gives a bijection of admissible factorizations in the two orientations. Together these observations give invariance under fixed-width reversal \(R_t\) of any nonzero binary polynomial of degree at most \(t\). This covers a window \(Q\) whose constant term vanishes.
+
+\subsection{The support intervals}
+
+Set \(g=k-2\), so \(k=g+2,\ d=2g+2,\ L=3g+2,\ n=L+d=5g+4\). For \(g=1\) the degree is nine, covered by the finite result through degree ten \cite{R03}. Suppose \(g\ge2\) and first assume that \(V\) is fair. Factor degrees belong to \([0,d]\cup[L,n]\) since both constant terms are one. As \(2d<n<2L\), we may exchange the factors to arrange
+\[
+ b=\deg B\le d,\qquad p=d-b,\qquad M=\deg A=L+p.
+\]
+Let \(s\) be the largest occupied position of \(A\) in \([0,d]\) and set \(q=d-s\). If \(s+b<L\), then \(A_{\le d}B=V\). This identity and the leading coefficient of \(V\) make \(A_{\le d}\) monic. Fairness of \(V\) therefore gives the result by monic division.
+
+Suppose henceforth that \(s+b\ge L\). Set \(r=p+q,\ t=g+2-r\). For \(i\in\supp A,\ j\in\supp B\), both \(i+b\) and \(s+j\) avoid the open interval \((d,L)\). Consequently
+\begin{align}
+ \supp A&\subseteq[0,p]\cup[g+p,s]\cup[L,L+p],&
+ \supp B&\subseteq[0,q]\cup[g+q,b],\label{eq:band}\\
+ s&=g+p+t,\qquad b=g+q+t,&s+b&=L+t.\nonumber
+\end{align}
+All intervals denote integer positions. The crossing \(s+b\ge L\) gives \(t\ge0\). Also \(r>0\), since \(r=0\) gives \(s=b=d>0\), and the positive contribution \((s,0)\) conflicts with the unit contribution \((0,b)\).
+
+\subsection{Reading the low part of \(B\)}
+
+Let \(U=A_{\le p}\) and \(E=B_{\le q}\). We show that \(E\) is binary whenever \(p>0\). If an initial segment of \(F\) is exactly \(UE\), then \(UE\) is binary and both its factors are monic. Indeed, their leading coefficients belong to \((0,1]\) and their product is one. We use either fairness of \(P\) or Lemma~\ref{lem:short} on such segments. For \(q=0\) we already have \(E=1\). Assume \(q>0\).
+
+\emph{Case \(p,q<g\).} The product \(UE\) ends by degree \(r\). All other pairs start at or above \(g+\min(p,q)>r\). If \(\min(p,q)\le2\), Lemma~\ref{lem:short} applies to \(UE=F_{\le r}\). Otherwise \(p,q\ge3\) and the other pairs start strictly above \(k=g+2\). Now \(UE=P\), so its factors are binary.
+
+\emph{Case \(p\ge g\).} The constraint \(p+q\le g+2\) leaves three possibilities.
+\begin{itemize}
+\item For \((p,q)=(g,1)\), we have \(b=g+2\). If \(b_{g+1}=0\), then \(UE=F_{\le g+1}\). If \(b_{g+1}>0\), the pair \((0,b)\) excludes \((1,g+1)\), hence \(a_1=0\) and \(b_1=f_1\).
+\item For \((p,q)=(g,2)\), we again have \(b=g+2\). The product \(UE\) has degree at most \(b\). At degree \(b\) it cannot contribute alongside \((0,b)\), and every other pair starts at or above \(b\). Thus \(UE=F_{\le b-1}\). This also covers \(g=2\).
+\item For \((p,q)=(g+1,1)\), we have \(p=b=g+1\). The pair \((0,b)\) forces \(a_p=0\), so \(UE\) ends by degree \(b\). Saturation at \(b\) again gives \(UE=F_{\le b-1}\).
+\end{itemize}
+In each pure product above, \(\deg E\le2\), so Lemma~\ref{lem:short} gives the claim.
+
+\emph{Case \(0<p<g\le q\).} Here \(p\le2\) and \(t\le1\). Define
+\[
+ D=x^{-L}A_{\ge L},\qquad G=x^{-(g+q)}B_{\ge g+q}.
+\]
+These are monic of degrees \(p,t\). Their product is the entire suffix from \(L+g+q\), shifted down to degree zero. Indeed, the first two parts of \(A\) times \(B\) end by \(s+b=L+t\), and the last part times \(E\) ends by \(L+p+q<L+g+q\). Lemma~\ref{lem:short} now makes \(D\) binary.
+
+Every coefficient of \(DE\) is at most one, as its shift by \(L\) contributes to \(F\). For \(t<m\le p+q\) it equals \(f_{L+m}\), since \(L+m>s+b\) and \(m<g+q\). Its constant term is \(D(0)\). The only remaining possibility is \(m=t=1\), which forces \(p=1\). Then \(D\)'s leading term times \(E(0)=1\) exhausts \([x]DE\). Thus \(DE\) is binary, and monic division by \(D\) makes \(E\) binary.
+
+\subsection{The middle positions and reflection}
+
+If \(p=0\), then \(M=L,\ b=d,\ q>0\). The unit pair \((M,0)\) excludes \((g,b)\), hence \(a_g=0\). For \(j\le g\), \eqref{eq:band} now gives \(b_j=f_j\). For \(g+2\le j\le b\), we have \(s+b\le L+g+1<L+j\), and \(A\)'s last part consists of its leading term alone. Thus \(b_j=f_{L+j}\). At the one remaining position \(j=g+1\) we have \(2j=b\). If \(b_j>0\), then \((0,b)\) excludes \((j,j)\), giving \(a_j=0\) and again \(b_j=f_j\). This determines all of \(B\).
+
+Now let \(p>0\). An occupied \(j<g\) lies in the low part \(j\le q\), already determined. The reflected product \(A^*B^*\) also has a crossing. Indeed, for \(0\le i\le M\) we have \(M-i\le d\) exactly when \(i+b\ge L\), and \(M-i+b\ge L\) exactly when \(i\le d\). Its front window is \(R_kQ\), which is fair. The preceding low-part argument used only the front window after a crossing was established. We obtain binarity for \(b-j<g\) as well.
+
+It remains to consider \(j,b-j\ge g\). Since \(b=2g+2-p\), we have \(p\le2\). For \(p=1\) there are just \(g,g+1\), interchanged by reflection. For \(p=2\) there is only \(g\). We may therefore take \(j=g\) in one of the two orientations. If \(b_g>0\) and this position lies outside the known low part, \eqref{eq:band} forces \(q=0\). Now \(b_1,\ldots,b_{g-1}\) vanish. A positive \(a_g\) would require \(g\le p\), since \(g<g+p\). This forces \(g=p=2\), when \(2g=b\) and \((g,g)\) conflicts with \((0,b)\). Hence \(a_g=0\), and \(b_g=f_g\).
+
+This proves \(B\) binary, and monic division proves \(A\) binary. Finally, if \(W\) is the given fair block, apply the result to \(F^*=W^*+x^LV^*\). Both windows are the fixed-width reversals of the original opposite windows. Reversing again proves Theorem~\ref{thm:second}.
+
+\section{Transferring finite verification to unbounded degrees}
+
+Write \(\Fk(K)\) for fairness of every binary polynomial of degree at most \(K\). The two windows in \eqref{eq:windows} are binary and have degree at most \(k\).
+
+\begin{corollary}\label{cor:transfer}
+Assume that either \(V\) or \(W\) is fair and that \(\Fk(K)\) holds. If
+\[
+ d>0,\qquad d<L,\qquad 2K\le d+2,\qquad 2d\le L+K,
+\]
+then \(V+x^LW\) is fair.
+\end{corollary}
+\begin{proof}
+Choose \(t=\max(2d-L,0)\le K\). The previous transfer applies if \(2t\le d+1\), using \(\Fk(t)\) \cite{R03}. Otherwise \(2t=d+2\), since \(2t\le2K\le d+2\). Hence \(t=K\), \(d=2t-2\), \(L=3t-4\) and \(d<L\) forces \(t\ge3\). Apply Theorem~\ref{thm:second} with \(k=t\).
+\end{proof}
+
+The table describes the row with the indicated fixed input \(K\). Its displayed triple gives \((d,L,\deg F)\) at the one parameter pair in that row beyond the previous transfer with any input \(t\le K\).
+\begin{center}
+\small
+\begin{tabular}{@{}rrcll@{}}
+\toprule
+\(K\)&Minimum \(d\)&Shift bound&New triple&Finite input\\
+\midrule
+10&18&\(L\ge2d-10\)&\((18,26,44)\)&Lean kernel\\
+26&50&\(L\ge2d-26\)&\((50,74,124)\)&Exact certificate\\
+32&62&\(L\ge2d-32\)&\((62,92,154)\)&Exact certificate\\
+66&130&\(L\ge2d-66\)&\((130,194,324)\)&External report\\
+\bottomrule
+\end{tabular}
+\end{center}
+If both the old and the new transfers are optimized over \emph{all} \(t\le K\), their full parameter sets differ at the \(K-2\) pairs
+\[
+ (d,L)=(2t-2,3t-4),\qquad 3\le t\le K .
+\]
+Indeed \(t=\max(2d-L,0)\) is the smallest usable input, and the difference of the two inequalities \(2t\le d+1\) and \(2t\le d+2\) is exactly \(2t=d+2\). Of these points, those with \(5t-6\le K\) are already covered directly by \(\Fk(K)\) for the entire product. The same observation applies if a larger finite input is available.
+
+The degree-ten input and its transfer are checked in Lean. The degree-26 and degree-32 inputs were previously reported by Alekseyev and Mueller, respectively, and are covered by the project's separate exact certificate. Through degree 32 its checker verifies 1,381 algebraic templates and 122,325 propositional proof steps. The last row uses Zhang's external degree-66 report. The project has not repeated the degree-66 computation \cite{MO,R03,Zhang}.
+
+\begin{example}
+For every \(k\ge6\), take \(d=2k-2,\ L=3k-4\) and
+\[
+ V=1+x^{d-2}+x^d,\qquad W=1+x^{k-4}+x^{d-2}+x^{d-1}+x^d .
+\]
+In a nonconstant admissible splitting of \(V\), both factor degrees would be at least \(d-2\), incompatible with their sum \(d\). Hence \(V\) is fair. The two windows are \(1\) and \(x^{k-2}(1+x+x^2)\), both fair. The theorem applies at unbounded degrees to these nonpalindromic products. The adjacent occupied positions \(d,L\) straddle the midpoint. Any cut with \(2v\le n\) and high width at most its start also straddles that midpoint, so its lower endpoint is at least \(d\) and its upper start is at most \(L\). It therefore fails the previous closed unequal-cut condition \(3v\le2L'\), since \(3d-2L=2\). The same calculation applies after reversal \cite{R03}.
+\end{example}
+
+\section{A reduction for arbitrary overlap depth}
+
+Let \(k>h\ge0\) and \(g=k-h\). The corresponding layer has
+\[
+ d=2g+h,\qquad L=3g+h,\qquad k=g+h,\qquad n=5g+2h .
+\]
+For \(m\ge1\), let \(\Sk(m)\) assert that every admissible binary product of constant term one has binary factors whenever at least one factor has at most \(m\) nonzero coefficients. The degrees of those factors are unrestricted.
+
+\begin{theorem}\label{thm:sparse}
+If either block is fair and the original windows \(P,Q\) are fair, then \(\Sk(2h+3)\) implies fairness of \(F\).
+\end{theorem}
+\begin{proof}
+Reflect if necessary to put the fair block first. Orient the two factors as before, with \(p=d-b,\ M=L+p\), and use the fair lower block when \(s+b<L\). In a crossing put \(q=d-s\). Let \(g+p+\bar q\) be the smallest occupied \(i\le d\) with \(i+b\ge L\). Under reflection this position becomes the largest low position of \(A^*\), namely \(d-\bar q\). Thus \(p+q+\bar q\le k\). Applying the gap to \(i+b,\ s+j\) in both orientations gives
+\begin{align*}
+ \supp A&\subseteq[0,p]\cup[g+p+\bar q,2g+h-q]\cup[3g+h,3g+h+p],\\
+ \supp B&\subseteq[0,q]\cup[g+q,g+h-p-\bar q]\cup[b-\bar q,b].
+\end{align*}
+An interval with its endpoints in descending order is empty.
+
+If \(p\ge g\), use the one-sided containment \(\supp B\subseteq[0,q]\cup[g+q,b]\). It gives at most \(k-p+2\le h+2\) positions. If \(q\ge g\), then \(p\le h\) and \(A\) has at most \(2(p+1)+(k-p-q+1)\le h+p+3\le2h+3\) positions. Reflection gives the same bound for \(\bar q\ge g\). If \(p+q+\bar q\le h\), the three intervals for \(B\) contain at most \(h-p+3\) positions in total. In each case \(\Sk(2h+3)\) applies.
+
+Otherwise \(p,q,\bar q<g\) and \(B\)'s middle interval is empty. Set \(D=A_{\le p}B_{\le q}\). When \(p,q>h\), all other pairs start above \(k\) and \(D=P\). When \(\min(p,q)\le h\), they start strictly above \(p+q\) and \(D=F_{\le p+q}\). The latter is a binary product with a factor of degree at most \(h\), hence of support size at most \(h+1\). As before, both prefix factors are monic. Fairness of \(P\) in the first case and \(\Sk(2h+3)\) in the second determine the low coefficients of \(B\). Reflection using \(R_kQ\) determines its high coefficients. These cover \(B\), so monic division finishes.
+\end{proof}
+
+A failure on a fixed layer therefore produces a binary product with a nonbinary factorization having a factor of at most \(2h+3\) terms. This witness can be a prefix product arising in the proof. Theorem~\ref{thm:second} resolves \(h=2\) without a seven-term assumption.
+
+There is a second reduction when an occupied index of \(B\) actually lies outside both end intervals. Write it \(g+u\), where \(q\le u\le h-p-\bar q\). Pairing it with each occupied position of \(A\) splits the middle interval of \(A\) once more. Its exponents then have the form \(ag+e\), and those of \(B\) have the form \(ag+e\) with the following possible residuals \(e\).
+\begin{center}
+\small
+\begin{tabular}{@{}ccl@{}}
+\toprule
+Layer \(a\)&Residuals for \(A\)&Residuals for \(B\)\\
+\midrule
+0&\([0,p]\)&\([0,q]\)\\
+1&\([p+\bar q,h-u]\)&\([q,h-p-\bar q]\)\\
+2&\([h-u,h-q]\)&\([h-p-\bar q,h-p]\)\\
+3&\([h,h+p]\)&\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each pair sum has residual in \([0,2h]\). For adjacent sum layers, the largest residual of the earlier layer minus the smallest of the later layer is at most \(h\). In fact the maxima in layers 0 and 1 are at most \(h\), and the minima in layers 4 and 5 are at least \(h\). Between layers 2 and 3 the required difference is bounded by
+\[
+ \max(h,\,2h-u-p-\bar q)-(h-u+q)\le h .
+\]
+Consequently every spacing \(g'\ge h+1\) strictly orders the sum layers. If \(g>h+1\), replace \(g\) by \(h+1\) in both factors while keeping each layer and residual. The equalities of pair sums and all their coefficients are preserved. The compressed binary product has degree \(7h+5\). If \(g\le h+1\), the original degree already satisfies that bound. Thus \(\Fk(7h+5)\) suffices for this occupied middle branch. The other branches of Theorem~\ref{thm:sparse} retain their stated hypotheses.
+
+\begin{proposition}\label{prop:seven}
+For \(h\ge1\), the occupied middle branch above is settled by \(\Fk(7h)\).
+\end{proposition}
+\begin{proof}
+It suffices to consider \(g>h\). Both \(p+q\) and \(p+\bar q\) are positive, by the collision at \(s=b=d\) in the corresponding orientation. The displayed residual intervals also determine when an adjacent difference can reach \(h\). In the transition from layer 0 to 1, this requires an earlier residual \(h\) and a later residual 0. A later zero requires \(q=0\) or \(p+\bar q=0\). With \(q=0\), equality forces \(p=h,\ \bar q=u=0\). For the transition from 1 to 2, a zero in the later layer can only come from \(A_0 B_2\), \(A_1 B_1\), or \(A_2 B_0\). In the first case \(p+\bar q=h\), whence \(q=u=0\). The second requires \(p+\bar q=0\). The third requires \(u=h\), again giving \(p+\bar q=0\). Across layers 2 and 3 the difference is at most \(h-p-q-\bar q\) when the upper bound \(2h-u-p-\bar q\) dominates. Otherwise it is at most \(u-q<h\), since \(p+\bar q>0\). The last two transitions are the reflected cases. Thus equality can occur only when \(q=0,\ p+\bar q=h,\ u=0\), or in its reflection.
+
+In that exceptional orientation the two occupied endpoints of the middle part of \(A\) are \(g+h\) and \(2g+h\). The support of \(B\) is contained in \(\{0,g\}\cup[2g,b]\), with \(b_g>0\). Now \(f_g=b_g=1\). When \(p<h\), the low part of \(A\) has no term at \(h\), so \(f_{g+h}=a_{g+h}=1\). When \(p=h\), one has \(b=2g\) and \(B=1+x^g+x^{2g}\). Monic division makes \(A\) binary, again giving \(a_{g+h}=1\). In either case the unit pair at \((g+h,g)\) collides with \((2g+h,0)\), a positive pair. This excludes the exception in both orientations. The residual bands of successive sum layers are now strictly ordered at spacing \(h\). Repacking each layer at that spacing preserves every coefficient of both factors and their product, of degree \(5h+2h=7h\).
+\end{proof}
+
+In particular the degree-32 certificate covers this branch for \(1\le h\le4\). An occupied middle term really occurs at \(h=4,\ g=5\). Unit factors with supports \(\{0,7,14,21\}\) and \(\{0,6,12\}\) have twelve distinct sums. The smaller factor has the central index 6. The product has degree 33, and both blocks and both windows have degree at most 14. This example prevents extending a rule that simply deletes every central term.
+
+\section{Unequal blocks with no end-window assumptions}
+
+Let \(V,W\) now have degrees \(v,w\), with both polynomials binary and both constant terms one. Write \(F=V+x^{v+g}W\). Here \(g\) is the distance between the two adjacent block endpoints.
+
+\begin{theorem}\label{thm:unequal}
+Suppose \(g>0,\ |v-w|\le g\) and \(\min(v,w)\le g+2\). If either \(V\) or \(W\) is fair, then \(F\) is fair.
+\end{theorem}
+\begin{proof}
+Assume first that \(V\) is fair and take an admissible \(F=AB\). The degree sum \(n=v+g+w\) satisfies \(2v\le n\le2(v+g)\). Each factor degree avoids the open gap \((v,v+g)\), and two equal positive degrees would contribute two units to their common degree. Thus we may arrange \(M=\deg A\ge v+g\) and \(b=\deg B\le\min(v,w)\). If \(s=\max(\supp A\cap[0,v])\) satisfies \(s+b<v+g\), the whole lower block equals \(A_{\le v}B\) and its fairness suffices. In the crossing case set
+\[
+ q=v-s,\qquad z=s+b-v-g .
+\]
+For \(j\in\supp B\), the sum \(s+j\) avoids the gap, giving
+\[
+ \supp B\subseteq[0,q]\cup[b-z,b],\qquad q+z=b-g\le2 .
+\]
+
+First consider any admissible binary product with this two-ended support constraint and factor constants one. If \(b\le2\), use Lemma~\ref{lem:short}. For \(q+z\le1\), reflection reduces to \(B=1+\alpha x+x^b\). If \(0<\alpha<1\), saturation at \(b\) gives \(a_{b-1}=0\). For \(1\le i<b\), an equality \(a_i=0\) gives \(f_i=\alpha a_{i-1}<1\), hence \(a_{i-1}=0\). Descending to \(a_0=1\) gives a contradiction.
+
+Suppose \(q+z=2\) and \(b>2\). For \(q=z=1\), only the internal positions \(1,b-1\) can occur. If both are positive, \((0,b)\) excludes \((1,b-1)\) and \(b_1=f_1\). Reflection gives the same conclusion for \(b_{b-1}\). A missing position reduces to the preceding case. The remaining end widths give, up to reflection, \(B=1+\alpha x+\beta x^2+x^b\). If \(\beta=0\) use the width-one argument. If \(\beta=1\) and \(\alpha>0\), \((0,2)\) excludes \((1,1)\) and \(\alpha=f_1\). If \(0<\beta<1\) and \(\alpha>0\), saturation at \(b\) forces \(a_{b-1}=a_{b-2}=0\). For \(2\le i<b\), consecutive zeros \(a_i=a_{i-1}=0\) force \(f_i=\beta a_{i-2}<1\), hence \(a_{i-2}=0\). Descending contradicts \(a_0=1\). Thus the only possible nonbinary shape is
+\begin{equation}\label{eq:trinomial}
+ B=1+\beta x^2+x^b,\qquad 0<\beta<1,
+\end{equation}
+in one orientation.
+
+Return to the block geometry. In the remaining width-two case \(b=\min(v,w)=g+2\), so \(p=v-b\) satisfies \(0\le p\le g\). For each \(i\in\supp A\), the pair \((i,b)\) gives \(i\le p\) or \(i\ge p+g\). If \(g=1\), the support \(\{0,2,3\}\) in \eqref{eq:trinomial} has width one at the opposite end. If \(g=2\), the unit \((0,4)\) excludes \((2,2)\), and \(f_2=\beta\) is impossible. For \(g\ge3\) set \(T=\min(p+2,b-1)\). Then
+\[
+ F_{\le T}=A_{\le p}(1+\beta x^2).
+\]
+Indeed, an omitted index of \(A\) starts at \(p+g>p+2\), and any pair using \(b_b\) starts at \(b\). The right side ends by \(p+2\le b\). If it reaches \(b\), its contribution there is excluded by \((0,b)\). The product on the right is therefore binary, so the two leading coefficients, both at most one, must equal one. This contradicts \(\beta<1\). For the reflected exceptional shape apply the same argument to \(F^*=W^*+x^{w+g}V^*\) with \(p=w-b\). This exclusion uses only the gap. Thus \(B\) is binary and monic division finishes. If \(W\) is fair, apply the whole argument after reflection.
+\end{proof}
+
+The trinomial in \eqref{eq:trinomial} has also been studied without a block gap. Ghidelli treated \(b=5\), Dvorsky treated high odd degrees, and Baravelli's work gives a general trinomial-factor theorem. The short exclusion above uses the gap in this particular product \cite{Ghidelli,Dvorsky,Baravelli}.
+
+\section*{Verification and scope}
+
+The project uses Lean 4.12.0 with pinned Mathlib. Independent research contexts derived and checked the second-layer classification. A fresh kernel build checks the second-layer theorem in both orientations, Corollary~\ref{cor:transfer} and its degree-ten specialization, the sparse reduction, Proposition~\ref{prop:seven}, and the unequal-block theorem. The reported transitive axioms are propositional extensionality, classical choice and quotient soundness. The separate degree-32 certificate uses exact polynomial identities and a propositional checker \cite{R03}.
+
+The sparse transfer leaves \(\Sk(2h+3)\) as an input for general \(h\). The finite-degree compression above covers products whose smaller factor has an occupied middle position. The general fairness conjecture remains open. This AI-assisted research draft was prepared through independent Codex research contexts with human project coordination. External professional peer review and priority assessment are outstanding. The accompanying repository records the source, reproducibility instructions and verification status.
+
+\begin{thebibliography}{9}
+\bibitem{Green} B. Green, \emph{100 Open Problems}, Problem 28, p.~16.
+\href{https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf}{Author's problem list}.
+\bibitem{MO} Sil, \emph{Why do polynomials with coefficients \(0,1\) like to have only factors with \(0,1\) coefficients?}
+MathOverflow, 25 August 2019. Computational reports by M. Alekseyev and P. Mueller.
+\href{https://mathoverflow.net/questions/339137}{Discussion}.
+\bibitem{Hasan} E. Hasanbegovi\'c, \emph{Structural results on the unfair 0--1 polynomial conjecture}, 2026, Theorem 4.
+\href{https://arxiv.org/abs/2611.14596v1}{arXiv:2611.14596v1}.
+\bibitem{Cairn} likc1606, \emph{A one-step improvement for equal-degree blocks in the unfair 0--1 polynomial conjecture}, Cairn Commons, 28 November 2026.
+\href{https://cairn-commons.com/claims/C-64}{Claim C-64}.
+\bibitem{R03} Green28-Research, \emph{Two-ended truncation for equal and unequal blocks in the unfair 0--1 polynomial conjecture}, research draft R03, 4 December 2026.
+\href{https://github.com/mh436/Green28-Research/blob/9aee23031798fe41c320afc7b35908802b436932/R03/paper/green28-r03.pdf}{Frozen manuscript and accompanying repository}.
+\bibitem{Zhang} D. K. Zhang, \emph{Computational verification through total degree 66}, MathOverflow report, 16 June 2026.
+\href{https://mathoverflow.net/questions/339137}{Report} and
+\href{https://github.com/dzhang314/ZeroOnePolynomials/tree/6bf4b497db2ed0c2aa9fd5e5e6ff809e823f7507}{software revision}.
+\bibitem{Ghidelli} L. Ghidelli, \emph{Progress on the unfair 0--1-polynomials conjecture using linear recurrences and numerical analysis}, 2022.
+\href{https://arxiv.org/abs/2209.09843}{arXiv:2209.09843}.
+\bibitem{Dvorsky} A. Dvorsky, \emph{The unfair 0--1 polynomial problem and high-degree trinomials}, 2026.
+\href{https://arxiv.org/abs/2608.19173v2}{arXiv:2608.19173v2}.
+\bibitem{Baravelli} A. Baravelli, contributor, \emph{The unfair 0--1 polynomial conjecture for trinomial factors}, Hexagon, 20 November 2026.
+\href{https://hexagonmath.org/2611.00674v2}{2611.00674v2}.
+\end{thebibliography}
+\end{document}
