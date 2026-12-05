@@ -1,0 +1,165 @@
+{
+  "long_contact": {
+    "g": 13,
+    "p": 5,
+    "q": 12,
+    "r": 0,
+    "A": [
+      0,
+      5,
+      18,
+      19,
+      49
+    ],
+    "B": [
+      0,
+      6,
+      26
+    ],
+    "occupied_product": [
+      0,
+      5,
+      6,
+      11,
+      18,
+      19,
+      24,
+      25,
+      26,
+      31,
+      44,
+      45,
+      49,
+      55,
+      75
+    ],
+    "front_window_and_rectangle": [
+      1,
+      0
+    ],
+    "back_window_and_rectangle": [
+      0,
+      0
+    ],
+    "suffix_H0": 1,
+    "suffix_D_first": 5,
+    "suffix_T_at_first": 1
+  },
+  "double_contact": {
+    "g": 18,
+    "p": 13,
+    "q": 5,
+    "r": 5,
+    "A": [
+      0,
+      6,
+      36,
+      65,
+      72
+    ],
+    "B": [
+      0,
+      5,
+      23,
+      28
+    ],
+    "occupied_product": [
+      0,
+      5,
+      6,
+      11,
+      23,
+      28,
+      29,
+      34,
+      36,
+      41,
+      59,
+      64,
+      65,
+      70,
+      72,
+      77,
+      88,
+      93,
+      95,
+      100
+    ],
+    "front_window_and_rectangle": [
+      1,
+      0
+    ],
+    "back_window_and_rectangle": [
+      1,
+      0
+    ],
+    "suffix_H0": 1,
+    "suffix_D_first": 6,
+    "suffix_T_at_first": 1
+  },
+  "empty_contact": {
+    "g": 7,
+    "p": 6,
+    "q": 5,
+    "r": 1,
+    "A": [
+      0,
+      14,
+      26,
+      32
+    ],
+    "B": [
+      0,
+      5,
+      13
+    ],
+    "occupied_product": [
+      0,
+      5,
+      13,
+      14,
+      19,
+      26,
+      27,
+      31,
+      32,
+      37,
+      39,
+      45
+    ],
+    "front_window_and_rectangle": [
+      0,
+      0
+    ],
+    "back_window_and_rectangle": [
+      0,
+      0
+    ],
+    "suffix_H0": 0,
+    "suffix_D_first": 0,
+    "suffix_T_at_first": 0
+  },
+  "minimum_k": {
+    "k": 11,
+    "low_support": [
+      0
+    ],
+    "high_support": [
+      11
+    ],
+    "high_constant": 0,
+    "product_support": [
+      0,
+      17,
+      23,
+      40
+    ]
+  },
+  "shift_control": {
+    "h": 8,
+    "n": 0,
+    "shifted_coefficient": 0,
+    "index_after_truncated_subtraction": 0,
+    "coefficient_at_that_index": 1
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "base": "7a850d39eafe8217bc00bc6464f77d5b65de7800",
+  "commit": "74f16b06741ab25d15101eda4cf519a6196d31ec",
+  "tree": "70a53a601573d608568459f1b305a5da1bd6bff6",
+  "zip_sha256": "228602e07ffc6fcd970c613c21859d3e2cb0cf58035adab53b4069456c27860c",
+  "bundle_sha256": "e4f02e864ea73422d9fc0e63a9d8b04a53387ec5a2f166fe7a87d68b7b93795c",
+  "clean_bundle_restore": true,
+  "archive_git_original_identical_entries": 33,
+  "manifest_payloads": 32,
+  "zip_repacked_from_restored_git_blobs_identical": true,
+  "candidate_archive_replay": "33 files including manifest; 14 successful module records; 100 types and axiom outputs; exact replay passed. Lean processes started: 0.",
+  "reviewer_lean_processes_started": 0,
+  "matched_historical_source_and_objects": {
+    "through_R10": 37,
+    "R11": 1,
+    "R12": 12
+  },
+  "successful_existing_R13_modules": 14,
+  "researcher_old_recompilations": 0,
+  "checked_types": 100,
+  "checked_transitive_axiom_lists": 100,
+  "public_theorems": 84,
+  "private_theorems": 7,
+  "named_definition_like": 9,
+  "axioms_distribution": {
+    "propext, Classical.choice, Quot.sound": 97,
+    "propext, Quot.sound": 3
+  },
+  "main_theorem": "Green28R13.fifth_large_deficit",
+  "second_theorem": "Green28R13.fifth_remaining",
+  "main_theorem_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "workers_in_record": 1,
+  "max_recorded_successful_job_commit_bytes": 317976576,
+  "job_limit_bytes": 8589934592,
+  "boundary_replay": {
+    "six_contact": {
+      "index": 13,
+      "pairs": [
+        [
+          13,
+          0
+        ]
+      ],
+      "product_coefficient": 1,
+      "unshifted_long_factor_digit": 0
+    },
+    "lower_gap_control": {
+      "index": 11,
+      "pairs": [
+        [
+          11,
+          0
+        ]
+      ],
+      "product_coefficient": 1,
+      "unshifted_long_factor_digit": 0
+    }
+  },
+  "review_input_replay": {
+    "g_tested_inclusive": [
+      6,
+      80
+    ],
+    "ordered_width_allocations_per_g": 21,
+    "geometry_and_contact_checks": {
+      "rectangle_diagonals": 40350,
+      "width_allocations": 1575,
+      "actual_binary_examples": 1575,
+      "listed_diagonals": 1050
+    },
+    "generic_two_digit_end_test": {
+      "initial_assignments": 6561,
+      "necessary_conditions_pass": 73,
+      "pass_with_fractional_digit_in_both_ends": 0
+    },
+    "scope": "Exact index and trichotomy checks for the written argument. The parameter-uniform theorem awaits Lean formalization."
+  },
+  "release_decision": "Verified independent candidate retained locally for joint assessment with complementary narrow-end R14; public base r11-r12.",
+  "public_ref_check": {
+    "main": "7a850d39eafe8217bc00bc6464f77d5b65de7800",
+    "r11-r12": "7a850d39eafe8217bc00bc6464f77d5b65de7800",
+    "r13_tag_seen": false,
+    "remote_write_operations": 0
+  }
+}

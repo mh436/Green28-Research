@@ -1,0 +1,36 @@
+{
+  "parameter_sweep_g": [
+    6,
+    80
+  ],
+  "parameter_counts_for_necessary_geometric_bounds_only": {
+    "short_factor": 925675,
+    "long_factor_touches": 2850,
+    "short_factor_touches": 2850,
+    "original_window": 1496650
+  },
+  "full_allowed_pair_sweep_g": [
+    6,
+    50
+  ],
+  "exact_rational_series_tests_g": [
+    6,
+    25
+  ],
+  "counts": {
+    "A_possible_pairs": 583395,
+    "A_band_choices": 1035,
+    "A_exact_rational_recoveries": 210,
+    "B_possible_pairs": 874230,
+    "B_band_choices": 1035,
+    "B_exact_rational_recoveries": 210,
+    "B_empty_contact_controls": 210
+  },
+  "explicit_binary_families_through_g": 80,
+  "family_samples": {
+    "B_empty": 74,
+    "A_occupied": 68,
+    "B_both_windows_changed": 63
+  },
+  "scope": "Numerical parameter bounds, exhaustive possible index pairs in those masks, exact rational identity and recovery tests, and actual binary examples. The arbitrary-g proof is in the task brief; these are not new Lean builds."
+}
