@@ -1,0 +1,8 @@
+/.build/
+/site.json
+/Green28-R16-review.zip
+/Green28-R16-review.zip.sha256
+/Green28-R16.bundle
+/Green28-R16.bundle.sha256
+/ARCHIVE.json
+__pycache__/

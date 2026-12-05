@@ -1,0 +1,6 @@
+{
+  "certificates": 29,
+  "rup_additions": 66332,
+  "erased_final_hints": "rejected",
+  "diagnostic": "Invalid addition order or missing hints"
+}

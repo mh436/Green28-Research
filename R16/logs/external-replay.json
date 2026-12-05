@@ -1,0 +1,126 @@
+{
+  "mask_pairs": 17805,
+  "visited_metric_prefixes": 221066,
+  "prefix_signed_obstructions": 418928,
+  "terminal_signed_obstructions": 1269,
+  "terminal_weight_contradictions": 2,
+  "unique_terminal_systems": 1094,
+  "realizable_flag_tables": [
+    {
+      "A": [
+        0,
+        5,
+        7,
+        8,
+        9
+      ],
+      "B": [
+        0,
+        5,
+        7,
+        8,
+        10,
+        11
+      ],
+      "A_unit_flags": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "B_unit_flags": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "sumset": [
+        0,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "two_equation_ranks": [
+        1,
+        7
+      ],
+      "two_equation_exponents": [
+        5,
+        12
+      ]
+    },
+    {
+      "A": [
+        0,
+        1,
+        2,
+        4,
+        9
+      ],
+      "B": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        11
+      ],
+      "A_unit_flags": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "B_unit_flags": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "sumset": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        20
+      ],
+      "two_equation_ranks": [
+        12,
+        7
+      ],
+      "two_equation_exponents": [
+        12,
+        7
+      ]
+    }
+  ]
+}

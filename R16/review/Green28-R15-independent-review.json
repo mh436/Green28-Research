@@ -1,0 +1,123 @@
+{
+  "candidate": "bcfbc1ee47f2d5f9e29d8fcbafc068e788bd68ce",
+  "parent": "68b68a48c70b54d1b1c5a90c988917f8f93bca27",
+  "tree": "c592cf3a1eb878d9461a55a19583581748026734",
+  "archive_sha256": {
+    "Green28-R15.bundle": "ff159c515ab7cd407a0287c132f4166929eb4e8bb9b86722c8ae5c11d64fee36",
+    "Green28-R15-review.zip": "e5fc8430a17f19b5a0373d537345c2f72e1fd408ff860dea07e4dcc3adbda850"
+  },
+  "restored_single_fast_forward": true,
+  "archive_manifest_payloads": 60,
+  "archive_git_equal_entries": 61,
+  "repacked_identically": true,
+  "independently_regenerated_byte_identical_lean_files": 27,
+  "source_generator_result": "27 pairs, 9157 RUP additions.",
+  "archive_result": "61 entries; 37 new modules; 162 types and axiom queries; 27 pairs, 9157 RUP additions; zero Lean processes started.",
+  "historical_source_object_pairs": 188,
+  "corroboration": {
+    "R14": 71,
+    "second_cache": 117
+  },
+  "matching_new_lean_objects_and_success_records": 37,
+  "new_public_declarations": 160,
+  "historical_queries": 2,
+  "axiom_counts": {
+    "": 33,
+    "propext": 29,
+    "propext, Classical.choice, Quot.sound": 100
+  },
+  "main_theorem_type": "Green28R15.fifth_two_blocks_k (V W : Green28.Poly) (k : ℕ) (hk : 6 ≤ k) (dv : Polynomial.natDegree V = 2 * k - 5)\n  (dw : Polynomial.natDegree W = 2 * k - 5) (bv : Green28.Binary V) (bw : Green28.Binary W)\n  (v0 : Polynomial.coeff V 0 = 1) (w0 : Polynomial.coeff W 0 = 1) (one : Green28.Fair V ∨ Green28.Fair W)\n  (front : Green28.Fair (Green28.cut V fun x => x ≤ k)) (back : Green28.Fair (Green28.down W (k - 5))) :\n  Green28.Fair (V + Polynomial.X ^ (3 * k - 10) * W)",
+  "main_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "successful_peak_job_tree_bytes": 1600462848,
+  "initial_failed_pilot_peak": "not recorded; rowwise proof then succeeded",
+  "reviewer_lean_processes_started": 0,
+  "researcher_historical_recompilations": 0,
+  "finite_evidence": {
+    "by_degree": {
+      "25": {
+        "pairs": 7,
+        "untrimmed_steps_recorded": 4075,
+        "verified_steps": 1344
+      },
+      "30": {
+        "pairs": 9,
+        "untrimmed_steps_recorded": 7389,
+        "verified_steps": 2498
+      },
+      "35": {
+        "pairs": 11,
+        "untrimmed_steps_recorded": 13037,
+        "verified_steps": 5315
+      }
+    },
+    "total_pairs": 27,
+    "verified_rup_steps": 9157,
+    "relaxation_controls": 5,
+    "sha256": "30e7fe83b79bbb1571c6922578836e07e95d3088c0a038d288a61d301766d6b3"
+  },
+  "boundary_checks": [
+    {
+      "k": 5,
+      "d": 5,
+      "shift": 5,
+      "coefficients": {
+        "0": 1,
+        "5": 2,
+        "10": 1
+      },
+      "high": [
+        0,
+        5
+      ]
+    },
+    {
+      "k": 6,
+      "d": 7,
+      "shift": 8,
+      "coefficients": {
+        "0": 1,
+        "7": 1,
+        "8": 1,
+        "15": 1
+      },
+      "high": [
+        6
+      ]
+    }
+  ],
+  "scope": "k>=6 under the block/window hypotheses; k=6..10 requires only binary blocks of the stated exact degree and unit constants. Degree 35 requires the specified holes. The k=5 example has a nonbinary target.",
+  "release_decision": "Independent milestone approved for publication as r15.",
+  "publication": {
+    "url": "https://github.com/mh436/Green28-Research/releases/tag/r15",
+    "published_at_utc": "2026-12-05T13:17:22Z",
+    "anonymous_main": "bcfbc1ee47f2d5f9e29d8fcbafc068e788bd68ce",
+    "anonymous_tag": "bcfbc1ee47f2d5f9e29d8fcbafc068e788bd68ce",
+    "previous_tag": "68b68a48c70b54d1b1c5a90c988917f8f93bca27",
+    "anonymous_bytes_verified": [
+      {
+        "name": "Green28-R15-review.zip",
+        "bytes": 1628653,
+        "sha256": "e5fc8430a17f19b5a0373d537345c2f72e1fd408ff860dea07e4dcc3adbda850"
+      },
+      {
+        "name": "Green28-R15-review.zip.sha256",
+        "bytes": 89,
+        "sha256": "83cf522d1622688cb627d5f8c4c9ebf0e937ab79806df55c1a04d86836091e38"
+      },
+      {
+        "name": "Green28-R15.bundle",
+        "bytes": 1940109,
+        "sha256": "ff159c515ab7cd407a0287c132f4166929eb4e8bb9b86722c8ae5c11d64fee36"
+      },
+      {
+        "name": "Green28-R15.bundle.sha256",
+        "bytes": 85,
+        "sha256": "901ba3e22443264ca85992b243a61cec0c36904f829a6166cef3a8f7b53df9a2"
+      }
+    ]
+  }
+}

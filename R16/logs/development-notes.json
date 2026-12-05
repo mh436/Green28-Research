@@ -1,0 +1,23 @@
+{
+  "mathematical_counterexamples_found": 0,
+  "large_pilot": {
+    "sector": [
+      5,
+      6
+    ],
+    "representation": "Direct disjunction over all possible partner index pairs",
+    "result": "superseded after tactic limit and allocation failure",
+    "observed_diagnostic_fragments": [
+      "maximum number of heartbeats (200000) has been reached",
+      "std::bad_alloc"
+    ],
+    "raw_initial_transcript": "the previous driver's latest-diagnostic file was reused by a later attempt",
+    "replacement": "Kernel-checked nested exclusions via below_at, smaller batches of 240 mathematical clauses",
+    "limit_increase": false
+  },
+  "other_design_checks": {
+    "missing_generic_tactic": "The earlier interval-cases tactic was unavailable in the installed cache. Small splits use explicit natural-number bounds.",
+    "negative_fixture": "An ordered false sum-table swap is excluded by strict monotonicity. The literal-level verifier also rejects erasing the final RUP hints."
+  },
+  "formal_counts": "Verification manifest counts distinct successful current module inputs only."
+}

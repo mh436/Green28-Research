@@ -1,0 +1,30 @@
+{
+  "round": "R16",
+  "activity": "research execution",
+  "requested_model": "gpt-6.2-astra",
+  "currency": "USD",
+  "fresh_requests": 2,
+  "responses_with_usage": 1,
+  "accounted_estimate_usd": 0.049304,
+  "pending_reservation_usd": 0.317,
+  "requests": [
+    {
+      "topic": "Design of a proof-producing finite cover",
+      "status": "usage_pending",
+      "response_received": false,
+      "reason": "Connection timed out before an answer or usage record was received",
+      "reserved_usd": 0.317
+    },
+    {
+      "topic": "Equality in the two-extra-class support bound",
+      "status": "completed",
+      "input_tokens": 228,
+      "output_tokens": 1187,
+      "reasoning_tokens_included_in_output": 516,
+      "accounted_estimate_usd": 0.049304,
+      "contribution": "An interchange of adjacent path steps rules out equality. The argument was independently reconstructed with deleted corner ranks."
+    }
+  ],
+  "earlier_reviewer_requests_excluded": true,
+  "accounted_is_invoice": false
+}
