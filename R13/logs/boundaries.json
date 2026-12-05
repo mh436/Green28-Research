@@ -1,0 +1,81 @@
+{
+  "six_contact": {
+    "g": 6,
+    "p": 7,
+    "b": 10,
+    "d": 17,
+    "L": 23,
+    "A": [
+      0,
+      13,
+      30
+    ],
+    "B": [
+      0,
+      4,
+      10
+    ],
+    "product_support": [
+      0,
+      4,
+      10,
+      13,
+      17,
+      23,
+      30,
+      34,
+      40
+    ],
+    "crossing_row": 13,
+    "n": 13,
+    "offset_from_b": 3,
+    "positive_pairs": [
+      [
+        13,
+        0
+      ]
+    ],
+    "f_n": 1,
+    "a_offset": 0
+  },
+  "lower_gap_control": {
+    "g": 5,
+    "p": 6,
+    "b": 9,
+    "d": 15,
+    "L": 20,
+    "A": [
+      0,
+      11,
+      26
+    ],
+    "B": [
+      0,
+      4,
+      9
+    ],
+    "product_support": [
+      0,
+      4,
+      9,
+      11,
+      15,
+      20,
+      26,
+      30,
+      35
+    ],
+    "crossing_row": 11,
+    "n": 11,
+    "offset_from_b": 2,
+    "positive_pairs": [
+      [
+        11,
+        0
+      ]
+    ],
+    "f_n": 1,
+    "a_offset": 0
+  },
+  "scope": "Both are binary actual crossings. The first tests f_(b+3)=a_3 at g=6; the second tests f_(b+2)=a_2 at g=5."
+}

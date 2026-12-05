@@ -1,0 +1,19 @@
+{
+  "g_tested_inclusive": [
+    6,
+    80
+  ],
+  "ordered_width_allocations_per_g": 21,
+  "geometry_and_contact_checks": {
+    "rectangle_diagonals": 40350,
+    "width_allocations": 1575,
+    "actual_binary_examples": 1575,
+    "listed_diagonals": 1050
+  },
+  "generic_two_digit_end_test": {
+    "initial_assignments": 6561,
+    "necessary_conditions_pass": 73,
+    "pass_with_fractional_digit_in_both_ends": 0
+  },
+  "scope": "Exact index and trichotomy checks for the written argument. The parameter-uniform theorem awaits Lean formalization."
+}

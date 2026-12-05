@@ -1,0 +1,336 @@
+Green28R13.Examples.ofSet (S : Finset ℕ) : Green28.Poly
+Green28R13.Examples.ofSet_coeff (S : Finset ℕ) (i : ℕ) :
+  Polynomial.coeff (Green28R13.Examples.ofSet S) i = if i ∈ S then 1 else 0
+Green28R13.Examples.ofSet_occupied (S : Finset ℕ) (i : ℕ) : Polynomial.coeff (Green28R13.Examples.ofSet S) i ≠ 0 ↔ i ∈ S
+Green28R13.Examples.leftSites (g a u : ℕ) : Finset ℕ
+Green28R13.Examples.rightSites (g u z : ℕ) : Finset ℕ
+Green28R13.Examples.leftPoly (g a u : ℕ) : Green28.Poly
+Green28R13.Examples.rightPoly (g u z : ℕ) : Green28.Poly
+Green28R13.Examples.family_unique {g a u z i j k l : ℕ} (hg : 6 ≤ g) (w : a + u + z = 5)
+  (hi : i ∈ Green28R13.Examples.leftSites g a u) (hj : j ∈ Green28R13.Examples.rightSites g u z)
+  (hk : k ∈ Green28R13.Examples.leftSites g a u) (hl : l ∈ Green28R13.Examples.rightSites g u z) (eq : i + j = k + l) :
+  i = k
+Green28R13.Examples.family_unit {g a u z i j : ℕ} (hg : 6 ≤ g) (w : a + u + z = 5)
+  (hi : i ∈ Green28R13.Examples.leftSites g a u) (hj : j ∈ Green28R13.Examples.rightSites g u z) :
+  Polynomial.coeff (Green28R13.Examples.leftPoly g a u * Green28R13.Examples.rightPoly g u z) (i + j) = 1
+Green28R13.Examples.occupied_pair (S T : Finset ℕ) (n : ℕ)
+  (nz : Polynomial.coeff (Green28R13.Examples.ofSet S * Green28R13.Examples.ofSet T) n ≠ 0) :
+  ∃ i ∈ S, ∃ j ∈ T, i + j = n
+Green28R13.Examples.top_of_set (S : Finset ℕ) (t : ℕ) (last : t ∈ S) (bound : ∀ j ∈ S, j ≤ t) :
+  Polynomial.natDegree (Green28R13.Examples.ofSet S) = t ∧ Polynomial.Monic (Green28R13.Examples.ofSet S)
+Green28R13.Examples.family_ends {g a u z : ℕ} (hg : 6 ≤ g) (w : a + u + z = 5) :
+  Green28R13.Ends (Green28R13.Examples.leftPoly g a u) (Green28R13.Examples.rightPoly g u z) g a u z ∧
+    Green28R04.BandCrossing (Green28R13.Examples.leftPoly g a u) (Green28R13.Examples.rightPoly g u z) g 5
+Green28R13.Examples.width_of_last (F : Green28.Poly) (d s : ℕ) (low : s ≤ d) (nz : Polynomial.coeff F s ≠ 0)
+  (last : ∀ (j : ℕ), Polynomial.coeff F j ≠ 0 → j ≤ d → j ≤ s) : Green28R09.actualWidth F d = d - s
+Green28R13.Examples.family_widths {g a u z : ℕ} (hg : 6 ≤ g) (w : a + u + z = 5) :
+  Green28R09.actualWidth (Green28R13.Examples.leftPoly g a u) (2 * g + 5) = u ∧
+    Green28R09.actualWidth (Polynomial.reverse (Green28R13.Examples.leftPoly g a u)) (2 * g + 5) = z
+Green28R13.Examples.six_contact :
+  Green28R13.Ends (Green28R13.Examples.leftPoly 6 1 4) (Green28R13.Examples.rightPoly 6 4 0) 6 1 4 0 ∧
+    Green28R04.BandCrossing (Green28R13.Examples.leftPoly 6 1 4) (Green28R13.Examples.rightPoly 6 4 0) 6 5 ∧
+      Polynomial.coeff (Green28R13.Examples.leftPoly 6 1 4 * Green28R13.Examples.rightPoly 6 4 0) 13 = 1 ∧
+        Polynomial.coeff (Green28R13.Examples.leftPoly 6 1 4) 3 = 0
+Green28R13.second_frac_of_first {A B : Green28.Poly} (c : Green28R06.Normalized A B)
+  (bad : ¬Green28R03.Bit (Polynomial.coeff A 1)) (bit : Green28R03.Bit (Polynomial.coeff A 2)) :
+  Green28R13.Frac (Polynomial.coeff B 2)
+Green28R13.reverse_index {A B : Green28.Poly} {g a u z : ℕ} (e : Green28R13.Ends A B g a u z) {j k : ℕ}
+  (eq : j + k = g + u + z) : (Polynomial.reverse B).coeff j = Polynomial.coeff B k
+Green28R13.high_one {A B : Green28.Poly} {g a u : ℕ} (e : Green28R13.Ends A B g a u 1) :
+  Green28R03.Bit (Polynomial.coeff B (g + u))
+Green28R13.no_pair_at_top {A B : Green28.Poly} {g a u z : ℕ} (e : Green28R13.Ends A B g a u z) {i j : ℕ} (pos : 0 < i)
+  (eq : i + j = g + u + z) (bj : Polynomial.coeff B j ≠ 0) : Polynomial.coeff A i = 0
+Green28R13.Weight (x : ℝ) : Prop
+Green28R13.weight_bit {x : ℝ} (b : Green28R03.Bit x) : Green28R13.Weight x
+Green28R13.weight_mul {x y : ℝ} (a : Green28R13.Weight x) (b : Green28R13.Weight y) : Green28R13.Weight (x * y)
+Green28R13.weight_add {x y : ℝ} (a : Green28R13.Weight x) (b : Green28R13.Weight y) : Green28R13.Weight (x + y)
+Green28R13.subtract_weight {x y : ℝ} (nx : 0 ≤ x) (wy : Green28R13.Weight y) (h : Green28R03.Bit (x + y)) :
+  Green28R03.Bit x
+Green28R13.Ends (A B : Green28.Poly) (g a u z : ℕ) : Prop
+Green28R13.Ends.degree {A B : Green28.Poly} {g a u z : ℕ} (e : Green28R13.Ends A B g a u z) :
+  Polynomial.natDegree B = g + u + z
+Green28R13.Ends.norm {A B : Green28.Poly} {g a u z : ℕ} (e : Green28R13.Ends A B g a u z) : Green28R06.Normalized A B
+Green28R13.Ends.flip {A B : Green28.Poly} {g a u z : ℕ} (e : Green28R13.Ends A B g a u z) :
+  Green28R13.Ends (Polynomial.reverse A) (Polynomial.reverse B) g a z u
+Green28R13.Ends.top {A B : Green28.Poly} {g a u z : ℕ} (e : Green28R13.Ends A B g a u z) :
+  Polynomial.coeff B (g + u + z) = 1
+Green28R13.rect (A B : Green28.Poly) (p u : ℕ) : Green28.Poly
+Green28R13.rect_bits {A B : Green28.Poly} {g a u z : ℕ} (e : Green28R13.Ends A B g a u z)
+  (contact :
+    ∀ (n : ℕ), g + u ≤ n → n ≤ g + a + u → Green28R03.Bit (Polynomial.coeff (Green28R13.rect A B (g + a) u) n)) :
+  Green28.Binary (Green28R13.rect A B (g + a) u)
+Green28R13.rect_nonneg {A B : Green28.Poly} {g a u z : ℕ} (e : Green28R13.Ends A B g a u z) (n : ℕ) :
+  0 ≤ Polynomial.coeff (Green28R13.rect A B (g + a) u) n
+Green28R13.rect_zero_unit {A B : Green28.Poly} {g a u z : ℕ} (e : Green28R13.Ends A B g a u z) :
+  Polynomial.coeff (Green28R13.rect A B (g + a) u) (g + u + z) = 0
+Green28R13.rect_low {A B : Green28.Poly} {g a u z : ℕ} (e : Green28R13.Ends A B g a u z) (small : u ≤ 4)
+  (bits : Green28.Binary (Green28R13.rect A B (g + a) u)) : Green28.Binary (Green28.cut B fun x => x ≤ u)
+Green28R13.rect_edge {A B : Green28.Poly} {g a u z : ℕ} (e : Green28R13.Ends A B g a u z)
+  (bits : Green28.Binary (Green28R13.rect A B (g + a) u)) : Green28R03.Bit (Polynomial.coeff B u)
+Green28R13.linear_high {A B : Green28.Poly} {g a u z : ℕ} (e : Green28R13.Ends A B g a u z) (hz : z ≤ 1) (j : ℕ) :
+  j ≤ z → Green28R03.Bit ((Polynomial.reverse B).coeff j)
+Green28R13.join_ends {A B : Green28.Poly} {g a u z : ℕ} (e : Green28R13.Ends A B g a u z)
+  (low : Green28.Binary (Green28.cut B fun x => x ≤ u))
+  (high : ∀ j ≤ z, Green28R03.Bit ((Polynomial.reverse B).coeff j)) : Green28.Binary B
+Green28R13.coeff_on (A B : Green28.Poly) (n : ℕ) (S : Finset (ℕ × ℕ)) (sound : ∀ ij ∈ S, ij.1 + ij.2 = n)
+  (complete : ∀ (i j : ℕ), i + j = n → Polynomial.coeff A i ≠ 0 → Polynomial.coeff B j ≠ 0 → (i, j) ∈ S) :
+  Polynomial.coeff (A * B) n = ∑ ij ∈ S, Polynomial.coeff A ij.1 * Polynomial.coeff B ij.2
+Green28R13.equal_rectangle {A B : Green28.Poly} {g u z : ℕ} (e : Green28R13.Ends A B g 0 u z)
+  (edge : Green28R03.Bit (Polynomial.coeff B (g + u))) : Green28.Binary (Green28R13.rect A B g u)
+Green28R13.equal_from_far {A B : Green28.Poly} {g u z : ℕ} (e : Green28R13.Ends A B g 0 u z) (ul : u ≤ 4) (zl : z ≤ 4)
+  (edge : Green28R03.Bit (Polynomial.coeff B (g + u))) : Green28.Binary B
+Green28R13.equal_from_either {A B : Green28.Poly} {g u z : ℕ} (e : Green28R13.Ends A B g 0 u z) (ul : u ≤ 4)
+  (zl : z ≤ 4) (edge : Green28R03.Bit (Polynomial.coeff B u) ∨ Green28R03.Bit (Polynomial.coeff B (g + u))) :
+  Green28.Binary B
+Green28R13.equal_four_one {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 0 4 1) : Green28.Binary B
+Green28R13.equal_two_three {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 0 2 3) : Green28.Binary B
+Green28R13.fifth_with_ends {A B : Green28.Poly} {g a u z : ℕ} (e : Green28R13.Ends A B g a u z) : Green28.Binary B
+Green28R13.fifth_large_deficit {A B : Green28.Poly} {g p : ℕ} (c : Green28R04.BandFrame A B g 5 p)
+  (cross : Green28R04.BandCrossing A B g 5) (hg : 6 ≤ g) (large : g ≤ p) : Green28.Binary A ∧ Green28.Binary B
+Green28R13.fifth_remaining {A B : Green28.Poly} {g p : ℕ} (c : Green28R04.BandFrame A B g 5 p)
+  (cross : Green28R04.BandCrossing A B g 5) (hg : 6 ≤ g) (fail : ¬(Green28.Binary A ∧ Green28.Binary B)) :
+  p < g ∧
+    Green28R09.actualWidth A (2 * g + 5) < g ∧
+      Green28R09.actualWidth (Polynomial.reverse A) (2 * g + 5) < g ∧
+        ∀ (j : ℕ),
+          Polynomial.coeff B j ≠ 0 →
+            j ≤ Green28R09.actualWidth A (2 * g + 5) ∨
+              Polynomial.natDegree B - j ≤ Green28R09.actualWidth (Polynomial.reverse A) (2 * g + 5)
+Green28R13.equal_zero_five {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 0 0 5) : Green28.Binary B
+Green28R13.no_second_residual {A B : Green28.Poly} {g u z : ℕ} (e : Green28R13.Ends A B g 3 u z) :
+  ¬Green28R04.FractionalSecond B
+Green28R13.large_offsets {A B : Green28.Poly} {g a u z : ℕ} (e : Green28R13.Ends A B g a u z) (large : 3 ≤ a) :
+  Green28.Binary B
+Green28R13.one_quartic {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 1 4 0) : Green28.Binary B
+Green28R13.one_cubic {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 1 3 1) : Green28.Binary B
+Green28R13.balanced_high {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 1 2 2)
+  (b1 : Green28R03.Bit ((Polynomial.reverse B).coeff 1)) (b2 : Green28R03.Bit ((Polynomial.reverse B).coeff 2)) :
+  Green28.Binary B
+Green28R13.one_balanced {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 1 2 2) : Green28.Binary B
+Green28R13.two_cubic {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 2 3 0) : Green28.Binary B
+Green28R13.two_quadratic {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 2 2 1) : Green28.Binary B
+Green28R13.Rows.row14_5_full {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 1 4 0) :
+  Polynomial.coeff (A * B) (g + 5) = Polynomial.coeff A (g + 1) * Polynomial.coeff B 4 + Polynomial.coeff A 1
+Green28R13.Rows.row14_5_rectangle {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 1 4 0) :
+  Polynomial.coeff (Green28R13.rect A B (g + 1) 4) (g + 5) = Polynomial.coeff A (g + 1) * Polynomial.coeff B 4
+Green28R13.Rows.row14_5_mix {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 1 4 0) :
+  Polynomial.coeff (A * B) (g + 5) = Polynomial.coeff (Green28R13.rect A B (g + 1) 4) (g + 5) + Polynomial.coeff A 1
+Green28R13.Rows.row14_6_full {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 1 4 0) :
+  Polynomial.coeff (A * B) (g + 6) = Polynomial.coeff A 2
+Green28R13.Rows.row10_2_full {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 1 0 4) :
+  Polynomial.coeff (A * B) (g + 2) =
+    Polynomial.coeff A 2 * Polynomial.coeff B g + Polynomial.coeff A 1 * Polynomial.coeff B (g + 1) +
+      Polynomial.coeff B (g + 2)
+Green28R13.Rows.row13_3_full {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 1 3 1) :
+  Polynomial.coeff (A * B) (g + 3) =
+    Polynomial.coeff A (g + 1) * Polynomial.coeff B 2 + Polynomial.coeff A g * Polynomial.coeff B 3 +
+      Polynomial.coeff B (g + 3)
+Green28R13.Rows.row13_3_rectangle {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 1 3 1) :
+  Polynomial.coeff (Green28R13.rect A B (g + 1) 3) (g + 3) =
+    Polynomial.coeff A (g + 1) * Polynomial.coeff B 2 + Polynomial.coeff A g * Polynomial.coeff B 3
+Green28R13.Rows.row13_3_mix {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 1 3 1) :
+  Polynomial.coeff (A * B) (g + 3) =
+    Polynomial.coeff (Green28R13.rect A B (g + 1) 3) (g + 3) + Polynomial.coeff B (g + 3)
+Green28R13.Rows.row12_2_full {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 1 2 2) :
+  Polynomial.coeff (A * B) (g + 2) =
+    Polynomial.coeff A (g + 1) * Polynomial.coeff B 1 + Polynomial.coeff A g * Polynomial.coeff B 2 +
+      Polynomial.coeff B (g + 2)
+Green28R13.Rows.row12_2_rectangle {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 1 2 2) :
+  Polynomial.coeff (Green28R13.rect A B (g + 1) 2) (g + 2) =
+    Polynomial.coeff A (g + 1) * Polynomial.coeff B 1 + Polynomial.coeff A g * Polynomial.coeff B 2
+Green28R13.Rows.row12_2_mix {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 1 2 2) :
+  Polynomial.coeff (A * B) (g + 2) =
+    Polynomial.coeff (Green28R13.rect A B (g + 1) 2) (g + 2) + Polynomial.coeff B (g + 2)
+Green28R13.Rows.row12_3_full {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 1 2 2) :
+  Polynomial.coeff (A * B) (g + 3) =
+    Polynomial.coeff A (g + 1) * Polynomial.coeff B 2 + Polynomial.coeff A 1 * Polynomial.coeff B (g + 2) +
+      Polynomial.coeff B (g + 3)
+Green28R13.Rows.row12_3_rectangle {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 1 2 2) :
+  Polynomial.coeff (Green28R13.rect A B (g + 1) 2) (g + 3) = Polynomial.coeff A (g + 1) * Polynomial.coeff B 2
+Green28R13.Rows.row12_3_mix {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 1 2 2) :
+  Polynomial.coeff (A * B) (g + 3) =
+    Polynomial.coeff (Green28R13.rect A B (g + 1) 2) (g + 3) + Polynomial.coeff A 1 * Polynomial.coeff B (g + 2) +
+      Polynomial.coeff B (g + 3)
+Green28R13.Rows.row23_4_full {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 2 3 0) :
+  Polynomial.coeff (A * B) (g + 4) =
+    Polynomial.coeff A (g + 2) * Polynomial.coeff B 2 + Polynomial.coeff A (g + 1) * Polynomial.coeff B 3 +
+      Polynomial.coeff A 1
+Green28R13.Rows.row23_4_rectangle {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 2 3 0) :
+  Polynomial.coeff (Green28R13.rect A B (g + 2) 3) (g + 4) =
+    Polynomial.coeff A (g + 2) * Polynomial.coeff B 2 + Polynomial.coeff A (g + 1) * Polynomial.coeff B 3
+Green28R13.Rows.row23_4_mix {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 2 3 0) :
+  Polynomial.coeff (A * B) (g + 4) = Polynomial.coeff (Green28R13.rect A B (g + 2) 3) (g + 4) + Polynomial.coeff A 1
+Green28R13.Rows.row23_5_full {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 2 3 0) :
+  Polynomial.coeff (A * B) (g + 5) = Polynomial.coeff A (g + 2) * Polynomial.coeff B 3 + Polynomial.coeff A 2
+Green28R13.Rows.row23_5_rectangle {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 2 3 0) :
+  Polynomial.coeff (Green28R13.rect A B (g + 2) 3) (g + 5) = Polynomial.coeff A (g + 2) * Polynomial.coeff B 3
+Green28R13.Rows.row23_5_mix {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 2 3 0) :
+  Polynomial.coeff (A * B) (g + 5) = Polynomial.coeff (Green28R13.rect A B (g + 2) 3) (g + 5) + Polynomial.coeff A 2
+Green28R13.Rows.row22_2_full {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 2 2 1) :
+  Polynomial.coeff (A * B) (g + 2) =
+    Polynomial.coeff A (g + 2) + Polynomial.coeff A (g + 1) * Polynomial.coeff B 1 +
+        Polynomial.coeff A g * Polynomial.coeff B 2 +
+      Polynomial.coeff B (g + 2)
+Green28R13.Rows.row22_2_rectangle {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 2 2 1) :
+  Polynomial.coeff (Green28R13.rect A B (g + 2) 2) (g + 2) =
+    Polynomial.coeff A (g + 2) + Polynomial.coeff A (g + 1) * Polynomial.coeff B 1 +
+      Polynomial.coeff A g * Polynomial.coeff B 2
+Green28R13.Rows.row22_2_mix {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 2 2 1) :
+  Polynomial.coeff (A * B) (g + 2) =
+    Polynomial.coeff (Green28R13.rect A B (g + 2) 2) (g + 2) + Polynomial.coeff B (g + 2)
+Green28R13.Rows.row22_4_full {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 2 2 1) :
+  Polynomial.coeff (A * B) (g + 4) =
+    Polynomial.coeff A (g + 2) * Polynomial.coeff B 2 + Polynomial.coeff A 2 * Polynomial.coeff B (g + 2) +
+      Polynomial.coeff A 1
+Green28R13.Rows.row22_4_rectangle {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 2 2 1) :
+  Polynomial.coeff (Green28R13.rect A B (g + 2) 2) (g + 4) = Polynomial.coeff A (g + 2) * Polynomial.coeff B 2
+Green28R13.Rows.row22_4_mix {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 2 2 1) :
+  Polynomial.coeff (A * B) (g + 4) =
+    Polynomial.coeff (Green28R13.rect A B (g + 2) 2) (g + 4) + Polynomial.coeff A 2 * Polynomial.coeff B (g + 2) +
+      Polynomial.coeff A 1
+Green28R13.Rows.row02_4_full {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 0 2 3) :
+  Polynomial.coeff (A * B) (g + 4) =
+    Polynomial.coeff A 2 * Polynomial.coeff B (g + 2) + Polynomial.coeff A 1 * Polynomial.coeff B (g + 3) +
+      Polynomial.coeff B (g + 4)
+Green28R13.Rows.row00_1_full {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 0 0 5) :
+  Polynomial.coeff (A * B) (g + 1) = Polynomial.coeff A 1 * Polynomial.coeff B g + Polynomial.coeff B (g + 1)
+Green28R13.Rows.row00_2_full {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 0 0 5) :
+  Polynomial.coeff (A * B) (g + 2) =
+    Polynomial.coeff A 2 * Polynomial.coeff B g + Polynomial.coeff A 1 * Polynomial.coeff B (g + 1) +
+      Polynomial.coeff B (g + 2)
+Green28R13.Rows.row00_3_full {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 0 0 5) :
+  Polynomial.coeff (A * B) (g + 3) =
+    Polynomial.coeff A 3 * Polynomial.coeff B g + Polynomial.coeff A 2 * Polynomial.coeff B (g + 1) +
+        Polynomial.coeff A 1 * Polynomial.coeff B (g + 2) +
+      Polynomial.coeff B (g + 3)
+Green28R13.Rows.row00_4_full {A B : Green28.Poly} {g : ℕ} (e : Green28R13.Ends A B g 0 0 5) :
+  Polynomial.coeff (A * B) (g + 4) =
+    Polynomial.coeff A 4 * Polynomial.coeff B g + Polynomial.coeff A 3 * Polynomial.coeff B (g + 1) +
+          Polynomial.coeff A 2 * Polynomial.coeff B (g + 2) +
+        Polynomial.coeff A 1 * Polynomial.coeff B (g + 3) +
+      Polynomial.coeff B (g + 4)
+Green28R13.Frac (x : ℝ) : Prop
+Green28R13.frac_of_nonbit {x : ℝ} (lo : 0 ≤ x) (hi : x ≤ 1) (bad : ¬Green28R03.Bit x) : Green28R13.Frac x
+Green28R13.frac_nonbit {x : ℝ} (h : Green28R13.Frac x) : ¬Green28R03.Bit x
+Green28R13.complementary_frac {x y : ℝ} (bits : Green28R03.Bit (x + y)) (frac : Green28R13.Frac x) (ny : 0 ≤ y) :
+  Green28R13.Frac y
+Green28R13.positive_times_frac {x y : ℝ} (pos : 0 < x) (bound : x ≤ 1) (frac : Green28R13.Frac y) :
+  Green28R13.Frac (x * y)
+Green28R13.subtract_bit {x y : ℝ} (nx : 0 ≤ x) (by' : Green28R03.Bit y) (total : Green28R03.Bit (x + y)) :
+  Green28R03.Bit x
+Green28R13.first_sum {A B : Green28.Poly} (c : Green28R06.Normalized A B) :
+  Green28R03.Bit (Polynomial.coeff A 1 + Polynomial.coeff B 1)
+Green28R13.second_sum {A B : Green28.Poly} (c : Green28R06.Normalized A B) :
+  Green28R03.Bit (Polynomial.coeff B 2 + Polynomial.coeff A 1 * Polynomial.coeff B 1 + Polynomial.coeff A 2)
+Green28R13.kill_pair {A B : Green28.Poly} (c : Green28R06.Normalized A B) {n i j : ℕ} (unit : Polynomial.coeff B n = 1)
+  (pos : 0 < i) (eq : i + j = n) (bj : Polynomial.coeff B j ≠ 0) : Polynomial.coeff A i = 0
+Green28R13.opposite_hole {A B : Green28.Poly} (c : Green28R06.Normalized A B) {j : ℕ} (pos : 0 < j)
+  (bj : Polynomial.coeff B j ≠ 0) : (Polynomial.reverse A).coeff j = 0
+Green28R13.swap_normalized {A B : Green28.Poly} (c : Green28R06.Normalized A B) : Green28R06.Normalized B A
+Green28R13.reverse_invol (B : Green28.Poly) (unit : Polynomial.coeff B 0 = 1) : (Polynomial.reverse B).reverse = B
+Green28R13.reverse_digits_of_frac {A B : Green28.Poly} (c : Green28R06.Normalized A B)
+  (size : 5 ≤ Polynomial.natDegree B) (bad : ¬Green28R03.Bit (Polynomial.coeff B 1)) :
+  Green28R03.Bit ((Polynomial.reverse B).coeff 1) ∧ Green28R03.Bit ((Polynomial.reverse B).coeff 2)
+Green28R13.two_digit_end {A B : Green28.Poly} (c : Green28R06.Normalized A B) (size : 5 ≤ Polynomial.natDegree B) :
+  Green28R03.Bit (Polynomial.coeff B 1) ∧ Green28R03.Bit (Polynomial.coeff B 2) ∨
+    Green28R03.Bit ((Polynomial.reverse B).coeff 1) ∧ Green28R03.Bit ((Polynomial.reverse B).coeff 2)
+'Green28R13.Examples.ofSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Examples.ofSet_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Examples.ofSet_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Examples.leftSites' depends on axioms: [propext, Quot.sound]
+'Green28R13.Examples.rightSites' depends on axioms: [propext, Quot.sound]
+'Green28R13.Examples.leftPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Examples.rightPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Examples.family_unique' depends on axioms: [propext, Quot.sound]
+'Green28R13.Examples.family_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.CrossingFamily.0.Green28R13.Examples.occupied_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.CrossingFamily.0.Green28R13.Examples.top_of_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Examples.family_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.CrossingFamily.0.Green28R13.Examples.width_of_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Examples.family_widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Examples.six_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.second_frac_of_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.reverse_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.high_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.no_pair_at_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.weight_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.weight_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.weight_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.subtract_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Ends.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Ends.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Ends.flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Ends.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.rect_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.rect_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.rect_zero_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.rect_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.rect_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.linear_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.join_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.coeff_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.equal_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.EqualEdge.0.Green28R13.equal_from_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.equal_from_either' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.equal_four_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.equal_two_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.fifth_with_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.fifth_large_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.fifth_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.equal_zero_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.LargeOffsets.0.Green28R13.no_second_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.large_offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.one_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.one_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.OffsetOne.0.Green28R13.balanced_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.one_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.two_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.two_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row14_5_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row14_5_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row14_5_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row14_6_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row10_2_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row13_3_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row13_3_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row13_3_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row12_2_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row12_2_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row12_2_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row12_3_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row12_3_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row12_3_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row23_4_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row23_4_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row23_4_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row23_5_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row23_5_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row23_5_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row22_2_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row22_2_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row22_2_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row22_4_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row22_4_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row22_4_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row02_4_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row00_1_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row00_2_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row00_3_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Rows.row00_4_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.Frac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.frac_of_nonbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.frac_nonbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.complementary_frac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.positive_times_frac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.subtract_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.first_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.second_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.kill_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.opposite_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.swap_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.reverse_invol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.TwoDigits.0.Green28R13.reverse_digits_of_frac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R13.two_digit_end' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,438 @@
+{
+  "parent": "7a850d39eafe8217bc00bc6464f77d5b65de7800",
+  "base_parent": "0e05986a92662cea601f53745d5dc094d9b57972",
+  "toolchain": "Lean (version 4.12.0, x86_64-w64-windows-gnu, commit dc2533473114, Release)",
+  "compiler_executable_sha256": "6c452451091de622ead57bcb9e8677dcd20170716c58bee54092d268ee8bc945",
+  "guard_sha256": "c605ee14778bb84fa2d91585bf1ff53170b5a5d2a027f3e4e13c4e2521bd478f",
+  "pinned_packages": {
+    "batteries": "4756e0fc48acce0cc808df0ad149de5973240df6",
+    "Qq": "2c8ae451ce9ffc83554322b14437159c1a9703f9",
+    "aesop": "28fa80508edc97d96ed6342c9a771a67189e0baa",
+    "proofwidgets": "eb08eee94098fe530ccd6d8751a86fe405473d4c",
+    "Cli": "2cf1030dc2ae6b3632c84a09350b675ef3e347d0",
+    "importGraph": "e285a7ade149c551c17a4b24f127e1ef782e4bb1",
+    "LeanSearchClient": "2ba60fa2c384a94735454db11a2d523612eaabff",
+    "mathlib": "809c3fb3b5c8f5d7dace56e200b426187516535a"
+  },
+  "historical_project_objects": {
+    "Encoding": {
+      "source": "88ef92ca18fa8f8295b4bb1fd41bd72b4524edc8a7ee7d568eb5e908eee630cc",
+      "object": "4ee16dff3f83939e7e56d5a850999a9d1c1564160ff2042a51c9cff5fa99832a"
+    },
+    "Green28.CoefficientWindows": {
+      "source": "787e36a195dd721d1e3fe5ced54fbede22e4768bc326c14b244990e1245cb82a",
+      "object": "d84d77a7cd3434a9eb1c7d9a0415656db770cd60ce5833aea303d1d305d22680"
+    },
+    "Green28.RealWindows": {
+      "source": "3b679832a38199d895e8b393500987e15db91b6169986e91350757b57a827e6d",
+      "object": "a82fad962446d56ea0e18f098ee078555384b438d33adcf78ae3bea8b82ed6e0"
+    },
+    "Green28.Fairness": {
+      "source": "79345243cc22e18598301a9caaf943e5d2ac0dcf627d113270d9aaa1761511d4",
+      "object": "533386abf12ffb7454051f8048c86cb8226aba9ddd1acf04b971cfe4e2643454"
+    },
+    "Green28.TwoBlocks": {
+      "source": "a17535a9e3a28812c87ac7755beec7d031f9e018169d56d4b9be81e40d3be643",
+      "object": "988c1c7598966f0b7db6b2b5fa50d6609eebb60ee881a2be84367a7ea2415bb2"
+    },
+    "Green28.FiniteSupports": {
+      "source": "635f89a9b074cae28dc431f88b6f9ae6c66d5ebda0abdc39a190d61f2cec751e",
+      "object": "455be3549df95bb9347f6cfb03202ce95f5cde99358b855ce98174312ab1488c"
+    },
+    "Green28.SmallDegree": {
+      "source": "261d599cf07ddfbfd63f5d102c10d66b50ab2bd3b776b38865fa8e6f9a889299",
+      "object": "efb375113621d57082601f6adf6afcce7a81406c54b5614365f0980cfade507b"
+    },
+    "Green28.Corollaries": {
+      "source": "c568e3885289b56e4cd312ea15a4337b516191eba6ef57de9087cd3caf36dd73",
+      "object": "bafb0efe3bc5513f35122cf386bab043f4f1bd54536c91b1840731ffa464ff20"
+    },
+    "Green28": {
+      "source": "8c8df76ad66740443488fa02740053e25359dfaf330da6854f59048657e2a200",
+      "object": "50e7d986bcb4aa42056540aab22ca5ea425f37c19e6192b0a45e80f0c7c15256"
+    },
+    "Green28R02": {
+      "source": "0c3f289959a9a7e1cabd8e9380566c21cbd9a5334b11daa32aa42c390a6d46af",
+      "object": "34fa2091720dda0c10f25d42f3b7d01f2353a9975a87a6b8e2e74101290cde1f"
+    },
+    "ProofBase": {
+      "source": "513d494709c0f0947fee020ef5b8e51c6419d6af887c501803c95a6b52b53d82",
+      "object": "7561c0bb71c8f34e101f1bf908c4aa7c007144e1193a440b75f44ff22eade19f"
+    },
+    "Unequal": {
+      "source": "d4f830ce90763e69afd83742e3ec8a5b469b9d718f65b376f3b795754b90f2cc",
+      "object": "a89d9b1e2dd2e96bcbf91dd364703f057c8a4f102bf73d15f7c3199c5bbc83c6"
+    },
+    "UnequalClosed": {
+      "source": "36fa877283a42246dd54c4d0fde8accb1e721c001c829f4db20cd17ffb0e7bec",
+      "object": "834e2cc040733991eff880a74fdd4b133e4199cd44c497bb7e79fa55dd4f35cc"
+    },
+    "ProofPrefix": {
+      "source": "6163d32a01972294bf49a725e800cbf16947ed3d4d2cc9dfdef0ef46d27f8427",
+      "object": "8b33419ffa04e2120f8891aff3504a45fc267626c620c528df9aee670b12136e"
+    },
+    "ProofReverse": {
+      "source": "18953abfea9b1005e0e944b8570b6d4822be109da219628783e37af85d9af099",
+      "object": "9d5f4702ea9cecc844b258cd10649de6a5f13b9928fa720d112234bb6188ab6e"
+    },
+    "Overlap": {
+      "source": "acc8bbd5299d846bd6e299d9140125eee99ab2c6cf2d734a05073a1849eb1c4a",
+      "object": "c561969c72053374051804d4bae440ee43fb00db591a28604859e757e74ba5fd"
+    },
+    "ProofEither": {
+      "source": "ab2b66ec774b6d9900e2faa8a1c6942430897fdc7fef7f7adf7bdd98f00a8801",
+      "object": "72e5db4494ccb0e3bdebac95c158edb4ec745382e504919b6efe894ec7ac4194"
+    },
+    "ThinGeometry": {
+      "source": "37fb77587321c69f95391a71c0175816ab026281aa918c2812ecdc5b9b65b0e5",
+      "object": "29967553ae07766c3a7b56d788cb02592ff92b51e96ceb5100e59f492caaaea6"
+    },
+    "SmallFactor": {
+      "source": "01084989e9fd69086f6b54b65a9cbd2e9e617fe8db5fa6f639ced9418597f69e",
+      "object": "2f1e2b76c5ef88cb8b2514144946070fffed8f4c7e32557ddacb35284f32577d"
+    },
+    "ThinEnds": {
+      "source": "9e6a088b36c97968f9061e17dc3f90f13dfd6f032533c5dbda4da1d7782b8204",
+      "object": "849c11e60b492a002aab0a5eab1e1fca7ab4e951a55e47f981b6e7c448c24ded"
+    },
+    "ThinTwo": {
+      "source": "3ac06de1d8ef8a5c13b0404d4a8f7895d3787be7bc7c145c44376a1d6dfff2c8",
+      "object": "dec50570fc02e213ff1005d3027f3a1d846fd696ab4486f5e16cb0feff35760c"
+    },
+    "BandFrame": {
+      "source": "0258450acb429058dccba664fd67417c4d7e0aa3a9bb23855315cfbb30737f16",
+      "object": "ea13cec8758b73f94adf535daa865fbe68b79b2839f77a809f825f79a5a61c91"
+    },
+    "BandSparse": {
+      "source": "ad9a9c42ee75383fb17fe13c6b646a447dc93dba4c175469434ca541e1adab4f",
+      "object": "b28a8e004d239d8d648aa1eaddfe8814c9544277cab376cc7491652959380d1d"
+    },
+    "EndApplications": {
+      "source": "3fdd0aa568c970044889aa638ac1f006067ee8aebc7fbcb71c70039bb47c211b",
+      "object": "d331faad84d1f44729a8285cfe642879b6d44e7f625c45411d2aedcae49393fa"
+    },
+    "ThirdLayerCheck": {
+      "source": "537908fd6f3363d7b9c1786f7480e9ccc81a08f86391a18a09df7a7dc29e6836",
+      "object": "e023dbffa9aade5421362830087d781b9a270152e9d3e64b4d651483dae24364"
+    },
+    "ThirdLeaves": {
+      "source": "e7badaca7eb43a7a127dab9dfc0a6fe53172be68d1315413fe551e98013803e5",
+      "object": "cc84f71d44e8f84cb7c68c47644e3d1ea37cadf0dccf066fe87b4d9fb53ec73b"
+    },
+    "RealEncoding": {
+      "source": "2bdc0d3c5468e87585eb5160372c7d1d835ef14d5c233e7c3eed56e4adae56d1",
+      "object": "cab8872b6ec3b64f7bab89d182cb5f816d805c47fb2dddade1dd9e12712f1365"
+    },
+    "LeafCases": {
+      "source": "cddcc87d09fa07ab3e1621d88e4105280064c1a270cc7b7397ffc87d39aebeeb",
+      "object": "038da69158412ee03db8acd3cc748db28b8d05bc11784aa4122a794c2e6659e0"
+    },
+    "ThirdEnds": {
+      "source": "34469011a73dcb1d9969a4ac8bb17d19ad987767ea1be96e219c5c20be4d0e92",
+      "object": "a48a2abe04236443cf007fcbd6be3f9edbf48af131b4dd2ec2a5fd4752a052d7"
+    },
+    "FourthLayerSeed": {
+      "source": "ca085e959ddb2fcd630e7fcecd3c8d9e3ed21e07d775c4b8ac3728fae81a85e3",
+      "object": "a45ef62dab3fcb448fb10377a69edc1137b0304ceb367688f84208ac6f60a788"
+    },
+    "FourthLocal": {
+      "source": "23c34787912eeda491ede77dbff23c4d303aa8adffa538bc08eadfe78b79cfee",
+      "object": "096cff9c630e928c3c85f8cfef090dea2948eb34352550badbd845c73a81e3ce"
+    },
+    "CoefficientRuns": {
+      "source": "3ab82a7739d1a8de0d3936ffc14acbed0cc5a1833d2b7784e70853c14a355694",
+      "object": "1a0e44796d97d92537067b0bfd01134dd2bb370b0fd04feef4df7dc0296a5dec"
+    },
+    "FourthEqual": {
+      "source": "f4e752747e003a94b71c339b24def044337c7dc564de7e0745888b79c1ccac09",
+      "object": "79d1614ddbd6501ea4eaa121befebe040c196b73fdd5d1053a9f34b158447201"
+    },
+    "WideEnd": {
+      "source": "2c18ebd8b5710ddf369f2662d217752ab59150aedf75af3fca12c5e2fb71059b",
+      "object": "43f965fcdb541add9ff57410db71db49fb4c059ae19521289c71b1d3f9892a94"
+    },
+    "FifthWide": {
+      "source": "91a4e493b9fce080d77da741b283daddb535c822a81dd85081fc43f30e8a6151",
+      "object": "304b9db113b0010dc638a666aab6dcec4053cbf3a2575a64b4c43a5a4f2d3051"
+    },
+    "Compression": {
+      "source": "6d49e4ded3c7d8c3087c8c799c336c5479c98d3a7f5e54b3684a1dbc0ff96858",
+      "object": "edd9e9ae279354fd15b15016328f552e68aa702a4a0a34ac44d43579dfc822c0"
+    },
+    "BandTight": {
+      "source": "b6f0939d61f060c9aad29d1f5cc88f46f5f2fbd85d5cfe3f13ad415c11b55360",
+      "object": "6a8c98a78b1b0799932ce19fa76dd48f7f2387bc6e73d2dd3bd0ca10fd986197"
+    },
+    "BandPacking": {
+      "source": "0c4dc4a7afd677f9d1d716c015e1d2493620669e48d86a8aa7667e7aec8a49ad",
+      "object": "79ef1b3975c6529a7712f269246a6cc2a4857a2452db4586d530e11dbc96e629"
+    },
+    "TouchingWindow": {
+      "source": "1fd858a77bc8396173861261015d8daaa770b7b346b24e47778e505b98abbd40",
+      "object": "d146e51defec7b457bf0ec0e9eac451d176f891fe446be5afd36f8133f0e9498"
+    },
+    "CentralCheck": {
+      "source": "84ba29e179d71d83734c614598a4ae6c46a2d4592ce43fa1b74d8e768c7d66df",
+      "object": "b31be425138c997a4e8ac7aacb773a8fd016a0872a4307e3dca835a4a619b045"
+    },
+    "CentralTable": {
+      "source": "ff53ba2e35e219db6f59f6c15ede06ca5fd64c42dd7670dbe4d49bc4d18955f3",
+      "object": "c39ac1386d9fa659504596960158432973e805cb1b859dd1fa77f754d034ff3c"
+    },
+    "CentralGeometry": {
+      "source": "7dac33b6e081657ed871b1616c74f2c254dafa02010ed0c4d90c9f92f9b64044",
+      "object": "18b3f42309b2274f529feccb242089ef4bac49d5e868394d78c1c9aa5712954a"
+    },
+    "CentralCases0": {
+      "source": "aa38d90cca94bb50e92c72f973e05d38393239882aa056ff12d08a3e2b1c5918",
+      "object": "45b565e5255f0e24be8a10d9b3d3b5e00f04cb4610ab7f8f255fd68613fbe044"
+    },
+    "CentralCases1": {
+      "source": "d4ca9eb9a1ba6eed2aecb0269a10598758fc253bbd6524f30aeaa0e4df05ed9d",
+      "object": "16d0a9e0257c8dc3816dd3eb364ca337f59e2afea24549f1e1ac0aa8add45964"
+    },
+    "CentralCases2": {
+      "source": "bbdf73bed0ddc31f64ded198220ea98f71d3ed7bfadb2ad311ac4c011706ca5d",
+      "object": "fc87ed8bab2be1ccb4d88cdf56f8aa07aaa09c6c667afc3f013ff9e1e055a96f"
+    },
+    "CentralCases3": {
+      "source": "fd8d8d44889c542fb6e45ce19b7f53f72ea69ea0abf19ffd6e7ef9e43b4825bf",
+      "object": "e31a1f5be2bcfe92d8c4d5dc5e381b239c60c48af6fd8f18ad1f42b62e246af2"
+    },
+    "CentralCases4": {
+      "source": "31998606e0c25ca91e21402a5409b6d9119e4d2e2a381f9daaea115fc2f2a894",
+      "object": "06caa09abec57d3a429d0c8aad55aabf6753aefcb696f56ea3492a82b50ed4c2"
+    },
+    "CentralCases5": {
+      "source": "755b68d6477b925e427d53ae77a37c39dd295a781c5219a74bfb6559b781ba5e",
+      "object": "b2a893223e88dab658d9817cb60dfd998edaecabe34b3643c6efa398169693a5"
+    },
+    "CentralRoster": {
+      "source": "c3fb11e5e302454aa126c39f738c035ff7ab0ef415c25e1c3b1996b6b604ba54",
+      "object": "c3eeb046f19cb7e0623c93a38b427b733ff87d5e1c2bde433e860ff9c4f698ac"
+    },
+    "FifthCentral": {
+      "source": "fe25687832bc53b9e1d9c94674ef5a7516d46a9769f1efc6888b24b7ec6df3bd",
+      "object": "f6a35ff12e83623ecdc3bec1a4055d2c293692eaff641b4dc202866293b3d608"
+    }
+  },
+  "checked_against_parent_git_blobs": 50,
+  "historical_modules_recompiled": 0,
+  "final_modules": [
+    {
+      "module": "AuditR13",
+      "key": "bea828f7ec49e942067797d09528f2b7dec6ada0ac122e030c2c21919ea5ee2c",
+      "source": "f70982b703ef727cecbaa1b955225025d6add5a869b2f59c10df318253141ca3",
+      "object": "fc817d487ce74d4a6de5fce7d1e823daaf9eb9a44767cf35107f7266ec83ab64",
+      "output": "4e63963feede8e1b3b73a01a3a6986e8b058888673a2f09f4d17f8ecaf51efdc",
+      "compiler_exit": 0,
+      "elapsed_seconds": 22.984,
+      "job_peak_since_slot_acquisition": {
+        "job_commit_peak_bytes": 219422720,
+        "job_limit_bytes": 8589934592
+      },
+      "reserve_bytes": 8589934592
+    },
+    {
+      "module": "CrossingFamily",
+      "key": "e245b2e43eaefc89fbb39c8c47ca171bc71ac070de1b69938489b3fd4785d927",
+      "source": "1ace42f185969e2d0284f6ffc454efd3b8c804cf503707f9f291ceaa01e77701",
+      "object": "640bba588adb978e857d73d64d55fae7accb5c1acd86f8ce7d5b9d7204e086ef",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compiler_exit": 0,
+      "elapsed_seconds": 9.828,
+      "job_peak_since_slot_acquisition": {
+        "job_commit_peak_bytes": 314114048,
+        "job_limit_bytes": 8589934592
+      },
+      "reserve_bytes": 8589934592
+    },
+    {
+      "module": "EndArithmetic",
+      "key": "38d895296d541f3e689730bea7e824f4ed09696fa45a0691fcf02ff30e357c7c",
+      "source": "4a7bf000d14301531beafb6e8968b5e913b078dde72a246eee11c0e65d7ac57f",
+      "object": "24e63d8f23b9a32875871155f4ea8f6fbafd7eca5ba08ba20b3544b9bd4de396",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compiler_exit": 0,
+      "elapsed_seconds": 6.844,
+      "job_peak_since_slot_acquisition": {
+        "job_commit_peak_bytes": 227422208,
+        "job_limit_bytes": 8589934592
+      },
+      "reserve_bytes": 8589934592
+    },
+    {
+      "module": "EndCover",
+      "key": "a1f902b4b1a7d52acff9ac1622ace557ff1f481d6e0560acf4c4301a6e59d858",
+      "source": "380a26977163cbf821181b81b3a92d31eee17e80045c96e4f5b1adca101b59dd",
+      "object": "3335b15f7934882458f7013e9facbaad7416ce462f16a3d5f92bb52cca999981",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compiler_exit": 0,
+      "elapsed_seconds": 6.812,
+      "job_peak_since_slot_acquisition": {
+        "job_commit_peak_bytes": 227848192,
+        "job_limit_bytes": 8589934592
+      },
+      "reserve_bytes": 8589934592
+    },
+    {
+      "module": "EqualEdge",
+      "key": "426f34980bc742464684e9b9678bb162eea0f9083082a820166fc9333fc2813c",
+      "source": "7c95f191d50904016727d4eb387c19bfbc2bede799cfe4558b8c4bebac0976be",
+      "object": "5d1ea08859d8e64b7880c106ca3de37d38f1926a3a9db4fed9ad19f4769bc34c",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compiler_exit": 0,
+      "elapsed_seconds": 6.344,
+      "job_peak_since_slot_acquisition": {
+        "job_commit_peak_bytes": 228093952,
+        "job_limit_bytes": 8589934592
+      },
+      "reserve_bytes": 8589934592
+    },
+    {
+      "module": "FifthLarge",
+      "key": "90cfd827eb9e2f222a8eb358e3f42474fc7d4b8ba1e48ff0d9f292df5f6fadde",
+      "source": "4246010c7daa79a52e6f8f0c99e0eb0410161c60f6b5596718b1f91ddb23531c",
+      "object": "3372f6025dd1dcb24fe1c10d24aee75f7365a313f64a282a8340b84d942cc933",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compiler_exit": 0,
+      "elapsed_seconds": 6.453,
+      "job_peak_since_slot_acquisition": {
+        "job_commit_peak_bytes": 237240320,
+        "job_limit_bytes": 8589934592
+      },
+      "reserve_bytes": 8589934592
+    },
+    {
+      "module": "FiveEnd",
+      "key": "5f520ca335f13294fa8c0c77cba6c033aadfda9a654f067b359a3d51c1fbf9ac",
+      "source": "f50836ce2e338e80cb56d8a6738dfacf67d25ac9e73e88e8ba11473edda25fb8",
+      "object": "3f989c03bacc60b218881bf140970740dc3024ba0cb3b733b0905a8e2ba5d16b",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compiler_exit": 0,
+      "elapsed_seconds": 6.203,
+      "job_peak_since_slot_acquisition": {
+        "job_commit_peak_bytes": 228745216,
+        "job_limit_bytes": 8589934592
+      },
+      "reserve_bytes": 8589934592
+    },
+    {
+      "module": "LargeOffsets",
+      "key": "824d08feb7c9ba49f1594239454ecf276a8d7688878cd1722ee5ea278a6bfa22",
+      "source": "15052f66f25474f02cb95bc29668bf8d52dd7b7f8e9e3e954f954d8bd65d76cb",
+      "object": "02a5370b9ea2f22977b3e3b1760c6cbf02a6a89291bfd43a16ae2dc08a9034fa",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compiler_exit": 0,
+      "elapsed_seconds": 6.5,
+      "job_peak_since_slot_acquisition": {
+        "job_commit_peak_bytes": 228356096,
+        "job_limit_bytes": 8589934592
+      },
+      "reserve_bytes": 8589934592
+    },
+    {
+      "module": "OffsetOne",
+      "key": "c8745aa47e936c9870dfbe8f89f8df7849a2267f8cc53734edd4c064ec5d7edc",
+      "source": "1e3ccdf9154bacb03282b9cd2c502311b52b4d5e338f0095c991bee03193ba3e",
+      "object": "ad4161aaba1ebd02cbc8ea02f4cdbf2349980c937f0dc649faa32224b0f78fdd",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compiler_exit": 0,
+      "elapsed_seconds": 6.516,
+      "job_peak_since_slot_acquisition": {
+        "job_commit_peak_bytes": 227655680,
+        "job_limit_bytes": 8589934592
+      },
+      "reserve_bytes": 8589934592
+    },
+    {
+      "module": "OffsetTwo",
+      "key": "82a3dc73fcdb8632056aa9e4d555933f770fb992595c0964906943924320f909",
+      "source": "27c5ff528b06dde8fdca590c1f4c61384fbf2e9e1a3e96c715d50748e3a1d904",
+      "object": "b673ef4d9c48e1ec0c92ef57f2724930549767f213dcc3d7750da7f3ed166b71",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compiler_exit": 0,
+      "elapsed_seconds": 6.375,
+      "job_peak_since_slot_acquisition": {
+        "job_commit_peak_bytes": 227319808,
+        "job_limit_bytes": 8589934592
+      },
+      "reserve_bytes": 8589934592
+    },
+    {
+      "module": "RowsOne",
+      "key": "4c483a56ed95f7976f99fbe06b30e5e96dc6c2f151d17b639ae89abf42944b2c",
+      "source": "33e970db920dc960df366bf2760c884629b16e51c0928a6f32718dfb558ca928",
+      "object": "8f73c2085e6d9121e04c66e97aa5e1c8b94be7fd7952387d158c4fd77b929dd1",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compiler_exit": 0,
+      "elapsed_seconds": 8.687,
+      "job_peak_since_slot_acquisition": {
+        "job_commit_peak_bytes": 309555200,
+        "job_limit_bytes": 8589934592
+      },
+      "reserve_bytes": 8589934592
+    },
+    {
+      "module": "RowsTwo",
+      "key": "c3ff2f288b785d053f65550b14b5b3bcf5b3443cc84deace8dce49ae052ec3c5",
+      "source": "04779f2508ea30e49a35df90bcd2230c69192365391f25540c5a1b202f290459",
+      "object": "1c1c5691638c61794688e5d48d3c1728db12ced4f46121ea654ff3110bb4dc6f",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compiler_exit": 0,
+      "elapsed_seconds": 8.547,
+      "job_peak_since_slot_acquisition": {
+        "job_commit_peak_bytes": 301064192,
+        "job_limit_bytes": 8589934592
+      },
+      "reserve_bytes": 8589934592
+    },
+    {
+      "module": "RowsZero",
+      "key": "b5eea44080e2bff64f86b898266d94e2c155f1f3fda42d3894d3d011e6ff0139",
+      "source": "8f3d1f4cd7ab11835246a076a4e62bdba50a5b0dbc42436f88ecce2b570cb323",
+      "object": "7595d0dc845078c83134d3f146c2873ec5a634baf407ffcfc28ac5600700d2a3",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compiler_exit": 0,
+      "elapsed_seconds": 8.406,
+      "job_peak_since_slot_acquisition": {
+        "job_commit_peak_bytes": 317976576,
+        "job_limit_bytes": 8589934592
+      },
+      "reserve_bytes": 8589934592
+    },
+    {
+      "module": "TwoDigits",
+      "key": "b5e669166b311a1023e7da9f30ab86458c7d96676bdbf14b3373c8cddb896160",
+      "source": "7ca7212980dc4184b9aa975cd301049159b4a14b2435c2ec1f9d7549fd816b50",
+      "object": "40f923868b601f901b448893421ebaf8871c0cd9ece055e07325f4aa356b8042",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compiler_exit": 0,
+      "elapsed_seconds": 8.282,
+      "job_peak_since_slot_acquisition": {
+        "job_commit_peak_bytes": 228364288,
+        "job_limit_bytes": 8589934592
+      },
+      "reserve_bytes": 8589934592
+    }
+  ],
+  "kinds": {
+    "def": 5,
+    "theorem": 91,
+    "abbrev": 3,
+    "structure": 1
+  },
+  "private_theorems": 7,
+  "transitive_axiom_queries": 100,
+  "axiom_lists": {
+    "propext, Classical.choice, Quot.sound": 97,
+    "propext, Quot.sound": 3
+  },
+  "max_successful_job_commit_peak_bytes": 317976576,
+  "work_threads": 1,
+  "researcher_paid_api_calls": 0,
+  "researcher_additional_usd": 0,
+  "reviewer_contact_replay_byte_equal": true,
+  "contact_checker_sha256": "b2ded7ece1383daf09f0c64f565c79dbf72b4031ec9bdb9e4222df89c6c21612",
+  "contacts_sha256": "bb21fc9cf19a328bc24b991edea5bef1e7c32a3ac31d36e5fdee5ed092d94cbf"
+}
