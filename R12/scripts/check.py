@@ -1,0 +1,135 @@
+"""Incrementally check only R12 Lean modules through the official single-worker guard."""
+import argparse
+from hashlib import sha256
+from pathlib import Path
+import importlib.util
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+
+ROOT=Path(__file__).resolve().parents[1]
+GUARD="c605ee14778bb84fa2d91585bf1ff53170b5a5d2a027f3e4e13c4e2521bd478f"
+R10="04a5fa4e2c2ec2038ad74e3ab77c8f1e9dd315646b9e5b8da5510d0b169a658e"
+STANDARD={"propext","Classical.choice","Quot.sound"}
+
+def digest(path):
+    return sha256(path.read_bytes()).hexdigest()
+
+def write(path,value):
+    path.write_bytes((json.dumps(value,indent=2)+"\n").encode())
+
+def job_peak(guard):
+    if os.name!="nt":
+        return None
+    import ctypes as C
+    limits=guard.ExtendedLimits()
+    query=guard.kernel.QueryInformationJobObject
+    if query(None,9,C.byref(limits),C.sizeof(limits),None) and limits.BasicLimitInformation.LimitFlags & 0x200:
+        return {"job_commit_peak_bytes":int(limits.PeakJobMemoryUsed),"job_limit_bytes":int(limits.JobMemoryLimit)}
+    return None
+
+def main():
+    cli=argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("modules",nargs="+")
+    for key in ("guard","lean","packages","r10","objects","r11","r11-objects"):
+        cli.add_argument("--"+key,type=Path,required=True)
+    cli.add_argument("--out",type=Path,default=ROOT/".build")
+    args=cli.parse_args()
+    if digest(args.guard)!=GUARD:
+        raise ValueError("Incorrect shared guard")
+    assert digest(args.r10/"R10/logs/verification.json")==R10
+    old=json.loads((args.r10/"R10/logs/verification.json").read_bytes())
+    old_build=(args.r10/"R10/logs/build.txt").read_text(encoding="utf-8")
+    records={s["module"]:s for s in old["sources"] if s["origin"]=="baseline"}
+    r11=json.loads((args.r11/"logs/verification.json").read_bytes())
+    old_objects=args.objects.resolve()
+    obj=args.out.resolve()/"objects"; log=args.out.resolve()/"run"
+    obj.mkdir(parents=True,exist_ok=True); log.mkdir(parents=True,exist_ok=True)
+    guard_spec=importlib.util.spec_from_file_location("r12_shared_guard",args.guard)
+    guard=importlib.util.module_from_spec(guard_spec); guard_spec.loader.exec_module(guard)
+    sources={p.stem:p for folder in ("lean","generated") for p in (ROOT/folder).glob("*.lean")}
+    libs=[]
+    for name,pin in sorted(old["packages"].items()):
+        pkg=(args.packages/name).resolve()
+        if subprocess.check_output(["git","--no-optional-locks","-C",str(pkg),"rev-parse","HEAD"],text=True).strip()!=pin:
+            raise ValueError("Unexpected upstream revision: "+name)
+        lib=pkg/".lake/build/lib"
+        if lib.exists(): libs.append(lib)
+    reused={}
+    def imports(path):
+        return [x for l in re.findall(r"^import\s+([^\n]+)",path.read_text(encoding="utf-8-sig"),re.M)
+                for x in l.partition("--")[0].split()]
+    def historical(name):
+        if name in reused: return reused[name]["object"]
+        if name=="FifthWide":
+            src=args.r11/"lean/FifthWide.lean"; ob=args.r11_objects/"FifthWide.olean"
+            if digest(src)!=r11["new_source_sha256"] or digest(ob)!=r11["new_object_sha256"]:
+                raise ValueError("R11 source or object mismatch")
+        else:
+            row=records[name]; src=args.r10/row["source"]; ob=old_objects.joinpath(*name.split(".")).with_suffix(".olean")
+            if digest(src)!=row["sha256"] or f"[{name}] exit 0" not in old_build:
+                raise ValueError("Missing historical build: "+name)
+        for dep in imports(src):
+            if dep in records: historical(dep)
+        reused[name]={"source":digest(src),"object":digest(ob)}
+        return reused[name]["object"]
+    new_order=[]
+    def visit(n):
+        if n not in sources: raise ValueError("Unknown new module: "+n)
+        if n in new_order: return
+        for dep in imports(sources[n]):
+            if dep in sources: visit(dep)
+            elif dep in records or dep=="FifthWide": historical(dep)
+        new_order.append(n)
+    for n in args.modules: visit(n)
+    frozen=ROOT/"logs/verification.json"
+    if frozen.is_file():
+        accepted=json.loads(frozen.read_bytes())["historical_project_objects"]
+        if any(name not in accepted or row!=accepted[name] for name,row in reused.items()):
+            raise ValueError("The historical project objects differ from the recorded Windows cache")
+    write(log/"history-latest.json",reused)
+    fingerprints={}; pending=[]
+    for n in new_order:
+        src=sources[n]; code=src.read_text(encoding="utf-8")
+        if re.search(r"\b(sorry|admit|sorryAx|axiom|unsafe|native_decide|ofReduceBool|run_cmd|implemented_by|extern)\b",code):
+            raise ValueError("Unapproved proof shortcut in "+n)
+        deps={d:fingerprints[d] if d in fingerprints else reused[d]["object"] for d in imports(src)
+              if d in sources or d in reused}
+        key=sha256(json.dumps([digest(src),deps,GUARD,old["packages"]],sort_keys=True).encode()).hexdigest()
+        fingerprints[n]=key
+        rec=log/(n+".json"); blob=obj/(n+".olean"); raw=log/(n+".txt")
+        saved=json.loads(rec.read_bytes()) if rec.is_file() else {}
+        if (saved.get("key")==key and blob.is_file() and raw.is_file() and
+                digest(blob)==saved.get("object") and digest(raw)==saved.get("output")): continue
+        pending.append(n)
+    if not pending:
+        print("All requested new inputs have matching successful records. No compiler started."); return
+    env=dict(os.environ,LEAN_PATH=os.pathsep.join(map(str,[obj,args.r11_objects.resolve(),old_objects,*libs])),
+             LEAN_NUM_THREADS="1",LLVM_PROFILE_FILE=str(obj/"profile-%p.profraw"))
+    try:
+        with guard.slot() as reserve:
+            for n in pending:
+                start=time.monotonic(); src=sources[n]; dest=obj/(n+".olean")
+                rc,raw=guard.run_compiler([str(guard.compiler_binary(args.lean.resolve())),"--root",str(src.parent),
+                                           "-o",str(dest),str(src)],reserve,env=env)
+                expected=re.findall(r"^#print axioms (\S+)\s*$",src.read_text(encoding="utf-8"),re.M)
+                audited=re.findall(r"^'([^']+)' (?:does not depend on any axioms|depends on axioms: \[([^\]]+)\])$",raw,re.M)
+                valid=([name for name,_ in audited]==expected and
+                       all(not names or set(names.split(", "))<=STANDARD for _,names in audited))
+                if rc or not valid or re.search(r"\b(warning|error):",raw):
+                    (log/(n+".diagnostic.txt")).write_bytes(raw.encode())
+                    print(raw); raise SystemExit(rc or 1)
+                path=log/(n+".txt"); path.write_bytes(raw.encode())
+                write(log/(n+".json"),dict(module=n,key=fingerprints[n],source=digest(src),object=digest(dest),
+                    output=digest(path),compiler_exit=rc,elapsed_seconds=round(time.monotonic()-start,3),
+                    job_peak_since_slot_acquisition=job_peak(guard),reserve_bytes=reserve))
+                print("Checked",n,flush=True)
+    except (guard.VerificationBusy,OSError) as err:
+        (log/"guard-stop.txt").write_bytes((str(err)+"\n").encode())
+        raise SystemExit(str(err))
+
+if __name__=="__main__":
+    main()

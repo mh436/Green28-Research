@@ -1,0 +1,174 @@
+Green28R12.check_sound (tr : Trace) (s : Box) (m : Model) (real : Realises m s) (ok : check tr s = true) :
+  Green28R12.Unique m
+Green28R12.mem_initial_a {p q r u i : ℕ} : i ∈ (initial p q r u).a ↔ Green28R04.TightA 5 p q r u (i / 11) (i % 11)
+Green28R12.mem_initial_b {p q r u i : ℕ} : i ∈ (initial p q r u).b ↔ Green28R04.TightB 5 p q r (i / 11) (i % 11)
+Green28R12.Table.single_sums {A B : Green28.Poly} (t : Table A B) (c : Green28R06.Normalized A B)
+  (unique : Green28R12.Unique (t.model c)) : SingleSums A B
+Green28R12.binary_of_single_sums {A B : Green28.Poly} (c : Green28R06.Normalized A B) (sing : SingleSums A B) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R12.geometry_realises {A B : Green28.Poly} {g p s q sr r u : ℕ} (c : Green28R04.BandFrame A B g 5 p)
+  (f : Green28R04.BandGeometry A B g 5 p s q)
+  (v : Green28R04.BandGeometry (Polynomial.reverse A) (Polynomial.reverse B) g 5 p sr r) (hg : 6 ≤ g) (qu : q ≤ u)
+  (room : u + p + r ≤ 5) (middle : Polynomial.coeff B (g + u) ≠ 0) :
+  Realises ((fifthTable c f v hg qu room middle).model ⋯) (initial p q r u)
+Green28R12.geometry_single_sums {A B : Green28.Poly} {g p s q sr r u : ℕ} (c : Green28R04.BandFrame A B g 5 p)
+  (f : Green28R04.BandGeometry A B g 5 p s q)
+  (v : Green28R04.BandGeometry (Polynomial.reverse A) (Polynomial.reverse B) g 5 p sr r) (hg : 6 ≤ g) (qu : q ≤ u)
+  (room : u + p + r ≤ 5) (middle : Polynomial.coeff B (g + u) ≠ 0) (cert : Certified p q r u) : SingleSums A B
+Green28R12.fifth_central_single_sums {A B : Green28.Poly} {g p : ℕ} (c : Green28R04.BandFrame A B g 5 p)
+  (cross : Green28R04.BandCrossing A B g 5) (hg : 6 ≤ g)
+  (central :
+    ∃ j,
+      0 < Polynomial.coeff B j ∧
+        Green28R09.actualWidth A (2 * g + 5) < j ∧
+          Green28R09.actualWidth (Polynomial.reverse A) (2 * g + 5) < Polynomial.natDegree B - j) :
+  SingleSums A B
+Green28R12.fifth_central {A B : Green28.Poly} {g p : ℕ} (c : Green28R04.BandFrame A B g 5 p)
+  (cross : Green28R04.BandCrossing A B g 5) (hg : 6 ≤ g)
+  (central :
+    ∃ j,
+      0 < Polynomial.coeff B j ∧
+        Green28R09.actualWidth A (2 * g + 5) < j ∧
+          Green28R09.actualWidth (Polynomial.reverse A) (2 * g + 5) < Polynomial.natDegree B - j) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R12.fifth_remaining_support {A B : Green28.Poly} {g p : ℕ} (c : Green28R04.BandFrame A B g 5 p)
+  (cross : Green28R04.BandCrossing A B g 5) (hg : 6 ≤ g) (fail : ¬(Green28.Binary A ∧ Green28.Binary B)) :
+  Green28R09.actualWidth A (2 * g + 5) < g ∧
+    Green28R09.actualWidth (Polynomial.reverse A) (2 * g + 5) < g ∧
+      ∀ (j : ℕ),
+        Polynomial.coeff B j ≠ 0 →
+          j ≤ Green28R09.actualWidth A (2 * g + 5) ∨
+            Polynomial.natDegree B - j ≤ Green28R09.actualWidth (Polynomial.reverse A) (2 * g + 5)
+Green28R12.front_window_exact {A B : Green28.Poly} {g h p s q sr r : ℕ} (c : Green28R04.BandFrame A B g h p)
+  (f : Green28R04.BandGeometry A B g h p s q)
+  (v : Green28R04.BandGeometry (Polynomial.reverse A) (Polynomial.reverse B) g h p sr r) (edgeA : h < p + r)
+  (edgeB : h < q ∨ p + r < g ∧ ∀ (j : ℕ), Polynomial.coeff B j ≠ 0 → j ≤ q ∨ Polynomial.natDegree B - j ≤ r) :
+  (Green28.cut (A * B) fun x => x ≤ g + h) = (Green28.cut A fun x => x ≤ p) * Green28.cut B fun x => x ≤ q
+Green28R12.reflected_window_exact {A B : Green28.Poly} {g h p s q sr r : ℕ} (c : Green28R04.BandFrame A B g h p)
+  (f : Green28R04.BandGeometry A B g h p s q)
+  (v : Green28R04.BandGeometry (Polynomial.reverse A) (Polynomial.reverse B) g h p sr r) (edgeA : h < p + q)
+  (edgeB :
+    h < r ∨
+      p + q < g ∧ ∀ (j : ℕ), (Polynomial.reverse B).coeff j ≠ 0 → j ≤ r ∨ (Polynomial.reverse B).natDegree - j ≤ q) :
+  (Green28.cut (Polynomial.reverse A * Polynomial.reverse B) fun x => x ≤ g + h) =
+    (Green28.cut (Polynomial.reverse A) fun x => x ≤ p) * Green28.cut (Polynomial.reverse B) fun x => x ≤ r
+Green28R12.window_unit_contact {A B : Green28.Poly} (c : Green28R06.Normalized A B) (n p q : ℕ) (outside : q < n)
+  (unit : Polynomial.coeff B n = 1) :
+  Polynomial.coeff (Green28.cut (A * B) fun x => x ≤ n) n = 1 ∧
+    Polynomial.coeff ((Green28.cut A fun x => x ≤ p) * Green28.cut B fun x => x ≤ q) n = 0
+Green28R12.short_root (p q r u : ℕ) (qu : q ≤ u) (room : u + p + r ≤ 5) (pq : 0 < p + q) (pr : 0 < p + r) (m : Model)
+  (real : Realises m (initial p q r u)) (uniq : Green28R12.Unique m) :
+  (p = 1 ∨ p = 3) ∧ ∀ (j : ℕ), m.b j → j ∈ (initial p q r u).y
+Green28R12.fifth_central_trinomial {A B : Green28.Poly} {g p j : ℕ} (c : Green28R04.BandFrame A B g 5 p)
+  (cross : Green28R04.BandCrossing A B g 5) (hg : 6 ≤ g) (pos : 0 < Polynomial.coeff B j)
+  (low : Green28R09.actualWidth A (2 * g + 5) < j)
+  (high : Green28R09.actualWidth (Polynomial.reverse A) (2 * g + 5) < Polynomial.natDegree B - j) :
+  (p = 1 ∨ p = 3) ∧ B = 1 + Polynomial.X ^ j + Polynomial.X ^ Polynomial.natDegree B
+Green28R12.certified_all (p q r u : ℕ) (qu : q ≤ u) (room : u + p + r ≤ 5) (pq : 0 < p + q) (pr : 0 < p + r) :
+  Certified p q r u
+'Green28R12.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R12.mem_initial_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R12.mem_initial_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R12.Table.single_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R12.binary_of_single_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R12.geometry_realises' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R12.geometry_single_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R12.fifth_central_single_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R12.fifth_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R12.fifth_remaining_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R12.front_window_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R12.reflected_window_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R12.window_unit_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R12.short_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R12.fifth_central_trinomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R12.certified_all' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_0_1_1_1' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_0_1_1_2' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_0_1_1_3' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_0_1_1_4' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_0_1_2_1' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_0_1_2_2' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_0_1_2_3' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_0_1_3_1' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_0_1_3_2' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_0_1_4_1' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_0_2_1_2' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_0_2_1_3' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_0_2_1_4' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_0_2_2_2' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_0_2_2_3' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_0_2_3_2' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_0_3_1_3' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_0_3_1_4' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_0_3_2_3' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_0_4_1_4' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_0_0_0' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_0_0_1' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_0_0_2' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_0_0_3' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_0_0_4' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_0_1_0' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_0_1_1' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_0_1_2' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_0_1_3' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_0_2_0' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_0_2_1' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_0_2_2' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_0_3_0' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_0_3_1' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_0_4_0' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_1_0_1' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_1_0_2' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_1_0_3' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_1_0_4' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_1_1_1' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_1_1_2' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_1_1_3' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_1_2_1' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_1_2_2' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_1_3_1' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_2_0_2' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_2_0_3' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_2_0_4' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_2_1_2' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_2_1_3' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_2_2_2' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_3_0_3' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_3_0_4' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_3_1_3' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_1_4_0_4' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_2_0_0_0' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_2_0_0_1' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_2_0_0_2' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_2_0_0_3' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_2_0_1_0' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_2_0_1_1' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_2_0_1_2' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_2_0_2_0' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_2_0_2_1' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_2_0_3_0' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_2_1_0_1' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_2_1_0_2' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_2_1_0_3' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_2_1_1_1' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_2_1_1_2' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_2_1_2_1' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_2_2_0_2' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_2_2_0_3' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_2_2_1_2' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_2_3_0_3' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_3_0_0_0' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_3_0_0_1' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_3_0_0_2' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_3_0_1_0' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_3_0_1_1' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_3_0_2_0' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_3_1_0_1' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_3_1_0_2' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_3_1_1_1' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_3_2_0_2' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_4_0_0_0' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_4_0_0_1' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_4_0_1_0' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_4_1_0_1' depends on axioms: [propext, Quot.sound]
+'Green28R12.case_5_0_0_0' depends on axioms: [propext, Quot.sound]

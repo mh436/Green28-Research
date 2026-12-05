@@ -1,0 +1,21 @@
+{
+  "researcher_reran_supplied_checker": true,
+  "representative_strides": [
+    6,
+    11
+  ],
+  "by_parameter_and_flagged_supports_match": true,
+  "stdout": {
+    "parameter_tuples": 90,
+    "totals": {
+      "inputs": 34368,
+      "gap_pass": 18144,
+      "saturation_pass": 16,
+      "all_diagonals_unique": 16
+    },
+    "distinct_surviving_supports": 16
+  },
+  "raw_output_equals_supplied_file": true,
+  "reviewer_script_sha256": "7d800a66415dc8268f2efd7e76bb304add8175204fa1d7cbd2b68a3c563ffcdd",
+  "reviewer_certificate_sha256": "911ddbd95ebafcb1a7766b92807b51448f8bd88f780dd1181f9c6feae91d29ed"
+}

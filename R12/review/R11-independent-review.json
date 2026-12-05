@@ -1,0 +1,17 @@
+{
+  "commit": "0e05986a92662cea601f53745d5dc094d9b57972",
+  "parent": "8d817d49cc4ad10cba36a865d75c02235e2c10f8",
+  "zip_sha256": "857a8e39aef06ef6933157b679a5323d2afd3e822eb49372d1c374f0c2d1be9c",
+  "bundle_sha256": "a3e4c3b44beb6d592510fbf1d5605f56d512093c507db00d282b4e6506a39a6a",
+  "git_and_zip_entries": 15,
+  "manifest_payload_entries": 14,
+  "repacked_zip_identical": true,
+  "recorded_and_checked_axiom_lists": 7,
+  "matched_historical_modules": 34,
+  "matching_local_object_sets": 3,
+  "new_modules_in_researcher_build": 1,
+  "independent_compiler_invocations": 0,
+  "independent_family_parameters": 196,
+  "orientations": 2,
+  "release_decision": "Keep R11 local pending a complementary fifth-layer result"
+}
