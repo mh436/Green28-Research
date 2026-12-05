@@ -1,0 +1,495 @@
+Green28R15.FifthGap05x20.data : Green28R06.Chunked
+Green28R15.FifthGap05x20.unsat : (Green28R06.numeric Green28R15.FifthGap05x20.data).Unsat
+Green28R15.FifthGap05x20.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 5 20) (Green28R06.numeric Green28R15.FifthGap05x20.data) =
+    Green28R15.gapFormula 5 20 [12]
+Green28R15.FifthGap05x20.covered : (Green28R15.gapFormula 5 20 [12]).Unsat
+Green28R15.FifthGap05x20.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 5)
+  (db : Polynomial.natDegree B = 20) (zero : ∀ z ∈ [12], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap05x25.data : Green28R06.Chunked
+Green28R15.FifthGap05x25.unsat : (Green28R06.numeric Green28R15.FifthGap05x25.data).Unsat
+Green28R15.FifthGap05x25.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 5 25) (Green28R06.numeric Green28R15.FifthGap05x25.data) =
+    Green28R15.gapFormula 5 25 [14, 15]
+Green28R15.FifthGap05x25.covered : (Green28R15.gapFormula 5 25 [14, 15]).Unsat
+Green28R15.FifthGap05x25.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 5)
+  (db : Polynomial.natDegree B = 25) (zero : ∀ z ∈ [14, 15], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap05x30.data : Green28R06.Chunked
+Green28R15.FifthGap05x30.unsat : (Green28R06.numeric Green28R15.FifthGap05x30.data).Unsat
+Green28R15.FifthGap05x30.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 5 30) (Green28R06.numeric Green28R15.FifthGap05x30.data) =
+    Green28R15.gapFormula 5 30 [16, 17]
+Green28R15.FifthGap05x30.covered : (Green28R15.gapFormula 5 30 [16, 17]).Unsat
+Green28R15.FifthGap05x30.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 5)
+  (db : Polynomial.natDegree B = 30) (zero : ∀ z ∈ [16, 17], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap06x19.data : Green28R06.Chunked
+Green28R15.FifthGap06x19.unsat : (Green28R06.numeric Green28R15.FifthGap06x19.data).Unsat
+Green28R15.FifthGap06x19.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 6 19) (Green28R06.numeric Green28R15.FifthGap06x19.data) =
+    Green28R15.gapFormula 6 19 [12]
+Green28R15.FifthGap06x19.covered : (Green28R15.gapFormula 6 19 [12]).Unsat
+Green28R15.FifthGap06x19.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 6)
+  (db : Polynomial.natDegree B = 19) (zero : ∀ z ∈ [12], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap06x24.data : Green28R06.Chunked
+Green28R15.FifthGap06x24.unsat : (Green28R06.numeric Green28R15.FifthGap06x24.data).Unsat
+Green28R15.FifthGap06x24.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 6 24) (Green28R06.numeric Green28R15.FifthGap06x24.data) =
+    Green28R15.gapFormula 6 24 [14, 15]
+Green28R15.FifthGap06x24.covered : (Green28R15.gapFormula 6 24 [14, 15]).Unsat
+Green28R15.FifthGap06x24.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 6)
+  (db : Polynomial.natDegree B = 24) (zero : ∀ z ∈ [14, 15], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap06x29.data : Green28R06.Chunked
+Green28R15.FifthGap06x29.unsat : (Green28R06.numeric Green28R15.FifthGap06x29.data).Unsat
+Green28R15.FifthGap06x29.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 6 29) (Green28R06.numeric Green28R15.FifthGap06x29.data) =
+    Green28R15.gapFormula 6 29 [16, 17]
+Green28R15.FifthGap06x29.covered : (Green28R15.gapFormula 6 29 [16, 17]).Unsat
+Green28R15.FifthGap06x29.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 6)
+  (db : Polynomial.natDegree B = 29) (zero : ∀ z ∈ [16, 17], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap07x18.data : Green28R06.Chunked
+Green28R15.FifthGap07x18.unsat : (Green28R06.numeric Green28R15.FifthGap07x18.data).Unsat
+Green28R15.FifthGap07x18.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 7 18) (Green28R06.numeric Green28R15.FifthGap07x18.data) =
+    Green28R15.gapFormula 7 18 [12]
+Green28R15.FifthGap07x18.covered : (Green28R15.gapFormula 7 18 [12]).Unsat
+Green28R15.FifthGap07x18.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 7)
+  (db : Polynomial.natDegree B = 18) (zero : ∀ z ∈ [12], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap07x23.data : Green28R06.Chunked
+Green28R15.FifthGap07x23.unsat : (Green28R06.numeric Green28R15.FifthGap07x23.data).Unsat
+Green28R15.FifthGap07x23.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 7 23) (Green28R06.numeric Green28R15.FifthGap07x23.data) =
+    Green28R15.gapFormula 7 23 [14, 15]
+Green28R15.FifthGap07x23.covered : (Green28R15.gapFormula 7 23 [14, 15]).Unsat
+Green28R15.FifthGap07x23.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 7)
+  (db : Polynomial.natDegree B = 23) (zero : ∀ z ∈ [14, 15], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap07x28.data : Green28R06.Chunked
+Green28R15.FifthGap07x28.unsat : (Green28R06.numeric Green28R15.FifthGap07x28.data).Unsat
+Green28R15.FifthGap07x28.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 7 28) (Green28R06.numeric Green28R15.FifthGap07x28.data) =
+    Green28R15.gapFormula 7 28 [16, 17]
+Green28R15.FifthGap07x28.covered : (Green28R15.gapFormula 7 28 [16, 17]).Unsat
+Green28R15.FifthGap07x28.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 7)
+  (db : Polynomial.natDegree B = 28) (zero : ∀ z ∈ [16, 17], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap08x17.data : Green28R06.Chunked
+Green28R15.FifthGap08x17.unsat : (Green28R06.numeric Green28R15.FifthGap08x17.data).Unsat
+Green28R15.FifthGap08x17.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 8 17) (Green28R06.numeric Green28R15.FifthGap08x17.data) =
+    Green28R15.gapFormula 8 17 [12]
+Green28R15.FifthGap08x17.covered : (Green28R15.gapFormula 8 17 [12]).Unsat
+Green28R15.FifthGap08x17.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 8)
+  (db : Polynomial.natDegree B = 17) (zero : ∀ z ∈ [12], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap08x22.data : Green28R06.Chunked
+Green28R15.FifthGap08x22.unsat : (Green28R06.numeric Green28R15.FifthGap08x22.data).Unsat
+Green28R15.FifthGap08x22.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 8 22) (Green28R06.numeric Green28R15.FifthGap08x22.data) =
+    Green28R15.gapFormula 8 22 [14, 15]
+Green28R15.FifthGap08x22.covered : (Green28R15.gapFormula 8 22 [14, 15]).Unsat
+Green28R15.FifthGap08x22.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 8)
+  (db : Polynomial.natDegree B = 22) (zero : ∀ z ∈ [14, 15], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap08x27.data : Green28R06.Chunked
+Green28R15.FifthGap08x27.unsat : (Green28R06.numeric Green28R15.FifthGap08x27.data).Unsat
+Green28R15.FifthGap08x27.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 8 27) (Green28R06.numeric Green28R15.FifthGap08x27.data) =
+    Green28R15.gapFormula 8 27 [16, 17]
+Green28R15.FifthGap08x27.covered : (Green28R15.gapFormula 8 27 [16, 17]).Unsat
+Green28R15.FifthGap08x27.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 8)
+  (db : Polynomial.natDegree B = 27) (zero : ∀ z ∈ [16, 17], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap09x16.data : Green28R06.Chunked
+Green28R15.FifthGap09x16.unsat : (Green28R06.numeric Green28R15.FifthGap09x16.data).Unsat
+Green28R15.FifthGap09x16.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 9 16) (Green28R06.numeric Green28R15.FifthGap09x16.data) =
+    Green28R15.gapFormula 9 16 [12]
+Green28R15.FifthGap09x16.covered : (Green28R15.gapFormula 9 16 [12]).Unsat
+Green28R15.FifthGap09x16.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 9)
+  (db : Polynomial.natDegree B = 16) (zero : ∀ z ∈ [12], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap09x21.data : Green28R06.Chunked
+Green28R15.FifthGap09x21.unsat : (Green28R06.numeric Green28R15.FifthGap09x21.data).Unsat
+Green28R15.FifthGap09x21.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 9 21) (Green28R06.numeric Green28R15.FifthGap09x21.data) =
+    Green28R15.gapFormula 9 21 [14, 15]
+Green28R15.FifthGap09x21.covered : (Green28R15.gapFormula 9 21 [14, 15]).Unsat
+Green28R15.FifthGap09x21.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 9)
+  (db : Polynomial.natDegree B = 21) (zero : ∀ z ∈ [14, 15], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap09x26.data : Green28R06.Chunked
+Green28R15.FifthGap09x26.unsat : (Green28R06.numeric Green28R15.FifthGap09x26.data).Unsat
+Green28R15.FifthGap09x26.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 9 26) (Green28R06.numeric Green28R15.FifthGap09x26.data) =
+    Green28R15.gapFormula 9 26 [16, 17]
+Green28R15.FifthGap09x26.covered : (Green28R15.gapFormula 9 26 [16, 17]).Unsat
+Green28R15.FifthGap09x26.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 9)
+  (db : Polynomial.natDegree B = 26) (zero : ∀ z ∈ [16, 17], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap10x15.data : Green28R06.Chunked
+Green28R15.FifthGap10x15.unsat : (Green28R06.numeric Green28R15.FifthGap10x15.data).Unsat
+Green28R15.FifthGap10x15.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 10 15) (Green28R06.numeric Green28R15.FifthGap10x15.data) =
+    Green28R15.gapFormula 10 15 [12]
+Green28R15.FifthGap10x15.covered : (Green28R15.gapFormula 10 15 [12]).Unsat
+Green28R15.FifthGap10x15.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 10)
+  (db : Polynomial.natDegree B = 15) (zero : ∀ z ∈ [12], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap10x20.data : Green28R06.Chunked
+Green28R15.FifthGap10x20.unsat : (Green28R06.numeric Green28R15.FifthGap10x20.data).Unsat
+Green28R15.FifthGap10x20.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 10 20) (Green28R06.numeric Green28R15.FifthGap10x20.data) =
+    Green28R15.gapFormula 10 20 [14, 15]
+Green28R15.FifthGap10x20.covered : (Green28R15.gapFormula 10 20 [14, 15]).Unsat
+Green28R15.FifthGap10x20.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 10)
+  (db : Polynomial.natDegree B = 20) (zero : ∀ z ∈ [14, 15], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap10x25.data : Green28R06.Chunked
+Green28R15.FifthGap10x25.unsat : (Green28R06.numeric Green28R15.FifthGap10x25.data).Unsat
+Green28R15.FifthGap10x25.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 10 25) (Green28R06.numeric Green28R15.FifthGap10x25.data) =
+    Green28R15.gapFormula 10 25 [16, 17]
+Green28R15.FifthGap10x25.covered : (Green28R15.gapFormula 10 25 [16, 17]).Unsat
+Green28R15.FifthGap10x25.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 10)
+  (db : Polynomial.natDegree B = 25) (zero : ∀ z ∈ [16, 17], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap11x14.data : Green28R06.Chunked
+Green28R15.FifthGap11x14.unsat : (Green28R06.numeric Green28R15.FifthGap11x14.data).Unsat
+Green28R15.FifthGap11x14.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 11 14) (Green28R06.numeric Green28R15.FifthGap11x14.data) =
+    Green28R15.gapFormula 11 14 [12]
+Green28R15.FifthGap11x14.covered : (Green28R15.gapFormula 11 14 [12]).Unsat
+Green28R15.FifthGap11x14.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 11)
+  (db : Polynomial.natDegree B = 14) (zero : ∀ z ∈ [12], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap11x19.data : Green28R06.Chunked
+Green28R15.FifthGap11x19.unsat : (Green28R06.numeric Green28R15.FifthGap11x19.data).Unsat
+Green28R15.FifthGap11x19.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 11 19) (Green28R06.numeric Green28R15.FifthGap11x19.data) =
+    Green28R15.gapFormula 11 19 [14, 15]
+Green28R15.FifthGap11x19.covered : (Green28R15.gapFormula 11 19 [14, 15]).Unsat
+Green28R15.FifthGap11x19.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 11)
+  (db : Polynomial.natDegree B = 19) (zero : ∀ z ∈ [14, 15], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap11x24.data : Green28R06.Chunked
+Green28R15.FifthGap11x24.unsat : (Green28R06.numeric Green28R15.FifthGap11x24.data).Unsat
+Green28R15.FifthGap11x24.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 11 24) (Green28R06.numeric Green28R15.FifthGap11x24.data) =
+    Green28R15.gapFormula 11 24 [16, 17]
+Green28R15.FifthGap11x24.covered : (Green28R15.gapFormula 11 24 [16, 17]).Unsat
+Green28R15.FifthGap11x24.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 11)
+  (db : Polynomial.natDegree B = 24) (zero : ∀ z ∈ [16, 17], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap12x18.data : Green28R06.Chunked
+Green28R15.FifthGap12x18.unsat : (Green28R06.numeric Green28R15.FifthGap12x18.data).Unsat
+Green28R15.FifthGap12x18.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 12 18) (Green28R06.numeric Green28R15.FifthGap12x18.data) =
+    Green28R15.gapFormula 12 18 [14, 15]
+Green28R15.FifthGap12x18.covered : (Green28R15.gapFormula 12 18 [14, 15]).Unsat
+Green28R15.FifthGap12x18.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 12)
+  (db : Polynomial.natDegree B = 18) (zero : ∀ z ∈ [14, 15], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap12x23.data : Green28R06.Chunked
+Green28R15.FifthGap12x23.unsat : (Green28R06.numeric Green28R15.FifthGap12x23.data).Unsat
+Green28R15.FifthGap12x23.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 12 23) (Green28R06.numeric Green28R15.FifthGap12x23.data) =
+    Green28R15.gapFormula 12 23 [16, 17]
+Green28R15.FifthGap12x23.covered : (Green28R15.gapFormula 12 23 [16, 17]).Unsat
+Green28R15.FifthGap12x23.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 12)
+  (db : Polynomial.natDegree B = 23) (zero : ∀ z ∈ [16, 17], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap13x17.data : Green28R06.Chunked
+Green28R15.FifthGap13x17.unsat : (Green28R06.numeric Green28R15.FifthGap13x17.data).Unsat
+Green28R15.FifthGap13x17.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 13 17) (Green28R06.numeric Green28R15.FifthGap13x17.data) =
+    Green28R15.gapFormula 13 17 [14, 15]
+Green28R15.FifthGap13x17.covered : (Green28R15.gapFormula 13 17 [14, 15]).Unsat
+Green28R15.FifthGap13x17.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 13)
+  (db : Polynomial.natDegree B = 17) (zero : ∀ z ∈ [14, 15], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap13x22.data : Green28R06.Chunked
+Green28R15.FifthGap13x22.unsat : (Green28R06.numeric Green28R15.FifthGap13x22.data).Unsat
+Green28R15.FifthGap13x22.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 13 22) (Green28R06.numeric Green28R15.FifthGap13x22.data) =
+    Green28R15.gapFormula 13 22 [16, 17]
+Green28R15.FifthGap13x22.covered : (Green28R15.gapFormula 13 22 [16, 17]).Unsat
+Green28R15.FifthGap13x22.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 13)
+  (db : Polynomial.natDegree B = 22) (zero : ∀ z ∈ [16, 17], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap14x21.data : Green28R06.Chunked
+Green28R15.FifthGap14x21.unsat : (Green28R06.numeric Green28R15.FifthGap14x21.data).Unsat
+Green28R15.FifthGap14x21.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 14 21) (Green28R06.numeric Green28R15.FifthGap14x21.data) =
+    Green28R15.gapFormula 14 21 [16, 17]
+Green28R15.FifthGap14x21.covered : (Green28R15.gapFormula 14 21 [16, 17]).Unsat
+Green28R15.FifthGap14x21.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 14)
+  (db : Polynomial.natDegree B = 21) (zero : ∀ z ∈ [16, 17], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.FifthGap15x20.data : Green28R06.Chunked
+Green28R15.FifthGap15x20.unsat : (Green28R06.numeric Green28R15.FifthGap15x20.data).Unsat
+Green28R15.FifthGap15x20.decoded :
+  Std.Sat.CNF.relabel (Green28R06.decode 15 20) (Green28R06.numeric Green28R15.FifthGap15x20.data) =
+    Green28R15.gapFormula 15 20 [16, 17]
+Green28R15.FifthGap15x20.covered : (Green28R15.gapFormula 15 20 [16, 17]).Unsat
+Green28R15.FifthGap15x20.solves {A B : Green28.Poly} (c : Green28R06.Normalized A B) (da : Polynomial.natDegree A = 15)
+  (db : Polynomial.natDegree B = 20) (zero : ∀ z ∈ [16, 17], Polynomial.coeff (A * B) z = 0) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.fair_degree_twenty_five (F : Green28.Poly) (bf : Green28.Binary F) (unit : Polynomial.coeff F 0 = 1)
+  (degF : Polynomial.natDegree F = 25) (z12 : Polynomial.coeff F 12 = 0) : Green28.Fair F
+Green28R15.fair_degree_twenty_five_reflected (F : Green28.Poly) (bf : Green28.Binary F)
+  (unit : Polynomial.coeff F 0 = 1) (degF : Polynomial.natDegree F = 25) (z13 : Polynomial.coeff F 13 = 0) :
+  Green28.Fair F
+Green28R15.fair_degree_thirty (F : Green28.Poly) (bf : Green28.Binary F) (unit : Polynomial.coeff F 0 = 1)
+  (degF : Polynomial.natDegree F = 30) (z14 : Polynomial.coeff F 14 = 0) (z15 : Polynomial.coeff F 15 = 0) :
+  Green28.Fair F
+Green28R15.fair_degree_thirty_reflected (F : Green28.Poly) (bf : Green28.Binary F) (unit : Polynomial.coeff F 0 = 1)
+  (degF : Polynomial.natDegree F = 30) (z16 : Polynomial.coeff F 16 = 0) (z15 : Polynomial.coeff F 15 = 0) :
+  Green28.Fair F
+Green28R15.fair_degree_thirty_five (F : Green28.Poly) (bf : Green28.Binary F) (unit : Polynomial.coeff F 0 = 1)
+  (degF : Polynomial.natDegree F = 35) (z16 : Polynomial.coeff F 16 = 0) (z17 : Polynomial.coeff F 17 = 0) :
+  Green28.Fair F
+Green28R15.fair_degree_thirty_five_reflected (F : Green28.Poly) (bf : Green28.Binary F)
+  (unit : Polynomial.coeff F 0 = 1) (degF : Polynomial.natDegree F = 35) (z19 : Polynomial.coeff F 19 = 0)
+  (z18 : Polynomial.coeff F 18 = 0) : Green28.Fair F
+Green28R15.small_positive_blocks (V W : Green28.Poly) (k : ℕ) (lower : 6 ≤ k) (upper : k ≤ 10)
+  (dv : Polynomial.natDegree V = 2 * k - 5) (dw : Polynomial.natDegree W = 2 * k - 5) (bv : Green28.Binary V)
+  (bw : Green28.Binary W) (v0 : Polynomial.coeff V 0 = 1) (w0 : Polynomial.coeff W 0 = 1) :
+  Green28.Fair (V + Polynomial.X ^ (3 * k - 10) * W)
+Green28R15.fifth_two_blocks_k (V W : Green28.Poly) (k : ℕ) (hk : 6 ≤ k) (dv : Polynomial.natDegree V = 2 * k - 5)
+  (dw : Polynomial.natDegree W = 2 * k - 5) (bv : Green28.Binary V) (bw : Green28.Binary W)
+  (v0 : Polynomial.coeff V 0 = 1) (w0 : Polynomial.coeff W 0 = 1) (one : Green28.Fair V ∨ Green28.Fair W)
+  (front : Green28.Fair (Green28.cut V fun x => x ≤ k)) (back : Green28.Fair (Green28.down W (k - 5))) :
+  Green28.Fair (V + Polynomial.X ^ (3 * k - 10) * W)
+Green28R15.touching_five :
+  let V := Green28R14.endpointBlock 5;
+  let F := V + Polynomial.X ^ 5 * V;
+  Green28.Binary V ∧
+    Polynomial.natDegree V = 5 ∧
+      Polynomial.coeff V 0 = 1 ∧
+        Green28.Fair V ∧
+          (Green28.cut V fun x => x ≤ 5) = V ∧
+            Green28.down V 0 = V ∧
+              Green28.Fair (Green28.cut V fun x => x ≤ 5) ∧
+                Green28.Fair (Green28.down V 0) ∧ Polynomial.coeff F 5 = 2 ∧ ¬Green28.Binary F ∧ ¬Green28.Fair F
+Green28R15.first_positive_example :
+  let V := Green28R14.endpointBlock 7;
+  let F := V + Polynomial.X ^ 8 * V;
+  (Green28.cut V fun x => x ≤ 6) = 1 ∧
+    Green28.down V 1 = Polynomial.X ^ 6 ∧
+      Polynomial.coeff (Green28.down V 1) 0 = 0 ∧
+        (∀ (i : ℕ), Polynomial.coeff F i ≠ 0 ↔ i = 0 ∨ i = 7 ∨ i = 8 ∨ i = 15) ∧ Green28.Fair F
+Green28R15.controlAssignment : Green28R06.Atom → Bool
+Green28R15.relaxed_model : Std.Sat.CNF.eval Green28R15.controlAssignment (Green28R15.gapFormula 7 23 [15]) = true
+Green28R15.restored_hole_rejects :
+  Std.Sat.CNF.eval Green28R15.controlAssignment (Green28R15.gapFormula 7 23 [14, 15]) = false
+Green28R15.short_quartic {A B : Green28.Poly} (c : Green28R06.Normalized A B) (h : Polynomial.natDegree A ≤ 4) :
+  Green28.Binary A ∧ Green28.Binary B
+Green28R15.short_avoids_holes {A B : Green28.Poly} (c : Green28R06.Normalized A B) {hs : List ℕ}
+  (zero : ∀ z ∈ hs, Polynomial.coeff (A * B) z = 0) : Polynomial.natDegree A ∉ hs
+Green28R15.fair_of_ordered {N : ℕ} {hs : List ℕ}
+  (cases :
+    ∀ {A B : Green28.Poly},
+      Green28R06.Normalized A B →
+        Polynomial.natDegree A ≤ Polynomial.natDegree B →
+          Polynomial.natDegree A + Polynomial.natDegree B = N →
+            (∀ z ∈ hs, Polynomial.coeff (A * B) z = 0) → Green28.Binary A ∧ Green28.Binary B)
+  (F : Green28.Poly) (bf : Green28.Binary F) (unit : Polynomial.coeff F 0 = 1) (degree : Polynomial.natDegree F = N)
+  (zeros : ∀ z ∈ hs, Polynomial.coeff F z = 0) : Green28.Fair F
+Green28R15.reflected_gap {F : Green28.Poly} {N : ℕ} {hs : List ℕ} (bf : Green28.Binary F)
+  (unit : Polynomial.coeff F 0 = 1) (degF : Polynomial.natDegree F = N) (range : ∀ z ∈ hs, z ≤ N)
+  (zeros : ∀ z ∈ hs, Polynomial.coeff F (N - z) = 0)
+  (rule :
+    ∀ (G : Green28.Poly),
+      Green28.Binary G →
+        Polynomial.coeff G 0 = 1 → Polynomial.natDegree G = N → (∀ z ∈ hs, Polynomial.coeff G z = 0) → Green28.Fair G) :
+  Green28.Fair F
+Green28R15.initialRows (m n : ℕ) : Std.Sat.CNF Green28R06.Atom
+Green28R15.semanticParts (m n : ℕ) (hs : List ℕ) : List (Std.Sat.CNF Green28R06.Atom)
+Green28R15.join_semantic_parts (m n : ℕ) (hs : List ℕ) :
+  (Green28R15.semanticParts m n hs).join = Green28R15.gapFormula m n hs
+Green28R15.decode_groups (groups : List Green28R06.Chunked) (f : ℕ → Green28R06.Atom) :
+  Std.Sat.CNF.relabel f (Green28R06.numeric groups.join) =
+    (List.map (fun part => Std.Sat.CNF.relabel f (Green28R06.numeric part)) groups).join
+Green28R15.forbidden (m n : ℕ) (holes : List ℕ) : Std.Sat.CNF Green28R06.Atom
+Green28R15.gapFormula (m n : ℕ) (holes : List ℕ) : Std.Sat.CNF Green28R06.Atom
+Green28R15.forbidden_model {A B : Green28.Poly} (c : Green28R06.Normalized A B) (m n : ℕ) {hs : List ℕ}
+  (zero : ∀ z ∈ hs, Polynomial.coeff (A * B) z = 0) :
+  Green28R06.FormOK (Green28R06.meaning A B) (Green28R15.forbidden m n hs)
+Green28R15.factors_of_certificate {A B : Green28.Poly} (c : Green28R06.Normalized A B) {m n : ℕ} {hs : List ℕ}
+  (da : Polynomial.natDegree A = m) (db : Polynomial.natDegree B = n) (zero : ∀ z ∈ hs, Polynomial.coeff (A * B) z = 0)
+  (cert : (Green28R15.gapFormula m n hs).Unsat) : Green28.Binary A ∧ Green28.Binary B
+Green28R06.fair_through_twenty_one : Green28R02.FairThrough 21
+Green28R14.fifth_two_blocks_k (V W : Green28.Poly) (k : ℕ) (hk : 11 ≤ k) (dv : Polynomial.natDegree V = 2 * k - 5)
+  (dw : Polynomial.natDegree W = 2 * k - 5) (bv : Green28.Binary V) (bw : Green28.Binary W)
+  (v0 : Polynomial.coeff V 0 = 1) (w0 : Polynomial.coeff W 0 = 1) (one : Green28.Fair V ∨ Green28.Fair W)
+  (front : Green28.Fair (Green28.cut V fun x => x ≤ k)) (back : Green28.Fair (Green28.down W (k - 5))) :
+  Green28.Fair (V + Polynomial.X ^ (3 * k - 10) * W)
+'Green28R15.FifthGap05x20.data' does not depend on any axioms
+'Green28R15.FifthGap05x20.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap05x20.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap05x20.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap05x20.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap05x25.data' does not depend on any axioms
+'Green28R15.FifthGap05x25.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap05x25.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap05x25.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap05x25.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap05x30.data' does not depend on any axioms
+'Green28R15.FifthGap05x30.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap05x30.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap05x30.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap05x30.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap06x19.data' does not depend on any axioms
+'Green28R15.FifthGap06x19.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap06x19.decoded' does not depend on any axioms
+'Green28R15.FifthGap06x19.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap06x19.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap06x24.data' does not depend on any axioms
+'Green28R15.FifthGap06x24.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap06x24.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap06x24.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap06x24.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap06x29.data' does not depend on any axioms
+'Green28R15.FifthGap06x29.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap06x29.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap06x29.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap06x29.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap07x18.data' does not depend on any axioms
+'Green28R15.FifthGap07x18.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap07x18.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap07x18.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap07x18.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap07x23.data' does not depend on any axioms
+'Green28R15.FifthGap07x23.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap07x23.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap07x23.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap07x23.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap07x28.data' does not depend on any axioms
+'Green28R15.FifthGap07x28.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap07x28.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap07x28.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap07x28.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap08x17.data' does not depend on any axioms
+'Green28R15.FifthGap08x17.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap08x17.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap08x17.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap08x17.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap08x22.data' does not depend on any axioms
+'Green28R15.FifthGap08x22.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap08x22.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap08x22.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap08x22.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap08x27.data' does not depend on any axioms
+'Green28R15.FifthGap08x27.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap08x27.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap08x27.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap08x27.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap09x16.data' does not depend on any axioms
+'Green28R15.FifthGap09x16.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap09x16.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap09x16.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap09x16.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap09x21.data' does not depend on any axioms
+'Green28R15.FifthGap09x21.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap09x21.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap09x21.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap09x21.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap09x26.data' does not depend on any axioms
+'Green28R15.FifthGap09x26.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap09x26.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap09x26.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap09x26.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap10x15.data' does not depend on any axioms
+'Green28R15.FifthGap10x15.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap10x15.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap10x15.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap10x15.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap10x20.data' does not depend on any axioms
+'Green28R15.FifthGap10x20.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap10x20.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap10x20.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap10x20.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap10x25.data' does not depend on any axioms
+'Green28R15.FifthGap10x25.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap10x25.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap10x25.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap10x25.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap11x14.data' does not depend on any axioms
+'Green28R15.FifthGap11x14.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap11x14.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap11x14.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap11x14.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap11x19.data' does not depend on any axioms
+'Green28R15.FifthGap11x19.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap11x19.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap11x19.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap11x19.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap11x24.data' does not depend on any axioms
+'Green28R15.FifthGap11x24.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap11x24.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap11x24.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap11x24.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap12x18.data' does not depend on any axioms
+'Green28R15.FifthGap12x18.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap12x18.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap12x18.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap12x18.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap12x23.data' does not depend on any axioms
+'Green28R15.FifthGap12x23.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap12x23.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap12x23.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap12x23.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap13x17.data' does not depend on any axioms
+'Green28R15.FifthGap13x17.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap13x17.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap13x17.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap13x17.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap13x22.data' does not depend on any axioms
+'Green28R15.FifthGap13x22.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap13x22.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap13x22.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap13x22.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap14x21.data' does not depend on any axioms
+'Green28R15.FifthGap14x21.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap14x21.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap14x21.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap14x21.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap15x20.data' does not depend on any axioms
+'Green28R15.FifthGap15x20.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap15x20.decoded' depends on axioms: [propext]
+'Green28R15.FifthGap15x20.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.FifthGap15x20.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.fair_degree_twenty_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.fair_degree_twenty_five_reflected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.fair_degree_thirty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.fair_degree_thirty_reflected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.fair_degree_thirty_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.fair_degree_thirty_five_reflected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.small_positive_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.fifth_two_blocks_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.touching_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.first_positive_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.controlAssignment' does not depend on any axioms
+'Green28R15.relaxed_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.restored_hole_rejects' depends on axioms: [propext]
+'Green28R15.short_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.short_avoids_holes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.fair_of_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.reflected_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.initialRows' does not depend on any axioms
+'Green28R15.semanticParts' does not depend on any axioms
+'Green28R15.join_semantic_parts' depends on axioms: [propext]
+'Green28R15.decode_groups' depends on axioms: [propext]
+'Green28R15.forbidden' does not depend on any axioms
+'Green28R15.gapFormula' does not depend on any axioms
+'Green28R15.forbidden_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R15.factors_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R06.fair_through_twenty_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R14.fifth_two_blocks_k' depends on axioms: [propext, Classical.choice, Quot.sound]

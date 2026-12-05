@@ -1,0 +1,133 @@
+{
+  "review": "R13-R14 independent release audit",
+  "base": "7a850d39eafe8217bc00bc6464f77d5b65de7800",
+  "R13": "74f16b06741ab25d15101eda4cf519a6196d31ec",
+  "R14": "68b68a48c70b54d1b1c5a90c988917f8f93bca27",
+  "R14_tree": "2e6f2cbd35bbd7e01bad40d310c4b98c112be32e",
+  "archive_sha256": {
+    "Green28-R13-R14.bundle": "55dcea55359b715ef9bbfa539d656625d63812e791d5bb11ab350217c1015bed",
+    "Green28-R13-review.zip": "228602e07ffc6fcd970c613c21859d3e2cb0cf58035adab53b4069456c27860c",
+    "Green28-R14-review.zip": "6b0d3e418249c318c5c6c33406982488c2b4ad07365013fbeedb0dc211355cd3"
+  },
+  "independently_restored_commits": [
+    "74f16b06741ab25d15101eda4cf519a6196d31ec",
+    "68b68a48c70b54d1b1c5a90c988917f8f93bca27"
+  ],
+  "git_zip_original_equal": {
+    "R13": 33,
+    "R14": 32
+  },
+  "inner_manifest_payloads": {
+    "R13": 32,
+    "R14": 31
+  },
+  "both_zips_repacked_identically": true,
+  "restored_replay": {
+    "R13": "33 files including manifest; 14 successful module records; 100 types and axiom outputs; exact replay passed. Lean processes started: 0.",
+    "R14": "32 files including manifest; 13 successful module records; 75 types and axiom outputs; exact replay passed. Lean processes started: 0."
+  },
+  "reviewer_lean_processes_started": 0,
+  "exactly_matched_R14_historical_objects_and_source": {
+    "through_R10": 37,
+    "R11": 1,
+    "R13": 13,
+    "R12": 12
+  },
+  "R14_matching_preexisting_new_objects_and_transcripts": 13,
+  "R14_checked_types_and_transitive_axiom_outputs": 75,
+  "R14_public_theorems": 54,
+  "R14_private_theorems": 4,
+  "R14_named_definitions_abbreviations_structures": 17,
+  "main_theorem": "Green28R14.fifth_two_blocks_k",
+  "main_theorem_type_tail": "(V W : Green28.Poly) (k : ℕ) (hk : 11 ≤ k) (dv : Polynomial.natDegree V = 2 * k - 5)\n  (dw : Polynomial.natDegree W = 2 * k - 5) (bv : Green28.Binary V) (bw : Green28.Binary W)\n  (v0 : Polynomial.coeff V 0 = 1) (w0 : Polynomial.coeff W 0 = 1) (one : Green28.Fair V ∨ Green28.Fair W)\n  (front : Green28.Fair (Green28.cut V fun x => x ≤ k)) (back : Green28.Fair (Green28.down W (k - 5))) :\n  Green28.Fair (V + Polynomial.X ^ (3 * k - 10) * W)",
+  "main_transitive_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "R14_axiom_distribution": {
+    "propext, Classical.choice, Quot.sound": 64,
+    "": 4,
+    "propext, Quot.sound": 7
+  },
+  "old_recompilations_in_researcher_record": 0,
+  "recorded_max_successful_tree_commit_bytes": 491065344,
+  "resource_limit_bytes": 8589934592,
+  "boundary_rechecks": {
+    "long_contact": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "double_contact": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "empty_contact": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "zero_constant_high_window_at_k11": [
+    11
+  ],
+  "verification_scope": "Independent archive/object/source/transcript audit with exact arithmetic boundary replay. Researcher's Lean 4.12.0 success records were reused.",
+  "math_scope": "All g>=6 actual crossings with both original fair windows. Original blocks at k>=11 also require at least one entire block fair. No finite input. General conjecture remains open.",
+  "release_decision": "Approved for one public r13-r14 release retaining the two original commits.",
+  "published": {
+    "url": "https://github.com/mh436/Green28-Research/releases/tag/r13-r14",
+    "published_at_utc": "2026-12-05T11:36:33Z",
+    "public_main_commit": "68b68a48c70b54d1b1c5a90c988917f8f93bca27",
+    "public_tag_commit": "68b68a48c70b54d1b1c5a90c988917f8f93bca27",
+    "prior_tag_commit": "7a850d39eafe8217bc00bc6464f77d5b65de7800",
+    "anonymous_downloads_matched": [
+      {
+        "name": "Green28-R13-R14.bundle",
+        "bytes": 102688,
+        "sha256": "55dcea55359b715ef9bbfa539d656625d63812e791d5bb11ab350217c1015bed"
+      },
+      {
+        "name": "Green28-R13-R14.bundle.sha256",
+        "bytes": 89,
+        "sha256": "d25e1b706acdcd8b391da6c45a9b28dc5f37b29488411a8245ca06ad6cfd2fa9"
+      },
+      {
+        "name": "Green28-R13-review.zip",
+        "bytes": 60583,
+        "sha256": "228602e07ffc6fcd970c613c21859d3e2cb0cf58035adab53b4069456c27860c"
+      },
+      {
+        "name": "Green28-R13-review.zip.sha256",
+        "bytes": 89,
+        "sha256": "7d01ecd5854b3060bb29bfa84c720593ceda7d034f3d2b6953b256ad94a0839b"
+      },
+      {
+        "name": "Green28-R14-review.zip",
+        "bytes": 64538,
+        "sha256": "6b0d3e418249c318c5c6c33406982488c2b4ad07365013fbeedb0dc211355cd3"
+      },
+      {
+        "name": "Green28-R14-review.zip.sha256",
+        "bytes": 89,
+        "sha256": "d60e7a2e10af35806b67824cc2ae2085515233d8713f6fdf22ff0f6cfdd982d9"
+      }
+    ]
+  }
+}
