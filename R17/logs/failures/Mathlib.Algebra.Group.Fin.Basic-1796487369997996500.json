@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 1.109,
+  "key": "ae1d64d9e686fd01405f4fffa46125ce65551b08a12c4612de1160a92e5099da",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    39964319744,
+    157643911168
+  ],
+  "memory_before": [
+    68304142336,
+    40387837952,
+    158377594880
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    40759644160,
+    158344749056
+  ],
+  "module": "Mathlib.Algebra.Group.Fin.Basic",
+  "output": "c132d8eb34d9c486f2f654bda046f7c7a036392c46ac0ebe2af9c38ec9958802",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 229838848,
+  "source": "7cb6ddcbb47031c3eade4710fd27501741eecb1fe4cf57adbc7d98233382d517"
+}

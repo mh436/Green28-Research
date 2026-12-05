@@ -1,0 +1,5 @@
+<R17>\lean\PrimeSupport.lean:35:52: error: tactic 'assumption' failed
+m n : ℕ
+eq : m * n = 17
+mm : m ≤ 17
+⊢ 17 = m * n

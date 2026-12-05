@@ -1,0 +1,2 @@
+<R17>\lean\FractionEnds.lean:84:7: warning: unused variable `lt`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

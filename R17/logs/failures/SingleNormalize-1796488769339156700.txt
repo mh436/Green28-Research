@@ -1,0 +1,1 @@
+<R17>\lean\SingleNormalize.lean:55:8: error: invalid constructor ⟨...⟩, insufficient number of arguments, constructs 'Green28R06.Normalized.mk' has #7 explicit fields, but only #6 provided

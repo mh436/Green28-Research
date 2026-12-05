@@ -1,0 +1,15 @@
+# A lower bound from folding one diameter
+
+Let finite \(X,Y\subset\mathbb N\) contain 0. Write \(D=\max X>\max Y\) and \(S=X+Y\). Assume the only representation of \(D\) is \(D+0\). Define \(O=\{z\in S:D+z\in S\}\). Then
+\[
+ |S|\ \ge\ |X|+|Y|+|O|-2,\qquad Y\subseteq O.
+\]
+In particular \(s\ge r+2c-2\) with \(r=|X|,c=|Y|\). Equality in the last inequality forces \(O=Y\).
+
+**The cyclic step.** Reduce \(X,Y\) modulo \(D\). The reduced sets \(A,B\) have sizes \(r-1,c\), respectively. To see uniqueness of \(0\) in \(A+B\), choose representatives \(x\in X\setminus\{D\}\), \(y\in Y\). If \(x+y\equiv0\bmod D\), the integer sum is 0 or \(D\). The former gives \(x=y=0\); the latter contradicts the hypothesis since \(x<D\). The Scherk–Kemperman unique-representation bound gives \(|A+B|\ge(r-1)+c-1\). Every integer sum is less than \(2D\). Each occupied residue has a second lift exactly when its lower lift lies in \(O\), hence \(|S|=|A+B|+|O|\). The endpoint rows of \(X\) supply both \(y\) and \(D+y\) for each \(y\in Y\).
+
+**Proof of the classical bound used here.** In any abelian group let finite \(A,B\) contain zero and let \(a+b=0\) in \(A\times B\) force \(b=0\). Induct on \(|B|\). The assertion is exact if \(B=\{0\}\). Otherwise some \(e\in A\) has \(e+B\not\subseteq A\). If every such translate were contained, any nonzero \(b\in B\) would give \(A+b=A\) by finiteness and yield a second representation of zero. Set \(U=A\cup(e+B)\), \(V=\{b\in B:e+b\in A\}\). Then \(0\in U,V\), \(|U|+|V|=|A|+|B|\), \(|V|<|B|\). A sum \((e+q)+v\) can be written \((e+v)+q\), so \(U+V\subseteq A+B\). If such a sum vanishes, uniqueness first gives \(q=0\) and then \(v=0\). Sums using \(a\in A\) keep the original uniqueness. Induction gives \(|A+B|\ge |U+V|\ge |A|+|B|-1\). The group theorem is classical. [Scherk and Kemperman, 1954](https://doi.org/10.4153/CJM-1954-024-4)
+
+**Real factorizations.** After normalization the endpoint coefficients are one. The pair \((D,0)\) consumes the entire coefficient at \(D\), so the uniqueness assumption holds. If the two positive degrees are equal, the two opposing unit pairs already collide. Nonnegativity identifies the product support with the sumset. For size classification put \(r\le c\) by cardinality. The weaker of the two diameter orientations gives \(c+2r\le s+2\). This last choice is valid even when the shorter-diameter side has more terms.
+
+**Boundaries.** With \(r=2\), separated copies of \(Y\) give equality even with both opposing corner sums unique. The example \(X=\{0,1,6\}\), \(Y=\{0,1,2,4\}\) illustrates the difference between the two orderings. For \(r,c\ge3,\ D\le11\), exact enumeration checks 75,328 examples with the long corner unique; 767 reach equality. With both opposing corners unique there are 16,062 configurations and zero equalities in this range. A second enumeration checks the cyclic step on 3,279 cases through group order eight. The separate paper proof for two unique corners uses Kemperman's inverse theorem. [Strict inequality and verification boundary](strict-diameter.md)

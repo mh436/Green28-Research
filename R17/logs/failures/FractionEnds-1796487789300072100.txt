@@ -1,0 +1,44 @@
+<R17>\lean\FractionEnds.lean:11:37: error: function expected at
+  revAt_invol
+term has type
+  (revAt ?m.252) ((revAt ?m.252) ?m.253) = ?m.253
+<R17>\lean\FractionEnds.lean:51:15: error: unexpected identifier; expected ')', ',' or ':'
+<R17>\lean\FractionEnds.lean:32:21: error: tactic 'rewrite' failed, equality or iff proof expected
+  False
+A B : Poly
+t : ℕ
+H : Single A B t
+z : 0 ∈ support B
+e : ∑ j ∈ fiber (units A) (fracs B) t, coeff B j + coeff A t = 1
+h : ¬(fiber (units A) (fracs B) t).Nonempty
+⊢ False
+<R17>\lean\FractionEnds.lean:50:40: error: type mismatch
+  h✝
+has type
+  ∀ (A B : Poly), Nonneg A → Nonneg B → ∀ {i j : ℕ}, coeff A i ≠ 0 → coeff B j ≠ 0 → coeff (A * B) (i + j) ≠ 0 : Prop
+but is expected to have type
+  ¬coeff (A * B) y = 0 : Prop
+<R17>\lean\FractionEnds.lean:27:59: error: unsolved goals
+case intro.intro.intro.intro
+A B : Poly
+t : ℕ
+H : Single A B t
+z : 0 ∈ support B
+e : ∑ j ∈ fiber (units A) (fracs B) t, coeff B j + coeff A t = 1
+a : ℕ
+ha : a ∈ fiber (units A) (fracs B) t
+hj : a ∈ fracs B
+b : ℕ
+left✝ : b ∈ units A
+eb : b + a = t
+y : ℕ := (fracs B).min' ⋯
+hy : y ∈ fracs B
+low : ∀ j ∈ fracs B, y ≤ j
+yl : y ≤ t
+yf : coeff B y ≠ 0 ∧ coeff B y ≠ 1
+positive : 0 < y
+eq : coeff (A * B) y = coeff A 0 * coeff B y + coeff A y * coeff B 0
+bit : coeff (A * B) y = 1
+⊢ t ∈ fracs B ∧ coeff B t = 1 - coeff A t ∧ ∀ j ∈ fracs B, t ≤ j
+<R17>\lean\FractionEnds.lean:89:9: warning: unused variable `u`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

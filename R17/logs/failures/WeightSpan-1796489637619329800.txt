@@ -1,0 +1,2 @@
+<R17>\lean\WeightSpan.lean:46:20: error: unknown identifier 'exists_pow_lt_of_lt_one'
+<R17>\lean\WeightSpan.lean:46:9: error: rcases tactic failed: x✝ : ?m.4966 is not an inductive datatype

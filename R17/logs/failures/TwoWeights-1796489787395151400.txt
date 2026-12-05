@@ -1,0 +1,116 @@
+<R17>\lean\TwoWeights.lean:18:21: error: unknown tactic
+<R17>\lean\TwoWeights.lean:18:4: error: unsolved goals
+case inl
+A B : Poly
+t : ℕ
+H : Single A B t
+y : ℝ
+a b i j : ℤ
+jp : 0 < j
+pos : 0 < ↑j
+w : ℝ
+hx : 0 < w
+pair : weightValues B = {w, y}
+linear : ↑a * w + ↑b * y = 0
+rel : ↑i * w + ↑j * y = 0
+⊢ w = ↑j * (w / ↑j)
+<R17>\lean\TwoWeights.lean:12:68: error: unsolved goals
+case inr
+A B : Poly
+t : ℕ
+H : Single A B t
+x : ℝ
+hx : 0 < x
+a b i j : ℤ
+jp : 0 < j
+pos : 0 < ↑j
+w : ℝ
+pair : weightValues B = {x, w}
+linear : ↑a * x + ↑b * w = 0
+rel : ↑i * x + ↑j * w = 0
+⊢ ∃ k, w = ↑k * (x / ↑j)
+<R17>\lean\TwoWeights.lean:10:58: error: unsolved goals
+A B : Poly
+t : ℕ
+H : Single A B t
+x y : ℝ
+hx : 0 < x
+pair : weightValues B = {x, y}
+a b : ℤ
+linear : ↑a * x + ↑b * y = 0
+no : ∀ (i j : ℤ), 0 < j → ↑i * x + ↑j * y = 0 → False
+⊢ a = 0 ∧ b = 0
+<R17>\lean\TwoWeights.lean:92:82: error: unexpected token '·'; expected ')', ',' or ':'
+<R17>\lean\TwoWeights.lean:91:38: error: type mismatch
+  eq_of_subset_of_card_le ?m.19248
+has type
+  (weightValues B).card ≤ {u, v}.card → {u, v} = weightValues B : Prop
+but is expected to have type
+  weightValues B = {u, v} : Prop
+<R17>\lean\TwoWeights.lean:92:36: error: unsolved goals
+case inl
+A B : Poly
+t : ℕ
+H : Single A B t
+card : (weightValues B).card = 2
+u : ℝ := coeff A t
+v : ℝ := 1 - u
+up : 0 < u
+vp : 0 < v
+ft : t ∈ fracs B
+wf : coeff B t = 1 - coeff A t
+right✝ : ∀ j ∈ fracs B, t ≤ j
+p : ℕ
+fp : p ∈ fracs B
+wp : coeff B p = coeff A t
+ut : u ∈ weightValues B
+vt : v ∈ weightValues B
+ne : u ≠ v
+z : ℝ
+hz : z ∈ {u, v}
+h : z = u
+⊢ z ∈ weightValues B
+
+case inr
+A B : Poly
+t : ℕ
+H : Single A B t
+card : (weightValues B).card = 2
+u : ℝ := coeff A t
+v : ℝ := 1 - u
+up : 0 < u
+vp : 0 < v
+ft : t ∈ fracs B
+wf : coeff B t = 1 - coeff A t
+right✝ : ∀ j ∈ fracs B, t ≤ j
+p : ℕ
+fp : p ∈ fracs B
+wp : coeff B p = coeff A t
+ut : u ∈ weightValues B
+vt : v ∈ weightValues B
+ne : u ≠ v
+z : ℝ
+hz : z ∈ {u, v}
+h : z ∈ {v}
+⊢ z ∈ weightValues B
+<R17>\lean\TwoWeights.lean:80:33: error: unsolved goals
+case intro.intro.intro.intro
+A B : Poly
+t : ℕ
+H : Single A B t
+card : (weightValues B).card = 2
+u : ℝ := coeff A t
+v : ℝ := 1 - u
+up : 0 < u
+vp : 0 < v
+ft : t ∈ fracs B
+wf : coeff B t = 1 - coeff A t
+right✝ : ∀ j ∈ fracs B, t ≤ j
+p : ℕ
+fp : p ∈ fracs B
+wp : coeff B p = coeff A t
+ut : u ∈ weightValues B
+vt : v ∈ weightValues B
+ne : u ≠ v
+pair : weightValues B = {u, v}
+⊢ coeff A t ^ 2 + coeff A t = 1

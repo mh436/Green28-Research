@@ -1,0 +1,40 @@
+<R17>\lean\WeightRelation.lean:113:4: error: linarith failed to find a contradiction
+case h1.h
+A B : Poly
+t : ℕ
+H : Single A B t
+T : Finset ℝ := weightValues B
+u : ℝ := coeff A t
+v : ℝ := 1 - u
+no : ¬∃ c, (∃ z ∈ T, c z ≠ 0) ∧ ∑ x ∈ T, ↑(c x) * x = 0
+i : ℕ
+fi : i ∈ fracs B
+wi : coeff B i = coeff A t
+ut : u ∈ T
+vt : v ∈ T
+uv : u + v = 1
+N M : ℝ → ℕ
+lhs : ℝ → ℤ := fun x => ↑(N x) + ↑(M x)
+rhs : ℝ → ℤ := fun x => Green28R17.atom u x + (Green28R17.atom v x + Green28R17.atom v x)
+eq : ∑ x ∈ T, ↑(lhs x) * x = ∑ x ∈ T, ↑(rhs x) * x
+K : Finset ℝ := {u, v}
+sub : K ⊆ T
+nul : ∀ {x : ℝ}, x ∈ T → x ∉ K → N x = 0
+small : ∑ x ∈ K, ↑(N x) * x = ∑ x ∈ T, ↑(N x) * x
+hN : ∑ x ∈ K, ↑(N x) * x + u * u = 1
+p q : ℤ
+quad : u ^ 2 = ↑p + ↑q * u
+z : ℝ
+hz : z ∈ T
+zout : z ∉ K
+a b : ℤ
+coords : z = ↑a + ↑b * u
+g : ℝ → ℤ := fun x => (a + b) * Green28R17.atom u x + a * Green28R17.atom v x
+hu : ∑ x ∈ T, ↑(Green28R17.atom u x) * x = u
+hv : ∑ x ∈ T, ↑(Green28R17.atom v x) * x = v
+hM : ∑ x ∈ T, ↑↑(M x) * x + u * v = 1
+a✝ :
+  z <
+    ∑ x ∈ T, (↑a * (↑(Green28R17.atom u x) * x) + ↑b * (↑(Green28R17.atom u x) * x) + ↑a * (↑(Green28R17.atom v x) * x))
+⊢ False
+failed

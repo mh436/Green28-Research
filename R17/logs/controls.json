@@ -1,0 +1,247 @@
+{
+  "cyclic": {
+    "max_group_order": 8,
+    "unique_zero_cases": 3279
+  },
+  "diameter_sizes": {
+    "17": [
+      30,
+      25,
+      35
+    ],
+    "18": [
+      36,
+      29,
+      41
+    ]
+  },
+  "fold": {
+    "both_opposite_corners_unique": 16062,
+    "fold_bound_equality": 767,
+    "unique_long_corner": 75328
+  },
+  "frontier_totals": {
+    "dual": 2293,
+    "flags": 406,
+    "positive_gap_obstructions": 1764628,
+    "prefixes": 758819,
+    "realizable": 2
+  },
+  "full_classes": [
+    {
+      "X": [
+        0,
+        3,
+        5,
+        7
+      ],
+      "Y": [
+        0,
+        3,
+        5,
+        6,
+        9,
+        11,
+        13,
+        15
+      ],
+      "complete_classes": [
+        [
+          3,
+          [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        ],
+        [
+          8,
+          [
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              3
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "X": [
+        0,
+        2,
+        4,
+        7
+      ],
+      "Y": [
+        0,
+        2,
+        4,
+        6,
+        9,
+        10,
+        12,
+        15
+      ],
+      "complete_classes": [
+        [
+          17,
+          [
+            [
+              2,
+              15
+            ],
+            [
+              7,
+              10
+            ]
+          ]
+        ],
+        [
+          14,
+          [
+            [
+              2,
+              12
+            ],
+            [
+              4,
+              10
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "handoff_replayed": true,
+  "negative_controls": [
+    "empty dual rejected",
+    "zero gaps rejected"
+  ],
+  "primitive_shapes": [
+    {
+      "equations": 20,
+      "primitive_gaps": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "rank": 15,
+      "variables": 16
+    },
+    {
+      "equations": 20,
+      "primitive_gaps": [
+        3,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "rank": 15,
+      "variables": 16
+    }
+  ],
+  "seventeen_positive_examples": [
+    {
+      "card": 17,
+      "degree": 33,
+      "scale": 2,
+      "shift": 0
+    },
+    {
+      "card": 17,
+      "degree": 318,
+      "scale": 19,
+      "shift": 13
+    },
+    {
+      "card": 17,
+      "degree": 16188,
+      "scale": 1009,
+      "shift": 43
+    }
+  ],
+  "singular_matrix_example": {
+    "equal_endpoint_weights": "1-u",
+    "matrix": "u I + adjacency(C10)",
+    "nonzero_kernel_vector": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "relation": "u^2 + u - 1 = 0, 0 < u < 1"
+  },
+  "terminal_systems": 1995,
+  "terminal_uses": 2295,
+  "triangle_example_support_size": 32
+}

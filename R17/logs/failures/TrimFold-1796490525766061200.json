@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 12.485,
+  "key": "48de0e92c55d4d732bdf9ed556f056b3bc44379d608b4f18a36c873319e39032",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    38925422592,
+    155254587392
+  ],
+  "memory_before": [
+    68304142336,
+    38893604864,
+    155227000832
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38893887488,
+    155227000832
+  ],
+  "module": "TrimFold",
+  "output": "1dd51f63eb1230ad188f66cb77adebd5ef921cfaf007f5810fe45753890d89d2",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 227913728,
+  "source": "138d4cea6f1f6887c5049153c90974a4393611d2b8589f095989e249606a7979"
+}

@@ -1,0 +1,4 @@
+<R17>\lean\InteriorPartners.lean:43:6: error: invalid field 'ne_zero', the environment does not contain 'Eq.ne_zero'
+  Monic.coeff_natDegree H.ma
+has type
+  coeff A (natDegree A) = 1

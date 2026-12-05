@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 15.015,
+  "key": "6151747d90adcf4578c7cfe372952fb61575ef50f2f4a596b4c4d712ed2dbfd6",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    38058917888,
+    153771741184
+  ],
+  "memory_before": [
+    68304142336,
+    38039805952,
+    153826889728
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38039748608,
+    153826889728
+  ],
+  "module": "WeightRelation",
+  "output": "5325adfa6686fcbf78bcc56444616c014b0bb49585248a9a2ed1895b9d30cdc8",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 242065408,
+  "source": "03125c409b47d361fe021b7ec1b2f0ad6dfba34a670d1b1642a58f4971082d93"
+}

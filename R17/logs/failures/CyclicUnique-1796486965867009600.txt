@@ -1,0 +1,15 @@
+<R17>\lean\CyclicUnique.lean:43:54: error: invalid `▸` notation, expected result type of cast is 
+  p ∈ V
+however, the equality 
+  eq
+of type 
+  filter (fun b => e + b ∈ A) B = B
+does not contain the expected result type on either the left or the right hand side
+<R17>\lean\CyclicUnique.lean:49:47: error: application type mismatch
+  And.intro hb
+argument
+  hb
+has type
+  e + b ∈ E : Prop
+but is expected to have type
+  b ∈ B : Prop

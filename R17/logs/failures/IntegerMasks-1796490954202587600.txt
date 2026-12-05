@@ -1,0 +1,20 @@
+<R17>\lean\IntegerMasks.lean:33:2: error: unsolved goals
+case a.inl.inl
+B : Poly
+u v : ℝ
+pair : weightValues B = {u, v}
+i : ℕ
+ne f : True
+z : ¬u = 1
+e : True
+⊢ ¬u = 1
+
+case a.inl.inr
+B : Poly
+u v : ℝ
+pair : weightValues B = {u, v}
+i : ℕ
+ne f : True
+z : ¬v = 1
+e : True
+⊢ ¬v = 1

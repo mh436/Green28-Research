@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 11.89,
+  "key": "fef978a658dd4c40da497b39d46c95e7d146d5590c8e5d6dbe8ebef1d7e55f58",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    40848183296,
+    157597765632
+  ],
+  "memory_before": [
+    68304142336,
+    41602478080,
+    158823768064
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    41602424832,
+    158823768064
+  ],
+  "module": "FractionRows",
+  "output": "b2f09657e0573d8c46a1e59828d222750806d69f200e24a35964b3bbd9eb766b",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 219074560,
+  "source": "41e8c462e8f4d55d613295d4d6c79b6dc994d09ab580f1dfaa542d184cf2f7fe"
+}

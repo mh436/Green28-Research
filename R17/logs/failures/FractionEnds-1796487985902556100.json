@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 11.609,
+  "key": "35731eb304678b127ad14f20bfe2d191ff57bc0da6f8e7330e868e9c04c072c5",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    38929752064,
+    155010400256
+  ],
+  "memory_before": [
+    68304142336,
+    38899286016,
+    154986631168
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38899216384,
+    154986631168
+  ],
+  "module": "FractionEnds",
+  "output": "28bcfa2db1a995a0ee932ced62b4856e89538a4be0e8df0dab8ca9c7aec3219b",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 259948544,
+  "source": "c74d328cb6741cd26df8afa4195a93756b27660fc121227b2a6f808f62fcb6ab"
+}

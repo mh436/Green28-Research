@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 10.75,
+  "key": "1ebf49fa912959290d1491e8a4b8f7fd706399ed9c36f6c4b5d29ad4d208f206",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    38672564224,
+    154572558336
+  ],
+  "memory_before": [
+    68304142336,
+    38611591168,
+    154599555072
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38611537920,
+    154599555072
+  ],
+  "module": "SingleNormalize",
+  "output": "0230d786f550ac15db8d5d2bf6f7994cd48a6fa79ca5481ab3df6b8f113a6059",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 231854080,
+  "source": "e09e0428a083d3ae7fd450ecfa0bbe7e5d4fd6b80fcd11e9b3ca4ccbf9c05acf"
+}

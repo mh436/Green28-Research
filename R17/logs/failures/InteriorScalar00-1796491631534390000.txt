@@ -1,0 +1,6 @@
+<R17>\lean\InteriorScalar00.lean:10:7: warning: unused variable `nz2`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R17>\lean\InteriorScalar00.lean:142:7: warning: unused variable `nz2`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R17>\lean\InteriorScalar00.lean:274:7: warning: unused variable `nz2`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

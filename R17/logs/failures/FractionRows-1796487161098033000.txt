@@ -1,0 +1,95 @@
+<R17>\lean\FractionRows.lean:23:25: warning: unused variable `i`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R17>\lean\FractionRows.lean:51:29: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  ∑ ij ∈ antidiagonal ?n, ?f ij.1 ij.2
+A B : Poly
+n : ℕ
+⊢ ∑ x ∈ antidiagonal n, coeff B x.1 * coeff A x.2 = ∑ j ∈ support B, if j ≤ n then coeff B j * coeff A (n - j) else 0
+<R17>\lean\FractionRows.lean:59:47: error: unexpected token 'extends'; expected command
+<R17>\lean\FractionRows.lean:66:69: error: invalid field 'sole', the environment does not contain 'Green28R17.Single.sole'
+  H
+has type
+  Single A B t
+<R17>\lean\FractionRows.lean:66:69: error: tactic 'rewrite' failed, equality or iff proof expected
+  ?m.10042
+A B : Poly
+t : ℕ
+H : Single A B t
+⊢ t ∈ fracs A
+<R17>\lean\FractionRows.lean:67:50: error: invalid field 'ha', the environment does not contain 'Green28R17.Single.ha'
+  H
+has type
+  Single A B t
+<R17>\lean\FractionRows.lean:68:47: error: invalid field 'toNormalized', the environment does not contain 'Green28R17.Single.toNormalized'
+  H
+has type
+  Single A B t
+<R17>\lean\FractionRows.lean:72:6: error: invalid field 'sole', the environment does not contain 'Green28R17.Single.sole'
+  H
+has type
+  Single A B t
+<R17>\lean\FractionRows.lean:72:6: error: tactic 'rewrite' failed, equality or iff proof expected
+  ?m.10952
+A B : Poly
+t : ℕ
+H : Single A B t
+a : ℕ
+ne : a ≠ t
+nz : coeff A a ≠ 0
+h : ¬coeff A a = 1
+m : a ∈ fracs A
+⊢ False
+<R17>\lean\FractionRows.lean:79:25: error: invalid field notation, type is not of the form (C ...) where C is a constant
+  e
+has type
+  i = t → False
+<R17>\lean\FractionRows.lean:79:4: error: unsolved goals
+case pos
+A B : Poly
+t : ℕ
+H : Single A B t
+i : ℕ
+e : ¬i = t
+nz : coeff A i = 0
+⊢ 0 = if t = i then coeff A t else 0
+<R17>\lean\FractionRows.lean:80:34: error: invalid field notation, type is not of the form (C ...) where C is a constant
+  e
+has type
+  i = t → False
+<R17>\lean\FractionRows.lean:80:4: error: unsolved goals
+case neg
+A B : Poly
+t : ℕ
+H : Single A B t
+i : ℕ
+e : ¬i = t
+nz : ¬coeff A i = 0
+⊢ t = i → coeff A t = 0
+<R17>\lean\FractionRows.lean:96:3: error: invalid field 'bits', the environment does not contain 'Green28R17.Single.bits'
+  H
+has type
+  Single A B t
+<R17>\lean\FractionRows.lean:105:33: error: invalid field 'ha', the environment does not contain 'Green28R17.Single.ha'
+  H
+has type
+  Single A B t
+<R17>\lean\FractionRows.lean:105:38: error: invalid field 'hb', the environment does not contain 'Green28R17.Single.hb'
+  H
+has type
+  Single A B t
+<R17>\lean\FractionRows.lean:105:43: error: invalid field 'bits', the environment does not contain 'Green28R17.Single.bits'
+  H
+has type
+  Single A B t
+<R17>\lean\FractionRows.lean:121:34: error: invalid field 'ha', the environment does not contain 'Green28R17.Single.ha'
+  H
+has type
+  Single A B t
+<R17>\lean\FractionRows.lean:121:39: error: invalid field 'hb', the environment does not contain 'Green28R17.Single.hb'
+  H
+has type
+  Single A B t
+<R17>\lean\FractionRows.lean:121:44: error: invalid field 'bits', the environment does not contain 'Green28R17.Single.bits'
+  H
+has type
+  Single A B t

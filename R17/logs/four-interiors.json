@@ -1,0 +1,11 @@
+{
+  "checked_with": "integer permutation determinants at 7 distinct points and exact polynomial identities",
+  "distinct_common_factor_lists": 23,
+  "distinct_polynomial_pairs": 2801,
+  "endpoint_subsets_per_matrix": 15,
+  "interior_columns": 4,
+  "labeled_systems": 36015,
+  "matrices": 2401,
+  "negative_control": "corrupted Bezout multiplier rejected",
+  "proof_level": "external exact computation"
+}

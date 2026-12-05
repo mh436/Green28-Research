@@ -1,0 +1,117 @@
+{
+  "Case03x12K17Base0-1796488559371552500": {
+    "portable_sha256": "a69b42345b6b6c93edf0fab61070eaafa0e7290e130b0a4aea121b66d9915643",
+    "raw_bytes": 4320,
+    "raw_sha256": "ebd78110842d2cddbc5ec292a750b9c0a674855de88d61b5f4e81f8796418636"
+  },
+  "CyclicUnique-1796486965867009600": {
+    "portable_sha256": "4564c8678c02adefc6bef1dd6b78a8159b2183dbdec218c80bd0bf8546ac5987",
+    "raw_bytes": 565,
+    "raw_sha256": "524b7667c902dab1e7413bcdbd2cd680b62c2dccb7106a1633e83195a2daa2af"
+  },
+  "FourScalars-1796487924422450700": {
+    "portable_sha256": "8dc0441976d9378943a2aaf2417573c4a017bb6482f9721ba95299043a60e3ab",
+    "raw_bytes": 3187,
+    "raw_sha256": "875eea479a538b9b5073cbdf256e41af79eef0c601ad3d8e3653c47158083191"
+  },
+  "FourScalars-1796488076349169200": {
+    "portable_sha256": "e08dcf573bf9d5aef44177f5ec1ad87a94b279c1e61c8489fd14ec799b38b3a4",
+    "raw_bytes": 3708,
+    "raw_sha256": "6469f192df68f8a50095db57e3015b0e19e3c813f1f873b9e951dbfa569993d5"
+  },
+  "FractionEnds-1796487789300072100": {
+    "portable_sha256": "8bc7863c02351738e2c73815a0db0d7c0ff9be14cb51cc79776c1a592d23bb7e",
+    "raw_bytes": 1954,
+    "raw_sha256": "5bd5db83b1ef1dbd3d72a441c62101e2990409123a8c56b23e33ebd3bcd88c24"
+  },
+  "FractionEnds-1796487985902556100": {
+    "portable_sha256": "554540084074d7e9db2d6cd544e103f58f1636a190491997467fccc87a0b619d",
+    "raw_bytes": 207,
+    "raw_sha256": "28bcfa2db1a995a0ee932ced62b4856e89538a4be0e8df0dab8ca9c7aec3219b"
+  },
+  "FractionRows-1796487161098033000": {
+    "portable_sha256": "93a3fbce1a2bb5845fd9f9847eec5bf18a3861948263f97f8384036b7b7b5129",
+    "raw_bytes": 4491,
+    "raw_sha256": "b412b7fbfc80239684c8977cec3f7dcbf133beaa67a782f4bf474bf48807c0ec"
+  },
+  "FractionRows-1796487262910112000": {
+    "portable_sha256": "d32c2094e3798dcb98c3806b2e8cde45772d51662b159dc8e2888fb6553c332a",
+    "raw_bytes": 429,
+    "raw_sha256": "b2f09657e0573d8c46a1e59828d222750806d69f200e24a35964b3bbd9eb766b"
+  },
+  "IntegerMasks-1796490954202587600": {
+    "portable_sha256": "e0a82ba567a85c00aaa58d1265d4667ddf77e0ad108f2d250ce4f366e0952785",
+    "raw_bytes": 355,
+    "raw_sha256": "16bb96aeb5ef20e53c5be20635f2f6d748c6dfeaf4bb36729363bc11d6ec51a5"
+  },
+  "InteriorPartners-1796491448527907800": {
+    "portable_sha256": "0dc0ec4c86cd9cce04c5e60f2625d9eb874602fd70484a6fa418e7ef305a929b",
+    "raw_bytes": 244,
+    "raw_sha256": "fcc13ce31318a47fe272aabaee898102f015871d25f1644b20a9c58e834c2efb"
+  },
+  "InteriorScalar00-1796491631534390000": {
+    "portable_sha256": "98ab5706c0d4f84bbafd07b684152d5e36fd71603eb9fae27f516929054e5950",
+    "raw_bytes": 638,
+    "raw_sha256": "8435e9ca5cda168a77a14bb405c554be307fc8508f91cbed797caaaa0bc00b4b"
+  },
+  "InteriorScalar01-1796491737188195300": {
+    "portable_sha256": "732f88c30f271622fb810af7e8fa9dd19c51f16d559bd056216650a78d3879d1",
+    "raw_bytes": 635,
+    "raw_sha256": "f39fc0fde5614dd30debbfbcfb97e4f41bb45af2fc82e64aaabfe45a91eac21f"
+  },
+  "Mathlib.Algebra.Group.Fin.Basic-1796487369997996500": {
+    "portable_sha256": "1252dd627e3c18442f52c86253937e24cca2648063f0c94a8a676cb728c38041",
+    "raw_bytes": 332,
+    "raw_sha256": "c132d8eb34d9c486f2f654bda046f7c7a036392c46ac0ebe2af9c38ec9958802"
+  },
+  "PrimeSupport-1796489163606814200": {
+    "portable_sha256": "57616b58662583d723d92779efccfd6090730c2581a63f32360204ca99e0a8c5",
+    "raw_bytes": 319,
+    "raw_sha256": "952ffad589e8ff106d78185b9a32cc273add82c6b798c74575669ace472c3254"
+  },
+  "PrimeSupport-1796489239331826500": {
+    "portable_sha256": "43f9395a301db29a83dfd2cb4e09c69f7323a5f719749f6d5bfe4ee1d065ee69",
+    "raw_bytes": 186,
+    "raw_sha256": "830f2a27cb9cad0a323a88d1e753f82d135273debdce8596913c42619476f805"
+  },
+  "SingleFive-1796488252065156900": {
+    "portable_sha256": "240a6bf4a59b42ad027ca48fac24534ba0654d2c33764f0e5769063ac633fd0a",
+    "raw_bytes": 446,
+    "raw_sha256": "6ba754decf78dc345d25649a28f656e88026ab91003c11783f8da6146ebcb6ee"
+  },
+  "SingleNormalize-1796488769339156700": {
+    "portable_sha256": "bdeded194f256c20a3d066785f91822856217abcb1d0b262ad6a2a04e6083fe3",
+    "raw_bytes": 254,
+    "raw_sha256": "0230d786f550ac15db8d5d2bf6f7994cd48a6fa79ca5481ab3df6b8f113a6059"
+  },
+  "TrimFold-1796490525766061200": {
+    "portable_sha256": "6792d8f1ed311aa945c9a4046f3ac3edd14c121bad46e17a679f9b26f8a8a9fd",
+    "raw_bytes": 721,
+    "raw_sha256": "1dd51f63eb1230ad188f66cb77adebd5ef921cfaf007f5810fe45753890d89d2"
+  },
+  "TwoWeights-1796489787395151400": {
+    "portable_sha256": "e3e6e3cf580f70550238b8fa84b02ce7e266e5d72606b2f5fdb205aa1a48b560",
+    "raw_bytes": 3083,
+    "raw_sha256": "affabfdd244672cdc1ad9f563ff032a55f53ae3cb2bb46e2cb23446bec8a165d"
+  },
+  "TwoWeights-1796489852773826700": {
+    "portable_sha256": "e56c7edb779d57ad2e3fc640636a5d7407a72280b5e0869a42529b67e529bd80",
+    "raw_bytes": 1792,
+    "raw_sha256": "a780252c839294d59bdb45d92c3bf6463a5f27e729b09cd483e252698fc6e496"
+  },
+  "WeightRelation-1796493630462649400": {
+    "portable_sha256": "b84a7805b7cf9d765b792de00324b398584204865c8348c9c5dd1af83f9a7908",
+    "raw_bytes": 1370,
+    "raw_sha256": "5325adfa6686fcbf78bcc56444616c014b0bb49585248a9a2ed1895b9d30cdc8"
+  },
+  "WeightRing-1796493421827550300": {
+    "portable_sha256": "e28da3b10f099c1753b59e5b107c6ce44584adcd0d5aa568cb9294d7d639d776",
+    "raw_bytes": 308,
+    "raw_sha256": "a6cac42c23b3d8488e3b2b519974499a599cfbfaac17907a8cfcba18f1e46831"
+  },
+  "WeightSpan-1796489637619329800": {
+    "portable_sha256": "a6dd3126fec37e511be513d133909e6b17a41ca5de54665d024e34549ce8fc5b",
+    "raw_bytes": 314,
+    "raw_sha256": "9ea081b4e268b4e9c2b1e2f5ca26ac80c7f91b9696bcd10a3a45ba8858e19b71"
+  }
+}

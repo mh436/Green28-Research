@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 17.313,
+  "key": "5007be33910f4ea20084f11e2599416ca60e0653c00f935f8526d497e9203712",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    38912167936,
+    155058421760
+  ],
+  "memory_before": [
+    68304142336,
+    38949212160,
+    155070418944
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38822649856,
+    155027058688
+  ],
+  "module": "SingleFive",
+  "output": "6ba754decf78dc345d25649a28f656e88026ab91003c11783f8da6146ebcb6ee",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 257433600,
+  "source": "aab8017e168d1ed784ccd81049d7050290ff26dc127e3f4de8ed4d48db9890ea"
+}

@@ -1,0 +1,52 @@
+<R17>\lean\FourScalars.lean:36:79: warning: 'exfalso' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+<R17>\lean\FourScalars.lean:36:87: warning: 'linarith' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+<R17>\lean\FourScalars.lean:36:79: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+<R17>\lean\FourScalars.lean:36:87: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+<R17>\lean\FourScalars.lean:54:49: error: (deterministic) timeout at `elaborator`, maximum number of heartbeats (200000) has been reached
+Use `set_option maxHeartbeats <num>` to set the limit.
+Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<R17>\lean\FourScalars.lean:54:49: error: (deterministic) timeout at `elaborator`, maximum number of heartbeats (200000) has been reached
+Use `set_option maxHeartbeats <num>` to set the limit.
+Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<R17>\lean\FourScalars.lean:52:39: error: unsolved goals
+case inr.inr.inr.inr.inr.inr.inl
+u q : ℝ
+hu : 0 < u
+u1 : u < 1
+half : u ≠ 1 / 2
+hq : 0 ≤ q
+ends : Sub3 (1 - u * (1 - u)) (1 - u) u q
+rowQ : 0 < q → Sub3 (1 - u * q) (1 - u) (1 - u) u
+vv : 0 < 1 - u
+xx : 0 < u * u
+yy : 0 < (1 - u) * (1 - u)
+xy : 0 < u * (1 - u)
+endSet : q = 1 - u * (1 - u) ∨ q = u ^ 2 ∨ q = (1 - u) ^ 2
+e : 1 - u * u = 1 - u + q
+⊢ q = 1 - u ^ 2 ∨ q = u * (1 - u)
+
+case inr.inr.inr.inr.inr.inr.inr
+u q : ℝ
+hu : 0 < u
+u1 : u < 1
+half : u ≠ 1 / 2
+hq : 0 ≤ q
+ends : Sub3 (1 - u * (1 - u)) (1 - u) u q
+rowQ : 0 < q → Sub3 (1 - u * q) (1 - u) (1 - u) u
+vv : 0 < 1 - u
+xx : 0 < u * u
+yy : 0 < (1 - u) * (1 - u)
+xy : 0 < u * (1 - u)
+endSet : q = 1 - u * (1 - u) ∨ q = u ^ 2 ∨ q = (1 - u) ^ 2
+e : 1 - u * u = 1 - u + (1 - u) + q
+⊢ q = 1 - u ^ 2 ∨ q = u * (1 - u)
+<R17>\lean\FourScalars.lean:46:57: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+Use `set_option maxHeartbeats <num>` to set the limit.
+Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<R17>\lean\FourScalars.lean:43:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+Use `set_option maxHeartbeats <num>` to set the limit.
+Additional diagnostic information may be available using the `set_option diagnostics true` command.

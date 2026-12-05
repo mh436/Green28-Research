@@ -1,0 +1,69 @@
+<R17>\lean\TwoWeights.lean:115:29: error: linarith failed to find a contradiction
+case h
+A B : Poly
+t : ℕ
+H : Single A B t
+card : (weightValues B).card = 2
+u : ℝ := coeff A t
+v : ℝ := 1 - u
+up : 0 < u
+vp : 0 < v
+ft : t ∈ fracs B
+wf : coeff B t = 1 - coeff A t
+right✝ : ∀ j ∈ fracs B, t ≤ j
+p : ℕ
+fp : p ∈ fracs B
+wp : coeff B p = coeff A t
+ut : u ∈ weightValues B
+vt : v ∈ weightValues B
+ne : u ≠ v
+sub : {u, v} ⊆ weightValues B
+pair : weightValues B = {u, v}
+a b c d : ℕ
+U : u * u + ↑a * u + ↑b * v = 1
+V : u * v + ↑c * u + ↑d * v = 1
+total : u + v = 1
+mix : u * u + u * v = u
+rel : ↑(↑a + ↑c - 1) * u + ↑(↑b + ↑d - 2) * v = 0
+rowU : ↑a + ↑c - 1 = 0
+rowV : ↑b + ↑d - 2 = 0
+cc : c = 0 ∨ c = 1
+dd : d = 0 ∨ d = 1 ∨ d = 2
+a✝ : u * v + u ≥ 1
+⊢ False
+failed
+<R17>\lean\TwoWeights.lean:116:30: error: linarith failed to find a contradiction
+case h
+A B : Poly
+t : ℕ
+H : Single A B t
+card : (weightValues B).card = 2
+u : ℝ := coeff A t
+v : ℝ := 1 - u
+up : 0 < u
+vp : 0 < v
+ft : t ∈ fracs B
+wf : coeff B t = 1 - coeff A t
+right✝ : ∀ j ∈ fracs B, t ≤ j
+p : ℕ
+fp : p ∈ fracs B
+wp : coeff B p = coeff A t
+ut : u ∈ weightValues B
+vt : v ∈ weightValues B
+ne : u ≠ v
+sub : {u, v} ⊆ weightValues B
+pair : weightValues B = {u, v}
+a b c d : ℕ
+U : u * u + ↑a * u + ↑b * v = 1
+V : u * v + ↑c * u + ↑d * v = 1
+total : u + v = 1
+mix : u * u + u * v = u
+rel : ↑(↑a + ↑c - 1) * u + ↑(↑b + ↑d - 2) * v = 0
+rowU : ↑a + ↑c - 1 = 0
+rowV : ↑b + ↑d - 2 = 0
+cc : c = 0 ∨ c = 1
+dd : d = 0 ∨ d = 1 ∨ d = 2
+tight : u * v + u < 1
+a✝ : u * v + v ≥ 1
+⊢ False
+failed

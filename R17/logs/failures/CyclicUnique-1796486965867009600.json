@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 11.0,
+  "key": "c427ce130f2eec87ee937de0a1141fb1177bf2b5adf8767a4cd8ffc05a8928e5",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    42081570816,
+    159514238976
+  ],
+  "memory_before": [
+    68304142336,
+    42108227584,
+    159534149632
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    42108137472,
+    159534149632
+  ],
+  "module": "CyclicUnique",
+  "output": "524b7667c902dab1e7413bcdbd2cd680b62c2dccb7106a1633e83195a2daa2af",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 195084288,
+  "source": "696c7b8cf70135406dfe52de2ff7fa097b96986eac1c78038584043d49cf5235"
+}

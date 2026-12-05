@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 12.687,
+  "key": "f765822fbb728da931e4078832d3767b566f473d478184f800c74464f9448c69",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    38663184384,
+    154980413440
+  ],
+  "memory_before": [
+    68304142336,
+    38560854016,
+    154960105472
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38560362496,
+    154959544320
+  ],
+  "module": "InteriorPartners",
+  "output": "fcc13ce31318a47fe272aabaee898102f015871d25f1644b20a9c58e834c2efb",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 242368512,
+  "source": "2ce63625428e36f5088cfbabd09d6deda0b0d8a985bd0e6c6ebe7d881e862352"
+}

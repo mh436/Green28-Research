@@ -1,0 +1,282 @@
+{
+  "candidate": "23e09ec84e5d408fcccb34a28262c1966d99e6f0",
+  "parent": "bcfbc1ee47f2d5f9e29d8fcbafc068e788bd68ce",
+  "tree": "575c0986a61d496f69de7514b548cd7ed17cb726",
+  "archive_sha256": {
+    "Green28-R16.bundle": "b782627553c5d262e645967cc9e7287d2df58f98e5bab2af9ab3b935a470b36d",
+    "Green28-R16-review.zip": "643b170c12e9017adced47f5edf2829cd22d9578e2f4d16064072c2aa34863f7"
+  },
+  "archive_git_entries": 298,
+  "manifest_payloads": 297,
+  "repacked_identically": true,
+  "previous_sources_and_objects": 43,
+  "previous_evidence": {
+    "r15_manifest": 42,
+    "r14_manifest": 1
+  },
+  "new_objects_sources_and_success_records": 230,
+  "types_and_axioms": 89,
+  "new_audited_declarations": 82,
+  "historical_audit_queries": 7,
+  "axiom_counts": {
+    "": 1,
+    "propext, Classical.choice, Quot.sound": 77,
+    "propext, Quot.sound": 11
+  },
+  "theorem_types": {
+    "Green28R16.fair_of_support_card_le_sixteen": "Green28R16.fair_of_support_card_le_sixteen (F : Green28.Poly) (bits : Green28.Binary F)\n  (cap : (Polynomial.support F).card ≤ 16) : Green28.Fair F",
+    "Green28R16.Grid.three_extra": "Green28R16.Grid.three_extra {r c s : ℕ} (G : Green28R16.Grid r c s) : r + c + 2 ≤ s"
+  },
+  "theorem_axioms": {
+    "Green28R16.fair_of_support_card_le_sixteen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Green28R16.Grid.three_extra": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "successful_peak_job_commit_bytes": 1826480128,
+  "cap_bytes": 8589934592,
+  "failure_record": {
+    "sector": [
+      5,
+      6
+    ],
+    "representation": "Direct disjunction over all possible partner index pairs",
+    "result": "superseded after tactic limit and allocation failure",
+    "observed_diagnostic_fragments": [
+      "maximum number of heartbeats (200000) has been reached",
+      "std::bad_alloc"
+    ],
+    "raw_initial_transcript": "the previous driver's latest-diagnostic file was reused by a later attempt",
+    "replacement": "Kernel-checked nested exclusions via below_at, smaller batches of 240 mathematical clauses",
+    "limit_increase": false
+  },
+  "reviewer_lean_processes": 0,
+  "proof_steps": {
+    "roots": 27717,
+    "steps": 66332
+  },
+  "direct_and_certified_size_pairs": 30,
+  "regenerated_certificate_modules": 213,
+  "archive_replay": "298 entries; 230 new modules; 89 public types and dependency lists; 30 size pairs; 66332 RUP steps; zero Lean processes started.",
+  "independent_frontier": {
+    "mask_pairs": 17805,
+    "visited_metric_prefixes": 221066,
+    "prefix_signed_obstructions": 418928,
+    "terminal_signed_obstructions": 1269,
+    "terminal_weight_contradictions": 2,
+    "unique_terminal_systems": 1094,
+    "realizable_flag_tables": [
+      {
+        "A": [
+          0,
+          5,
+          7,
+          8,
+          9
+        ],
+        "B": [
+          0,
+          5,
+          7,
+          8,
+          10,
+          11
+        ],
+        "A_unit_flags": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "B_unit_flags": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "sumset": [
+          0,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "two_equation_ranks": [
+          1,
+          7
+        ],
+        "two_equation_exponents": [
+          5,
+          12
+        ]
+      },
+      {
+        "A": [
+          0,
+          1,
+          2,
+          4,
+          9
+        ],
+        "B": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          11
+        ],
+        "A_unit_flags": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "B_unit_flags": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "sumset": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          15,
+          20
+        ],
+        "two_equation_ranks": [
+          12,
+          7
+        ],
+        "two_equation_exponents": [
+          12,
+          7
+        ]
+      }
+    ]
+  },
+  "individually_checked_weight_classes": [
+    {
+      "exponents": [
+        5,
+        12
+      ],
+      "classes": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "exponents": [
+        12,
+        7
+      ],
+      "classes": [
+        [
+          [
+            1,
+            5
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      ]
+    }
+  ],
+  "scope": "The polynomial theorem is in Lean. The probability consequence follows by translating supports and normalizing generating functions. The lower bound applies to a hypothetical nonbinary factorization through its grid. The general conjecture and priority remain open.",
+  "release_decision": "Approved as the standalone support-cardinality milestone r16.",
+  "publication": {
+    "url": "https://github.com/mh436/Green28-Research/releases/tag/r16",
+    "published_at_utc": "2026-12-05T15:55:17Z",
+    "anonymous_main": "23e09ec84e5d408fcccb34a28262c1966d99e6f0",
+    "anonymous_tag": "23e09ec84e5d408fcccb34a28262c1966d99e6f0",
+    "previous_tag": "bcfbc1ee47f2d5f9e29d8fcbafc068e788bd68ce",
+    "anonymous_bytes_verified": [
+      {
+        "name": "Green28-R16-review.zip",
+        "bytes": 15754077,
+        "sha256": "643b170c12e9017adced47f5edf2829cd22d9578e2f4d16064072c2aa34863f7"
+      },
+      {
+        "name": "Green28-R16-review.zip.sha256",
+        "bytes": 89,
+        "sha256": "375ade070a28af3b3f6ad960b8561ad8ebdc453e4fb8b4684c264cc44b96a7c7"
+      },
+      {
+        "name": "Green28-R16.bundle",
+        "bytes": 15948649,
+        "sha256": "b782627553c5d262e645967cc9e7287d2df58f98e5bab2af9ab3b935a470b36d"
+      },
+      {
+        "name": "Green28-R16.bundle.sha256",
+        "bytes": 85,
+        "sha256": "f1b60298b3fda79e0887dd590bb49036d803ae0cba8f8f2d686483e78627d2e4"
+      }
+    ]
+  }
+}

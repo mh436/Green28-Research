@@ -1,0 +1,8 @@
+{
+  "factor_sizes": 30,
+  "python": "standard library",
+  "realizable_signed_tables": 2,
+  "solver_calls": 0,
+  "summary_matches": true,
+  "terminal_systems": 1995
+}

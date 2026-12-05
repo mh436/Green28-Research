@@ -1,0 +1,18 @@
+<R17>\lean\TrimFold.lean:22:50: error: application type mismatch
+  And.intro hy
+argument
+  hy
+has type
+  E - y ∈ Green28R17.reflectSet E Y : Prop
+but is expected to have type
+  y ∈ Y : Prop
+<R17>\lean\TrimFold.lean:44:18: error: application type mismatch
+  bx ?m.7042 hx
+argument
+  hx
+has type
+  D - x ∈ Green28R17.reflectSet D X : Prop
+but is expected to have type
+  ?m.7042 ∈ X : Prop
+<R17>\lean\TrimFold.lean:60:7: warning: unused variable `Mne`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

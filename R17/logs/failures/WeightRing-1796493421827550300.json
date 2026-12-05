@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 13.172,
+  "key": "b70ed0512bc9c38d6cc84601ac3d825a8b18b9169f3b20c7784f2c4b99e8ad3b",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    38018334720,
+    154030346240
+  ],
+  "memory_before": [
+    68304142336,
+    37930545152,
+    154068914176
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    37930491904,
+    154068914176
+  ],
+  "module": "WeightRing",
+  "output": "a6cac42c23b3d8488e3b2b519974499a599cfbfaac17907a8cfcba18f1e46831",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 231829504,
+  "source": "132df329869ffacca0cb0d5b58ad9f22a8379f8c19c487af6e544fcca11a0e7f"
+}

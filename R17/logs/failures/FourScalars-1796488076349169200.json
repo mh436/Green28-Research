@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.141,
+  "key": "ecafef0a9ea97af060a6ac5ef40fd651e45c5c1ff6f61735e7f7ab90595cd88f",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    38920835072,
+    155054993408
+  ],
+  "memory_before": [
+    68304142336,
+    38852845568,
+    154982096896
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38852665344,
+    154982096896
+  ],
+  "module": "FourScalars",
+  "output": "6469f192df68f8a50095db57e3015b0e19e3c813f1f873b9e951dbfa569993d5",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 228184064,
+  "source": "ecce31d92629b7b8f5e8302b6fe760b702437222ba27492ebda127710dc8fec9"
+}

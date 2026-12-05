@@ -1,0 +1,15 @@
+{
+  "round": "R17",
+  "party": "research Work",
+  "planned_questions": 3,
+  "gateway_requests_transmitted": 0,
+  "new_reservations_usd": 0,
+  "incremental_api_cost_usd": 0,
+  "status": "Automatic approval review rejected the external mathematical requests before transmission, citing disclosure to an external service and paid usage. Research and verification continued locally.",
+  "separate_reviewer_handoff": {
+    "requests_reported": 7,
+    "responses_with_text_reported": 6,
+    "estimated_usd_reported": 0.878644,
+    "included_in_incremental_research_cost": false
+  }
+}

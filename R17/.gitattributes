@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.gz -text
+*.zip -text
+review/* -text
+baseline/R16/review/* -text

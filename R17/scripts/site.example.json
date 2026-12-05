@@ -1,0 +1,9 @@
+{
+  "history": "..",
+  "guard": "scripts/lean_guard.py",
+  "lean": "../../toolchains/lean-4.12.0-windows/bin/lean.exe",
+  "packages": "../lean/.lake/packages",
+  "object_roots": [
+    "../../verified-project-objects"
+  ]
+}

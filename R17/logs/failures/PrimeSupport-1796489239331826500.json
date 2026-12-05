@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 11.531,
+  "key": "a8b453fd184d4ed3bdce71ca6d91b49b1299576170170ffd245776cbd2015eda",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    38462226432,
+    154384257024
+  ],
+  "memory_before": [
+    68304142336,
+    38420332544,
+    154358054912
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38420279296,
+    154359066624
+  ],
+  "module": "PrimeSupport",
+  "output": "830f2a27cb9cad0a323a88d1e753f82d135273debdce8596913c42619476f805",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 228503552,
+  "source": "057b0d3899caaeae19b47cb25cf090ecc6ef10d5958222a3e51222c678262db9"
+}

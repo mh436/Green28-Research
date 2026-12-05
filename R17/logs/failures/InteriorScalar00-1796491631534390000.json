@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 24.5,
+  "key": "29009261c9832617f0317227c5eff85015bdd7ee4e4e6d8882f1bea7442288ef",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    38665052160,
+    154903216128
+  ],
+  "memory_before": [
+    68304142336,
+    38559895552,
+    154841796608
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38559842304,
+    154841796608
+  ],
+  "module": "InteriorScalar00",
+  "output": "8435e9ca5cda168a77a14bb405c554be307fc8508f91cbed797caaaa0bc00b4b",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 328622080,
+  "source": "5c6190dda7e4a564a08afa15c777a0c94d8a507f44ec02a59ad93974173f32fd"
+}

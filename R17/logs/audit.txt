@@ -1,0 +1,416 @@
+Green28R17.units (P : Green28.Poly) : Finset ℕ
+Green28R17.fracs (P : Green28.Poly) : Finset ℕ
+Green28R17.mem_units {P : Green28.Poly} {i : ℕ} : i ∈ Green28R17.units P ↔ Polynomial.coeff P i = 1
+Green28R17.mem_fracs {P : Green28.Poly} {i : ℕ} :
+  i ∈ Green28R17.fracs P ↔ Polynomial.coeff P i ≠ 0 ∧ Polynomial.coeff P i ≠ 1
+Green28R17.parts (P : Green28.Poly) : Green28R17.units P ∪ Green28R17.fracs P = Polynomial.support P
+Green28R17.parts_disjoint (P : Green28.Poly) : Disjoint (Green28R17.units P) (Green28R17.fracs P)
+Green28R17.eval_weights (P : Green28.Poly) :
+  Polynomial.eval 1 P = ↑(Green28R17.units P).card + ∑ j ∈ Green28R17.fracs P, Polynomial.coeff P j
+Green28R17.binary_mass {P : Green28.Poly} (h : Green28.Binary P) : ↑(Polynomial.support P).card = Polynomial.eval 1 P
+Green28R17.fiber (U S : Finset ℕ) (n : ℕ) : Finset ℕ
+Green28R17.mem_fiber {U S : Finset ℕ} {n j : ℕ} : j ∈ Green28R17.fiber U S n ↔ j ∈ S ∧ ∃ a ∈ U, a + j = n
+Green28R17.Single (A B : Green28.Poly) (t : ℕ) : Prop
+Green28R17.fracs_reverse (P : Green28.Poly) :
+  Green28R17.fracs (Polynomial.reverse P) = Finset.map (Polynomial.revAt (Polynomial.natDegree P)) (Green28R17.fracs P)
+Green28R17.fracs_shift (P : Green28.Poly) (b : ℕ) :
+  Green28R17.fracs (Polynomial.X ^ b * P) = Finset.image (fun x => b + x) (Green28R17.fracs P)
+Green28R17.units_shift (P : Green28.Poly) (b : ℕ) :
+  Green28R17.units (Polynomial.X ^ b * P) = Finset.image (fun x => b + x) (Green28R17.units P)
+Green28R17.split_lowest {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A)
+  (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) :
+  ∃ a b U V, Polynomial.X ^ a * U = A ∧ Polynomial.X ^ b * V = B ∧ Green28R06.Normalized U V
+Green28R17.Sub3 (s a b c : ℝ) : Prop
+Green28R17.three_choices (f : ℕ → ℝ) (S : Finset ℕ) (a b c : ℕ) (sub : S ⊆ {a, b, c}) :
+  Green28R17.Sub3 (∑ i ∈ S, f i) (f a) (f b) (f c)
+Green28R17.half_four {p q : ℝ} (hp : 0 < p) (p1 : p < 1) (hq : 0 ≤ q) (q1 : q < 1)
+  (ends : Green28R17.Sub3 (3 / 4) (1 / 2) p q) (rowP : Green28R17.Sub3 (1 - p / 2) (1 / 2) (1 / 2) q)
+  (rowQ : 0 < q → Green28R17.Sub3 (1 - q / 2) (1 / 2) (1 / 2) p) : False
+Green28R17.unequal_four {u q : ℝ} (hu : 0 < u) (u1 : u < 1) (half : u ≠ 1 / 2) (hq : 0 ≤ q)
+  (ends : Green28R17.Sub3 (1 - u * (1 - u)) (1 - u) u q) (rowP : Green28R17.Sub3 (1 - u * u) (1 - u) (1 - u) q)
+  (rowQ : 0 < q → Green28R17.Sub3 (1 - u * q) (1 - u) (1 - u) u) : False
+Green28R17.PairChoice (u w a b : ℝ) : Prop
+Green28R17.three_interiors {u a b c : ℝ} (lo : 0 < u) (hi : u < 1) (i : Green28R17.PairChoice u a b c)
+  (j : Green28R17.PairChoice u b a c) (k : Green28R17.PairChoice u c a b) (e : Green28R17.Sub3 (1 - u * (1 - u)) a b c)
+  (mark : u = 1 / 2 ∨ a = u) : False
+Green28R17.single_fraction_six {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (one : (Green28R17.fracs A).card = 1) : 6 ≤ (Green28R17.fracs B).card
+Green28R17.single_fraction_constraints {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (one : (Green28R17.fracs A).card = 1) :
+  5 ≤ (Green28R17.fracs B).card ∧
+    (∃ i ∈ Green28R17.fracs B, ∃ j ∈ Green28R17.fracs B, Polynomial.coeff B i ≠ Polynomial.coeff B j) ∧
+      (Polynomial.support (A * B)).card < 2 * (Green28R17.units A).card * (Green28R17.fracs B).card
+Green28R17.weightValues (B : Green28.Poly) : Finset ℝ
+Green28R17.weightValues_shift (P : Green28.Poly) (a : ℕ) :
+  Green28R17.weightValues (Polynomial.X ^ a * P) = Green28R17.weightValues P
+Green28R17.single_fraction_obstructions {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (one : (Green28R17.fracs A).card = 1) :
+  6 ≤ (Green28R17.fracs B).card ∧
+    3 ≤ (Green28R17.weightValues B).card ∧
+      (Polynomial.support (A * B)).card < 2 * (Green28R17.units A).card * (Green28R17.fracs B).card
+Green28R17.InteriorSystem (I : Finset ℕ) (w : ℕ → ℝ) (u : ℝ) : Prop
+Green28R17.single_fraction_seven_of_four
+  (exclude : ∀ (I : Finset ℕ) (w : ℕ → ℝ) (u : ℝ), I.card = 4 → ¬Green28R17.InteriorSystem I w u) {A B : Green28.Poly}
+  (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B)
+  (bits : Green28.Binary (A * B)) (one : (Green28R17.fracs A).card = 1) : 7 ≤ (Green28R17.fracs B).card
+Green28R17.cofactor_in_subring (P Q : Green28.Poly) (S : Subring ℝ) (p0 : Polynomial.coeff P 0 = 1)
+  (pin : ∀ (n : ℕ), Polynomial.coeff P n ∈ S) (prod : ∀ (n : ℕ), Polynomial.coeff (P * Q) n ∈ S) (n : ℕ) :
+  Polynomial.coeff Q n ∈ S
+Green28R17.four_quadratic_candidates {u v : ℝ} {b c : ℤ} (positive : 0 < u) (below : u < 1) (lo : -3 ≤ v) (hi : v ≤ 3)
+  (trace : ↑b = u + v) (norm : ↑c = u * v) (nonzero : c ≠ 0) :
+  b = -1 ∧ c = -1 ∨ b = -2 ∧ c = -1 ∨ b = -2 ∧ c = -2 ∨ b = 3 ∧ c = 1
+Green28R17.double_contact_cap (U S : Finset ℕ) (t : ℕ) (bounded : ∀ (n : ℕ), (Green28R17.fiber U S n).card ≤ 2)
+  (inside : ∀ (n : ℕ), 2 ≤ (Green28R17.fiber U S n).card → ∃ w ∈ S, t + w = n) (j : ℕ) :
+  (Finset.filter (fun s => j ∈ Green28R17.fiber U S (t + s)) S).card ≤ 2
+Green28R17.double_contact_regular (U S : Finset ℕ) (t : ℕ) (bounded : ∀ (n : ℕ), (Green28R17.fiber U S n).card ≤ 2)
+  (inside : ∀ (n : ℕ), 2 ≤ (Green28R17.fiber U S n).card → ∃ w ∈ S, t + w = n)
+  (rows : ∀ s ∈ S, (Green28R17.fiber U S (t + s)).card = 2) (j : ℕ) (hj : j ∈ S) :
+  (Finset.filter (fun s => j ∈ Green28R17.fiber U S (t + s)) S).card = 2
+Green28R17.mask_coeff (S : Finset ℕ) (i : ℕ) : Polynomial.coeff (Green28R17.intMask S) i = if i ∈ S then 1 else 0
+Green28R17.mask_product_count (U S : Finset ℕ) (n : ℕ) :
+  Polynomial.coeff (Green28R17.intMask U * Green28R17.intMask S) n = ↑(Green28R17.fiber U S n).card
+Green28R17.unique_zero_card.{u_1} {G : Type u_1} [AddCommGroup G] [DecidableEq G] (A B : Finset G) (a0 : 0 ∈ A)
+  (b0 : 0 ∈ B) (unique : ∀ a ∈ A, ∀ b ∈ B, a + b = 0 → b = 0) : A.card + B.card ≤ (A + B).card + 1
+Green28R17.overlap (D : ℕ) (S : Finset ℕ) : Finset ℕ
+Green28R17.folded_overlap (X Y : Finset ℕ) (D : ℕ) (x0 : 0 ∈ X) (y0 : 0 ∈ Y) (top : D ∈ X) (bx : ∀ a ∈ X, a ≤ D)
+  (by' : ∀ b ∈ Y, b < D) (unique : ∀ a ∈ X, ∀ b ∈ Y, a + b = D → b = 0) :
+  X.card + Y.card + (Green28R17.overlap D (X + Y)).card ≤ (X + Y).card + 2 ∧ Y ⊆ Green28R17.overlap D (X + Y)
+Green28R17.diameter_bound (X Y : Finset ℕ) (D : ℕ) (x0 : 0 ∈ X) (y0 : 0 ∈ Y) (top : D ∈ X) (bx : ∀ a ∈ X, a ≤ D)
+  (by' : ∀ b ∈ Y, b < D) (unique : ∀ a ∈ X, ∀ b ∈ Y, a + b = D → b = 0) :
+  X.card + 2 * Y.card ≤ (X + Y).card + 2 ∧ (X.card + 2 * Y.card = (X + Y).card + 2 → Green28R17.overlap D (X + Y) = Y)
+Green28R17.normalized_diameter {A B : Green28.Poly} (H : Green28R06.Normalized A B)
+  (lt : Polynomial.natDegree B < Polynomial.natDegree A) :
+  (Polynomial.support A).card + 2 * (Polynomial.support B).card ≤ (Polynomial.support (A * B)).card + 2
+Green28R17.diameter_at_short {D E : ℕ} (X Y : Finset ℕ) (x0 : 0 ∈ X) (dX : D ∈ X) (eY : E ∈ Y) (bx : ∀ x ∈ X, x ≤ D)
+  (by' : ∀ y ∈ Y, y ≤ E) (order : E < D) (unique : ∀ x ∈ X, ∀ y ∈ Y, x + y = E → x = 0) :
+  X.card + 2 * Y.card ≤ (X + Y).card + 2
+Green28R17.trim_upper_strict {D E M : ℕ} (X Y : Finset ℕ) (x0 : 0 ∈ X) (y0 : 0 ∈ Y) (dX : D ∈ X) (eY : E ∈ Y)
+  (ep : 0 < E) (Mmem : M ∈ X.erase D) (hasRoom : E < M) (last : ∀ x ∈ X.erase D, x ≤ M) (bx : ∀ x ∈ X, x ≤ D)
+  (by' : ∀ y ∈ Y, y ≤ E) (long : ∀ x ∈ X, ∀ y ∈ Y, x + y = D → y = 0) (short : ∀ x ∈ X, ∀ y ∈ Y, x + y = E → x = 0) :
+  X.card + 2 * Y.card ≤ (X + Y).card + 1
+Green28R17.two_missing_targets.{u_1} {G : Type u_1} [AddCommGroup G] [DecidableEq G] (P : Finset G)
+  {a exceptional x y : G} (step : ∀ b ∈ P, b ≠ exceptional → a + b ∈ P) (px : x ∈ P) (py : y ∈ P)
+  (mx : x ∉ Finset.image (fun x => a + x) P) (my : y ∉ Finset.image (fun x => a + x) P) : x = y
+Green28R17.two_translates_lift {D y z : ℕ} (X Y C : Finset ℕ) (nonempty : C.Nonempty) (sub : C ⊆ X)
+  (hx : ∀ a ∈ C, a < D) (hy : y ∈ Y) (hz : z ∈ Y) (yz : y < z) (zD : z < D)
+  (same : ∀ m ∈ C, ∃ a ∈ C, (m + z) % D = (a + y) % D) : ∃ a ∈ C, a + y ∈ Green28R17.overlap D (X + Y)
+Green28R17.fair_from_folded_sizes (K : ℕ)
+  (close : ∀ {r c s : ℕ}, Green28R16.Grid r c s → r ≤ c → s ≤ K → c + 2 * r ≤ s + 2 → False) (F : Green28.Poly)
+  (bits : Green28.Binary F) (cap : (Polynomial.support F).card ≤ K) : Green28.Fair F
+Green28R17.axis_upper {A B : Green28.Poly} (H : Green28R06.Normalized A B) {i : ℕ} (nz : i ≠ 0) :
+  Polynomial.coeff A i + Polynomial.coeff B i ≤ 1
+Green28R17.cross_sign_bound {A B : Green28.Poly} (H : Green28R06.Normalized A B) {i j : ℕ} (i0 : i ≠ 0) (j0 : j ≠ 0)
+  (ij : i ≠ j) (ai : Polynomial.coeff A i ≠ 0) (bj : Polynomial.coeff B j ≠ 0) :
+  let R :=
+    Polynomial.coeff (A * B) (i + j) -
+      (Polynomial.coeff A i * Polynomial.coeff B j + Polynomial.coeff A j * Polynomial.coeff B i);
+  0 ≤ R ∧ (2 * Polynomial.coeff A i - 1) * (2 * Polynomial.coeff A j - 1) ≤ 2 * R - 1
+Green28R17.triangle_sign {a b c : ℝ} (ab : a * b < 0) (bc : b * c < 0) (ca : c * a < 0) : False
+Green28R17.intMask (S : Finset ℕ) : Green28R17.ZPoly
+Green28R17.asReal (P : Green28R17.ZPoly) : Green28.Poly
+Green28R17.atWeight (B : Green28.Poly) (w : ℝ) : Finset ℕ
+Green28R17.golden_expansion {u v : ℝ} (total : u + v = 1) (gold : u ^ 2 + u = 1) (P Q R S Z : Green28.Poly) :
+  (P + Polynomial.C u * Z) * (Q + Polynomial.C u * R + Polynomial.C v * S) =
+    Polynomial.C u * (P * (Q + R) + Z * (Q + S)) + Polynomial.C v * (P * (Q + S) + Z * (R - S))
+Green28R17.prime_fair_product {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (fair : Green28.Fair (A * B))
+  (prime : ∀ (m n : ℕ), m * n = (Polynomial.support (A * B)).card → m = 1 ∨ n = 1) :
+  (∃ a, A = Polynomial.X ^ a) ∨ ∃ b, B = Polynomial.X ^ b
+Green28R17.factors_of_seventeen (m n : ℕ) (eq : m * n = 17) : m = 1 ∨ n = 1
+Green28R17.seventeen_sizes {r c s : ℕ} (G : Green28R16.Grid r c s) (order : r ≤ c) (cap : s ≤ 17)
+  (folded : c + 2 * r ≤ s + 2) : False
+Green28R17.fair_of_support_card_le_seventeen (F : Green28.Poly) (bits : Green28.Binary F)
+  (cap : (Polynomial.support F).card ≤ 17) : Green28.Fair F
+Green28R17.seventeen_has_monomial_factor {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (size : (Polynomial.support (A * B)).card = 17) : (∃ a, A = Polynomial.X ^ a) ∨ ∃ b, B = Polynomial.X ^ b
+Green28R17.Single.fraction {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) :
+  Polynomial.coeff A t ≠ 0 ∧ Polynomial.coeff A t ≠ 1
+Green28R17.Single.positive {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) : 0 < Polynomial.coeff A t
+Green28R17.Single.below {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) : Polynomial.coeff A t < 1
+Green28R17.Single.away {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) {a : ℕ} (ne : a ≠ t)
+  (nz : Polynomial.coeff A a ≠ 0) : Polynomial.coeff A a = 1
+Green28R17.Single.decomposition {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) :
+  A = Green28R13.Examples.ofSet (Green28R17.units A) + (Polynomial.monomial t) (Polynomial.coeff A t)
+Green28R17.Single.read_class {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) (n : ℕ) :
+  Polynomial.coeff (A * B) n =
+    ∑ j ∈ Green28R17.fiber (Green28R17.units A) (Polynomial.support B) n, Polynomial.coeff B j +
+      if t ≤ n then Polynomial.coeff A t * Polynomial.coeff B (n - t) else 0
+Green28R17.Single.live {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) {j : ℕ}
+  (hj : j ∈ Polynomial.support B) : Polynomial.coeff (A * B) (t + j) = 1
+Green28R17.Single.contact_set {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) {z : ℕ}
+  (hz : z ∈ Polynomial.support B) :
+  Green28R17.fiber (Green28R17.units A) (Polynomial.support B) (t + z) =
+    Green28R17.fiber (Green28R17.units A) (Green28R17.fracs B) (t + z)
+Green28R17.Single.equation {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) {z : ℕ}
+  (hz : z ∈ Polynomial.support B) :
+  ∑ j ∈ Green28R17.fiber (Green28R17.units A) (Green28R17.fracs B) (t + z), Polynomial.coeff B j +
+      Polynomial.coeff A t * Polynomial.coeff B z =
+    1
+Green28R17.Single.groups_disjoint {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) {z w : ℕ}
+  (hz : z ∈ Green28R17.units B) (hw : w ∈ Green28R17.units B) (ne : z ≠ w) :
+  Disjoint (Green28R17.fiber (Green28R17.units A) (Green28R17.fracs B) (t + z))
+    (Green28R17.fiber (Green28R17.units A) (Green28R17.fracs B) (t + w))
+Green28R17.Single.ends {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) : 0 < t ∧ t < Polynomial.natDegree A
+Green28R17.Single.two_units {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) : 2 ≤ (Green28R17.units A).card
+Green28R17.Single.axis_budget {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) :
+  (Green28R17.units B).card ≤ (Green28R17.fracs B).card ∧
+    Polynomial.eval 1 B ≤ ↑(Green28R17.fracs B).card + ↑(Green28R17.units B).card * (1 - Polynomial.coeff A t)
+Green28R17.Single.support_upper {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) :
+  (Polynomial.support (A * B)).card < 2 * (Green28R17.units A).card * (Green28R17.fracs B).card
+Green28R17.Single.two_unit_small {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t)
+  {hm : (Green28R17.fracs B).card ≤ 4} (hu : (Green28R17.units A).card = 2) : False
+Green28R17.Single.reflected {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) :
+  Green28R17.Single (Polynomial.reverse A) (Polynomial.reverse B) (Polynomial.natDegree A - t)
+Green28R17.Single.first_weight {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) :
+  t ∈ Green28R17.fracs B ∧ Polynomial.coeff B t = 1 - Polynomial.coeff A t ∧ ∀ j ∈ Green28R17.fracs B, t ≤ j
+Green28R17.Single.last_weight {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) :
+  ∃ y ∈ Green28R17.fracs B, Polynomial.coeff B y = 1 - Polynomial.coeff A t ∧ ∀ j ∈ Green28R17.fracs B, j ≤ y
+Green28R17.Single.least_unit_contact {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) {a : ℕ}
+  (ha : a ∈ Green28R17.units A) (ap : a ≠ 0) (least : ∀ i ∈ Green28R17.units A, i ≠ 0 → a ≤ i) :
+  Polynomial.coeff B a = 0 ∧ Polynomial.coeff B (a + t) = Polynomial.coeff A t
+Green28R17.Single.compensating {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) :
+  ∃ j ∈ Green28R17.fracs B, Polynomial.coeff B j = Polynomial.coeff A t
+Green28R17.Single.unequal_weights {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) :
+  ∃ p ∈ Green28R17.fracs B, Polynomial.coeff B p ≠ 1 - Polynomial.coeff A t
+Green28R17.Single.inactive_ends {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) :
+  ∃ l ∈ Green28R17.fracs B,
+    t ≠ l ∧
+      Polynomial.coeff B l = 1 - Polynomial.coeff A t ∧
+        l + Polynomial.natDegree A = t + Polynomial.natDegree B ∧
+          ∀ z ∈ Green28R17.fracs B,
+            t ∉ Green28R17.fiber (Green28R17.units A) (Green28R17.fracs B) (t + z) ∧
+              l ∉ Green28R17.fiber (Green28R17.units A) (Green28R17.fracs B) (t + z)
+Green28R17.Single.off_diagonal {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) (z : ℕ) :
+  z ∉ Green28R17.fiber (Green28R17.units A) (Green28R17.fracs B) (t + z)
+Green28R17.Single.at_least_five {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) :
+  5 ≤ (Green28R17.fracs B).card
+Green28R17.Single.at_least_six {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) :
+  6 ≤ (Green28R17.fracs B).card
+Green28R17.Single.distinct_count {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) :
+  2 ≤ (Green28R17.weightValues B).card ∧ (Green28R17.weightValues B).card < (Green28R17.fracs B).card
+Green28R17.Single.integer_weight_rows {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) (w : ℝ) :
+  w ∈ Green28R17.weightValues B → ∃ row, ∑ x ∈ Green28R17.weightValues B, ↑(row x) * x = Polynomial.coeff A t * w
+Green28R17.Single.powers_in_weight_span {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) (n : ℕ) (w : ℝ) :
+  w ∈ Green28R17.weightValues B → ∃ c, ∑ x ∈ Green28R17.weightValues B, ↑(c x) * x = Polynomial.coeff A t ^ n * w
+Green28R17.Single.no_common_step {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) (δ : ℝ) (hd : 0 < δ) :
+  ¬∀ w ∈ Green28R17.weightValues B, ∃ k, w = ↑k * δ
+Green28R17.Single.two_independent {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) {x y : ℝ} (hx : 0 < x)
+  (pair : Green28R17.weightValues B = {x, y}) (a b : ℤ) (linear : ↑a * x + ↑b * y = 0) : a = 0 ∧ b = 0
+Green28R17.Single.two_values_not_half {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t)
+  (card : (Green28R17.weightValues B).card = 2) : Polynomial.coeff A t ≠ 1 / 2
+Green28R17.Single.golden_if_two {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t)
+  (card : (Green28R17.weightValues B).card = 2) : Polynomial.coeff A t ^ 2 + Polynomial.coeff A t = 1
+Green28R17.Single.integer_masks {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t)
+  (card : (Green28R17.weightValues B).card = 2) :
+  let P := Green28R17.intMask (Green28R17.units A);
+  let Q := Green28R17.intMask (Green28R17.units B);
+  let R := Green28R17.intMask (Green28R17.atWeight B (Polynomial.coeff A t));
+  let S := Green28R17.intMask (Green28R17.atWeight B (1 - Polynomial.coeff A t));
+  let F := Green28R17.intMask (Polynomial.support (A * B));
+  P * (Q + R) + Polynomial.X ^ t * (Q + S) = F ∧ P * (Q + S) + Polynomial.X ^ t * (R - S) = F
+Green28R17.Single.golden_norm {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t)
+  (card : (Green28R17.weightValues B).card = 2) :
+  let P := Green28R17.intMask (Green28R17.units A);
+  let R := Green28R17.intMask (Green28R17.atWeight B (Polynomial.coeff A t));
+  let S := Green28R17.intMask (Green28R17.atWeight B (1 - Polynomial.coeff A t));
+  Polynomial.X ^ t * Green28R17.intMask (Polynomial.support (A * B)) =
+    (P ^ 2 - P * Polynomial.X ^ t - (Polynomial.X ^ t) ^ 2) * (S - R)
+Green28R17.Single.golden_support_multiple {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t)
+  (card : (Green28R17.weightValues B).card = 2) :
+  ↑(Green28R17.units A).card ^ 2 - ↑(Green28R17.units A).card - 1 ∣ ↑(Polynomial.support (A * B)).card
+Green28R17.Single.at_least_three_values {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) :
+  3 ≤ (Green28R17.weightValues B).card
+Green28R17.Single.interior_system {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) :
+  ∃ I, I.card + 2 = (Green28R17.fracs B).card ∧ Green28R17.InteriorSystem I (Polynomial.coeff B) (Polynomial.coeff A t)
+Green28R17.Single.cofactor_coeff_in_ring {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) (S : Subring ℝ)
+  (fractional : Polynomial.coeff A t ∈ S) (n : ℕ) : Polynomial.coeff B n ∈ S
+Green28R17.Single.weight_ring {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) :
+  AddSubgroup.closure ↑(Green28R17.weightValues B) = (Subring.closure {Polynomial.coeff A t}).toAddSubgroup
+Green28R17.Single.dependent_weights {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) :
+  ∃ c, (∃ z ∈ Green28R17.weightValues B, c z ≠ 0) ∧ ∑ x ∈ Green28R17.weightValues B, ↑(c x) * x = 0
+Green28R16.Case03x04K17.closed {s : ℕ} (G : Green28R16.Grid 3 4 s) (cap : s ≤ 17) : False
+Green28R16.Case03x05K17.closed {s : ℕ} (G : Green28R16.Grid 3 5 s) (cap : s ≤ 17) : False
+Green28R16.Case03x06K17.closed {s : ℕ} (G : Green28R16.Grid 3 6 s) (cap : s ≤ 17) : False
+Green28R16.Case03x07K17.closed {s : ℕ} (G : Green28R16.Grid 3 7 s) (cap : s ≤ 17) : False
+Green28R16.Case03x08K17.closed {s : ℕ} (G : Green28R16.Grid 3 8 s) (cap : s ≤ 17) : False
+Green28R16.Case03x09K17.closed {s : ℕ} (G : Green28R16.Grid 3 9 s) (cap : s ≤ 17) : False
+Green28R16.Case03x10K17.closed {s : ℕ} (G : Green28R16.Grid 3 10 s) (cap : s ≤ 17) : False
+Green28R16.Case03x11K17.closed {s : ℕ} (G : Green28R16.Grid 3 11 s) (cap : s ≤ 17) : False
+Green28R16.Case03x12K17.closed {s : ℕ} (G : Green28R16.Grid 3 12 s) (cap : s ≤ 17) : False
+Green28R16.Case04x04K17.closed {s : ℕ} (G : Green28R16.Grid 4 4 s) (cap : s ≤ 17) : False
+Green28R16.Case04x05K17.closed {s : ℕ} (G : Green28R16.Grid 4 5 s) (cap : s ≤ 17) : False
+Green28R16.Case04x06K17.closed {s : ℕ} (G : Green28R16.Grid 4 6 s) (cap : s ≤ 17) : False
+Green28R16.Case04x07K17.closed {s : ℕ} (G : Green28R16.Grid 4 7 s) (cap : s ≤ 17) : False
+Green28R16.Case04x08K17.closed {s : ℕ} (G : Green28R16.Grid 4 8 s) (cap : s ≤ 17) : False
+Green28R16.Case04x09K17.closed {s : ℕ} (G : Green28R16.Grid 4 9 s) (cap : s ≤ 17) : False
+Green28R16.Case04x10K17.closed {s : ℕ} (G : Green28R16.Grid 4 10 s) (cap : s ≤ 17) : False
+Green28R16.Case04x11K17.closed {s : ℕ} (G : Green28R16.Grid 4 11 s) (cap : s ≤ 17) : False
+Green28R16.Case05x05K17.closed {s : ℕ} (G : Green28R16.Grid 5 5 s) (cap : s ≤ 17) : False
+Green28R16.Case05x06K17.closed {s : ℕ} (G : Green28R16.Grid 5 6 s) (cap : s ≤ 17) : False
+Green28R16.Case05x07K17.closed {s : ℕ} (G : Green28R16.Grid 5 7 s) (cap : s ≤ 17) : False
+Green28R16.Case05x08K17.closed {s : ℕ} (G : Green28R16.Grid 5 8 s) (cap : s ≤ 17) : False
+Green28R16.Case05x09K17.closed {s : ℕ} (G : Green28R16.Grid 5 9 s) (cap : s ≤ 17) : False
+Green28R16.Case06x06K17.closed {s : ℕ} (G : Green28R16.Grid 6 6 s) (cap : s ≤ 17) : False
+Green28R16.Case06x07K17.closed {s : ℕ} (G : Green28R16.Grid 6 7 s) (cap : s ≤ 17) : False
+Green28.Poly : Type
+Green28.Binary (F : Green28.Poly) : Prop
+Green28.Nonneg (F : Green28.Poly) : Prop
+Green28.Fair (F : Green28.Poly) : Prop
+Green28.binary_cofactor (A B : Green28.Poly) (mb : Polynomial.Monic B) (bb : Green28.Binary B) (ha : Green28.Nonneg A)
+  (hb : Green28.Nonneg B) (bc : Green28.Binary (A * B)) : Green28.Binary A
+Green28R06.Normalized (A B : Green28.Poly) : Prop
+Green28R16.reduce_normalized (K : ℕ)
+  (closed :
+    ∀ (U V : Green28.Poly),
+      Green28R06.Normalized U V → (Polynomial.support (U * V)).card ≤ K → ¬Green28.Binary U → ¬Green28.Binary V → False)
+  (F : Green28.Poly) (bits : Green28.Binary F) (cap : (Polynomial.support F).card ≤ K) : Green28.Fair F
+Green28R16.gridOf (A B : Green28.Poly) (c : Green28R06.Normalized A B) (na : ¬Green28.Binary A)
+  (nb : ¬Green28.Binary B) :
+  Green28R16.Grid (Polynomial.support A).card (Polynomial.support B).card (Polynomial.support (A * B)).card
+Green28R16.Grid.three_extra {r c s : ℕ} (G : Green28R16.Grid r c s) : r + c + 2 ≤ s
+Green28R16.three_by_three {s : ℕ} (G : Green28R16.Grid 3 3 s) : False
+Green28R16.two_actual_classes {A B : Green28.Poly} (c : Green28R06.Normalized A B) (i j r s u v : ℕ)
+  (ai : 0 < Polynomial.coeff A i) (bj : 0 < Polynomial.coeff B j) (au : Polynomial.coeff A u < 1)
+  (bv : Polynomial.coeff B v < 1) (a1 : Polynomial.coeff A r = 1) (b1 : Polynomial.coeff B s = 1) (neq₁ : i ≠ r)
+  (neq₂ : i ≠ u) (h₁ : r + j = i + s) (h₂ : u + j = i + v)
+  (first : ∀ (a b : ℕ), a + b = i + s → Polynomial.coeff A a ≠ 0 → Polynomial.coeff B b ≠ 0 → a = i ∨ a = r)
+  (second : ∀ (a b : ℕ), a + b = i + v → Polynomial.coeff A a ≠ 0 → Polynomial.coeff B b ≠ 0 → a = i ∨ a = u)
+  (vp : Polynomial.coeff B v ≠ 0) : False
+Green28R16.fair_of_support_card_le_sixteen (F : Green28.Poly) (bits : Green28.Binary F)
+  (cap : (Polynomial.support F).card ≤ 16) : Green28.Fair F
+'Green28R17.units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.fracs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.mem_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.mem_fracs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.parts_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.eval_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.binary_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.fiber' depends on axioms: [propext, Quot.sound]
+'Green28R17.mem_fiber' depends on axioms: [propext, Quot.sound]
+'Green28R17.Single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.fracs_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.fracs_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.units_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.split_lowest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Sub3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.three_choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.half_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.unequal_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.PairChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.three_interiors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.single_fraction_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.single_fraction_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.weightValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.weightValues_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.single_fraction_obstructions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.InteriorSystem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.single_fraction_seven_of_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.cofactor_in_subring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.four_quadratic_candidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.double_contact_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.double_contact_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.mask_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.mask_product_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.unique_zero_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.overlap' depends on axioms: [propext, Quot.sound]
+'Green28R17.folded_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.diameter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.normalized_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.diameter_at_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.trim_upper_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.two_missing_targets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.two_translates_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.fair_from_folded_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.axis_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.cross_sign_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.triangle_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.intMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.asReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.atWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.golden_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.prime_fair_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.factors_of_seventeen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.seventeen_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.fair_of_support_card_le_seventeen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.seventeen_has_monomial_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.read_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.contact_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.groups_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.two_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.axis_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.support_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.two_unit_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.reflected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.first_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.last_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.least_unit_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.compensating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.unequal_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.inactive_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.off_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.at_least_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.at_least_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.distinct_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.integer_weight_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.powers_in_weight_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.no_common_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.two_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.two_values_not_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.golden_if_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.integer_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.golden_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.golden_support_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.at_least_three_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.interior_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.cofactor_coeff_in_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.weight_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.dependent_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.Case03x04K17.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.Case03x05K17.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.Case03x06K17.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.Case03x07K17.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.Case03x08K17.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.Case03x09K17.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.Case03x10K17.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.Case03x11K17.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.Case03x12K17.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.Case04x04K17.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.Case04x05K17.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.Case04x06K17.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.Case04x07K17.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.Case04x08K17.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.Case04x09K17.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.Case04x10K17.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.Case04x11K17.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.Case05x05K17.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.Case05x06K17.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.Case05x07K17.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.Case05x08K17.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.Case05x09K17.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.Case06x06K17.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.Case06x07K17.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28.Poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28.Binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28.Nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28.Fair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28.binary_cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R06.Normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.reduce_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.gridOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.Grid.three_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.three_by_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.two_actual_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R16.fair_of_support_card_le_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]

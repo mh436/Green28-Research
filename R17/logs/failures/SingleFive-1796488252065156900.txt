@@ -1,0 +1,5 @@
+<R17>\lean\SingleFive.lean:22:8: warning: automatically included section variable(s) unused in theorem '_private.SingleFive.0.Green28R17.Single.fourth_slot':
+  H
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit H in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`

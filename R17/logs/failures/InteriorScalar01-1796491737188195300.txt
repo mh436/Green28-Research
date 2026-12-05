@@ -1,0 +1,6 @@
+<R17>\lean\InteriorScalar01.lean:5:31: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R17>\lean\InteriorScalar01.lean:5:42: warning: unused variable `hi`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R17>\lean\InteriorScalar01.lean:266:42: warning: unused variable `hi`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

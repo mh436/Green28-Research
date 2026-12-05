@@ -1,0 +1,134 @@
+<R17>\lean\FourScalars.lean:69:16: error: unknown tactic
+<R17>\lean\FourScalars.lean:69:2: error: unsolved goals
+case inr.inr.inr.inr.inr.inl.h.h
+u q : ℝ
+hu : 0 < u
+u1 : u < 1
+hq : 0 ≤ q
+v : 0 < 1 - u
+xx : 0 < u * u
+yy : 0 < (1 - u) * (1 - u)
+xy : 0 < u * (1 - u)
+e : 1 - u * (1 - u) = 1 - u + q
+⊢ q = u ^ 2
+<R17>\lean\FourScalars.lean:60:74: error: unsolved goals
+case inr.inr.inr.inr.inr.inr.inl
+u q : ℝ
+hu : 0 < u
+u1 : u < 1
+hq : 0 ≤ q
+v : 0 < 1 - u
+xx : 0 < u * u
+yy : 0 < (1 - u) * (1 - u)
+xy : 0 < u * (1 - u)
+e : 1 - u * (1 - u) = u + q
+⊢ q = 1 - u * (1 - u) ∨ q = u ^ 2 ∨ q = (1 - u) ^ 2
+
+case inr.inr.inr.inr.inr.inr.inr
+u q : ℝ
+hu : 0 < u
+u1 : u < 1
+hq : 0 ≤ q
+v : 0 < 1 - u
+xx : 0 < u * u
+yy : 0 < (1 - u) * (1 - u)
+xy : 0 < u * (1 - u)
+e : 1 - u * (1 - u) = 1 - u + u + q
+⊢ q = 1 - u * (1 - u) ∨ q = u ^ 2 ∨ q = (1 - u) ^ 2
+<R17>\lean\FourScalars.lean:81:10: error: unknown tactic
+<R17>\lean\FourScalars.lean:81:2: error: unsolved goals
+case inr.inr.inr.inl.h
+u q : ℝ
+hu : 0 < u
+u1 : u < 1
+hq : 0 ≤ q
+v : 0 < 1 - u
+yy : 0 < (1 - u) * (1 - u)
+xy : 0 < u * (1 - u)
+e : 1 - u * u = q
+⊢ q = 1 - u ^ 2
+<R17>\lean\FourScalars.lean:74:62: error: unsolved goals
+case inr.inr.inr.inr.inl
+u q : ℝ
+hu : 0 < u
+u1 : u < 1
+hq : 0 ≤ q
+v : 0 < 1 - u
+yy : 0 < (1 - u) * (1 - u)
+xy : 0 < u * (1 - u)
+e : 1 - u * u = 1 - u + (1 - u)
+⊢ q = 1 - u ^ 2 ∨ q = u * (1 - u)
+
+case inr.inr.inr.inr.inr.inl
+u q : ℝ
+hu : 0 < u
+u1 : u < 1
+hq : 0 ≤ q
+v : 0 < 1 - u
+yy : 0 < (1 - u) * (1 - u)
+xy : 0 < u * (1 - u)
+e : 1 - u * u = 1 - u + q
+⊢ q = 1 - u ^ 2 ∨ q = u * (1 - u)
+
+case inr.inr.inr.inr.inr.inr.inl
+u q : ℝ
+hu : 0 < u
+u1 : u < 1
+hq : 0 ≤ q
+v : 0 < 1 - u
+yy : 0 < (1 - u) * (1 - u)
+xy : 0 < u * (1 - u)
+e : 1 - u * u = 1 - u + q
+⊢ q = 1 - u ^ 2 ∨ q = u * (1 - u)
+
+case inr.inr.inr.inr.inr.inr.inr
+u q : ℝ
+hu : 0 < u
+u1 : u < 1
+hq : 0 ≤ q
+v : 0 < 1 - u
+yy : 0 < (1 - u) * (1 - u)
+xy : 0 < u * (1 - u)
+e : 1 - u * u = 1 - u + (1 - u) + q
+⊢ q = 1 - u ^ 2 ∨ q = u * (1 - u)
+<R17>\lean\FourScalars.lean:94:40: error: unknown tactic
+<R17>\lean\FourScalars.lean:94:36: error: unsolved goals
+u q : ℝ
+hu : 0 < u
+u1 : u < 1
+half : u ≠ 1 / 2
+hq : 0 ≤ q
+ends : Sub3 (1 - u * (1 - u)) (1 - u) u q
+rowP : Sub3 (1 - u * u) (1 - u) (1 - u) q
+rowQ : 0 < q → Sub3 (1 - u * q) (1 - u) (1 - u) u
+v : 0 < 1 - u
+xy : 0 < u * (1 - u)
+h : u ^ 2 = u * (1 - u)
+⊢ u * (2 * u - 1) = 0
+<R17>\lean\FourScalars.lean:93:28: error: unsolved goals
+u q : ℝ
+hu : 0 < u
+u1 : u < 1
+half : u ≠ 1 / 2
+hq : 0 ≤ q
+ends : Sub3 (1 - u * (1 - u)) (1 - u) u q
+rowP : Sub3 (1 - u * u) (1 - u) (1 - u) q
+rowQ : 0 < q → Sub3 (1 - u * q) (1 - u) (1 - u) u
+v : 0 < 1 - u
+xy : 0 < u * (1 - u)
+h : u ^ 2 = u * (1 - u)
+e : u * (2 * u - 1) = 0
+⊢ False
+<R17>\lean\FourScalars.lean:90:57: error: unsolved goals
+u q : ℝ
+hu : 0 < u
+u1 : u < 1
+half : u ≠ 1 / 2
+hq : 0 ≤ q
+ends : Sub3 (1 - u * (1 - u)) (1 - u) u q
+rowP : Sub3 (1 - u * u) (1 - u) (1 - u) q
+rowQ : 0 < q → Sub3 (1 - u * q) (1 - u) (1 - u) u
+v : 0 < 1 - u
+xy : 0 < u * (1 - u)
+neq : u ^ 2 ≠ u * (1 - u)
+⊢ False

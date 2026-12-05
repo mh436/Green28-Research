@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 10.64,
+  "key": "d6f51659d3ffdebaa30a67f9d6c4e86fc23eb7d3824b7ba6e59c92a0242ae453",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    38635470848,
+    154791415808
+  ],
+  "memory_before": [
+    68304142336,
+    38528192512,
+    154744053760
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38528102400,
+    154744053760
+  ],
+  "module": "WeightSpan",
+  "output": "9ea081b4e268b4e9c2b1e2f5ca26ac80c7f91b9696bcd10a3a45ba8858e19b71",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 223612928,
+  "source": "b80021add317eabdcd6ec5d6aacefd251d936cd81be186067dc9f28d976d67da"
+}

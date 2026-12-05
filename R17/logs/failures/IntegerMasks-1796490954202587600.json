@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 14.218,
+  "key": "8d30d6944f8d214624f19591e85d2421c971163f49b83e9684e26afeee65385e",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    38923296768,
+    155222106112
+  ],
+  "memory_before": [
+    68304142336,
+    38895464448,
+    155187761152
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38750875648,
+    155190624256
+  ],
+  "module": "IntegerMasks",
+  "output": "16bb96aeb5ef20e53c5be20635f2f6d748c6dfeaf4bb36729363bc11d6ec51a5",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 259911680,
+  "source": "a59eb968652bf3443dfd355bc49bce763787efd1e7c1cd3d55a0026a20357221"
+}

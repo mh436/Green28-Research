@@ -1,0 +1,8 @@
+<R17>\lean\FractionRows.lean:57:8: error: unknown identifier 'notMem_support_iff.mp'
+<R17>\lean\FractionRows.lean:49:78: error: unsolved goals
+A B : Poly
+n j : ℕ
+hj : j ∈ range (n + 1)
+miss : j ∉ filter (fun j => j ≤ n) (support B)
+notmem : j ∉ support B
+⊢ coeff B j = 0 ∨ coeff A (n - j) = 0

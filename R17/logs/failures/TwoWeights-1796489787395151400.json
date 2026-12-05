@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 11.422,
+  "key": "648707fb1a0dec1541759873af503dd1e553e499e0718fd2df6ce334103f1aca",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    38584393728,
+    154758107136
+  ],
+  "memory_before": [
+    68304142336,
+    38592921600,
+    154768228352
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38414565376,
+    154731651072
+  ],
+  "module": "TwoWeights",
+  "output": "affabfdd244672cdc1ad9f563ff032a55f53ae3cb2bb46e2cb23446bec8a165d",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 232787968,
+  "source": "651c43c658b87f673cd5297e6e46a1a63228e4e7e4fab9caf5123baffceda0be"
+}
