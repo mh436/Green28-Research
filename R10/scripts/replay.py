@@ -1,6 +1,5 @@
-"""Regenerate the fourteen cases, rebuild all imported project sources, audit and corrupt a witness."""
+"""Check the frozen evidence, or explicitly rebuild the fourteen gap cases in Lean."""
 import argparse
-from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 from graphlib import TopologicalSorter
 from hashlib import sha256
 import json
@@ -13,7 +12,9 @@ import sys
 import tempfile
 
 sys.dont_write_bytecode = True
-from generate import APPENDIX, CERT, PIN, ROOT, SPLITS, WITNESS, generate, write
+from generate import APPENDIX, CERT, PIN, ROOT, WITNESS, generate, write
+from lean_guard import VerificationBusy, compiler_binary, run_compiler, slot
+from package import inputs, manifest as manifest_bytes
 
 AXIOMS = re.compile(r"^'([^']+)' (?:does not depend on any axioms|depends on axioms: \[([^\]]+)\])$", re.M)
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
@@ -101,17 +102,42 @@ def exercise_controls(invoke):
 
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--rebuild", action="store_true", help="Start a clean Lean build. The default checks archived evidence.")
     cli.add_argument("--baseline", type=Path, default=ROOT.parent,
                      help="R09 checkout, or a descendant containing its unchanged proof sources")
     cli.add_argument("--lean", type=Path, default=shutil.which("lean"), help="Pinned Lean 4.12.0 executable")
     cli.add_argument("--packages", type=Path, help="Directory of the pinned Lake package checkouts and objects")
-    cli.add_argument("--jobs", type=int, default=3, choices=range(1, 9))
+    cli.add_argument("--jobs", type=int, default=1, choices=[1], help="One compiler per verification machine")
     args = cli.parse_args()
-    base = args.baseline.resolve()
-    packages = (args.packages or base / "lean/.lake/packages").resolve()
+    if not args.rebuild:
+        check_archived_records()
+        return
     if args.lean is None:
         cli.error("Place Lean 4.12.0 on PATH or supply --lean")
-    lean = Path(args.lean).resolve()
+    try:
+        with slot() as reserve:
+            replay(args, reserve)
+    except (VerificationBusy, OSError) as err:
+        cli.exit(1, str(err) + "\n")
+
+
+def check_archived_records():
+    files = inputs()
+    if manifest_bytes(files) != (ROOT / "SHA256SUMS").read_bytes():
+        raise ValueError("Archive file set or SHA-256 values differ from the release manifest.")
+    expected = re.findall(r"^#print axioms (\S+)$", files["lean/AuditR10.lean"].decode("utf-8"), re.M)
+    audit = files["logs/audit.txt"].decode("utf-8")
+    rows = checked_axioms(audit, expected)
+    saved = files["logs/axioms.txt"].decode("utf-8").splitlines()
+    if saved != [line for line in audit.splitlines() if AXIOMS.fullmatch(line)]:
+        raise ValueError("Archived axiom records differ from the audit transcript.")
+    print(f"Checked {len(files)} archive entries and {len(rows)} recorded axiom queries. No compiler started.")
+
+
+def replay(args, reserve):
+    base = args.baseline.resolve()
+    packages = (args.packages or base / "lean/.lake/packages").resolve()
+    lean = compiler_binary(args.lean)
     manifest = base / "lean/lake-manifest.json"
     for name in ("certificate_data", "resolution_proofs", "leaf_proofs"):
         check_pinned_file(base, base / ("R06/scripts/" + name + ".py"))
@@ -146,14 +172,13 @@ def main():
     env = os.environ.copy()
     env.pop("LEAN_SRC_PATH", None)
     env.pop("LEAN_SYSROOT", None)
-    env.update(LEAN_PATH=os.pathsep.join(map(str, [objects, *libs])), LEAN_NUM_THREADS="2",
+    env.update(LEAN_PATH=os.pathsep.join(map(str, [objects, *libs])),
                LLVM_PROFILE_FILE=str(run / "profile-%p.profraw"))
     def invoke(*args, stdin=None, check=True):
-        result = subprocess.run([str(lean), *map(str, args)], cwd=run, env=env,
-                                input=stdin, encoding="utf-8", stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
-        if check and result.returncode:
-            raise RuntimeError(result.stdout)
-        return result.returncode, result.stdout
+        rc, output = run_compiler([str(lean), *map(str, args)], reserve, cwd=run, env=env, source=stdin)
+        if check and rc:
+            raise RuntimeError(f"Lean exited with code {rc}.\n{output}")
+        return rc, output
     _, version = invoke("--version")
     version = version.strip()
     if "version 4.12.0," not in version or "dc2533473114" not in version:
@@ -182,31 +207,13 @@ def main():
         for _, used in AXIOMS.findall(output):
             if used and not set(used.split(", ")) <= ALLOWED:
                 raise ValueError(f"Unexpected transitive axioms in {name}: {used}")
-        return name, output
-    sorted_graph = TopologicalSorter(graph)
-    sorted_graph.prepare()
-    active, ready, outputs = {}, [], {}
-    # Eagerly start long independent certificates; reserve priority for the real pilot and dependencies.
-    weights = {r["module"]: r["rup_additions"] for r in rows}
-    def priority(n):
-        if n in {"Encoding", "Resolution", "Rup07x21", "GapWords", "Gap07x21"}:
-            return (0, 0, n)
-        return (1 if n not in weights else 2, -weights.get(n, 0), n)
+        return output
+    outputs = {}
     print(version, flush=True)
     print(f"Fresh project objects; {len(graph)} modules; {len(rows)} new degree splits.", flush=True)
-    with ThreadPoolExecutor(max_workers=args.jobs) as pool:
-        while sorted_graph.is_active():
-            ready.extend(sorted_graph.get_ready())
-            ready.sort(key=priority)
-            while ready and len(active) < args.jobs:
-                n = ready.pop(0)
-                active[pool.submit(compile_module, n)] = n
-            done, _ = wait(active, return_when=FIRST_COMPLETED)
-            for job in done:
-                n = active.pop(job)
-                _, outputs[n] = job.result()
-                sorted_graph.done(n)
-                print(f"{len(outputs)}/{len(graph)} {n}", flush=True)
+    for name in TopologicalSorter(graph).static_order():
+        outputs[name] = compile_module(name)
+        print(f"{len(outputs)}/{len(graph)} {name}", flush=True)
     audit = outputs["AuditR10"]
     for source in inventory:
         if digest(table[source["module"]][1]) != source["sha256"]:
