@@ -1,0 +1,234 @@
+{
+  "release": "8d817d49cc4ad10cba36a865d75c02235e2c10f8",
+  "r10_build_record_sha256": "04a5fa4e2c2ec2038ad74e3ab77c8f1e9dd315646b9e5b8da5510d0b169a658e",
+  "historical_toolchain": "Lean (version 4.12.0, x86_64-w64-windows-gnu, commit dc2533473114, Release)",
+  "packages": {
+    "batteries": "4756e0fc48acce0cc808df0ad149de5973240df6",
+    "Qq": "2c8ae451ce9ffc83554322b14437159c1a9703f9",
+    "aesop": "28fa80508edc97d96ed6342c9a771a67189e0baa",
+    "proofwidgets": "eb08eee94098fe530ccd6d8751a86fe405473d4c",
+    "Cli": "2cf1030dc2ae6b3632c84a09350b675ef3e347d0",
+    "importGraph": "e285a7ade149c551c17a4b24f127e1ef782e4bb1",
+    "LeanSearchClient": "2ba60fa2c384a94735454db11a2d523612eaabff",
+    "mathlib": "809c3fb3b5c8f5d7dace56e200b426187516535a"
+  },
+  "historical_project_modules_reused": 34,
+  "dependency_source_and_current_object_digests": {
+    "BandFrame": {
+      "source": "R04/lean/BandFrame.lean",
+      "source_sha256": "0258450acb429058dccba664fd67417c4d7e0aa3a9bb23855315cfbb30737f16",
+      "reused_olean_sha256": "ea13cec8758b73f94adf535daa865fbe68b79b2839f77a809f825f79a5a61c91"
+    },
+    "BandSparse": {
+      "source": "R04/lean/BandSparse.lean",
+      "source_sha256": "ad9a9c42ee75383fb17fe13c6b646a447dc93dba4c175469434ca541e1adab4f",
+      "reused_olean_sha256": "b28a8e004d239d8d648aa1eaddfe8814c9544277cab376cc7491652959380d1d"
+    },
+    "CoefficientRuns": {
+      "source": "R09/lean/CoefficientRuns.lean",
+      "source_sha256": "3ab82a7739d1a8de0d3936ffc14acbed0cc5a1833d2b7784e70853c14a355694",
+      "reused_olean_sha256": "1a0e44796d97d92537067b0bfd01134dd2bb370b0fd04feef4df7dc0296a5dec"
+    },
+    "Encoding": {
+      "source": "R06/lean/Encoding.lean",
+      "source_sha256": "88ef92ca18fa8f8295b4bb1fd41bd72b4524edc8a7ee7d568eb5e908eee630cc",
+      "reused_olean_sha256": "4ee16dff3f83939e7e56d5a850999a9d1c1564160ff2042a51c9cff5fa99832a"
+    },
+    "EndApplications": {
+      "source": "R04/lean/EndApplications.lean",
+      "source_sha256": "3fdd0aa568c970044889aa638ac1f006067ee8aebc7fbcb71c70039bb47c211b",
+      "reused_olean_sha256": "d331faad84d1f44729a8285cfe642879b6d44e7f625c45411d2aedcae49393fa"
+    },
+    "FourthEqual": {
+      "source": "R08/lean/FourthEqual.lean",
+      "source_sha256": "f4e752747e003a94b71c339b24def044337c7dc564de7e0745888b79c1ccac09",
+      "reused_olean_sha256": "79d1614ddbd6501ea4eaa121befebe040c196b73fdd5d1053a9f34b158447201"
+    },
+    "FourthLayerSeed": {
+      "source": "R08/review/FourthLayerSeed.lean",
+      "source_sha256": "ca085e959ddb2fcd630e7fcecd3c8d9e3ed21e07d775c4b8ac3728fae81a85e3",
+      "reused_olean_sha256": "a45ef62dab3fcb448fb10377a69edc1137b0304ceb367688f84208ac6f60a788"
+    },
+    "FourthLocal": {
+      "source": "R08/lean/FourthLocal.lean",
+      "source_sha256": "23c34787912eeda491ede77dbff23c4d303aa8adffa538bc08eadfe78b79cfee",
+      "reused_olean_sha256": "096cff9c630e928c3c85f8cfef090dea2948eb34352550badbd845c73a81e3ce"
+    },
+    "Green28": {
+      "source": "lean/Green28.lean",
+      "source_sha256": "8c8df76ad66740443488fa02740053e25359dfaf330da6854f59048657e2a200",
+      "reused_olean_sha256": "50e7d986bcb4aa42056540aab22ca5ea425f37c19e6192b0a45e80f0c7c15256"
+    },
+    "Green28.CoefficientWindows": {
+      "source": "lean/Green28/CoefficientWindows.lean",
+      "source_sha256": "787e36a195dd721d1e3fe5ced54fbede22e4768bc326c14b244990e1245cb82a",
+      "reused_olean_sha256": "d84d77a7cd3434a9eb1c7d9a0415656db770cd60ce5833aea303d1d305d22680"
+    },
+    "Green28.Corollaries": {
+      "source": "lean/Green28/Corollaries.lean",
+      "source_sha256": "c568e3885289b56e4cd312ea15a4337b516191eba6ef57de9087cd3caf36dd73",
+      "reused_olean_sha256": "bafb0efe3bc5513f35122cf386bab043f4f1bd54536c91b1840731ffa464ff20"
+    },
+    "Green28.Fairness": {
+      "source": "lean/Green28/Fairness.lean",
+      "source_sha256": "79345243cc22e18598301a9caaf943e5d2ac0dcf627d113270d9aaa1761511d4",
+      "reused_olean_sha256": "533386abf12ffb7454051f8048c86cb8226aba9ddd1acf04b971cfe4e2643454"
+    },
+    "Green28.FiniteSupports": {
+      "source": "lean/Green28/FiniteSupports.lean",
+      "source_sha256": "635f89a9b074cae28dc431f88b6f9ae6c66d5ebda0abdc39a190d61f2cec751e",
+      "reused_olean_sha256": "455be3549df95bb9347f6cfb03202ce95f5cde99358b855ce98174312ab1488c"
+    },
+    "Green28.RealWindows": {
+      "source": "lean/Green28/RealWindows.lean",
+      "source_sha256": "3b679832a38199d895e8b393500987e15db91b6169986e91350757b57a827e6d",
+      "reused_olean_sha256": "a82fad962446d56ea0e18f098ee078555384b438d33adcf78ae3bea8b82ed6e0"
+    },
+    "Green28.SmallDegree": {
+      "source": "lean/Green28/SmallDegree.lean",
+      "source_sha256": "261d599cf07ddfbfd63f5d102c10d66b50ab2bd3b776b38865fa8e6f9a889299",
+      "reused_olean_sha256": "efb375113621d57082601f6adf6afcce7a81406c54b5614365f0980cfade507b"
+    },
+    "Green28.TwoBlocks": {
+      "source": "lean/Green28/TwoBlocks.lean",
+      "source_sha256": "a17535a9e3a28812c87ac7755beec7d031f9e018169d56d4b9be81e40d3be643",
+      "reused_olean_sha256": "988c1c7598966f0b7db6b2b5fa50d6609eebb60ee881a2be84367a7ea2415bb2"
+    },
+    "Green28R02": {
+      "source": "R02/lean/Green28R02.lean",
+      "source_sha256": "0c3f289959a9a7e1cabd8e9380566c21cbd9a5334b11daa32aa42c390a6d46af",
+      "reused_olean_sha256": "34fa2091720dda0c10f25d42f3b7d01f2353a9975a87a6b8e2e74101290cde1f"
+    },
+    "LeafCases": {
+      "source": "R06/lean/LeafCases.lean",
+      "source_sha256": "cddcc87d09fa07ab3e1621d88e4105280064c1a270cc7b7397ffc87d39aebeeb",
+      "reused_olean_sha256": "038da69158412ee03db8acd3cc748db28b8d05bc11784aa4122a794c2e6659e0"
+    },
+    "Overlap": {
+      "source": "R03/lean/Overlap.lean",
+      "source_sha256": "acc8bbd5299d846bd6e299d9140125eee99ab2c6cf2d734a05073a1849eb1c4a",
+      "reused_olean_sha256": "c561969c72053374051804d4bae440ee43fb00db591a28604859e757e74ba5fd"
+    },
+    "ProofBase": {
+      "source": "R03/lean/ProofBase.lean",
+      "source_sha256": "513d494709c0f0947fee020ef5b8e51c6419d6af887c501803c95a6b52b53d82",
+      "reused_olean_sha256": "7561c0bb71c8f34e101f1bf908c4aa7c007144e1193a440b75f44ff22eade19f"
+    },
+    "ProofEither": {
+      "source": "R03/lean/ProofEither.lean",
+      "source_sha256": "ab2b66ec774b6d9900e2faa8a1c6942430897fdc7fef7f7adf7bdd98f00a8801",
+      "reused_olean_sha256": "72e5db4494ccb0e3bdebac95c158edb4ec745382e504919b6efe894ec7ac4194"
+    },
+    "ProofPrefix": {
+      "source": "R03/lean/ProofPrefix.lean",
+      "source_sha256": "6163d32a01972294bf49a725e800cbf16947ed3d4d2cc9dfdef0ef46d27f8427",
+      "reused_olean_sha256": "8b33419ffa04e2120f8891aff3504a45fc267626c620c528df9aee670b12136e"
+    },
+    "ProofReverse": {
+      "source": "R03/lean/ProofReverse.lean",
+      "source_sha256": "18953abfea9b1005e0e944b8570b6d4822be109da219628783e37af85d9af099",
+      "reused_olean_sha256": "9d5f4702ea9cecc844b258cd10649de6a5f13b9928fa720d112234bb6188ab6e"
+    },
+    "RealEncoding": {
+      "source": "R06/lean/RealEncoding.lean",
+      "source_sha256": "2bdc0d3c5468e87585eb5160372c7d1d835ef14d5c233e7c3eed56e4adae56d1",
+      "reused_olean_sha256": "cab8872b6ec3b64f7bab89d182cb5f816d805c47fb2dddade1dd9e12712f1365"
+    },
+    "SmallFactor": {
+      "source": "R04/lean/SmallFactor.lean",
+      "source_sha256": "01084989e9fd69086f6b54b65a9cbd2e9e617fe8db5fa6f639ced9418597f69e",
+      "reused_olean_sha256": "2f1e2b76c5ef88cb8b2514144946070fffed8f4c7e32557ddacb35284f32577d"
+    },
+    "ThinEnds": {
+      "source": "R04/lean/ThinEnds.lean",
+      "source_sha256": "9e6a088b36c97968f9061e17dc3f90f13dfd6f032533c5dbda4da1d7782b8204",
+      "reused_olean_sha256": "849c11e60b492a002aab0a5eab1e1fca7ab4e951a55e47f981b6e7c448c24ded"
+    },
+    "ThinGeometry": {
+      "source": "R04/lean/ThinGeometry.lean",
+      "source_sha256": "37fb77587321c69f95391a71c0175816ab026281aa918c2812ecdc5b9b65b0e5",
+      "reused_olean_sha256": "29967553ae07766c3a7b56d788cb02592ff92b51e96ceb5100e59f492caaaea6"
+    },
+    "ThinTwo": {
+      "source": "R04/lean/ThinTwo.lean",
+      "source_sha256": "3ac06de1d8ef8a5c13b0404d4a8f7895d3787be7bc7c145c44376a1d6dfff2c8",
+      "reused_olean_sha256": "dec50570fc02e213ff1005d3027f3a1d846fd696ab4486f5e16cb0feff35760c"
+    },
+    "ThirdEnds": {
+      "source": "R05/lean/ThirdEnds.lean",
+      "source_sha256": "34469011a73dcb1d9969a4ac8bb17d19ad987767ea1be96e219c5c20be4d0e92",
+      "reused_olean_sha256": "a48a2abe04236443cf007fcbd6be3f9edbf48af131b4dd2ec2a5fd4752a052d7"
+    },
+    "ThirdLayerCheck": {
+      "source": "R05/review/ThirdLayerCheck.lean",
+      "source_sha256": "537908fd6f3363d7b9c1786f7480e9ccc81a08f86391a18a09df7a7dc29e6836",
+      "reused_olean_sha256": "e023dbffa9aade5421362830087d781b9a270152e9d3e64b4d651483dae24364"
+    },
+    "ThirdLeaves": {
+      "source": "R05/lean/ThirdLeaves.lean",
+      "source_sha256": "e7badaca7eb43a7a127dab9dfc0a6fe53172be68d1315413fe551e98013803e5",
+      "reused_olean_sha256": "cc84f71d44e8f84cb7c68c47644e3d1ea37cadf0dccf066fe87b4d9fb53ec73b"
+    },
+    "Unequal": {
+      "source": "R03/lean/Unequal.lean",
+      "source_sha256": "d4f830ce90763e69afd83742e3ec8a5b469b9d718f65b376f3b795754b90f2cc",
+      "reused_olean_sha256": "a89d9b1e2dd2e96bcbf91dd364703f057c8a4f102bf73d15f7c3199c5bbc83c6"
+    },
+    "UnequalClosed": {
+      "source": "R03/lean/UnequalClosed.lean",
+      "source_sha256": "36fa877283a42246dd54c4d0fde8accb1e721c001c829f4db20cd17ffb0e7bec",
+      "reused_olean_sha256": "834e2cc040733991eff880a74fdd4b133e4199cd44c497bb7e79fa55dd4f35cc"
+    },
+    "WideEnd": {
+      "source": "R09/lean/WideEnd.lean",
+      "source_sha256": "2c18ebd8b5710ddf369f2662d217752ab59150aedf75af3fca12c5e2fb71059b",
+      "reused_olean_sha256": "43f965fcdb541add9ff57410db71db49fb4c059ae19521289c71b1d3f9892a94"
+    }
+  },
+  "new_project_modules_checked": [
+    "FifthWide"
+  ],
+  "new_source_sha256": "91a4e493b9fce080d77da741b283daddb535c822a81dd85081fc43f30e8a6151",
+  "new_object_sha256": "304b9db113b0010dc638a666aab6dcec4053cbf3a2575a64b4c43a5a4f2d3051",
+  "guard_sha256": "c605ee14778bb84fa2d91585bf1ff53170b5a5d2a027f3e4e13c4e2521bd478f",
+  "compiler_launcher_sha256": "6c452451091de622ead57bcb9e8677dcd20170716c58bee54092d268ee8bc945",
+  "compiler_exit": 0,
+  "compiler_output_sha256": "ad070b82aeeeaedbc79aac25e34affe135c758ead5dd354a4c019f92a4c98104",
+  "new_transitive_axiom_queries": {
+    "Green28R11.cubic_sum_of_fractional_first": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Green28R11.quadratic_prefix_bit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Green28R11.wide_upper_rectangle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Green28R11.wide_upper_bits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Green28R11.wide_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Green28R11.fifth_wide_end": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Green28R11.fifth_wide_either": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

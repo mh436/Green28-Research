@@ -1,0 +1,23 @@
+Green28R11.cubic_sum_of_fractional_first {A B : Poly} (c : Normalized A B) (frac : ¬Bit (coeff B 1)) :
+  0 < coeff A 3 + coeff B 3 ∧ coeff A 3 + coeff B 3 < 1
+'Green28R11.cubic_sum_of_fractional_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R11.quadratic_prefix_bit {A B : Poly} (c : Normalized A B) (hole : coeff A 3 = 0) (b3 : Bit (coeff B 3)) :
+  Bit (coeff B 1)
+'Green28R11.quadratic_prefix_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R11.wide_upper_rectangle {A B : Poly} {g h p s q : ℕ} (c : BandFrame A B g h p) (f : BandGeometry A B g h p s q)
+  (sep : h < g) (wide : g ≤ q) : down (A * B) (3 * g + h + (g + q)) = down A (3 * g + h) * down B (g + q)
+'Green28R11.wide_upper_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R11.wide_upper_bits {A B : Poly} {g h p s q t : ℕ} (c : BandFrame A B g h p) (f : BandGeometry A B g h p s q)
+  (sep : h < g) (wide : g ≤ q) (widths : p + q + t = g + h) (short : p ≤ 2 ∨ t ≤ 2) :
+  Binary (down A (3 * g + h)) ∧ Binary (down B (g + q))
+'Green28R11.wide_upper_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R11.wide_tail {A B : Poly} {g h p s q t : ℕ} (c : BandFrame A B g h p) (f : BandGeometry A B g h p s q)
+  (sep : h < g) (wide : g ≤ q) (widths : p + q + t = g + h) (short : p ≤ 2 ∨ t ≤ 2) (j : ℕ) :
+  t < p + j → Bit (coeff B j)
+'Green28R11.wide_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R11.fifth_wide_end {A B : Poly} {g p s q : ℕ} (c : BandFrame A B g 5 p) (f : BandGeometry A B g 5 p s q)
+  (hg : 6 ≤ g) (wide : g ≤ q) : Binary A ∧ Binary B
+'Green28R11.fifth_wide_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R11.fifth_wide_either {A B : Poly} {g p : ℕ} (c : BandFrame A B g 5 p) (cross : BandCrossing A B g 5)
+  (hg : 6 ≤ g) (wide : g ≤ actualWidth A (2 * g + 5) ∨ g ≤ actualWidth (reverse A) (2 * g + 5)) : Binary A ∧ Binary B
+'Green28R11.fifth_wide_either' depends on axioms: [propext, Classical.choice, Quot.sound]

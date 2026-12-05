@@ -1,0 +1,16 @@
+{
+  "release_head": "8d817d49cc4ad10cba36a865d75c02235e2c10f8",
+  "proof_commit": "448300ca6a9b8821eee9f97d5672a3def1054aa2",
+  "release_bundle_sha256": "44795e4caded8293213f245d398eef1adb807cb9235090fed308e6312548e1a5",
+  "archive_checker_output": "Checked 55 archive entries and 81 recorded axiom queries. No compiler started.",
+  "unchanged_r10_proof_record_sha256": "04a5fa4e2c2ec2038ad74e3ab77c8f1e9dd315646b9e5b8da5510d0b169a658e",
+  "recorded_r10_queries": 81,
+  "previous_r10_recompiled_modules": 82,
+  "previous_r10_splits": 14,
+  "previous_r10_rup_steps": 10461,
+  "previous_r10_witnesses": 130,
+  "previous_records_reused": true,
+  "current_r11_rebuild_of_old_modules": 0,
+  "existing_second_cache_byte_equal_count": 34,
+  "existing_second_cache_other_modules": []
+}

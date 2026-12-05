@@ -1,0 +1,93 @@
+{
+  "integer_family_parameters": [
+    6,
+    7,
+    13,
+    37,
+    1000003
+  ],
+  "orientations_per_parameter": 2,
+  "supplied_boundary": {
+    "g": 6,
+    "A": [
+      0,
+      11,
+      25
+    ],
+    "B": [
+      0,
+      6,
+      12,
+      15
+    ],
+    "F": [
+      0,
+      6,
+      11,
+      12,
+      15,
+      17,
+      23,
+      25,
+      26,
+      31,
+      37,
+      40
+    ],
+    "p": 2,
+    "q": 6,
+    "q_reverse": 3,
+    "t": 3,
+    "D0": 0,
+    "G0": 1
+  },
+  "simultaneous_zero_suffixes": {
+    "g": 6,
+    "A": [
+      0,
+      8,
+      11,
+      25
+    ],
+    "B": [
+      0,
+      6,
+      15
+    ],
+    "F": [
+      0,
+      6,
+      8,
+      11,
+      14,
+      15,
+      17,
+      23,
+      25,
+      26,
+      31,
+      40
+    ],
+    "p": 2,
+    "q": 6,
+    "q_reverse": 0,
+    "t": 3,
+    "D0": 0,
+    "G0": 0
+  },
+  "width_budget_triples": 21,
+  "exceptional_p_r_t": [
+    2,
+    0,
+    3
+  ],
+  "fractional_third_outputs": [
+    "3/8",
+    "11/8"
+  ],
+  "mixed_quadratic_prefix_through_degree_three": [
+    "1",
+    "1",
+    "1"
+  ]
+}
