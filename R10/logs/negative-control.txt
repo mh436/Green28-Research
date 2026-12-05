@@ -1,0 +1,8 @@
+Kernel proved the mutated table evaluates to false (exit 0).
+Kernel rejected the claim that it evaluates to true (exit 1).
+<stdin>:11:69: error: type mismatch
+  rfl
+has type
+  allHits [13, 14] words ((1, 13) :: witnesses.tail) = allHits [13, 14] words ((1, 13) :: witnesses.tail) : Prop
+but is expected to have type
+  allHits [13, 14] words ((1, 13) :: witnesses.tail) = true : Prop

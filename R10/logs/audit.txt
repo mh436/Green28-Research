@@ -1,0 +1,145 @@
+@[reducible] def Green28.Poly : Type :=
+ℝ[X]
+def Green28.Fair : Poly → Prop :=
+fun F => ∀ (A B : Poly), Monic A → Monic B → Nonneg A → Nonneg B → A * B = F → Binary A ∧ Binary B
+structure Green28R06.Normalized : Poly → Poly → Prop
+number of parameters: 2
+constructor:
+Green28R06.Normalized.mk : ∀ {A B : Poly},
+  Monic A → Monic B → Nonneg A → Nonneg B → Binary (A * B) → coeff A 0 = 1 → coeff B 0 = 1 → Normalized A B
+fields:
+ma : Monic A
+mb : Monic B
+ha : Nonneg A
+hb : Nonneg B
+bits : Binary (A * B)
+a0 : coeff A 0 = 1
+b0 : coeff B 0 = 1
+def Green28R10.GapSolves : ℕ → ℕ → List ℕ → Prop :=
+fun m n holes =>
+  ∀ (A B : Poly),
+    Normalized A B → natDegree A = m → natDegree B = n → (∀ j ∈ holes, coeff (A * B) j = 0) → Binary A ∧ Binary B
+Green28ReviewR09.fourth_product_offset (P Q : Green28R04.Columns) (p q qr u : ℕ) (qu : q ≤ u) (room : u + p + qr ≤ 4)
+  (a_shape : ∀ (i r : ℕ), coeff (coeff P i) r ≠ 0 → Green28R04.TightA 4 p q qr u i r)
+  (b_shape : ∀ (i r : ℕ), coeff (coeff Q i) r ≠ 0 → Green28R04.TightB 4 p q qr i r) (m r : ℕ) :
+  coeff (coeff (P * Q) m) r ≠ 0 → r ≤ 8
+Green28ReviewR09.fourth_packed_gap (P : Green28R04.Columns) (g : ℕ) (hg : 5 ≤ g) (faith : Green28R04.RowFaithful P g)
+  (offset : ∀ (i r : ℕ), coeff (coeff P i) r ≠ 0 → r ≤ 8)
+  (gap : ∀ (n : ℕ), coeff (Green28R04.packColumns g P) n ≠ 0 → n ≤ 2 * g + 4 ∨ 3 * g + 4 ≤ n) (n : ℕ) :
+  coeff (Green28R04.packColumns 4 P) n ≠ 0 → n ≤ 12 ∨ 16 ≤ n
+Green28ReviewR09.fourth_packed_degrees (P Q : Green28R04.Columns) (p q qr u : ℕ) (qu : q ≤ u) (room : u + p + qr ≤ 4)
+  (a_shape : ∀ (i r : ℕ), coeff (coeff P i) r ≠ 0 → Green28R04.TightA 4 p q qr u i r)
+  (b_shape : ∀ (i r : ℕ), coeff (coeff Q i) r ≠ 0 → Green28R04.TightB 4 p q qr i r)
+  (a_top : coeff (coeff P 3) (4 + p) ≠ 0) (b_top : coeff (coeff Q 2) (4 - p) ≠ 0) (fa : Green28R04.RowFaithful P 4)
+  (fb : Green28R04.RowFaithful Q 4) :
+  natDegree (Green28R04.packColumns 4 P) = 16 + p ∧ natDegree (Green28R04.packColumns 4 Q) = 12 - p
+Green28R10.reject_hits {A B : Poly} (c : Normalized A B) {holes : List ℕ} (zero : ∀ j ∈ holes, coeff (A * B) j = 0)
+  {ws : List Profile} {vs : List (ℕ × ℕ)} (hits : allHits holes ws vs = true) (w : Profile) :
+  w ∈ ws → ¬(Matches A w.1 ∧ Matches B w.2)
+Green28R10.Gap07x21.solves : GapSolves 7 21 [13, 14]
+Green28R10.small_fourth {A B : Poly} {g : ℕ} (c : Normalized A B) (small : g ≤ 2)
+  (total : natDegree A + natDegree B = 5 * g + 8) (short : natDegree B ≤ 2 * g + 4) : Binary A ∧ Binary B
+Green28R10.gap23_factors {A B : Poly} (c : Normalized A B) (total : natDegree A + natDegree B = 23)
+  (short : natDegree B ≤ 10) (z11 : coeff (A * B) 11 = 0) : Binary A ∧ Binary B
+Green28R10.gap28_factors {A B : Poly} (c : Normalized A B) (total : natDegree A + natDegree B = 28)
+  (short : natDegree B ≤ 12) (z13 : coeff (A * B) 13 = 0) (z14 : coeff (A * B) 14 = 0) : Binary A ∧ Binary B
+Green28R10.fourth_gap_repack {A B : Poly} {g p s q sr qr u : ℕ} (c : Green28R04.BandFrame A B g 4 p)
+  (f : Green28R04.BandGeometry A B g 4 p s q) (v : Green28R04.BandGeometry (reverse A) (reverse B) g 4 p sr qr)
+  (hg : 5 ≤ g) (qu : q ≤ u) (room : p + u + qr ≤ 4) (middle : coeff B (g + u) ≠ 0) :
+  ∃ U V,
+    Normalized U V ∧
+      natDegree U = 16 + p ∧
+        natDegree V = 12 - p ∧
+          (∀ (n : ℕ), coeff (U * V) n ≠ 0 → n ≤ 12 ∨ 16 ≤ n) ∧ (Binary U ↔ Binary A) ∧ (Binary V ↔ Binary B)
+Green28R10.fourth_crossing {A B : Poly} {g p : ℕ} (c : Green28R04.BandFrame A B g 4 p)
+  (cross : Green28R04.BandCrossing A B g 4) (front : Fair (cut (A * B) fun x => x ≤ g + 4))
+  (back : Fair (down (A * B) (4 * g + 4))) : Binary A ∧ Binary B
+Green28R10.fourth_two_blocks (V W : Poly) (g : ℕ) (sep : 0 < g) (dv : natDegree V = 2 * g + 4)
+  (dw : natDegree W = 2 * g + 4) (bv : Binary V) (bw : Binary W) (v0 : coeff V 0 = 1) (w0 : coeff W 0 = 1)
+  (one : Fair V ∨ Fair W) (front : Fair (cut V fun x => x ≤ g + 4)) (back : Fair (down W g)) :
+  Fair (V + X ^ (3 * g + 4) * W)
+Green28R10.fourth_two_blocks_k (V W : Poly) (k : ℕ) (hk : 5 ≤ k) (dv : natDegree V = 2 * k - 4)
+  (dw : natDegree W = 2 * k - 4) (bv : Binary V) (bw : Binary W) (v0 : coeff V 0 = 1) (w0 : coeff W 0 = 1)
+  (one : Fair V ∨ Fair W) (front : Fair (cut V fun x => x ≤ k)) (back : Fair (down W (k - 4))) :
+  Fair (V + X ^ (3 * k - 8) * W)
+'Green28ReviewR09.fourth_product_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28ReviewR09.fourth_packed_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28ReviewR09.fourth_packed_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.reject_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.small_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.gap23_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.gap28_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.fourth_gap_repack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.fourth_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.fourth_two_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.fourth_two_blocks_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup07x21.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup07x21.decoded' does not depend on any axioms
+'Green28R10.Rup07x21.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Gap07x21.checked_hits' depends on axioms: [propext, Quot.sound]
+'Green28R10.Gap07x21.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup05x23.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup05x23.decoded' does not depend on any axioms
+'Green28R10.Rup05x23.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Gap05x23.checked_hits' depends on axioms: [propext, Quot.sound]
+'Green28R10.Gap05x23.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup06x22.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup06x22.decoded' does not depend on any axioms
+'Green28R10.Rup06x22.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Gap06x22.checked_hits' depends on axioms: [propext, Quot.sound]
+'Green28R10.Gap06x22.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup08x20.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup08x20.decoded' does not depend on any axioms
+'Green28R10.Rup08x20.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Gap08x20.checked_hits' depends on axioms: [propext, Quot.sound]
+'Green28R10.Gap08x20.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup09x19.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup09x19.decoded' does not depend on any axioms
+'Green28R10.Rup09x19.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Gap09x19.checked_hits' depends on axioms: [propext, Quot.sound]
+'Green28R10.Gap09x19.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup10x18.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup10x18.decoded' does not depend on any axioms
+'Green28R10.Rup10x18.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Gap10x18.checked_hits' depends on axioms: [propext, Quot.sound]
+'Green28R10.Gap10x18.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup11x17.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup11x17.decoded' does not depend on any axioms
+'Green28R10.Rup11x17.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Gap11x17.checked_hits' depends on axioms: [propext, Quot.sound]
+'Green28R10.Gap11x17.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup12x16.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup12x16.decoded' does not depend on any axioms
+'Green28R10.Rup12x16.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Gap12x16.checked_hits' depends on axioms: [propext, Quot.sound]
+'Green28R10.Gap12x16.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup05x18.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup05x18.decoded' does not depend on any axioms
+'Green28R10.Rup05x18.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Gap05x18.checked_hits' depends on axioms: [propext, Quot.sound]
+'Green28R10.Gap05x18.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup06x17.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup06x17.decoded' does not depend on any axioms
+'Green28R10.Rup06x17.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Gap06x17.checked_hits' depends on axioms: [propext, Quot.sound]
+'Green28R10.Gap06x17.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup07x16.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup07x16.decoded' does not depend on any axioms
+'Green28R10.Rup07x16.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Gap07x16.checked_hits' depends on axioms: [propext, Quot.sound]
+'Green28R10.Gap07x16.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup08x15.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup08x15.decoded' does not depend on any axioms
+'Green28R10.Rup08x15.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Gap08x15.checked_hits' depends on axioms: [propext, Quot.sound]
+'Green28R10.Gap08x15.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup09x14.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup09x14.decoded' does not depend on any axioms
+'Green28R10.Rup09x14.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Gap09x14.checked_hits' depends on axioms: [propext, Quot.sound]
+'Green28R10.Gap09x14.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup10x13.unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Rup10x13.decoded' does not depend on any axioms
+'Green28R10.Rup10x13.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R10.Gap10x13.checked_hits' depends on axioms: [propext, Quot.sound]
+'Green28R10.Gap10x13.solves' depends on axioms: [propext, Classical.choice, Quot.sound]

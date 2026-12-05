@@ -1,0 +1,4 @@
+Green28R10Checks.zero_start_example :
+  let P := X ^ 6 + 1;
+  coeff (down P 1) 0 = 0 ∧ Fair (P + X ^ 7 * P)
+'Green28R10Checks.zero_start_example' depends on axioms: [propext, Classical.choice, Quot.sound]
