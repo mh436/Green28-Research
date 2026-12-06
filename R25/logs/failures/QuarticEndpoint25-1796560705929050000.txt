@@ -1,0 +1,100 @@
+<R25>\lean\QuarticEndpoint25.lean:26:34: error: tactic 'simp' failed, nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+<R25>\lean\QuarticEndpoint25.lean:26:34: error: tactic 'simp' failed, nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+<R25>\lean\QuarticEndpoint25.lean:26:34: error: tactic 'simp' failed, nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+<R25>\lean\QuarticEndpoint25.lean:26:34: error: tactic 'simp' failed, nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+<R25>\lean\QuarticEndpoint25.lean:21:43: error: unsolved goals
+case h.isTrue.isTrue
+A B : Poly
+t a : ℕ
+S : Single A B t
+short : t < natDegree A - t
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+deg : (minpoly ℤ (coeff A t)).natDegree = 4
+hole : coeff (unitMask A) (2 * a) = 0
+left✝¹ : 2 * a ≤ t
+left✝ : natDegree A - t < 2 * t + a
+pal : unitMask A = reverse (unitMask A)
+before : 3 * a ≤ t
+mirrored : unitMask (reverse A) = unitMask A
+i : ℕ
+h✝¹ : (reverse A).coeff i = 1
+h✝ : coeff A i = 1
+e : 1 = 1
+⊢ (reverse A).coeff i = 1 ↔ coeff A i = 1
+
+case h.isTrue.isFalse
+A B : Poly
+t a : ℕ
+S : Single A B t
+short : t < natDegree A - t
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+deg : (minpoly ℤ (coeff A t)).natDegree = 4
+hole : coeff (unitMask A) (2 * a) = 0
+left✝¹ : 2 * a ≤ t
+left✝ : natDegree A - t < 2 * t + a
+pal : unitMask A = reverse (unitMask A)
+before : 3 * a ≤ t
+mirrored : unitMask (reverse A) = unitMask A
+i : ℕ
+h✝¹ : (reverse A).coeff i = 1
+h✝ : ¬coeff A i = 1
+e : 1 = 0
+⊢ (reverse A).coeff i = 1 ↔ coeff A i = 1
+
+case h.isFalse.isTrue
+A B : Poly
+t a : ℕ
+S : Single A B t
+short : t < natDegree A - t
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+deg : (minpoly ℤ (coeff A t)).natDegree = 4
+hole : coeff (unitMask A) (2 * a) = 0
+left✝¹ : 2 * a ≤ t
+left✝ : natDegree A - t < 2 * t + a
+pal : unitMask A = reverse (unitMask A)
+before : 3 * a ≤ t
+mirrored : unitMask (reverse A) = unitMask A
+i : ℕ
+h✝¹ : ¬(reverse A).coeff i = 1
+h✝ : coeff A i = 1
+e : 0 = 1
+⊢ (reverse A).coeff i = 1 ↔ coeff A i = 1
+
+case h.isFalse.isFalse
+A B : Poly
+t a : ℕ
+S : Single A B t
+short : t < natDegree A - t
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+deg : (minpoly ℤ (coeff A t)).natDegree = 4
+hole : coeff (unitMask A) (2 * a) = 0
+left✝¹ : 2 * a ≤ t
+left✝ : natDegree A - t < 2 * t + a
+pal : unitMask A = reverse (unitMask A)
+before : 3 * a ≤ t
+mirrored : unitMask (reverse A) = unitMask A
+i : ℕ
+h✝¹ : ¬(reverse A).coeff i = 1
+h✝ : ¬coeff A i = 1
+e : 0 = 0
+⊢ (reverse A).coeff i = 1 ↔ coeff A i = 1

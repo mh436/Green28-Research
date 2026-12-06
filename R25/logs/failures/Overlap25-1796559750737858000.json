@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 18.969,
+  "key": "9deecc08ccb70bf789eb6309243a6124c1e80938688afded5489d9fd85254533",
+  "limit_bytes": 6917672960,
+  "memory_after": [
+    68304142336,
+    37106360320,
+    15582965760
+  ],
+  "memory_before": [
+    68304142336,
+    36992540672,
+    15507398656
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36993884160,
+    15507607552
+  ],
+  "module": "Overlap25",
+  "output": "a06468bd7ce29c996300e82082cf776c206158f67e9f4ba5944ddf866fec6828",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 254967808,
+  "source": "dc13c87e8644a1dd038b447b899aaa267a1e4804feaa509ae71d64c7991a8881"
+}

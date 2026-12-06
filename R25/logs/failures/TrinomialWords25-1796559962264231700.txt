@@ -1,0 +1,29 @@
+<R25>\lean\TrinomialWords25.lean:53:68: error: unknown identifier 'H.S.bits'
+<R25>\lean\TrinomialWords25.lean:56:22: error: unknown identifier 'H.S.bits'
+<R25>\lean\TrinomialWords25.lean:57:25: error: unknown identifier 'H.cast_f'
+<R25>\lean\TrinomialWords25.lean:58:26: error: unknown identifier 'H.cast_f'
+<R25>\lean\TrinomialWords25.lean:61:3: error: unknown identifier 'H.cast_f'
+<R25>\lean\TrinomialWords25.lean:64:9: error: unknown identifier 'H.fbit'
+<R25>\lean\TrinomialWords25.lean:64:23: error: rcases tactic failed: x✝ : ?m.13636 is not an inductive datatype
+<R25>\lean\TrinomialWords25.lean:70:61: error: unknown identifier 'H.S.b0'
+<R25>\lean\TrinomialWords25.lean:70:61: error: tactic 'rewrite' failed, equality or iff proof expected
+  ?m.14037
+A B : Poly
+d : ℕ
+⊢ coeff B 0 = 1
+<R25>\lean\TrinomialWords25.lean:71:12: error: unknown identifier 'H.actual'
+<R25>\lean\TrinomialWords25.lean:69:45: error: unsolved goals
+A B : Poly
+d : ℕ
+z : b B 0 = 1
+⊢ f A B 0 = 1 ∧ f A B ↑d = 1
+<R25>\lean\TrinomialWords25.lean:81:43: error: unknown identifier 'H.rd'
+<R25>\lean\TrinomialWords25.lean:82:45: error: unknown identifier 'H.late'
+<R25>\lean\TrinomialWords25.lean:83:29: error: unknown identifier 'H.S'
+<R25>\lean\TrinomialWords25.lean:83:33: error: unknown identifier 'H.mask'
+<R25>\lean\TrinomialWords25.lean:80:74: error: unsolved goals
+A B : Poly
+r d : ℕ
+rd : ↑r < ↑d
+dd : ↑d < 2 * ↑r
+⊢ f A B (↑d - ↑r) = 0 ∧ ∀ (j : ℕ), 1 ≤ j → j ≤ 3 → j * r < 2 * d → f A B (↑j * ↑r - ↑d) = 0

@@ -1,0 +1,75 @@
+{
+  "round": "R25 review handoff",
+  "base_tag": "r24",
+  "base_commit": "8b85a95f972ff8f5a7c1c7763ee44c1dd5ccc1fc",
+  "source": "https://github.com/mh436/Green28-Research/releases/tag/r24",
+  "local_model_override_sent": false,
+  "local_effort_observed": "max",
+  "billing_basis": "User reported remaining platform balance of 15 USD. New charges estimated from returned aggregate usage. Historical unresolved reservations remain separate. No actual final debit was independently obtained.",
+  "reported_balance_usd": "15.00",
+  "historical_pending_at_checkpoint_usd": "1.43",
+  "new_call_limit_usd": "13.57",
+  "complete_answers": 2,
+  "new_received_estimated_usd": "4.628792",
+  "cumulative_metered_estimated_usd": "80.056080",
+  "all_pending_usd": "1.430000",
+  "available_for_further_calls_usd": "8.941208",
+  "items": [
+    {
+      "topic": "resonance",
+      "status": "accounted",
+      "requested_effort": "highest",
+      "requested_mode": "pro",
+      "output_limit": 32500,
+      "accepted_utc": "2026-12-06T12:12:40.435Z",
+      "prompt": {
+        "name": "r25_api_resonance_prompt.txt",
+        "bytes": 1113,
+        "sha256": "82da8db592c35801ff18e3933ab1c116ec65acc1ea2411cd73bbad42b0971da4"
+      },
+      "served_model": "gpt-6.2-astra",
+      "effort": "max",
+      "mode": "pro",
+      "response_status": "completed",
+      "incomplete_reason": null,
+      "input_tokens": 42389,
+      "cached_input_tokens": 0,
+      "output_tokens": 53133,
+      "reasoning_tokens": 50512,
+      "estimated_usd": "2.464432",
+      "answer": {
+        "name": "r25_api_resonance_answer.txt",
+        "bytes": 3229,
+        "sha256": "62865709fa3ced009ad0e42a24e5de591540604181c5bda9f4680fa7eda7b64e"
+      }
+    },
+    {
+      "topic": "edge",
+      "status": "accounted",
+      "requested_effort": "highest",
+      "requested_mode": "pro",
+      "output_limit": 39300,
+      "accepted_utc": "2026-12-06T12:12:40.492Z",
+      "prompt": {
+        "name": "r25_api_edge_prompt.txt",
+        "bytes": 1156,
+        "sha256": "92e9ac2357a94edc3aaa5b983bd799795d142cbff859f97ad593bb66cf8306c1"
+      },
+      "served_model": "gpt-6.2-astra",
+      "effort": "max",
+      "mode": "pro",
+      "response_status": "completed",
+      "incomplete_reason": null,
+      "input_tokens": 30485,
+      "cached_input_tokens": 0,
+      "output_tokens": 48012,
+      "reasoning_tokens": 46818,
+      "estimated_usd": "2.164360",
+      "answer": {
+        "name": "r25_api_edge_answer.txt",
+        "bytes": 1551,
+        "sha256": "09730ff4e79963f7a89785749eda24aeaaa019114a17b646ee95058bc5107d26"
+      }
+    }
+  ]
+}

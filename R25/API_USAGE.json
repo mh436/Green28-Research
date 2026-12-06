@@ -1,0 +1,15 @@
+{
+  "round": "R25",
+  "research_side_new_paid_calls": 0,
+  "research_side_estimated_usd": "0.000000",
+  "review_side_returned_usage_estimate_usd": "4.628792",
+  "review_side_returned_answers": 2,
+  "review_side_complete_answers": 2,
+  "review_side_partial_answers": 0,
+  "review_side_prior_pending_usd": "1.43",
+  "balance_checkpoint_usd": "15.00",
+  "new_allowance_at_checkpoint_usd": "13.57",
+  "remaining_estimate_at_checkpoint_usd": "8.941208",
+  "source": "review/Green28-R25-API-receipt.json",
+  "billing_basis": "Review-side returned token estimates. The platform settlement is pending. The previous reservation is carried once."
+}

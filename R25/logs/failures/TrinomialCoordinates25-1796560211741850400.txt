@@ -1,0 +1,21 @@
+<R25>\lean\TrinomialCoordinates25.lean:13:36: error: invalid projection, structure expected
+  (mask_data H.S).left
+has type
+  Monic (unitMask A)
+<R25>\lean\TrinomialCoordinates25.lean:13:36: error: invalid projection, structure expected
+  (mask_data H.S).left
+has type
+  leadingCoeff (unitMask A) = 1
+<R25>\lean\TrinomialCoordinates25.lean:45:81: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g ≥ 0
+  e ≥ 0
+  c ≥ 0
+  a ≥ 0
+  a - 2*c - e + g ≤ 0
+  2*a - c ≥ 1
+where
+ a := ↑r
+ c := ↑d
+ e := ↑k * ↑r
+ g := ↑(k + 3) * ↑r

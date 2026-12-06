@@ -1,0 +1,2 @@
+<R25>\lean\QuarticHole25.lean:56:10: warning: unused variable `deep`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

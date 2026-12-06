@@ -1,0 +1,103 @@
+<R25>\lean\DoubleRead25.lean:55:70: error: linarith failed to find a contradiction
+case h1.h
+A B : Poly
+r a N : ℕ
+W : Window A B r a N
+early : a < r
+fit : 2 * a < N
+i : ℤ := ↑(2 * a) - ↑r
+small : i < ↑a
+q : ↑(atZ W.G i) = atZ B i
+right✝ : 0 ≤ localEntry W.I (W.I * actualWord A B) a 2 1
+bit : IsBit (atZ W.G i)
+ge : atZ W.G i ≤ W.G.coeff (2 * a)
+q2 : ↑(W.G.coeff (2 * a)) = coeff B (2 * a) + coeff A r * atZ B i
+mass : coeff (A * B) (2 * a) = coeff B (2 * a) + tailRead A B ↑(2 * a) + coeff A r * atZ B i
+castF : ↑((actualWord A B).coeff (2 * a)) = coeff (A * B) (2 * a)
+a✝ : ↑((actualWord A B).coeff (2 * a)) - ↑(W.G.coeff (2 * a)) < tailRead A B (2 * ↑a)
+⊢ False
+failed
+<R25>\lean\DoubleRead25.lean:77:27: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  j ≤ 1
+  g - j ≤ -1
+  e ≥ 0
+  d ≥ 0
+  c ≥ 0
+  2*c - d ≤ -1
+  b ≥ 0
+  b - c ≥ 1
+where
+ b := ↑r
+ c := ↑a
+ d := ↑N
+ e := localEntry W.I (W.I * actualWord A B) a 2 1
+ g := atZ W.G i
+ j := ((W.I - 1) * W.G).coeff (2 * a)
+<R25>\lean\DoubleRead25.lean:77:27: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  j ≤ 0
+  g - j ≤ 0
+  e ≥ 0
+  d ≥ 0
+  c ≥ 0
+  2*c - d ≤ -1
+  b ≥ 0
+  b - c ≥ 1
+where
+ b := ↑r
+ c := ↑a
+ d := ↑N
+ e := localEntry W.I (W.I * actualWord A B) a 2 1
+ g := atZ W.G i
+ j := ((W.I - 1) * W.G).coeff (2 * a)
+<R25>\lean\DoubleRead25.lean:75:2: error: unsolved goals
+case intro.intro.refine_2.inl
+A B : Poly
+r a N : ℕ
+W : Window A B r a N
+early : a < r
+fit : 2 * a < N
+i : ℤ := ↑(2 * a) - ↑r
+small : i < ↑a
+q : ↑(atZ W.G i) = atZ B i
+right✝ : 0 ≤ localEntry W.I (W.I * actualWord A B) a 2 1
+bit : IsBit (atZ W.G i)
+ge : atZ W.G i ≤ W.G.coeff (2 * a)
+q2 : ↑(W.G.coeff (2 * a)) = coeff B (2 * a) + coeff A r * atZ B i
+mass : coeff (A * B) (2 * a) = coeff B (2 * a) + tailRead A B ↑(2 * a) + coeff A r * atZ B i
+castF : ↑((actualWord A B).coeff (2 * a)) = coeff (A * B) (2 * a)
+tail : ↑W.z = tailRead A B ↑(2 * a)
+non : 0 ≤ (actualWord A B).coeff (2 * a) - W.G.coeff (2 * a)
+prod : coeff (unitMask A * W.G) (2 * a) = (actualWord A B).coeff (2 * a)
+g0 : W.G.coeff 0 = 1
+sign : coeff ((unitMask A - 1) * (W.I - 1) * W.G) (2 * a) = -1
+eq : (actualWord A B).coeff (2 * a) + ((W.I - 1) * W.G).coeff (2 * a) + -1 = W.G.coeff (2 * a)
+one : atZ W.G (↑(2 * a) - ↑r) = 1
+f : (actualWord A B).coeff (2 * a) = 0
+⊢ W.G.coeff (2 * a) = 1 ∧ (actualWord A B).coeff (2 * a) = 1 ∧ (actualWord A B).coeff (2 * a) - W.G.coeff (2 * a) = 0
+
+case intro.intro.refine_2.inr
+A B : Poly
+r a N : ℕ
+W : Window A B r a N
+early : a < r
+fit : 2 * a < N
+i : ℤ := ↑(2 * a) - ↑r
+small : i < ↑a
+q : ↑(atZ W.G i) = atZ B i
+right✝ : 0 ≤ localEntry W.I (W.I * actualWord A B) a 2 1
+bit : IsBit (atZ W.G i)
+ge : atZ W.G i ≤ W.G.coeff (2 * a)
+q2 : ↑(W.G.coeff (2 * a)) = coeff B (2 * a) + coeff A r * atZ B i
+mass : coeff (A * B) (2 * a) = coeff B (2 * a) + tailRead A B ↑(2 * a) + coeff A r * atZ B i
+castF : ↑((actualWord A B).coeff (2 * a)) = coeff (A * B) (2 * a)
+tail : ↑W.z = tailRead A B ↑(2 * a)
+non : 0 ≤ (actualWord A B).coeff (2 * a) - W.G.coeff (2 * a)
+prod : coeff (unitMask A * W.G) (2 * a) = (actualWord A B).coeff (2 * a)
+g0 : W.G.coeff 0 = 1
+sign : coeff ((unitMask A - 1) * (W.I - 1) * W.G) (2 * a) = -1
+eq : (actualWord A B).coeff (2 * a) + ((W.I - 1) * W.G).coeff (2 * a) + -1 = W.G.coeff (2 * a)
+one : atZ W.G (↑(2 * a) - ↑r) = 1
+f : (actualWord A B).coeff (2 * a) = 1
+⊢ W.G.coeff (2 * a) = 1 ∧ (actualWord A B).coeff (2 * a) = 1 ∧ (actualWord A B).coeff (2 * a) - W.G.coeff (2 * a) = 0

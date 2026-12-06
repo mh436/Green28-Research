@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 20.297,
+  "key": "c5e18073acebe3b53ae8cda598ff58a7d2ffb1053cf674aa7a4b7ed3826c887f",
+  "limit_bytes": 6857531392,
+  "memory_after": [
+    68304142336,
+    36817285120,
+    15487959040
+  ],
+  "memory_before": [
+    68304142336,
+    36785573888,
+    15417237504
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36732321792,
+    15447465984
+  ],
+  "module": "TernaryShift25",
+  "output": "5951d63db45a341dd5c6296c38d9d1b2453a2e01938e64393dccb95da9fce11c",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 273895424,
+  "source": "076ca7bab2d21871a67bb37f9836086055803f7ba054d4f5bb7bef78e4c5e56a"
+}

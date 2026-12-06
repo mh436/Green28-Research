@@ -1,0 +1,22 @@
+The row \(n=t+s+a\) excludes \(a<h<2a\), and in fact excludes \(0<h<a\) as well.
+
+Set \(K=F/P\) and \(L=F/P^2\) as formal series, with negative indices zero. Their coefficients below \(3t\) are rational: \(H_t=F/D\) has rational coefficients, and for \(0<i<3t\) its \(i\)-th coefficient is \(4P_i\) plus an integer polynomial in earlier \(P_j\).
+
+Expanding \(B=F/(P+uX^t)\) gives \(b_{t+k}=K_{t+k}-uL_k\) for \(0\le k<t\). Since \(b_{t+a}=u\) and \(u\) is irrational, rationality gives \(K_{t+a}=0\) and \(L_a=-1\). Now the endpoint \(t=3a\) makes
+\[
+q=s+a=d-2a,\qquad A_q=P_{2a}=1
+\]
+by reflection. Hence \(f_q\ge 1+b_q\) forces \(b_q=0\). Taking \(k=q-t=h+a<t\) gives \(K_{s+a}=uL_{h+a}=0\), again by rationality.
+
+By the common \(D\), we have \(G/F=H_s/H_t\). Writing \(y=X^t/P\), the denominator after removing \(P^4\) has inverse \(1-y+O(X^{3t})\). Thus, retaining both quadratic shifts,
+\[
+G\equiv F+(X^s-X^t)K+(X^{2s}-X^{t+s})L\pmod{X^{3t}}.
+\]
+Since \(n=t+s+a<3t\), its genuine row is
+\[
+g_n=f_n+K_{t+a}-K_{s+a}+L_{a-h}-L_a
+    =f_n+1+L_{a-h}.
+\]
+But \(n=q+t\), so \(A_qb_t=1-u>0\) forces \(f_n=1\). **For \(a<h<2a\), \(L_{a-h}=0\) by its negative index, giving \(g_n=2\).**
+
+For \(0<h<a\), we have \(P\equiv1\pmod{X^a}\): for \(0<i<a\), the rational \(P_i=A_i\) are algebraic integers since \(A\) is a monic factor of monic integral \(F\), and \(0\le A_i\le1\) with no unit before \(a\). Hence \(L_{a-h}=f_{a-h}\ge0\), again contradicting binarity. Thus no prefix in the stated branch can extend to the required pair, independently of \(C\).

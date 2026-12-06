@@ -1,0 +1,4 @@
+Green28 R25 云端答复与费用交接
+两项独立请求均按已公开的 R24 数学背景发起。API 为 gpt-6.2-astra，pro；端点拒绝 ultra 后接纳最高可用 max。两个本地聊天保持原模型、max。两份完整正文在相邻 work/r25_api_resonance_answer.txt、work/r25_api_edge_answer.txt；提示词和答复的原始 SHA-256 见 Green28-R25-API-receipt.json。
+resonance 从实际 5a 行推出 K≤1，从而精确接触 r=2a 在 n≥5 有 q≥2n。详见 Green28-R25-resonance-mass.txt。edge 在 t+s+a 的二阶比值行排除了 t=3a、P_(2a)=1；审核方观察同一行对全部短向四次强制 P_(t−a)=0，详见 Green28-R25-quartic-hole.txt。两份答复各自仅支持相应支段。全局三列纸面路线由审核方另附。
+按返回 token 用量，resonance 估算 2.464432 美元，edge 估算 2.164360 美元，共 4.628792 美元。用户查到的本次账户余额 15 美元，另留历史待核 1.43 美元，合计可新支用 13.57 美元；本次返回后，按账本可再用 8.941208 美元。账本记录的估算不是平台最终结算。

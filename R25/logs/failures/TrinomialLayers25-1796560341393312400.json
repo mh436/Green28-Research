@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 18.844,
+  "key": "70b3fcbda1225ba44464fcfd9b7d437ddc7990f5be1015e6effdc568dced77bf",
+  "limit_bytes": 6759456768,
+  "memory_after": [
+    68304142336,
+    36871053312,
+    15580078080
+  ],
+  "memory_before": [
+    68304142336,
+    36810792960,
+    15450193920
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36826013696,
+    15349391360
+  ],
+  "module": "TrinomialLayers25",
+  "output": "add22335dfabd84637eaef8960239a2853f3bc6b60a723628905b38c0a689c64",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 265330688,
+  "source": "4e1980b471a4dbd40bb7fa94ab70f127376130d4b9a06e6fc7471dcb107dfd72"
+}

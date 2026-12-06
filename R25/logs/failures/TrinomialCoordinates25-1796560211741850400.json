@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 15.594,
+  "key": "848facd99fbfe32a003006b2bdf628f07b69f05bb9b9d08d32831bdb43cafc3e",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37303898112,
+    17956102144
+  ],
+  "memory_before": [
+    68304142336,
+    37187416064,
+    17614688256
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    37187362816,
+    17614688256
+  ],
+  "module": "TrinomialCoordinates25",
+  "output": "3ead17a54eedb585f9f5ab2d9c5eded931b47d54727a2ad7efc5254546213e18",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 255062016,
+  "source": "0567afa9e53b7868ac14598be46b833100659f5e763f50c3443d66a830f268cd"
+}

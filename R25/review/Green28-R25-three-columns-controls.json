@@ -1,0 +1,16 @@
+{
+  "scope": "Independent local binary test words with only the stated contacts. These controls check integer identities and do not establish real factorizations or the global theorem.",
+  "extra_unit_cubic": {
+    "words": 252,
+    "positive_collisions_across_words": 29
+  },
+  "four_unit_difference": {
+    "words": 481,
+    "levels_per_word": 14
+  },
+  "trinomial_shift": {
+    "eligible_seeded_words": 406,
+    "upper_coordinate_checks": 3248,
+    "extra_fourth_layer_each": true
+  }
+}

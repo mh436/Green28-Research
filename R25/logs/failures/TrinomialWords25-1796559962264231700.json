@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 18.344,
+  "key": "ed4aa4aa81c6232243aed013c6ef9791513c4d530b45b7c9cb5fdd3a9507da2b",
+  "limit_bytes": 6942019584,
+  "memory_after": [
+    68304142336,
+    37034504192,
+    15578804224
+  ],
+  "memory_before": [
+    68304142336,
+    36843388928,
+    15531954176
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36843339776,
+    15531954176
+  ],
+  "module": "TrinomialWords25",
+  "output": "4a005347d817b174647b0efadf93713f42a8c9721a21b37b2935dcc451c10de4",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 255504384,
+  "source": "e66ee682a0e4e31fafaefc520d0a84d55658e0023da7c11c91d01a9edb16076e"
+}

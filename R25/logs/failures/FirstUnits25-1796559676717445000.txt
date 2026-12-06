@@ -1,0 +1,400 @@
+<R25>\lean\FirstUnits25.lean:38:54: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  l ≥ 0
+  d - e ≤ -4
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 1
+  b - l ≤ 0
+  b ≥ 0
+  b + c - l ≤ -1
+  a ≥ 0
+  a - b ≤ -1
+  a + b - l ≤ -1
+where
+ a := ↑j
+ b := ↑(natDegree A - r)
+ c := ↑i
+ d := (P ^ (k + 4) * D).coeff i
+ e := (reverse P ^ (k + 4) * D).coeff i
+ l := ↑(natDegree A)
+<R25>\lean\FirstUnits25.lean:38:54: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  l ≥ 0
+  d - e ≤ -4
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 1
+  b - l ≤ 0
+  b ≥ 0
+  b + c - l ≤ -1
+  a ≥ 0
+  a - b ≤ -1
+  a + b - l ≤ -1
+where
+ a := ↑j
+ b := ↑(natDegree A - r)
+ c := ↑i
+ d := (P ^ (k + 4) * D).coeff i
+ e := (reverse P ^ (k + 4) * D).coeff i
+ l := ↑(natDegree A)
+<R25>\lean\FirstUnits25.lean:38:54: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  l ≥ 0
+  d - e ≤ -4
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 1
+  b - l ≤ 0
+  b ≥ 0
+  b + c - l ≤ -1
+  a ≥ 0
+  a - b ≤ -1
+  a + b - l ≤ -1
+where
+ a := ↑j
+ b := ↑(natDegree A - r)
+ c := ↑i
+ d := (P ^ (k + 4) * D).coeff i
+ e := (reverse P ^ (k + 4) * D).coeff i
+ l := ↑(natDegree A)
+<R25>\lean\FirstUnits25.lean:38:54: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  l ≥ 0
+  d - e ≤ -4
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 1
+  b - l ≤ 0
+  b ≥ 0
+  b + c - l ≤ -1
+  a ≥ 0
+  a - b ≤ -1
+  a + b - l ≤ -1
+where
+ a := ↑j
+ b := ↑(natDegree A - r)
+ c := ↑i
+ d := (P ^ (k + 4) * D).coeff i
+ e := (reverse P ^ (k + 4) * D).coeff i
+ l := ↑(natDegree A)
+<R25>\lean\FirstUnits25.lean:38:54: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  l ≥ 0
+  d - e ≥ 4
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 1
+  b - l ≤ 0
+  b ≥ 0
+  b + c - l ≤ -1
+  a ≥ 0
+  a - b ≤ -1
+  a + b - l ≤ -1
+where
+ a := ↑j
+ b := ↑(natDegree A - r)
+ c := ↑i
+ d := (P ^ (k + 4) * D).coeff i
+ e := (reverse P ^ (k + 4) * D).coeff i
+ l := ↑(natDegree A)
+<R25>\lean\FirstUnits25.lean:38:54: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  l ≥ 0
+  d - e ≥ 4
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 1
+  b - l ≤ 0
+  b ≥ 0
+  b + c - l ≤ -1
+  a ≥ 0
+  a - b ≤ -1
+  a + b - l ≤ -1
+where
+ a := ↑j
+ b := ↑(natDegree A - r)
+ c := ↑i
+ d := (P ^ (k + 4) * D).coeff i
+ e := (reverse P ^ (k + 4) * D).coeff i
+ l := ↑(natDegree A)
+<R25>\lean\FirstUnits25.lean:38:54: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  l ≥ 0
+  d - e ≥ 4
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 1
+  b - l ≤ 0
+  b ≥ 0
+  b + c - l ≤ -1
+  a ≥ 0
+  a - b ≤ -1
+  a + b - l ≤ -1
+where
+ a := ↑j
+ b := ↑(natDegree A - r)
+ c := ↑i
+ d := (P ^ (k + 4) * D).coeff i
+ e := (reverse P ^ (k + 4) * D).coeff i
+ l := ↑(natDegree A)
+<R25>\lean\FirstUnits25.lean:38:54: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  l ≥ 0
+  d - e ≥ 4
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 1
+  b - l ≤ 0
+  b ≥ 0
+  b + c - l ≤ -1
+  a ≥ 0
+  a - b ≤ -1
+  a + b - l ≤ -1
+where
+ a := ↑j
+ b := ↑(natDegree A - r)
+ c := ↑i
+ d := (P ^ (k + 4) * D).coeff i
+ e := (reverse P ^ (k + 4) * D).coeff i
+ l := ↑(natDegree A)
+<R25>\lean\FirstUnits25.lean:22:13: error: unsolved goals
+case h.inl.inr.inl.inl
+A B : Poly
+r : ℕ
+S : Single A B r
+j : ℕ
+front : j < r
+back : j < natDegree A - r
+P : ZPoly := unitMask A
+n : ℕ := (minpoly ℤ (coeff A r)).natDegree
+k : ℕ := n - 4
+dg : (minpoly ℤ (coeff A r)).natDegree = k + 4
+D : ℤ[X]
+H : Side A B r (natDegree A - r) k (minpoly ℤ (coeff A r)) (unitMask A) D
+m : ℤ[X] := minpoly ℤ (coeff A r)
+s : ℕ := natDegree A - r
+mirrored : unitMask (reverse A) = reverse P
+i : ℕ
+ih : ∀ m < i, m < r → m < s → coeff P m = (reverse P).coeff m
+ir : i < r
+ib : i < s
+gap : (P ^ (k + 4) * D).coeff i - (reverse P ^ (k + 4) * D).coeff i = ↑(k + 4) * (0 - 1)
+f : (mix m P (-X ^ r) (k + 3 + 1) * D).coeff i = (P ^ (k + 3 + 1) * D).coeff i
+g : (mix m (reverse P) (-X ^ s) (k + 3 + 1) * D).coeff i = (reverse P ^ (k + 3 + 1) * D).coeff i
+hi : 4 ≤ ↑(k + 4)
+x : coeff P i = 0
+y : (reverse P).coeff i = 1
+v : (P ^ (k + 3 + 1) * D).coeff i = 0
+w : (reverse P ^ (k + 3 + 1) * D).coeff i = 0
+⊢ 0 = 1
+
+case h.inl.inr.inl.inr
+A B : Poly
+r : ℕ
+S : Single A B r
+j : ℕ
+front : j < r
+back : j < natDegree A - r
+P : ZPoly := unitMask A
+n : ℕ := (minpoly ℤ (coeff A r)).natDegree
+k : ℕ := n - 4
+dg : (minpoly ℤ (coeff A r)).natDegree = k + 4
+D : ℤ[X]
+H : Side A B r (natDegree A - r) k (minpoly ℤ (coeff A r)) (unitMask A) D
+m : ℤ[X] := minpoly ℤ (coeff A r)
+s : ℕ := natDegree A - r
+mirrored : unitMask (reverse A) = reverse P
+i : ℕ
+ih : ∀ m < i, m < r → m < s → coeff P m = (reverse P).coeff m
+ir : i < r
+ib : i < s
+gap : (P ^ (k + 4) * D).coeff i - (reverse P ^ (k + 4) * D).coeff i = ↑(k + 4) * (0 - 1)
+f : (mix m P (-X ^ r) (k + 3 + 1) * D).coeff i = (P ^ (k + 3 + 1) * D).coeff i
+g : (mix m (reverse P) (-X ^ s) (k + 3 + 1) * D).coeff i = (reverse P ^ (k + 3 + 1) * D).coeff i
+hi : 4 ≤ ↑(k + 4)
+x : coeff P i = 0
+y : (reverse P).coeff i = 1
+v : (P ^ (k + 3 + 1) * D).coeff i = 0
+w : (reverse P ^ (k + 3 + 1) * D).coeff i = 1
+⊢ 0 = 1
+
+case h.inl.inr.inr.inl
+A B : Poly
+r : ℕ
+S : Single A B r
+j : ℕ
+front : j < r
+back : j < natDegree A - r
+P : ZPoly := unitMask A
+n : ℕ := (minpoly ℤ (coeff A r)).natDegree
+k : ℕ := n - 4
+dg : (minpoly ℤ (coeff A r)).natDegree = k + 4
+D : ℤ[X]
+H : Side A B r (natDegree A - r) k (minpoly ℤ (coeff A r)) (unitMask A) D
+m : ℤ[X] := minpoly ℤ (coeff A r)
+s : ℕ := natDegree A - r
+mirrored : unitMask (reverse A) = reverse P
+i : ℕ
+ih : ∀ m < i, m < r → m < s → coeff P m = (reverse P).coeff m
+ir : i < r
+ib : i < s
+gap : (P ^ (k + 4) * D).coeff i - (reverse P ^ (k + 4) * D).coeff i = ↑(k + 4) * (0 - 1)
+f : (mix m P (-X ^ r) (k + 3 + 1) * D).coeff i = (P ^ (k + 3 + 1) * D).coeff i
+g : (mix m (reverse P) (-X ^ s) (k + 3 + 1) * D).coeff i = (reverse P ^ (k + 3 + 1) * D).coeff i
+hi : 4 ≤ ↑(k + 4)
+x : coeff P i = 0
+y : (reverse P).coeff i = 1
+v : (P ^ (k + 3 + 1) * D).coeff i = 1
+w : (reverse P ^ (k + 3 + 1) * D).coeff i = 0
+⊢ 0 = 1
+
+case h.inl.inr.inr.inr
+A B : Poly
+r : ℕ
+S : Single A B r
+j : ℕ
+front : j < r
+back : j < natDegree A - r
+P : ZPoly := unitMask A
+n : ℕ := (minpoly ℤ (coeff A r)).natDegree
+k : ℕ := n - 4
+dg : (minpoly ℤ (coeff A r)).natDegree = k + 4
+D : ℤ[X]
+H : Side A B r (natDegree A - r) k (minpoly ℤ (coeff A r)) (unitMask A) D
+m : ℤ[X] := minpoly ℤ (coeff A r)
+s : ℕ := natDegree A - r
+mirrored : unitMask (reverse A) = reverse P
+i : ℕ
+ih : ∀ m < i, m < r → m < s → coeff P m = (reverse P).coeff m
+ir : i < r
+ib : i < s
+gap : (P ^ (k + 4) * D).coeff i - (reverse P ^ (k + 4) * D).coeff i = ↑(k + 4) * (0 - 1)
+f : (mix m P (-X ^ r) (k + 3 + 1) * D).coeff i = (P ^ (k + 3 + 1) * D).coeff i
+g : (mix m (reverse P) (-X ^ s) (k + 3 + 1) * D).coeff i = (reverse P ^ (k + 3 + 1) * D).coeff i
+hi : 4 ≤ ↑(k + 4)
+x : coeff P i = 0
+y : (reverse P).coeff i = 1
+v : (P ^ (k + 3 + 1) * D).coeff i = 1
+w : (reverse P ^ (k + 3 + 1) * D).coeff i = 1
+⊢ 0 = 1
+
+case h.inr.inl.inl.inl
+A B : Poly
+r : ℕ
+S : Single A B r
+j : ℕ
+front : j < r
+back : j < natDegree A - r
+P : ZPoly := unitMask A
+n : ℕ := (minpoly ℤ (coeff A r)).natDegree
+k : ℕ := n - 4
+dg : (minpoly ℤ (coeff A r)).natDegree = k + 4
+D : ℤ[X]
+H : Side A B r (natDegree A - r) k (minpoly ℤ (coeff A r)) (unitMask A) D
+m : ℤ[X] := minpoly ℤ (coeff A r)
+s : ℕ := natDegree A - r
+mirrored : unitMask (reverse A) = reverse P
+i : ℕ
+ih : ∀ m < i, m < r → m < s → coeff P m = (reverse P).coeff m
+ir : i < r
+ib : i < s
+gap : (P ^ (k + 4) * D).coeff i - (reverse P ^ (k + 4) * D).coeff i = ↑(k + 4) * (1 - 0)
+f : (mix m P (-X ^ r) (k + 3 + 1) * D).coeff i = (P ^ (k + 3 + 1) * D).coeff i
+g : (mix m (reverse P) (-X ^ s) (k + 3 + 1) * D).coeff i = (reverse P ^ (k + 3 + 1) * D).coeff i
+hi : 4 ≤ ↑(k + 4)
+x : coeff P i = 1
+y : (reverse P).coeff i = 0
+v : (P ^ (k + 3 + 1) * D).coeff i = 0
+w : (reverse P ^ (k + 3 + 1) * D).coeff i = 0
+⊢ 1 = 0
+
+case h.inr.inl.inl.inr
+A B : Poly
+r : ℕ
+S : Single A B r
+j : ℕ
+front : j < r
+back : j < natDegree A - r
+P : ZPoly := unitMask A
+n : ℕ := (minpoly ℤ (coeff A r)).natDegree
+k : ℕ := n - 4
+dg : (minpoly ℤ (coeff A r)).natDegree = k + 4
+D : ℤ[X]
+H : Side A B r (natDegree A - r) k (minpoly ℤ (coeff A r)) (unitMask A) D
+m : ℤ[X] := minpoly ℤ (coeff A r)
+s : ℕ := natDegree A - r
+mirrored : unitMask (reverse A) = reverse P
+i : ℕ
+ih : ∀ m < i, m < r → m < s → coeff P m = (reverse P).coeff m
+ir : i < r
+ib : i < s
+gap : (P ^ (k + 4) * D).coeff i - (reverse P ^ (k + 4) * D).coeff i = ↑(k + 4) * (1 - 0)
+f : (mix m P (-X ^ r) (k + 3 + 1) * D).coeff i = (P ^ (k + 3 + 1) * D).coeff i
+g : (mix m (reverse P) (-X ^ s) (k + 3 + 1) * D).coeff i = (reverse P ^ (k + 3 + 1) * D).coeff i
+hi : 4 ≤ ↑(k + 4)
+x : coeff P i = 1
+y : (reverse P).coeff i = 0
+v : (P ^ (k + 3 + 1) * D).coeff i = 0
+w : (reverse P ^ (k + 3 + 1) * D).coeff i = 1
+⊢ 1 = 0
+
+case h.inr.inl.inr.inl
+A B : Poly
+r : ℕ
+S : Single A B r
+j : ℕ
+front : j < r
+back : j < natDegree A - r
+P : ZPoly := unitMask A
+n : ℕ := (minpoly ℤ (coeff A r)).natDegree
+k : ℕ := n - 4
+dg : (minpoly ℤ (coeff A r)).natDegree = k + 4
+D : ℤ[X]
+H : Side A B r (natDegree A - r) k (minpoly ℤ (coeff A r)) (unitMask A) D
+m : ℤ[X] := minpoly ℤ (coeff A r)
+s : ℕ := natDegree A - r
+mirrored : unitMask (reverse A) = reverse P
+i : ℕ
+ih : ∀ m < i, m < r → m < s → coeff P m = (reverse P).coeff m
+ir : i < r
+ib : i < s
+gap : (P ^ (k + 4) * D).coeff i - (reverse P ^ (k + 4) * D).coeff i = ↑(k + 4) * (1 - 0)
+f : (mix m P (-X ^ r) (k + 3 + 1) * D).coeff i = (P ^ (k + 3 + 1) * D).coeff i
+g : (mix m (reverse P) (-X ^ s) (k + 3 + 1) * D).coeff i = (reverse P ^ (k + 3 + 1) * D).coeff i
+hi : 4 ≤ ↑(k + 4)
+x : coeff P i = 1
+y : (reverse P).coeff i = 0
+v : (P ^ (k + 3 + 1) * D).coeff i = 1
+w : (reverse P ^ (k + 3 + 1) * D).coeff i = 0
+⊢ 1 = 0
+
+case h.inr.inl.inr.inr
+A B : Poly
+r : ℕ
+S : Single A B r
+j : ℕ
+front : j < r
+back : j < natDegree A - r
+P : ZPoly := unitMask A
+n : ℕ := (minpoly ℤ (coeff A r)).natDegree
+k : ℕ := n - 4
+dg : (minpoly ℤ (coeff A r)).natDegree = k + 4
+D : ℤ[X]
+H : Side A B r (natDegree A - r) k (minpoly ℤ (coeff A r)) (unitMask A) D
+m : ℤ[X] := minpoly ℤ (coeff A r)
+s : ℕ := natDegree A - r
+mirrored : unitMask (reverse A) = reverse P
+i : ℕ
+ih : ∀ m < i, m < r → m < s → coeff P m = (reverse P).coeff m
+ir : i < r
+ib : i < s
+gap : (P ^ (k + 4) * D).coeff i - (reverse P ^ (k + 4) * D).coeff i = ↑(k + 4) * (1 - 0)
+f : (mix m P (-X ^ r) (k + 3 + 1) * D).coeff i = (P ^ (k + 3 + 1) * D).coeff i
+g : (mix m (reverse P) (-X ^ s) (k + 3 + 1) * D).coeff i = (reverse P ^ (k + 3 + 1) * D).coeff i
+hi : 4 ≤ ↑(k + 4)
+x : coeff P i = 1
+y : (reverse P).coeff i = 0
+v : (P ^ (k + 3 + 1) * D).coeff i = 1
+w : (reverse P ^ (k + 3 + 1) * D).coeff i = 1
+⊢ 1 = 0

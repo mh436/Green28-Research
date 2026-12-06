@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.219,
+  "key": "f66096f8713d80bccdf39ada5bb56d97f584dc3f16cae65a01933aa2ede81711",
+  "limit_bytes": 6822703104,
+  "memory_after": [
+    68304142336,
+    36947935232,
+    15299727360
+  ],
+  "memory_before": [
+    68304142336,
+    36957761536,
+    15412637696
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36957704192,
+    15412637696
+  ],
+  "module": "TernaryFourth25",
+  "output": "984e630b81e9f9f6adfaa81233d52da3c0d462305bb26945befd07cb45388506",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 265719808,
+  "source": "3a701eff046708338fc9306b8ef1a72bd982f25cb5d994cf4e4b645e24a7a765"
+}

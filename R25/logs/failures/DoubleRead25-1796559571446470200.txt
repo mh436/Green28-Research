@@ -1,0 +1,17 @@
+<R25>\lean\DoubleRead25.lean:34:9: error: application type mismatch
+  atZ W.G
+argument
+  W.G
+has type
+  ℤ[X] : Type
+but is expected to have type
+  ℝ[X] : Type
+<R25>\lean\DoubleRead25.lean:42:14: error: application type mismatch
+  atZ W.G
+argument
+  W.G
+has type
+  ℤ[X] : Type
+but is expected to have type
+  ℝ[X] : Type
+<R25>\lean\DoubleRead25.lean:80:8: warning: declaration uses 'sorry'

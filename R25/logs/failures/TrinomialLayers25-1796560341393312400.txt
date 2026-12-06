@@ -1,0 +1,10 @@
+<R25>\lean\TrinomialLayers25.lean:77:45: error: unsolved goals
+A B : Poly
+r d : ℕ
+H : Trio A B r d
+i : ℕ
+iu : i ∈ units A
+ip : i ≠ 0
+lt : i < d
+v : 1 = if i = d then 1 else 0
+⊢ False

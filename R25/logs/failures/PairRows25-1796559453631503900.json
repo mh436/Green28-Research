@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 18.672,
+  "key": "0f0aba8d4fc480ab2d03ed7e140c80c4e2dcb75f314bd972890881afce84e2dd",
+  "limit_bytes": 6878109696,
+  "memory_after": [
+    68304142336,
+    37031579648,
+    15494918144
+  ],
+  "memory_before": [
+    68304142336,
+    37019680768,
+    15468044288
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    37019770880,
+    15468044288
+  ],
+  "module": "PairRows25",
+  "output": "cb94d8d0a40e03b95c69bce42ad923731ba3344f0da6837ca52c9c7ba3fad3b4",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 264486912,
+  "source": "4d265610fec8f0e5662b254682ab4eee929b41148f118f213ba691aca87ec5c9"
+}

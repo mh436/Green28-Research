@@ -1,0 +1,7 @@
+<R25>\lean\Overlap25.lean:54:2: error: type mismatch
+  h✝
+has type
+  PairRep (coeff A r) k ((-1) ^ k * (W.G.coeff r + ↑k + ↑(k.choose 2))) ((-1) ^ (k + 1) * atZ W.G (↑r - ↑r))
+    (coeff B (k.succ * r)) : Prop
+but is expected to have type
+  PairRep (coeff A r) k ((-1) ^ k * (1 + ↑k + ↑(k.choose 2))) ((-1) ^ (k + 1)) (coeff B ((k + 1) * r)) : Prop

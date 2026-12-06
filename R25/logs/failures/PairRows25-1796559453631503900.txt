@@ -1,0 +1,23 @@
+<R25>\lean\PairRows25.lean:44:44: error: type mismatch
+  h✝
+has type
+  (aeval (coeff A r)) (rowSeries I (actualWord A B) r 1 (↑i) (k + 1)) =
+    coeff (Polynomial.map (Int.castRingHom ℝ) 1 * B) i : Prop
+but is expected to have type
+  (aeval (coeff A r)) (rowSeries I (actualWord A B) r 1 (↑i) (k + 1)) = coeff B (k * r + j) : Prop
+<R25>\lean\PairRows25.lean:61:67: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  coeff B r
+A B : Poly
+r N : ℕ
+I : ℤ[X]
+S : Single A B r
+inv : InverseAt (unitMask A) I N
+fit : r < N
+rp : 0 < r
+z : 1 = ↑((I * actualWord A B).coeff 0)
+g : (I * actualWord A B).coeff 0 = 1
+ico : I.coeff 0 = 1
+q :
+  ↑((I * actualWord A B).coeff r) =
+    coeff (Polynomial.map (Int.castRingHom ℝ) 1 * B) r + coeff A r * (Polynomial.map (Int.castRingHom ℝ) I).coeff 0
+⊢ coeff (Polynomial.map (Int.castRingHom ℝ) 1 * B) r + coeff A r * (Polynomial.map (Int.castRingHom ℝ) I).coeff 0 = 1

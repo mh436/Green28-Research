@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 18.953,
+  "key": "f029d5329755303183ed66b6448eabf30a533a830eec8d146365754b72991a5c",
+  "limit_bytes": 6840451072,
+  "memory_after": [
+    68304142336,
+    37114351616,
+    15578386432
+  ],
+  "memory_before": [
+    68304142336,
+    36931932160,
+    15430385664
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36931874816,
+    15430385664
+  ],
+  "module": "FirstUnits25",
+  "output": "f951dcd5a494381cdb006ce4a22d4407e3f58a7c84f364a1a8a3348f9f7755bd",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 254640128,
+  "source": "3f0807b8266e78dfcd77ec6db8217519baec54af04ccae19224de41def823305"
+}

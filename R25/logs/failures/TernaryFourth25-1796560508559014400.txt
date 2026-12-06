@@ -1,0 +1,15 @@
+<R25>\lean\TernaryFourth25.lean:14:16: error: unknown identifier 'H.shifted_third'
+<R25>\lean\TernaryFourth25.lean:9:69: error: unsolved goals
+A B : Poly
+r d : ℕ
+L : Index A B r d 3
+dg : 5 ≤ (minpoly ℤ (coeff A r)).natDegree
+e : ℕ := 2 * d - 3 * r
+pos : 3 * r < 2 * d
+off : ↑e = 2 * ↑d - 3 * ↑r
+entry : f A B ↑e = 1
+⊢ ∃ v ∈ weightValues B, Rep (coeff A r) 4 (-4) v ∧ v ≠ coeff B (4 * r + d)
+<R25>\lean\TernaryFourth25.lean:50:25: error: unknown identifier 'H.fourth_bonus'
+<R25>\lean\TernaryFourth25.lean:50:9: error: rcases tactic failed: x✝ : ?m.2954 is not an inductive datatype
+<R25>\lean\TernaryFourth25.lean:97:26: error: unknown identifier 'H.column_index'
+<R25>\lean\TernaryFourth25.lean:97:9: error: rcases tactic failed: x✝ : ?m.3251 is not an inductive datatype

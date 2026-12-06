@@ -1,0 +1,25 @@
+<R25>\lean\TernaryFourth25.lean:31:4: error: linarith failed to find a contradiction
+case h1.h
+A B : Poly
+r d : ℕ
+H : Trio A B r d
+L : Index A B r d 3
+dg : 5 ≤ (minpoly ℤ (coeff A r)).natDegree
+e : ℕ := 2 * d - 3 * r
+pos : 3 * r < 2 * d
+off : ↑e = 2 * ↑d - 3 * ↑r
+entry : f A B ↑e = 1
+shifted : b B (3 * ↑r + ↑d + ↑e) = b B (3 * ↑r + ↑d)
+j : ℕ := 4 * r + d + e
+z : ℤ := f A B ↑j - f A B ↑(4 * r + d)
+first : b B (↑j - ↑r) = b B (↑(4 * r + d) - ↑r)
+last : b B (↑j - ↑d) = coeff B (1 * r + 2 * d)
+R : ↑((actualWord A B).coeff j) = coeff B j + coeff A r * atZ B (↑(4 * r + d) - ↑r) + coeff B (1 * r + 2 * d)
+Q :
+  ↑((actualWord A B).coeff (4 * r + d)) = coeff B (4 * r + d) + coeff A r * atZ B (↑(4 * r + d) - ↑r) + coeff B (4 * r)
+a✝ :
+  coeff B j < coeff B (4 * r + d) + (↑(f A B ↑j) - ↑(f A B (4 * ↑r + ↑d))) - (coeff B (1 * r + 2 * d) - coeff B (4 * r))
+⊢ False
+failed
+<R25>\lean\TernaryFourth25.lean:73:15: error: typeclass instance problem is stuck, it is often due to metavariables
+  DecidableEq ?m.16322

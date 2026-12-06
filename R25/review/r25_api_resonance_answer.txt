@@ -1,0 +1,42 @@
+Write \(H_j=[X^j]H\), with negative indices zero, and put \(C=\binom n2\), \(K=(Z^2M)_{3a}\). The coordinate is
+\[
+\boxed{D_{3a}=CK-\binom{n+1}{3}+1-n(1-T).}
+\]
+
+Indeed, expanding \(B=D\prod_{v\ne u}(P+vX^r)\) gives terms \(e_k^*X^{kr}P^{n-1-k}D\), where \(e_k^*\) is elementary symmetric in the conjugates other than \(u\). Since \(e_k^*=e_k-u e_{k-1}^*\) with \(e_k\) rational (all conjugates), \(e_k^*\) has leading term \((-1)^ku^k\) in the power basis. Thus the \(u^{n-1}\)-coordinate of \(b_{(n-1)r+i}\) is \((-1)^{n-1}D_i\). The first two terms of the expansion give
+\[
+B\equiv M+(T-u)X^r M/P\pmod{X^{2r}}.
+\]
+
+At \(a\), the contribution \(P_ab_0=1\) forces \(b_a=M_a=0\). At \(r\), \(b_r+u=1\) forces \((ZB)_r=0\). At \(3a\), the actual contributions \(b_{3a}=u\) and \(Z_ab_r=1-u\) exhaust the binary row, so \((ZB)_{3a}=1-u\). Since \((M/P)_a=-1\) and \((ZM/P)_a=1\), the expansion of \(B\), also multiplied by \(Z\), gives
+\[
+M_{3a}=T,\qquad (ZM)_{3a}=1-T.
+\]
+Expanding \(D=(1+Z)^{-(n-1)}M\) now gives the boxed formula: \((Z^3M)_{3a}=1\), and higher powers contribute zero.
+
+**Unrestricted-integer test.** Avoiding \(0,1,1-n,C+1-T\) distinguishes the value from every zero-top-coordinate value and the three specified rows. It is then strict, since \(0\le b_j\le F_j\le1\) and both endpoints have zero top coordinate.
+
+Modulo \(C\), the forbidden residues are \(0,1,1-n\). The formula shifts \(h=1-n(1-T)\) by \(-(n+1)C/3\).
+* For \(n\equiv2\pmod3\), only \(h\) among the forbidden entries has the resulting residue, and \(K=(n+1)/3\) gives equality with \(h\).
+* Otherwise the shift has least absolute residue \(C/3\). For \(n\ge8\) this exceeds \(n\), the diameter of \(\{0,1,1-n\}\), so no collision is possible. For \(n=6\) the residues at traces \(0,1\) are \(5,11\bmod15\), both safe. For \(n=7\) they are \(1,8\bmod21\); at trace zero, \(K=3,4\) gives \(1,C+1\), respectively.
+
+Thus the guarantee **irrespective of the integer** holds exactly for \(n\equiv0,1\pmod3\), excluding \((n,T)=(7,0)\).
+
+**One extra actual row: \(5a\).** It forces \(K\le1\). Indeed \(K=(Z^2B)_{3a}\) since \(B\equiv M\bmod X^r\). For \(p\in\operatorname{supp}Z\) put \(j=3a-p\le r\). The term \((ZB)_r\) vanishes, and below \(r\), \(b_j,(ZB)_j\) are nonnegative integers with sum at most one. Thus \(K\) counts the \(p\) with \((ZB)_j=1\), for which \(b_j=0\).
+
+Expand formally
+\[
+B\equiv F/P-uX^r F/P^2+u^2X^{2r}F/P^3\pmod{X^{3r}},
+\]
+where each \(F/P^\ell\) is an integral series. For each counted \(p\), \((F/P^2)_j=(B/P)_j=b_j-(ZB)_j=-1\). Hence \(b_{5a-p}=b_{r+j}\equiv u\bmod1\), so it equals \(u\). These contributions and \(u b_{3a}\) give
+\[
+F_{5a}\ge b_{5a}+Ku+u^2.
+\]
+Moreover \((F/P^3)_a=-2\), and expanding in \(Z\) gives
+\[
+(F/P^2)_{3a}=(B/P)_{3a}+u(B/P^2)_a
+=u-(1-u)+K-1-2u=K-2.
+\]
+Consequently \(b_{5a}=m-(K-2)u-2u^2\) with \(m=(F/P)_{5a}\in\mathbb Z\). If \(K\ge2\), nonnegativity forces \(m\ge1\), yielding \(F_{5a}\ge m+2u-u^2>1\), impossible.
+
+In particular the collision choices \(K=2,3\) for \(n=5,8\), respectively, are excluded, as are all the other listed collision choices. The congruence matches were arithmetic compatibilities only; the separation for actual rows is conditional on such factors existing.

@@ -1,0 +1,5 @@
+{
+  "mathlib_revision": "809c3fb3b5c8f5d7dace56e200b426187516535a",
+  "modules": {},
+  "scope": "Direct Mathlib imports of new R25 Lean sources. The pinned transitive package revisions are recorded in verification.json."
+}

@@ -1,0 +1,24 @@
+{
+  "public_parent": "8b85a95f972ff8f5a7c1c7763ee44c1dd5ccc1fc",
+  "public_r24_bundle_sha256": "b358d62968f4aa32cff95d0645e5b11b2edead7a533227db0146420c425a2424",
+  "review_inputs_sha256": {
+    "Green28-R24-independent-review.json": "a43826c3f988466cc1f0039df3c07f622c07de58d4e92369c30dc012ea0afa7c",
+    "Green28-R25-API-receipt.json": "d5f8695fb3a19d8db08b744d09b0c06dbd36a5fdd116a78a3f746cfdfe3b601d",
+    "Green28-R25-cloud-controls.json": "ee79bfc3e08e11c9a73fca684fb8c01695a1cc1f8206e9f571564ed634d61e68",
+    "Green28-R25-cloud-controls.py": "224f1119338d1e02f1f318e2efeb7451a69694eceba8464c9c46cc30fd5b6cfd",
+    "Green28-R25-cloud-handoff.txt": "038ae9fef4c87fe92f45cd7fa2ded7d92f1bdd2f5de97f24a545a41e292ffb5c",
+    "Green28-R25-four-unit-difference.txt": "fa3eb14ff6c8b8e530b18cedc03fc9b348ad07f28779512aad006656d5f2a02f",
+    "Green28-R25-global-three-columns.txt": "e0e37c6bc5f3ae25126f485f94edd797cca4a53906ac860cd81d3533e081106e",
+    "Green28-R25-quartic-hole.txt": "dd31b2a42e8b7a6db6b5933f1600412e22deffa14c96cd7817cf836728a68620",
+    "Green28-R25-resonance-mass.txt": "3ea14820e5a9659e87eecca7ebb548135a7d00fb7ceabbd1de82772408667d65",
+    "Green28-R25-resonance-second-unit.txt": "a9fac3f62ff99f9006cddea20129220914fa6aaa53f87606bbc9342709867cf8",
+    "Green28-R25-task-addendum.txt": "720a169da41517215353a3e89061c0028911ab6621b0f425914d91ebc70c2e88",
+    "Green28-R25-task.txt": "3a081726dce466b4d6555af2684ef85649dcbd3e4f1bd227cdafccd790e7acce",
+    "Green28-R25-three-columns-controls.json": "8ecfaa4c4c7008deb5847f17bed6aa9bebddeacf35fcf6794fdb0995986b54ef",
+    "Green28-R25-three-columns-controls.py": "638333bdac28e4d2c77a51b59b3d7a2afc7b6373410e0491dbf0e110432042dd",
+    "r25_api_edge_answer.txt": "09730ff4e79963f7a89785749eda24aeaaa019114a17b646ee95058bc5107d26",
+    "r25_api_edge_prompt.txt": "92e9ac2357a94edc3aaa5b983bd799795d142cbff859f97ad593bb66cf8306c1",
+    "r25_api_resonance_answer.txt": "62865709fa3ced009ad0e42a24e5de591540604181c5bda9f4680fa7eda7b64e",
+    "r25_api_resonance_prompt.txt": "82da8db592c35801ff18e3933ab1c116ec65acc1ea2411cd73bbad42b0971da4"
+  }
+}

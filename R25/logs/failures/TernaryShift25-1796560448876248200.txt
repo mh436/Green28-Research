@@ -1,0 +1,2 @@
+<R25>\lean\TernaryShift25.lean:44:7: warning: unused variable `early`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
