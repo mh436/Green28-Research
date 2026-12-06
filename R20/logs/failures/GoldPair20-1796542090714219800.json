@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 21.578,
+  "key": "6b992943a90f3665c110aafbfc939d2e78614cb7fd3eb0b3cf4564c5be398ab3",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    34489356288,
+    19365056512
+  ],
+  "memory_before": [
+    68304142336,
+    34430115840,
+    19352489984
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    34430062592,
+    19352489984
+  ],
+  "module": "GoldPair20",
+  "output": "ff16949819dd8e3a8603c7b19c788d9886d7f6fc4b9318fa4b87782faae31023",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 251387904,
+  "source": "f3f3f7d6fee85078dabd9ae30eafb64a863dc6740e067b703cebb1e902b349dc"
+}

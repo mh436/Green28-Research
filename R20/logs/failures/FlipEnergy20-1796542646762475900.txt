@@ -1,0 +1,11 @@
+<R20>\lean\FlipEnergy20.lean:38:11: error: failed to synthesize
+  Invertible 1
+Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<R20>\lean\FlipEnergy20.lean:30:59: error: unsolved goals
+case refine_1
+A B : Poly
+mass : ∀ (P : Poly) {n : ℕ}, natDegree P < n → ∑ i ∈ range n, coeff P i = eval 1 P
+lo : (A * B).natDegree ≤ natDegree A + natDegree B
+hi : (reverse A * B).natDegree ≤ (reverse A).natDegree + natDegree B
+aa : (reverse A).natDegree ≤ natDegree A
+⊢ Invertible 1

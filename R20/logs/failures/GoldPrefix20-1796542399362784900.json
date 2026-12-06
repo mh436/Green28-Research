@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 21.125,
+  "key": "98b5214bfbc673c3f42fa78e13e476d0c9f07b242b6b269bd8afb12d516f6a70",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    34337894400,
+    19337220096
+  ],
+  "memory_before": [
+    68304142336,
+    34410520576,
+    18683633664
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    34537095168,
+    18755432448
+  ],
+  "module": "GoldPrefix20",
+  "output": "db98992109bf9b64cef240fc19b2a84a3754d3950e7b2c67f2914c0c7518c1d2",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 268853248,
+  "source": "845c3205d229cf14420d1396d2408b9ea64d0c63830805a3a508bd94a3515098"
+}

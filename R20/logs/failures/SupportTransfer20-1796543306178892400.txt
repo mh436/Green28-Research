@@ -1,0 +1,4 @@
+<R20>\lean\SupportTransfer20.lean:79:12: error: mod_cast has type
+  @OfNat.ofNat ℤ 58 instOfNatAtLeastTwo ≤ S : Prop
+but is expected to have type
+  @OfNat.ofNat ℕ 58 (instOfNatNat 58) ≤ (support (A * B)).card : Prop

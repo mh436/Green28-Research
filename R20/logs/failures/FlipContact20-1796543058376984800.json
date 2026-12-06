@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 17.047,
+  "key": "c224daadeb0904f2de0b88ab9e9853e7912e9e3316f0cf73002ee1d21be5e8ea",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    34435756032,
+    20285263872
+  ],
+  "memory_before": [
+    68304142336,
+    34451959808,
+    19984646144
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    34341949440,
+    20167856128
+  ],
+  "module": "FlipContact20",
+  "output": "b9bf0e2ce9d88320bf36c561e4d31961d1ede13c2dee6d641da9b15db780e40e",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 242823168,
+  "source": "77655d545820e8d6b92ca65f20df043bff35997f0b2fbc1f57bd7cfd212fece4"
+}

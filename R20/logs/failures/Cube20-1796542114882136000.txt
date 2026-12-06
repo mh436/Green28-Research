@@ -1,0 +1,22 @@
+<R20>\lean\Cube20.lean:25:43: error: dsimp made no progress
+<R20>\lean\Cube20.lean:28:43: error: dsimp made no progress
+<R20>\lean\Cube20.lean:34:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a - b - c ≥ 1
+where
+ a := ∑ d ∈ S, d
+ b := d
+ c := ∑ d ∈ S.erase d, d
+<R20>\lean\Cube20.lean:50:12: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  corner ?m.5486 S - d
+D E : Finset ℤ
+inside : ∀ (y : ℤ), 2 ≤ (pred D E y).card → y ∈ E
+x : ℤ
+hx : x ∈ E
+S : Finset ℤ
+IH : ∀ t ⊂ S, t ⊆ successorSteps D E x → corner x t ∈ E
+sub : S ⊆ successorSteps D E x
+small : ¬S.card ≤ 1
+d : ℤ
+hd : d ∈ S
+⊢ (fun d => corner x S - d) d ∈ E

@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 21.547,
+  "key": "32baca9aef41e14fafeba87c676d1ee1541c066c65cf933091c68a53c4329ad6",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    34548604928,
+    18795831296
+  ],
+  "memory_before": [
+    68304142336,
+    34329903104,
+    19253706752
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    34329849856,
+    19253641216
+  ],
+  "module": "Cube20",
+  "output": "7444b670e22e4b42ee47d80de1334dfc9875654933443ae736638292e1515075",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 232361984,
+  "source": "b2d73588d2d9360e0d06c0f20ddf1534865a431e03739b7fac31f4bd4af65ae5"
+}

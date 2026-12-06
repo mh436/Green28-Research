@@ -1,0 +1,113 @@
+{
+  "round": "R20",
+  "reviewer": {
+    "completed_requests": 8,
+    "estimated_usd": "30.665216",
+    "input_tokens": 375202,
+    "output_tokens": 691590,
+    "reasoning_tokens": 649447,
+    "rejected_setting_probe": {
+      "http_status": 400,
+      "parameter": "reasoning.effort",
+      "rejected": "ultra",
+      "accepted_highest": "max"
+    },
+    "items": [
+      {
+        "topic": "golden",
+        "served_model": "gpt-6.2-astra",
+        "mode": "pro",
+        "reasoning_effort": "max",
+        "status": "completed",
+        "input_tokens": 50071,
+        "output_tokens": 92476,
+        "reasoning_tokens": 86560,
+        "estimated_usd": "4.099608"
+      },
+      {
+        "topic": "mass",
+        "served_model": "gpt-6.2-astra",
+        "mode": "pro",
+        "reasoning_effort": "max",
+        "status": "completed",
+        "input_tokens": 46742,
+        "output_tokens": 87784,
+        "reasoning_tokens": 83645,
+        "estimated_usd": "3.885296"
+      },
+      {
+        "topic": "familytwo",
+        "served_model": "gpt-6.2-astra",
+        "mode": "pro",
+        "reasoning_effort": "max",
+        "status": "completed",
+        "input_tokens": 47892,
+        "output_tokens": 74670,
+        "reasoning_tokens": 69381,
+        "estimated_usd": "3.369936"
+      },
+      {
+        "topic": "parity",
+        "served_model": "gpt-6.2-astra",
+        "mode": "pro",
+        "reasoning_effort": "max",
+        "status": "completed",
+        "input_tokens": 46812,
+        "output_tokens": 93823,
+        "reasoning_tokens": 89895,
+        "estimated_usd": "4.127416"
+      },
+      {
+        "topic": "goldenword",
+        "served_model": "gpt-6.2-astra",
+        "mode": "pro",
+        "reasoning_effort": "max",
+        "status": "completed",
+        "input_tokens": 48748,
+        "output_tokens": 86689,
+        "reasoning_tokens": 81221,
+        "estimated_usd": "3.857544"
+      },
+      {
+        "topic": "support18",
+        "served_model": "gpt-6.2-astra",
+        "mode": "pro",
+        "reasoning_effort": "max",
+        "status": "completed",
+        "input_tokens": 52614,
+        "output_tokens": 105289,
+        "reasoning_tokens": 95855,
+        "estimated_usd": "4.632472"
+      },
+      {
+        "topic": "thirdfamily",
+        "served_model": "gpt-6.2-astra",
+        "mode": "pro",
+        "reasoning_effort": "max",
+        "status": "completed",
+        "input_tokens": 33554,
+        "output_tokens": 48178,
+        "reasoning_tokens": 45239,
+        "estimated_usd": "2.195552"
+      },
+      {
+        "topic": "familyone",
+        "served_model": "gpt-6.2-astra",
+        "mode": "pro",
+        "reasoning_effort": "max",
+        "status": "completed",
+        "input_tokens": 48769,
+        "output_tokens": 102681,
+        "reasoning_tokens": 97651,
+        "estimated_usd": "4.497392"
+      }
+    ]
+  },
+  "research_work": {
+    "new_paid_api_requests": 0,
+    "estimated_usd": "0.000000"
+  },
+  "round_total_estimated_usd": "30.665216",
+  "cost_basis": "Reviewer estimate from usage returned by completed requests. The research work reused these results. Reasoning tokens are included in the output count.",
+  "reviewer_receipt_sha256": "34d3be536302bfacda6d64645f9cef19c4d888323245b79d6bfe0440c833d4a7"
+}

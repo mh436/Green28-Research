@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 18.578,
+  "key": "11c2910161bf504a15c87feb8eafd6d99a6296915618a269c841f34e5495791b",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    35231965184,
+    20355162112
+  ],
+  "memory_before": [
+    68304142336,
+    35059703808,
+    19706449920
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    34972450816,
+    20314918912
+  ],
+  "module": "SupportTransfer20",
+  "output": "b150fce715631f2744ef59454970b94a031758b48769e619bd1a49456a39584d",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 269172736,
+  "source": "ba79e364e5ec993488f8bca82a6548075cbdce006d90ea9b6cbe83c5644fc95b"
+}

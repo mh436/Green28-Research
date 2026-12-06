@@ -1,0 +1,6 @@
+<R20>\lean\GoldWings20.lean:18:4: error: type mismatch
+  h✝
+has type
+  ⋯.choose ∈ S ∧ RowEdge W ⋯.choose j : Prop
+but is expected to have type
+  (if h : j = z ∨ j ∈ S then ⋯.choose else 0) ∈ S ∧ RowEdge W (if h : j = z ∨ j ∈ S then ⋯.choose else 0) j : Prop

@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 21.219,
+  "key": "a507e94967c59cd062d31ce44329b08aac1023133ea2126892bf0f0d809ac725",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    34601185280,
+    19029155840
+  ],
+  "memory_before": [
+    68304142336,
+    34561302528,
+    19018432512
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    34561249280,
+    19018432512
+  ],
+  "module": "FlipEnergy20",
+  "output": "14a796615300d8017da196f860018cde8f81d66aa98cac00691f84dce8030b1d",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 224583680,
+  "source": "cd7eadf7b540c768d0314f1abb24f39bbda2777f30b514baeb61babc297bc77a"
+}

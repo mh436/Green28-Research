@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 18.078,
+  "key": "dd34f4414fe25fd25c7c7bb35a30ac0223542293833597bee184fe51f86f6744",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    34401394688,
+    20265705472
+  ],
+  "memory_before": [
+    68304142336,
+    34592952320,
+    20595855360
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    34543157248,
+    20458516480
+  ],
+  "module": "RealGoldSide20",
+  "output": "d8bb5bf59bb6299c735f9bb6e2d948e49a97f87a24e18931dbe777b5632cd3c6",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 259739648,
+  "source": "c49a75e16ffe6926e9aeb5433c06355f9b40cc30449d781810b525424905c1a7"
+}

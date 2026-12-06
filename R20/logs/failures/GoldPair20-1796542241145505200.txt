@@ -1,0 +1,2 @@
+<R20>\lean\GoldPair20.lean:113:7: warning: unused variable `nt`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

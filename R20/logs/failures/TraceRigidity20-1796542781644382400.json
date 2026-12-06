@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 17.906,
+  "key": "34604373e88371036f55c7087458c6f604df68f0e7dd86d055a7c9b7b8d63d26",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    34525491200,
+    20351864832
+  ],
+  "memory_before": [
+    68304142336,
+    34433929216,
+    20438626304
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    34433851392,
+    20438626304
+  ],
+  "module": "TraceRigidity20",
+  "output": "664638a068bb843ae70931c68b3628fbef6e561ab11e261cb7a268990b0c481e",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 234258432,
+  "source": "4289b1d6e9062e56c1b8e57871cb3ddbba9c920f03c82347315b6a7396bafb25"
+}

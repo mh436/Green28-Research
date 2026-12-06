@@ -1,0 +1,38 @@
+<R20>\lean\RealGoldSide20.lean:32:80: error: tactic 'assumption' failed
+A B : Poly
+t : ℕ
+w : ℝ
+P : Single A B t
+three : (weightValues B).card = 3
+al : Alphabet (coeff A t) w
+wt : w ∈ weightValues B
+all : ∀ x ∈ weightValues B, x = coeff A t ∨ x = 1 - coeff A t ∨ x = w
+l h : ℕ
+ord : l < h
+bl : coeff B l = w
+bh : coeff B h = w
+only : ∀ (z : ℕ), coeff B z = w → z = l ∨ z = h
+q : coeff A t ^ 2 + coeff A t = 1
+co : w = coeff A t * (1 - coeff A t)
+right✝ : ∀ p ∈ units A, ∀ r ∈ units A, l + p ≠ h + r
+frac : l ∈ fracs B
+⊢ w ≠ coeff A t
+<R20>\lean\RealGoldSide20.lean:32:94: error: tactic 'assumption' failed
+A B : Poly
+t : ℕ
+w : ℝ
+P : Single A B t
+three : (weightValues B).card = 3
+al : Alphabet (coeff A t) w
+wt : w ∈ weightValues B
+all : ∀ x ∈ weightValues B, x = coeff A t ∨ x = 1 - coeff A t ∨ x = w
+l h : ℕ
+ord : l < h
+bl : coeff B l = w
+bh : coeff B h = w
+only : ∀ (z : ℕ), coeff B z = w → z = l ∨ z = h
+q : coeff A t ^ 2 + coeff A t = 1
+co : w = coeff A t * (1 - coeff A t)
+right✝ : ∀ p ∈ units A, ∀ r ∈ units A, l + p ≠ h + r
+frac : l ∈ fracs B
+⊢ w ≠ 1 - coeff A t

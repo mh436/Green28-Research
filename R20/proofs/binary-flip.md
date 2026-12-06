@@ -1,0 +1,11 @@
+# Binarity of a one-factor reversal forces fairness of the given factorization
+
+Let \(A,B\) be monic and coefficientwise nonnegative over the reals, with both constant terms equal to one. Put \(d=\deg A,\ A^*(X)=X^d A(X^{-1})\). If \(AB\) and \(A^*B\) are both binary, then \(A,B\) are binary. No hypothesis on the number of fractional coefficients is required.
+
+The coefficient of \(X^d\) in \(AB\) contains \(A_d B_0=1\). Consequently \(A_{d-i}B_i=0\) for \(1\le i\le d\). For larger \(i\) the coefficient of \(A^*\) vanishes. Thus \(A^*,B\) have disjoint positive supports after removing exponent zero. In their binary product, every factor coefficient must be binary by induction on its index. At index \(n>0\) only one endpoint term can be positive. If it is positive, no nonzero interior pair is possible: by induction both entries of such a pair would be units and would already exhaust the output. The positive endpoint therefore equals the binary output by itself. This proves binarity of \(B\) and \(A^*\). One can either reverse again or apply the historical binary-cofactor theorem to \(AB\).
+
+The second step is a special case of Hasanbegović's Theorem 1, also using the same saturated coefficient as in the proof of her Theorem 3. Her Lemma 3 identifies a positive index where both factors are fractional whenever a normalized factorization is unfair. This implication is independently formalized in the form needed here. The substantive arithmetic input in R20 is establishing binarity of the *particular* single-factor flip from the coefficient field. [Hasanbegović, §§2–3](https://arxiv.org/html/2611.14596v1) · [Lean source](../lean/FlipContact20.lean)
+
+For the one-fraction case there is a shorter independent route. If \(A_t\) is the only fractional coefficient of \(A\), the first fractional index of \(B\) must be \(t\) by R17. Applying the same statement to \(A^*B\) makes it \(d-t\). Therefore \(d=2t\), and the positive contribution \(A_t B_t\) contradicts saturation of \(X^d\). [Separate Lean proof](../lean/FlipImpossible20.lean)
+
+When either factor's coefficients lie in a totally real number field, the trace inequality proves the required binarity of the flipped product. The arithmetic proof allows arbitrary degrees and any number of fractional positions. [Totally real coefficient fields](totally-real.md)

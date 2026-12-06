@@ -1,0 +1,314 @@
+{
+  "cube_boundary": {
+    "deleted_constraint": "closure at multiplicity two",
+    "first_missing_output": 5,
+    "full_vertices": [
+      0,
+      1,
+      4,
+      5,
+      16,
+      17,
+      20,
+      21
+    ],
+    "offsets": [
+      1,
+      4,
+      16
+    ],
+    "overlapping_predecessors": [
+      1,
+      4
+    ],
+    "star_incoming_cap": 2,
+    "star_outdegree": 3,
+    "terminal": 21
+  },
+  "dual_square_samples": {
+    "exterior_sources_checked": 84,
+    "maximal_sources": 31,
+    "models": 23,
+    "source_domain": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "golden": {
+    "complete_row_lists": {
+      "0": [
+        "",
+        "1",
+        "uv",
+        "vvw"
+      ],
+      "1": [
+        "v"
+      ],
+      "u": [
+        "u",
+        "vw"
+      ],
+      "v": [
+        "vv"
+      ],
+      "w": [
+        "uw"
+      ]
+    },
+    "prefix_control": {
+      "count_by_degree": {
+        "10": 2,
+        "11": 1,
+        "12": 4,
+        "13": 1,
+        "14": 2,
+        "15": 3,
+        "16": 3,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 2,
+        "7": 1,
+        "8": 2,
+        "9": 2
+      },
+      "examples_before_disjointness": [
+        {
+          "alpha": 1,
+          "end": 3,
+          "f": [
+            1,
+            -1,
+            1,
+            -2
+          ],
+          "units": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "alpha": 1,
+          "end": 4,
+          "f": [
+            1,
+            -1,
+            0,
+            1,
+            -2
+          ],
+          "units": [
+            0,
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "alpha": 1,
+          "end": 5,
+          "f": [
+            1,
+            -1,
+            0,
+            0,
+            1,
+            -2
+          ],
+          "units": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "alpha": 2,
+          "end": 6,
+          "f": [
+            1,
+            0,
+            -1,
+            0,
+            1,
+            0,
+            -2
+          ],
+          "units": [
+            0,
+            2,
+            6
+          ]
+        },
+        {
+          "alpha": 1,
+          "end": 6,
+          "f": [
+            1,
+            -1,
+            0,
+            0,
+            0,
+            1,
+            -2
+          ],
+          "units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6
+          ]
+        }
+      ],
+      "masks_checked": 131038,
+      "maximum_degree": 16,
+      "possible_prefixes": 26,
+      "prefixes_with_disjoint_unit_translates": 0
+    },
+    "previous_balanced_control": {
+      "center": 200099,
+      "center_value": "v",
+      "coefficient_in_basis_one_u": [
+        -1,
+        3
+      ],
+      "degree": 200199,
+      "ordinary_neighbor_index": 200100,
+      "ordinary_neighbor_value": "u",
+      "third_rows_checked": 12
+    }
+  },
+  "independent_K3_rows": {
+    "u": [
+      [
+        1,
+        "vw"
+      ]
+    ],
+    "unit": [
+      [
+        1,
+        "v"
+      ]
+    ],
+    "v": [
+      [
+        1,
+        "vvv"
+      ]
+    ],
+    "w": [
+      [
+        1,
+        "vwww"
+      ]
+    ],
+    "zero": [
+      [
+        0,
+        ""
+      ],
+      [
+        1,
+        "1"
+      ],
+      [
+        1,
+        "uv"
+      ],
+      [
+        1,
+        "vvvw"
+      ]
+    ]
+  },
+  "mass": {
+    "geometry": {
+      "closure_cap_1": 1396,
+      "closure_cap_2": 352,
+      "closure_cap_3": 18,
+      "golden_parallel": 6,
+      "golden_progression": 12
+    },
+    "mass": [
+      {
+        "J": 1,
+        "S": 55,
+        "h": 8,
+        "m": 2,
+        "r": 2,
+        "s": 7,
+        "z": 2
+      }
+    ],
+    "row_checks": 294
+  },
+  "ordered_graphs": [
+    {
+      "AP": 1,
+      "E": 5,
+      "W": 3,
+      "admissible_graphs": 1,
+      "first_W_at_reciprocal_offset": 1,
+      "survivors": 0,
+      "symmetric_step_at_endpoint": 1
+    },
+    {
+      "AP": 1,
+      "E": 6,
+      "W": 4,
+      "admissible_graphs": 2,
+      "endpoint_eliminated": 1,
+      "first_W_at_reciprocal_offset": 1,
+      "survivors": 0,
+      "symmetric_step_at_endpoint": 1
+    },
+    {
+      "E": 6,
+      "W": 3,
+      "admissible_graphs": 10,
+      "survivors": 0,
+      "symmetric_step_at_endpoint": 10
+    }
+  ],
+  "reflection": {
+    "exact_polynomial_reversal_tests": 1584,
+    "hypothesis_controls": {
+      "nonintegral_rational_half_g_squared_minus_g": "-1/4",
+      "nonreal_field_i_trace_of_g_squared_minus_g": -2
+    },
+    "integer_pair_trace_tests": 126852,
+    "ordinary_binary_factor_control": {
+      "F": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "reverseA_times_B": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    "quadratic_minpolys_with_root_between_zero_and_one": 132,
+    "what_was_checked": "The quadratic trace formula and equality case, the coefficient sum and sum of squares of a single-factor reversal. These finite controls illustrate the identities; the unrestricted proof is in the accompanying audit."
+  },
+  "trace_boundary": {
+    "nonintegral_defect": "-1/4",
+    "nonreal_trace": -2
+  }
+}

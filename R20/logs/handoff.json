@@ -1,0 +1,138 @@
+{
+  "round": "R20",
+  "public_parent": "5cc6107410236c6dfe2e3ea89e1c9ce832125d40",
+  "public_r19_bundle_sha256": "6c21035da8f9a8e995917445c451fff137d7fdbbd7df55a40e3ca0127e014c5e",
+  "source_task_sha256": "03e2f4cb059cfb63b0bab758d3ea8210ba7329689c7fb354a4c9533a3d7b011d",
+  "review_inputs_sha256": {
+    "Green28-R19-independent-review.json": "1b887376b2a051f653d171403d057a265c49702e6a2f8b228de611bde0beff62",
+    "Green28-R20-golden-geometry-check.py": "4687b5b637674c07a58aab4a75e8d1c728fbb4bfb857348cc7663491dfc31f3e",
+    "Green28-R20-golden-geometry-evidence.json": "ae02e21a0fe3df038fd5fa340e0d97e135d730edf2fe861c91d05c1271df8e21",
+    "Green28-R20-golden-geometry.txt": "b5e16c14b90db7c226ea77fa8d61a9aba1c4e6ec70081b6cd3e2bc2489abbde9",
+    "Green28-R20-golden-two-u-exclusion.txt": "eba1ce95c4d339ae66ce28f1850ed531027b8380eb6cae96b28071844f3ce7dc",
+    "Green28-R20-incidence.txt": "87fb854ba30755c6d8ba719cf9290e4942378e47e64ed8dda0c319cccd177460",
+    "Green28-R20-mass-check.py": "5a4e2ef9c6f94e9436dd94daf3df9787ceea3e473c26f525083cbf3627ab1173",
+    "Green28-R20-mass-cube-theorem.txt": "bf693efab5ec03e1a461abc78fb8bdc04cc505c7679f063fbafee54e0958449a",
+    "Green28-R20-mass-evidence.json": "bf791649febf55e7eb9f44d52f03677eb069b29fa57a2e6fc153c518b63b668a",
+    "Green28-R20-mass-small-graphs-evidence.json": "6c7dff73d178ae23d4da281c8908f470874be0dd501c6c66ddc864064e95195f",
+    "Green28-R20-mass-small-graphs.py": "4699e51e39c0055026fd2d287e19f506860be6799c3070e8cf6ef693fe703daa",
+    "Green28-R20-mass-small-graphs.txt": "442022dc1e3aad5cf9cced16177b9d07b9516779a7a42e8d3f36bcac73cd7ca9",
+    "Green28-R20-quadratic-reflection-audit.txt": "e2e10b8aa7071b520f58258d2f198696617cef557ab2f258cb495543d8e15321",
+    "Green28-R20-reflection-controls.json": "9cf60550231f96009c21d580b0072b9f51c10e3c48acdb4a4bbd46507ff8d5e1",
+    "Green28-R20-reflection-controls.py": "26bb4aaff4ca86b965aeec5d459dc6df9f571504ea9c5f350340340373356c30",
+    "Green28-R20-support-mass.txt": "f82da5ce595d50b132f9088f95a359d535bc4829f392602c4fac195765a1d052"
+  },
+  "additional_source_sha256": {
+    "Green28-R20-API-receipt.json": "34d3be536302bfacda6d64645f9cef19c4d888323245b79d6bfe0440c833d4a7",
+    "Green28-R20-cloud-handoff.txt": "243829fb9c1238979c398b146c14f09de5bc1becc42c0fb0166bff3853e83813",
+    "Green28-R20-priority.txt": "dc8434f98ec5116747e5b8e08eb4e2e48f8a89a8e7e225fcd42e748555b42280",
+    "Green28-R20-reflection.txt": "8cc14fd855ea9d29149600ea18ba825626fc980c75b051f58a2b69b58735284e",
+    "Green28-R20-task.txt": "03e2f4cb059cfb63b0bab758d3ea8210ba7329689c7fb354a4c9533a3d7b011d"
+  },
+  "reviewer_api_artifacts": [
+    {
+      "topic": "golden",
+      "prompt": {
+        "file": "r20_api_golden_prompt.txt",
+        "bytes": 1616,
+        "sha256": "302d2d39d04be9ab22cb4595fe73574fb1d9cf38a1b28810c4431510dc0449a7"
+      },
+      "answer": {
+        "file": "r20_api_golden_answer.txt",
+        "bytes": 4926,
+        "sha256": "35a73f38cb88b04bf5eda31ea8a86f21bc6b9647e29eada1fab8e4a70f01450f"
+      }
+    },
+    {
+      "topic": "mass",
+      "prompt": {
+        "file": "r20_api_mass_prompt.txt",
+        "bytes": 1562,
+        "sha256": "2b10ad018c529f028fdf24964c709df024b4db110fa9da480bcb3c29f9bf0b2d"
+      },
+      "answer": {
+        "file": "r20_api_mass_answer.txt",
+        "bytes": 5994,
+        "sha256": "866ddd954ee231eb0134934cf5b2f87abb752f48fd56608f0a1be76bba19a0c9"
+      }
+    },
+    {
+      "topic": "familytwo",
+      "prompt": {
+        "file": "r20_api_familytwo_prompt.txt",
+        "bytes": 1562,
+        "sha256": "d5f4fee8a3a826c11bda2f78359f01d677a7a394d704fc305f519b182141762b"
+      },
+      "answer": {
+        "file": "r20_api_familytwo_answer.txt",
+        "bytes": 7321,
+        "sha256": "82e3442b814dbc2a9f4f728d0d4fe6b45168e1ac011c5db1ae0205930fd9e235"
+      }
+    },
+    {
+      "topic": "parity",
+      "prompt": {
+        "file": "r20_api_parity_prompt.txt",
+        "bytes": 1548,
+        "sha256": "58f2f4e0496674de20d704d8642f9262cc2458bf371b20a68f6a7921ce0c496d"
+      },
+      "answer": {
+        "file": "r20_api_parity_answer.txt",
+        "bytes": 5788,
+        "sha256": "b5ee9eaa610a1e78cc4f0c5ac669871061f88b8facbc0f5fd377d577967817f8"
+      }
+    },
+    {
+      "topic": "goldenword",
+      "prompt": {
+        "file": "r20_api_goldenword_prompt.txt",
+        "bytes": 1608,
+        "sha256": "9f3265cb6739a82df0ce08ca8af1e342d82ab5784bee127171b8121064b3ad3a"
+      },
+      "answer": {
+        "file": "r20_api_goldenword_answer.txt",
+        "bytes": 6205,
+        "sha256": "d2f5b5b62b2cb326182c9d8a6481f24c7740b68ee6c5e4f22fee5c1ded8647da"
+      }
+    },
+    {
+      "topic": "support18",
+      "prompt": {
+        "file": "r20_api_support18_prompt.txt",
+        "bytes": 1680,
+        "sha256": "5f7d8ad2b12acd7590789965de1f3f21dfe17ffba7746685f736e6eb877b5896"
+      },
+      "answer": {
+        "file": "r20_api_support18_answer.txt",
+        "bytes": 17198,
+        "sha256": "812eaa8f9c8bd6ba432f4b053419d649f5c97c9831991ee659b53237be98a2dd"
+      }
+    },
+    {
+      "topic": "thirdfamily",
+      "prompt": {
+        "file": "r20_api_thirdfamily_prompt.txt",
+        "bytes": 1580,
+        "sha256": "9c58b7e600eb2d26bf33754ac10c67e63346301b18426a0a8cd6b480bb1312d3"
+      },
+      "answer": {
+        "file": "r20_api_thirdfamily_answer.txt",
+        "bytes": 3981,
+        "sha256": "e2771f739b3f371000e19ad412a6c10509c28fc31d20ef7f7a514a8cadb59173"
+      }
+    },
+    {
+      "topic": "familyone",
+      "prompt": {
+        "file": "r20_api_familyone_prompt.txt",
+        "bytes": 1592,
+        "sha256": "862b9b96d5e753e91d47f04e2570648fcd81e3e313d17fff5aff9d6a638132f2"
+      },
+      "answer": {
+        "file": "r20_api_familyone_answer.txt",
+        "bytes": 5958,
+        "sha256": "1e846ac2d6b78440017466ce559cd67988a00ab66ee6a2ed5c0c6c8c871357d1"
+      }
+    }
+  ],
+  "method": "The listed review inputs were compared byte-for-byte with their sources. The parent bundle and all eight prompt and eight answer files were hashed separately against the review receipts. Additional sources are recorded by digest."
+}

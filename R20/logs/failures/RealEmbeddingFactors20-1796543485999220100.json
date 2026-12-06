@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 17.031,
+  "key": "711d7b4726a4f98adc9b91ec5893e073d71dedb39a670caab4d0f4d47e3e04f1",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    34532380672,
+    19539369984
+  ],
+  "memory_before": [
+    68304142336,
+    34951344128,
+    19999256576
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    34951262208,
+    19999256576
+  ],
+  "module": "RealEmbeddingFactors20",
+  "output": "e688beb9a57a91929835259cdcac23730ae73353be9e42a8d39d437824be6211",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 232972288,
+  "source": "3ed5905e76a86ad83a97cb871069419480aff835b385539fa7a3d1f839e332bd"
+}

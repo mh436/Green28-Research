@@ -1,0 +1,141 @@
+Green28 R20  ·  Two occurrences of the golden third coefficient
+Independent mathematical derivation, 6 December 2026 (Hong Kong)
+
+Under the original hypotheses of R19's two_third_positions, write U for
+the unit positions of A, t for its unique fractional position, h=|U|,
+and z,r,s for the numbers of coefficients of B equal to 1,u,v. Write
+L,H for the two w positions, with delta=H-L. Then the following hold.
+
+  * There are at least four unit positions of A strictly on either side of t.
+  * All ordinary translates L+d,H+d, d in D=U-t other than +/-delta,
+    are zero coefficients of B. Their centered rows each take two v's
+    and a w. The two outer positions L-delta,H+delta are both zero or both u.
+  * In the zero case the directed graph of u positions (steps from D)
+    is a disjoint union of cycles, one of which is a two-cycle whose
+    vertices are the unique u sources of the two w rows. In the u case
+    the two outer u positions are isolated, and the other u positions
+    form a union of cycles. The two w positions lie strictly between
+    the first and the last u positions.
+  * The number r cannot be 3. If r=2, both outer positions are u, and
+    there is at least one interior unit of B on each exterior side of the
+    w pair, in addition to the normalized endpoint units. In particular
+    z>=4, z+r+2>=8, and the binary product has at least 89 nonzero terms.
+
+Normalization. Remove both initial monomial factors, as in R19. This
+gives B_0=A_0=1 and preserves all conclusions after translating indices
+back. In the rest of the proof all B indices are signed and read zero
+outside its support. R19 gives u^2=1-u=v, w=uv=2u-1 and the disjointness
+of L+D and H+D. At center y the full row has terms u B_y and B_(y-d)
+for each d in D. Throughout an arrow x -> y means y-x belongs to D.
+Set T={x:B_x=u}. R19's endpoint facts give earliest v at t and earliest
+u at a=t+alpha where alpha is the least positive index of U.
+
+Row dictionary. Each list below contains all positive ordinary entries.
+It follows by comparing the coefficients of 1,u, or substituting K=2
+in R19's second_coords. A zero center admits an empty list, one unit,
+u+v, or 2v+w. A unit center takes v. A v center takes 2v. A u center
+takes one u or v+w. A w center takes one u and one w: the alternative
+v+2w cannot occur with just two w positions since the ordinary slots
+are distinct and none reads the center. Thus every row takes at most one
+ordinary u. A row taking both an ordinary u and an ordinary w must be
+w-centered. Both w centers read the other w, so +/-delta belong to D.
+
+Paired translates. For d in D other than +/-delta, the centers L+d and
+H+d both take an ordinary w, and are distinct from L,H. Both can only
+be zero or u. Their lists 2v+w or v+w preclude an ordinary u. Since
+they read each other via +/-delta, both centers must be zero. Consequently
+the only u centers that can take an ordinary w are L-delta and H+delta.
+These two outer coefficients themselves are zero or u.
+
+Endpoint geometry. We have delta<t. Indeed min D=-t gives delta<=t,
+and +t in D would cause the v center t to read the unit B_0.
+Both t-delta and t+delta belong to U. The unit summand from A_(t+delta)
+and B_0 exhausts the output at exponent t+delta. In particular
+B_(t+delta)=0, using the distinct A_0 slot. At the earliest w output
+L the center L-t is zero by the paired-translates result for d=-t.
+The 0 slot reads w, and two other slots must read v. If beta is the
+second positive unit of A, L>=t+beta since no v precedes t. (R19 already
+gives three units below t.) In particular L>a; by reflection H is
+strictly earlier than the last u position.
+
+Suppose there were exactly three low unit positions, 0,alpha,beta.
+The center t reads two v's. High slots read before t and give no v.
+The low slot p=t-delta reads B_(t+delta)=0; it is positive since
+delta<t. Thus the other two low slots read v, and B_(2t)=v. Now the
+alpha slot in the u center a reads B_(2t)=v. This center must take
+v+w, and hence is L-delta or H+delta. Since L>a, it equals L-delta.
+If alpha=p, the v center 2t would read the u at a=2t-delta via
+the offset +delta. Thus p=beta=t-delta. At output L=a+delta, a slot
+reading v must have index at most L-t=alpha+delta=alpha+t-beta<t.
+The zero-index slot reads w, and the alpha slot reads B_(L-alpha)=
+B_(t+delta)=0. Only beta remains for two distinct v slots. Contradiction.
+Reflection gives four high unit positions as well.
+
+Finite graph. Two distinct ordinary u entries never occur in one row.
+Hence (T-T) intersect (D-D) only at zero. In the graph on T an incoming
+neighbor is unique when it exists. Also, if x+e,x+f belong to T for
+distinct e,f in D, then x+e+f reads both, so outgoing degree is at
+most one. A vertex has indegree zero exactly when it takes v+w; the
+paired-translates result restricts these vertices to the two outer positions.
+Let x_L and x_H be the unique u sources feeding rows L,H. They are
+different, since otherwise D would contain two offsets differing by
+delta. If x_L has an outgoing edge to x_L+e in T, the row L+e reads
+the ordinary u at x_L+e and the ordinary w at L. Thus L+e=H, e=delta
+and x_L+delta=x_H. The two are reciprocal neighbors. Starting from
+x_H yields the same implication in reverse. This proves the dichotomy.
+In detail, if the reciprocal pair exists, L-delta cannot be u because
+it would be x_L, making x_H=L; similarly H+delta cannot be u. All
+vertices therefore have indegree one and by finiteness outdegree one.
+If the pair does not exist, x_L,x_H are two distinct sinks. The sum of
+indegrees equals the sum of outdegrees, so there must be two sources,
+necessarily L-delta and H+delta. These feed L,H respectively and
+therefore are the sinks themselves. The remaining vertices form cycles.
+There are no loops since 0 is absent from D. In either case three
+u vertices are impossible. With exactly two u positions the reciprocal
+pair case is also impossible because their span delta is shorter than
+the span of the extreme u positions, which strictly enclose L,H.
+
+Prefix obstruction for r=2. Then T={a,b} where a=L-delta=t+alpha and
+b=H+delta. Put k_*=L-t=alpha+delta. Since p=t-delta is a positive
+unit index, p>=alpha and k_*<=t. Equality would make B_(L-t)=B_t=v,
+contradicting the zero centered row proved above. Thus k_*<t.
+We prove that B has a unit in [1,k_*]. Suppose it does not. By the
+R19 early binary band, B_k=0 for 1<=k<=k_* and B_0=1. Define f(k)
+as the negative of the u-coordinate of B_(t+k) for 0<=k<=k_*.
+Then f(0)=1, f(alpha)=-1, f(k_*)=-2, and all other f(k) in this
+interval are 0 or 1. In the actual convolution at t+k, ordinary
+positions with index before t have zero u-coordinate. The central
+summand is u B_k; hence, with I(j) the indicator of j in U and I=0
+for negative j, we have
+
+        sum_{j=0}^k I(k-j) f(j) = 1 if k=0, and 0 otherwise.
+
+There must be at least one k strictly between 0 and k_* with f(k)=1,
+since at k_* the value -2 could not be canceled by I(k_*) f(0)
+alone. Let k be the first such index. It lies above alpha, since
+alpha is the first positive unit and the recurrence forces f(i)=0
+for 0<i<alpha. For 1<=i<k it gives I(i)=I(i-alpha) (also at alpha
+by I(alpha)=I(0)=1). Thus these I(i) are precisely the multiples
+of alpha. At k we have 1=I(k-alpha)-I(k), so k=m alpha, m>=2,
+and I(k)=0. For k<n<k+alpha, n<=k_*, all earlier positive terms
+with index >=k multiply by I(j)=0 for 0<j<alpha. Also I(n-alpha)=0.
+Consequently f(n)=-I(n), so this interval cannot contain k_* and
+all f(n) in it vanish. At n=k+alpha the recurrence gives
+f(n)=I(k)-I(n)-I(alpha)=-1-I(n). Thus n=k_* and I(n)=1.
+Now k_*-alpha=delta, while both k_* and alpha belong to U,
+contrary to D intersect (D+delta) being empty.
+
+The forced unit is interior and strictly to the left of L, since
+k_*=L-t<L. Applying the same proof after reflection gives another
+interior unit strictly to the right of H. With both normalized
+endpoints this proves z>=4 whenever r=2.
+
+Counting and scope. R19 already gives z,r>=2 and supplies the integer
+J>=1 with J(h-2)=z+r+2 and S=J(h^2-h-1), S the product support size.
+If r>=4 then z+r+2>=8; the same holds at r=2 by the prefix obstruction.
+The case r=3 was excluded. For J=1, h>=10 and S>=89. For J>=2,
+h>=8 gives S>=110. This is a conditional bound for exactly two w
+positions. It neither asserts attainability nor settles unrestricted
+Green28. These are paper deductions using the archived R19 identities.
+No Lean process, model API call or exhaustive support enumeration was
+used for the deductions in this file.

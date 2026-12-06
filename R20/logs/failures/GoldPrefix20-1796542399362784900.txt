@@ -1,0 +1,8 @@
+<R20>\lean\GoldPrefix20.lean:18:7: warning: unused variable `first`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R20>\lean\GoldPrefix20.lean:26:7: warning: unused variable `kval`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R20>\lean\GoldPrefix20.lean:30:7: warning: unused variable `kt`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R20>\lean\GoldPrefix20.lean:44:9: warning: unused variable `cv`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

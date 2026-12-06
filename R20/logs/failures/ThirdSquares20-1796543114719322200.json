@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 16.875,
+  "key": "dc931f400375c6321cf5d1144fd26ae9e18aaf93c62fcb3e68fcc435e390fb38",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    34431131648,
+    19547217920
+  ],
+  "memory_before": [
+    68304142336,
+    34299920384,
+    20072968192
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    34299867136,
+    20072968192
+  ],
+  "module": "ThirdSquares20",
+  "output": "9117749809aa2328bb6ef4a6cacc21de945c980967b27fc7e4dc93b58dd49d39",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 232673280,
+  "source": "6b5394d385490ee1cfd7939a5ddbedc468626866bc13c2c90588ac7c6731a5cf"
+}

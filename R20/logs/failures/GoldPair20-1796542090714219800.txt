@@ -1,0 +1,42 @@
+<R20>\lean\GoldPair20.lean:123:6: error: tactic 'assumption' failed
+case inl
+u w : ℝ
+W : Word u w
+G : GoldPair W
+z : ℤ
+bu : W.β z = u
+occ : 0 < W.cnt z w
+i : ℕ
+mi : i ∈ W.U
+hit : W.slot z i = w
+ep : ↑G.p = ↑W.t - (G.h - G.l)
+eq : ↑G.q = ↑W.t + (G.h - G.l)
+d : G.l < G.h
+nt : i ≠ W.t
+away : z ≠ G.l ∧ z ≠ G.h
+ip : ¬i = G.p
+iq : ¬i = G.q
+zz : W.β (G.l + ↑i - ↑W.t) = 0 ∧ W.β (G.h + ↑i - ↑W.t) = 0
+s : ↑W.t + z - ↑i = G.l
+⊢ W.β (G.l + ↑i - ↑W.t) = 0
+<R20>\lean\GoldPair20.lean:124:6: error: tactic 'assumption' failed
+case inr
+u w : ℝ
+W : Word u w
+G : GoldPair W
+z : ℤ
+bu : W.β z = u
+occ : 0 < W.cnt z w
+i : ℕ
+mi : i ∈ W.U
+hit : W.slot z i = w
+ep : ↑G.p = ↑W.t - (G.h - G.l)
+eq : ↑G.q = ↑W.t + (G.h - G.l)
+d : G.l < G.h
+nt : i ≠ W.t
+away : z ≠ G.l ∧ z ≠ G.h
+ip : ¬i = G.p
+iq : ¬i = G.q
+zz : W.β (G.l + ↑i - ↑W.t) = 0 ∧ W.β (G.h + ↑i - ↑W.t) = 0
+s : ↑W.t + z - ↑i = G.h
+⊢ W.β (G.h + ↑i - ↑W.t) = 0

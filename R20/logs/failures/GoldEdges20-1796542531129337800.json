@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 23.172,
+  "key": "2df93073d22050fd902362522a8ec7b281db0c787020a0737b248973334488fa",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    34507894784,
+    18976677888
+  ],
+  "memory_before": [
+    68304142336,
+    34528313344,
+    19397476352
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    34528305152,
+    19397476352
+  ],
+  "module": "GoldEdges20",
+  "output": "f66d7a1d6a55d46a190a4119d5232d615c29fe4455e1644b688165b6e855c720",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 252129280,
+  "source": "3d020947c0cb7e6ca1072af52295701692cccc2503a8de562544a86d5185f8bf"
+}

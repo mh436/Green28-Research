@@ -1,0 +1,28 @@
+[
+  {
+    "E": 5,
+    "W": 3,
+    "admissible_graphs": 1,
+    "AP": 1,
+    "first_W_at_reciprocal_offset": 1,
+    "symmetric_step_at_endpoint": 1,
+    "survivors": 0
+  },
+  {
+    "E": 6,
+    "W": 4,
+    "admissible_graphs": 2,
+    "AP": 1,
+    "first_W_at_reciprocal_offset": 1,
+    "symmetric_step_at_endpoint": 1,
+    "endpoint_eliminated": 1,
+    "survivors": 0
+  },
+  {
+    "E": 6,
+    "W": 3,
+    "admissible_graphs": 10,
+    "symmetric_step_at_endpoint": 10,
+    "survivors": 0
+  }
+]

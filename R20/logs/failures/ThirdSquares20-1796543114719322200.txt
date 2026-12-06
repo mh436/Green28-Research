@@ -1,0 +1,5 @@
+<R20>\lean\ThirdSquares20.lean:43:54: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a ≥ 2
+where
+ a := ↑(pred D M y).card

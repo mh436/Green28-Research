@@ -1,0 +1,25 @@
+<R20>\lean\MarkedGraph20.lean:34:42: error: tactic 'rewrite' failed, motive is not type correct
+A B : Poly
+t : ℕ
+w : ℝ
+K : ℕ
+P : Single A B t
+three : (weightValues B).card = 3
+alpha : Alphabet (coeff A t) w
+wt : w ∈ weightValues B
+all : ∀ x ∈ weightValues B, x = coeff A t ∨ x = 1 - coeff A t ∨ x = w
+F : Family.Matches (coeff A t) w (Family.first K)
+Q : Word (coeff A t) w
+eu : Q.U = units A
+et : Q.t = t
+hb : Q.β = zcoeff B
+V : Finset ℤ := mark B (1 - coeff A t)
+W : Finset ℤ := mark B w
+E : Finset ℤ := V ∪ W
+D : Finset ℤ := steps Q
+vm : ∀ (y : ℤ), y ∈ V ↔ Q.β y = 1 - coeff A t
+wm : ∀ (y : ℤ), y ∈ W ↔ Q.β y = w
+em : ∀ (y : ℤ), y ∈ E ↔ y ∈ V ∨ y ∈ W
+counts : ∀ (y : ℤ), (incoming D E y).card = Q.cnt y (1 - coeff A t) + Q.cnt y w
+ws : ∀ (y : ℤ), (incoming D W y).card = Q.cnt y w
+⊢ Q.β ↑t = 1 - coeff A t

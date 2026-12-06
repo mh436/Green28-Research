@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 20.953,
+  "key": "7de14e63e5f7056c099d3e31cbaebd954d48f0bc771313fa22e374530aa03446",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    34467549184,
+    19549564928
+  ],
+  "memory_before": [
+    68304142336,
+    34383609856,
+    19451863040
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    34383527936,
+    19451863040
+  ],
+  "module": "GoldSide20",
+  "output": "c4663faf79bc54bddabf2d4483e7e2e842a3b16cb0e4c65e80d66e14ff140736",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 252145664,
+  "source": "e7679938f498a9bd3596fc0c24f5a2941e0e5dcecc8a6da5029a93050a7c93b9"
+}

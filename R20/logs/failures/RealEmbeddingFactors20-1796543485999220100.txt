@@ -1,0 +1,19 @@
+<R20>\lean\RealEmbeddingFactors20.lean:56:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  j ≥ 0
+  h ≥ 0
+  f ≥ 0
+  e ≥ 0
+  e + f - h ≥ 0
+  d ≥ 0
+  d - f ≥ 0
+  c ≥ 0
+  c - d - e ≥ 1
+  c - j ≤ 0
+where
+ c := ↑i
+ d := ↑(natDegree U)
+ e := ↑(natDegree V)
+ f := ↑(reverse U).natDegree
+ h := ↑(reverse U * V).natDegree
+ j := ↑G.natDegree

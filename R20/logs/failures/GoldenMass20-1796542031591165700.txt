@@ -1,0 +1,27 @@
+<R20>\lean\GoldenMass20.lean:29:39: warning: unused variable `np`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R20>\lean\GoldenMass20.lean:56:6: error: tactic 'rewrite' failed, motive is not type correct
+case intro.intro.intro.intro
+u w : ℝ
+h S : ℤ
+C : Counts u w h S
+alpha : Alphabet u w
+quad : u ^ 2 + u = 1
+co : w = u * (1 - u)
+h6 : 6 ≤ h
+J : ℤ := C.J 2
+a : C.z + C.s + -1 * C.m = J * (h + -1)
+b : S = J * (h ^ 2 + h * -1 + -1)
+jj : J = C.s - C.r - 2 * C.m
+eq : J * (h - 2) = C.z + C.r + C.m
+step : S = J * (h ^ 2 - h - 1)
+z2 : 2 ≤ C.z
+r2 : 2 ≤ C.r
+m2 : 2 ≤ C.m
+lo : 55 ≤ S
+attain : S = 55 → h = 8 ∧ J = 1
+high : 8 ≤ h → 8 ≤ J * (h - 2) → 89 ≤ S
+e : S = 55
+hh : h = 8
+jv : J = 1
+⊢ h = 8 ∧ C.J 2 = 1 ∧ C.z = 2 ∧ C.r = 2 ∧ C.m = 2 ∧ C.s = 7

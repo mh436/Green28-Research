@@ -1,0 +1,64 @@
+Green28 R20 · Four or more u coefficients in the golden two-w case
+Independent refinement, 6 December 2026 (Hong Kong)
+
+Under the hypotheses and notation of Green28-R20-golden-geometry.txt,
+there are at least four u coefficients. In the case where both exterior
+neighbors of the two w coefficients are u, there are at least two u
+positions strictly before L and at least two strictly after H. The
+lower bound on the product support is S>=89.
+
+Proof. Use normalized factors with A_0=B_0=1. Write alpha for the first
+positive A unit, t for its fractional index, a=t+alpha for the first u
+of B, L<H for its two w positions, and delta=H-L. R19 and the geometry
+proof give 0<delta<t, t-delta in U, L>a, and disjointness of U and
+U+delta. They also give the following complete row facts:
+
+  - A zero center taking a v must take one u and one v, or a w and two v.
+  - A unit center takes precisely one v.
+  - The center L-t of output L is zero, and the 0 slot reads w;
+    therefore exactly two other slots read v.
+
+In the exterior-u case suppose there is only one u strictly before L.
+It must simultaneously be the earliest u a and the exterior u L-delta.
+Hence k=L-t=alpha+delta. Since t-delta is a positive A unit,
+t-delta>=alpha, so k<=t. Equality would make the zero B_(L-t)
+equal the v coefficient B_t, hence k<t.
+
+If 0<p<k is a unit index of A, then B_p=0 because the ordinary
+A_p B_0=1 already exhausts output p, whose 0 slot also sees B_p.
+In output t+p the center B_p is zero and the p slot reads B_t=v.
+As t+p<L, this output sees no w. Thus it has an ordinary u, whose
+only possible index is a. Its A slot is t+p-a=p-alpha. We have proved
+the exact local implication
+
+                 p in U, 0<p<k  ==>  p-alpha in U.
+
+Also k does not belong to U as its difference from alpha equals delta.
+At output L the two slots p,q reading v are distinct positive A units,
+since the 0 slot reads w. Because t is the earliest v, p,q<=L-t=k.
+In fact p,q<k. Thus p-alpha and q-alpha are distinct A units. In
+output L-alpha these same slots shifted by -alpha read the original
+two v coefficients, at L-p and L-q. This output precedes L, and its
+center B_(L-alpha-t)=B_delta is binary because delta<t. Neither a
+zero center without w nor a unit center can take two v. Contradiction.
+
+Reflection gives the assertion after H. If r (the total number of u
+positions) were 2 in the alternative zero-wing case, both vertices
+would form its distinguished delta-cycle. Their span would be delta,
+whereas the earliest and latest u strictly enclose L,H. Hence r=2
+is impossible in either case. For r=3 the exterior-u case already
+contradicts the two counts on opposite sides. In the zero-wing case
+the finite graph dichotomy gives a disjoint union of directed cycles
+including the distinguished two-cycle. Its lone remaining vertex
+would require a loop, while 0 is not an offset in U-t. Hence r=3
+is impossible as well. R19 gives r>=2, proving r>=4. Normalization shifts
+coefficients uniformly and therefore preserves these statements.
+
+Since the number z of B units is at least 2, z+r+2>=8. R19's integer
+J>=1 satisfies J(h-2)=z+r+2, S=J(h^2-h-1), and the four-per-side
+theorem gives h>=8. If J=1 then h>=10 and S>=89. If J>=2 then S>=110.
+
+Verification status. This is an unbounded paper proof; the finite mask
+calculation accompanying the earlier inverse-series argument is not
+needed here. All inequalities and row accesses are written explicitly
+for kernel formalization. No Lean job was started in this audit.

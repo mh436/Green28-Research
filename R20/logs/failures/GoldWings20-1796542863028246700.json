@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 17.234,
+  "key": "74c01934edcdd13d4faba9e2714fbe876c1477ced586742808c029be525d87c4",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    34506825728,
+    20337557504
+  ],
+  "memory_before": [
+    68304142336,
+    34385977344,
+    20461846528
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    34386202624,
+    20461846528
+  ],
+  "module": "GoldWings20",
+  "output": "9a3ec74a9d5ee9b1ec1c86f460cb1b60c21eda259724f6aba4f054999c37f8e6",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 242946048,
+  "source": "3829ef2e8c9731b04553c73969eb147fdb05affc97006f0c67573c53d08d9437"
+}

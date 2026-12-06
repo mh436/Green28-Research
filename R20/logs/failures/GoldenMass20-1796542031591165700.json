@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 22.828,
+  "key": "b4918be0c65145772a8a110a2f4b40067b3c61e101ad1b1b0f8067aff2e9ab11",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    34535538688,
+    18775056384
+  ],
+  "memory_before": [
+    68304142336,
+    34411958272,
+    18640986112
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    34411868160,
+    18640986112
+  ],
+  "module": "GoldenMass20",
+  "output": "878694f3668abc76e812c0e39a9db414a4d84908f2383a9ea6cb532e46b5bdd9",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 244015104,
+  "source": "4f2058d345943cd5753a037a74e9cc3180e1aebb983ec723d30caefb1f47a8ab"
+}

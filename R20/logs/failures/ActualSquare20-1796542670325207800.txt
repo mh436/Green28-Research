@@ -1,0 +1,6 @@
+<R20>\lean\ActualSquare20.lean:55:85: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a - c ≥ 1
+where
+ a := j
+ c := i

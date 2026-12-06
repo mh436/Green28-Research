@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 16.734,
+  "key": "57188b7e266845b9037cf2702e382a9d5ba9d26bd6bf7da9bc79df6857526c7d",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    34456567808,
+    20086550528
+  ],
+  "memory_before": [
+    68304142336,
+    34420473856,
+    20016496640
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    34317512704,
+    20264865792
+  ],
+  "module": "GoldSiteCount20",
+  "output": "85996af64ffc9a3cc0ed7925843def9735a778668cc11cbf92c9732265757675",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 261095424,
+  "source": "ad80d1e579c0b3d4a8338dafec8ed7f3a6046ad623cce00ebb26604f73ae4c36"
+}

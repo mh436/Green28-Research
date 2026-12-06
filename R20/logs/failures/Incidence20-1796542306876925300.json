@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 20.906,
+  "key": "768c7c93aac991eb7c096f1723d860de5fd607f98bc13a6facf71fb9e2b2a2d9",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    34529112064,
+    18762907648
+  ],
+  "memory_before": [
+    68304142336,
+    34538094592,
+    19548663808
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    34440704000,
+    19368370176
+  ],
+  "module": "Incidence20",
+  "output": "4f6206928e84ba1c9c384cd4a2dc439e01c80aea1e075276c61afeb1935dab20",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 242348032,
+  "source": "fc949c21c82b567eec3d3db41e30540357d260055dbf33daabe4bd7a52906c0a"
+}

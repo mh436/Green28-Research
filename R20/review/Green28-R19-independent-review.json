@@ -1,0 +1,418 @@
+{
+  "candidate": "5cc6107410236c6dfe2e3ea89e1c9ce832125d40",
+  "parent": "1b10de6fe500e67f3ee63350cc3e4ee78dc499cd",
+  "tree": "8a3a5316e603bd7a53b96e9b225a2b1c7692762e",
+  "archive_sha256": {
+    "Green28-R19-review.zip": "a3c7457149b3f4109d5b362065d670a5d9c190d23d65380c20148382c73295e9",
+    "Green28-R19.bundle": "6c21035da8f9a8e995917445c451fff137d7fdbbd7df55a40e3ca0127e014c5e"
+  },
+  "archive_git_files": 78,
+  "manifest_entries": 77,
+  "reviewer_lean_processes": 0,
+  "zip_regenerated_identically": true,
+  "restored_archive_check": "78 entries; 16 new modules, 73 type/axiom pairs, 6 finite contradictions and 37 deletion controls; zero Lean processes started.",
+  "source_task_and_inputs_verified": true,
+  "signed_index_checks": 4131,
+  "finite_contradictions": 6,
+  "single_row_deletion_witnesses": 37,
+  "integer_coordinate_examples": 8246,
+  "independent_golden_controls": [
+    {
+      "ordinary_or_central_w_outputs": [
+        200000,
+        200001,
+        200099,
+        200100,
+        200101,
+        200102,
+        201000,
+        201001,
+        210000,
+        210001,
+        300000,
+        300001
+      ],
+      "endpoint_outputs": [],
+      "nonbinary_check": 100,
+      "first_nonbinary": 100
+    },
+    {
+      "ordinary_or_central_w_outputs": [
+        200000,
+        200001,
+        200040,
+        200041,
+        200099,
+        200100,
+        200101,
+        200102,
+        201000,
+        201001,
+        210000,
+        210001
+      ],
+      "endpoint_outputs": [
+        100,
+        140,
+        500100,
+        491100
+      ],
+      "nonbinary_check": 180,
+      "first_nonbinary": 180
+    }
+  ],
+  "relaxed_support_46": "Equality in scalar mass only, degree and unit positions unspecified.",
+  "independent_kernel_record_review": {
+    "parent": "1b10de6fe500e67f3ee63350cc3e4ee78dc499cd",
+    "candidate": "5cc6107410236c6dfe2e3ea89e1c9ce832125d40",
+    "old_source_from_public_git_and_first_resolved_object": 309,
+    "historical_object_bytes": 913071048,
+    "new_source_object_output_dependency_keys_verified": 16,
+    "new_modules": {
+      "AuditR19": {
+        "source_sha256": "f3bb9fc22d0458599e8a794809654f940e8fa4ee6dd9c32df520a52d8a9d76d6",
+        "dependency_key": "f9c1f429b49422eb62b76e97e11ded9601eda7d103704ce46c3a264b490ea554",
+        "object_sha256": "5c968de3bfaedc3c61414fdb14bc7dc131bdd744a3f6d1d2e28774feec5e752a",
+        "output_sha256": "4d9e27052132c142493e0832ad48dac306ce6d952acbe603c9aaefc07f9f92b0"
+      },
+      "CompleteRows19": {
+        "source_sha256": "467cb4f389417e159d3ccd39c613ce8decf1f267734822e35184440762114e16",
+        "dependency_key": "9dbe5bbe570be7fbe40678df0aecfa3941152c901267f9c1d3e20b80e500e58f",
+        "object_sha256": "45fd77a66088f440a0e52b5e870efd8f784ed3c7f987429cf785896a147e6520",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "Coordinates19": {
+        "source_sha256": "c96f91425d8b4b4433a480c4f9567bea2e97bc12a1666d7bfc29f56f888fb183",
+        "dependency_key": "030c399be89fd73f6cd8bd5af68c791e9ebaa7d5956c1731583743cd43503d5c",
+        "object_sha256": "cbbcb82177ad732a8a304b5cdb33e1adce0a475dec8baa96c910d80aae49bfd2",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "FamilyRows19": {
+        "source_sha256": "6b38e9fc5ee3f241e161367e6d787674950591db34b858683789cb2090c16cbb",
+        "dependency_key": "5b7a205086325cb54e2643a83fa72ef5f1125bf62271a6ef6b383f7823eec803",
+        "object_sha256": "29ce72c1442de8f2a78e5404d0da6d08844b7b6710a58436a7b71ee5fd5cff74",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "NormMass19": {
+        "source_sha256": "ba20cf5854243178c56be3e9d14d80aa89e4d90d7280da8782a6db3ef7858ea7",
+        "dependency_key": "517b2cb81c41d75596642a648ce385c6f127d678463f2fb06d8db1415720e76d",
+        "object_sha256": "7ba56db8382d3234f337fa61c0ad13cc316f70401de0ad8072384edc5d39ba9c",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "OriginalTwo19": {
+        "source_sha256": "2feb06c4733c873aa62c0c8e0e11aed0bd59e96e195da925ed80e61d7152c815",
+        "dependency_key": "4e5e8d48a6e97247726026b8b2d015aff3ae6add97b12710fa251bf5f9f2ba01",
+        "object_sha256": "010092a0c186b42e24a6a4576daa662cc235c617c4029e4e1d5136e3ab369b35",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "OuterFamilies19": {
+        "source_sha256": "68a2f4c41ffc6d91e7b343e88c36d0a2cab1afef45d14b091de594c0be7a1e72",
+        "dependency_key": "1f3a6bf61fd76318dfa8c5964b1b65bf903441badb01423f3d76e8558f9ab71f",
+        "object_sha256": "94e3ff65919fc89aef5b430e2ad2156d74012a2504f3cc1d4e41801c682d8ee9",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "ProductSupport19": {
+        "source_sha256": "6d195ea797917f425869376db29be16a816d3ac239d48908f4fcb2c293c2b9b3",
+        "dependency_key": "8df41b60eecd3e054cbfd630cd53a054d2acf6e1f206beb90313d41a268ecfb1",
+        "object_sha256": "179dcc1fda94e48bf955c747cfa5ece90898b9f7bbc60909f26824a47201ed1b",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "RealFamilies19": {
+        "source_sha256": "82e2d7dc2aa09dca6c9b01429883cce2bec8fd420922a62cda43a92e3dd90ebf",
+        "dependency_key": "e706090f2446c5fd5e59295680725f0fbb0456e5b85e2011d8e34c6be19ca87e",
+        "object_sha256": "e80e48d6e811ceb97f0ad4afc8cde136609dff3d66172233a276b46cda37ec71",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "SecondGrid19": {
+        "source_sha256": "78fc678c3dab5bc266df32f1eb8ffd5c19ce8efc74441a80197f5c7727639b85",
+        "dependency_key": "9912f8b5ada3ed5fb7b7b3ee09bd9744a627c609ae8befada5827a350ffb9125",
+        "object_sha256": "febb2f1fe52ddd43f59391c105f7178ab77ddf64b95d411f6c9b3341349a9101",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "SecondSide19": {
+        "source_sha256": "4ce84cb59a2f9ddca3f29c3a3d3f6b4b55d9af22354d1bc637f38a6b1f4b8068",
+        "dependency_key": "6d1419d3fd66fda2f657b6f11cb7912868affc772ba5b253594c8e50bba6fdc8",
+        "object_sha256": "7c900c4575d1342deb179e9c1b37218329f8113784caf4038d4cc25b1fa666a3",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "Sides19": {
+        "source_sha256": "32012ed02b7e28732fe4e2dd588d35557ebf3b4ef08243c36b16a620950e120c",
+        "dependency_key": "801df1c8533160834dcb24a2df8b8f3acc8c73bf2f433d89ab61302f1b9d934d",
+        "object_sha256": "c95435f572df2f63ba1f937e5b68dfaf1377c57610f4599256f66179dc0c5372",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "SignedRows19": {
+        "source_sha256": "3aeb6ac9d995897960fae0d829141c2667b36be6cf8bde582294edece18962a9",
+        "dependency_key": "79841006f4ac20ba97a83ae0394545c1de60396872f0b3f928d773a599305946",
+        "object_sha256": "30a80494511dc6c65187d8100e8f9bda01974dab626c6f32482cccc89e2b335f",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "SlotGeometry19": {
+        "source_sha256": "72099a914ee82939425d78e95cfa1e2f6da490d8f1dbb1f4b118bc56d0bb0a22",
+        "dependency_key": "7ce0b44ee2fb4982af367e46ee393fbde0372b3a8f60d87328e7e40721bd7ba9",
+        "object_sha256": "bbd65fbfc6ad1c917f273de94163319f3e4ea2d06078ab30313b74d21a54e9b3",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "Spectrum19": {
+        "source_sha256": "108a65254b8b60b0a2fc75dfc8d3cb4643973427af714564e94b5fa8e8ca4b29",
+        "dependency_key": "d40b8ee2153205299fad3e7c794c367c611fee39ac7d20114656098061886437",
+        "object_sha256": "a046d3d1a492c03dee7c9d1017ba348de6ad90e2c4cedd5a393d8ecd5c66a6b8",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "TwoSites19": {
+        "source_sha256": "9503153c32109597d08482cd602d6d5dfbba2eea940414ad31f4e9165b16d1fd",
+        "dependency_key": "171b0a7434edd8ee5e59c515769277312a1a2a36dd2865aa5fd88994c8f8c681",
+        "object_sha256": "0584bedb21fb854d7c05046944a61ec85a11905d78101d69f32a9bac71c9a438",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "new_object_bytes": 8455200,
+    "complete_audit_closure": 325,
+    "upstream_imports": 11,
+    "upstream_resolution": {
+      "package object directories": 8,
+      "compiler distribution": 3
+    },
+    "verified_package_revisions": {
+      "Cli": "2cf1030dc2ae6b3632c84a09350b675ef3e347d0",
+      "LeanSearchClient": "2ba60fa2c384a94735454db11a2d523612eaabff",
+      "Qq": "2c8ae451ce9ffc83554322b14437159c1a9703f9",
+      "aesop": "28fa80508edc97d96ed6342c9a771a67189e0baa",
+      "batteries": "4756e0fc48acce0cc808df0ad149de5973240df6",
+      "importGraph": "e285a7ade149c551c17a4b24f127e1ef782e4bb1",
+      "mathlib": "809c3fb3b5c8f5d7dace56e200b426187516535a",
+      "proofwidgets": "eb08eee94098fe530ccd6d8751a86fe405473d4c"
+    },
+    "compiler_sha256": "6c452451091de622ead57bcb9e8677dcd20170716c58bee54092d268ee8bc945",
+    "shared_guard_sha256": "6b7eb86a017bd74538bdb5968ca3c4986586ab05a27ac2aa62ea9e7fc30c576e",
+    "audit_sha256": "4d9e27052132c142493e0832ad48dac306ce6d952acbe603c9aaefc07f9f92b0",
+    "new_queries": 56,
+    "old_queries": 17,
+    "axioms": {
+      "propext, Classical.choice, Quot.sound": 71,
+      "": 2
+    },
+    "verified_types": {
+      "three_spectrum_and_sides": "Green28R19.three_spectrum_and_sides {A B : Green28.Poly} {t : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (sole : Green28R17.fracs A = {t}) (three : (Green28R17.weightValues B).card = 3) : ∃ w f, w ∈ Green28R17.weightValues B ∧ Green28R18.Alphabet (Polynomial.coeff A t) w ∧ (∀ x ∈ Green28R17.weightValues B, x = Polynomial.coeff A t ∨ x = 1 - Polynomial.coeff A t ∨ x = w) ∧ Green28R19.Family.Matches (Polynomial.coeff A t) w f ∧ f.width ≤ (Green28R19.leftUnits A t).card ∧ f.width ≤ (Green28R19.rightUnits A t).card",
+      "four_values_five_units": "Green28R19.four_values_five_units {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (one : (Green28R17.fracs A).card = 1) (five : (Green28R17.units A).card ≤ 5) : 4 ≤ (Green28R17.weightValues B).card",
+      "three_value_support": "Green28R19.three_value_support {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (one : (Green28R17.fracs A).card = 1) (three : (Green28R17.weightValues B).card = 3) : (Green28R17.units A).card * ((Green28R17.units A).card + 2) ≤ 2 * ((Polynomial.support (A * B)).card + 1) ∧ 46 ≤ (Polynomial.support (A * B)).card",
+      "four_values_through_45": "Green28R19.four_values_through_45 {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (one : (Green28R17.fracs A).card = 1) (small : (Polynomial.support (A * B)).card ≤ 45) : 4 ≤ (Green28R17.weightValues B).card",
+      "four_values_right_through_45": "Green28R19.four_values_right_through_45 {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (one : (Green28R17.fracs B).card = 1) (small : (Polynomial.support (A * B)).card ≤ 45) : 4 ≤ (Green28R17.weightValues A).card",
+      "two_third_positions": "Green28R19.two_third_positions {A B : Green28.Poly} {t l h : ℕ} {w : ℝ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (sole : Green28R17.fracs A = {t}) (three : (Green28R17.weightValues B).card = 3) (wt : w ∈ Green28R17.weightValues B) (nu : w ≠ Polynomial.coeff A t) (nv : w ≠ 1 - Polynomial.coeff A t) (lt : l < h) (bl : Polynomial.coeff B l = w) (bh : Polynomial.coeff B h = w) (only : ∀ (j : ℕ), Polynomial.coeff B j = w → j = l ∨ j = h) : Polynomial.coeff A t ^ 2 + Polynomial.coeff A t = 1 ∧ w = Polynomial.coeff A t * (1 - Polynomial.coeff A t) ∧ ∀ p ∈ Green28R17.units A, ∀ r ∈ Green28R17.units A, l + p ≠ h + r"
+    },
+    "failures_examined": 14,
+    "compiler_zero_exit_with_rejected_warning": [
+      "Sides19-1796539686728990400"
+    ],
+    "failed_with_memory_exhaustion_diagnostic": [],
+    "failed_with_search_or_stack_limit_diagnostic": [
+      "Spectrum19-1796539250136394600"
+    ],
+    "jobs": {
+      "limit_bytes": 8589934592,
+      "reserve_bytes": 8589934592,
+      "machine_physical_bytes": 68304142336,
+      "opening_commit_headroom_range_bytes": [
+        19337785344,
+        22813057024
+      ],
+      "success_max_tree_commit": 306561024,
+      "all_attempt_max_tree_commit": 306561024,
+      "successful_records_reporting_this_same_high_water": 1,
+      "max_rejected_tree_commit": 306561024,
+      "rejected_records": [
+        {
+          "label": "CompleteRows19-1796539002670724700",
+          "compiler_exit": 1,
+          "limit_bytes": 8589934592,
+          "reserve_bytes": 8589934592,
+          "job_tree_high_water_bytes": 252682240
+        },
+        {
+          "label": "Coordinates19-1796539093551245900",
+          "compiler_exit": 1,
+          "limit_bytes": 8589934592,
+          "reserve_bytes": 8589934592,
+          "job_tree_high_water_bytes": 242167808
+        },
+        {
+          "label": "Coordinates19-1796539164805336600",
+          "compiler_exit": 1,
+          "limit_bytes": 8589934592,
+          "reserve_bytes": 8589934592,
+          "job_tree_high_water_bytes": 242548736
+        },
+        {
+          "label": "FamilyRows19-1796539375944203800",
+          "compiler_exit": 1,
+          "limit_bytes": 8589934592,
+          "reserve_bytes": 8589934592,
+          "job_tree_high_water_bytes": 281038848
+        },
+        {
+          "label": "NormMass19-1796539793740943000",
+          "compiler_exit": 1,
+          "limit_bytes": 8589934592,
+          "reserve_bytes": 8589934592,
+          "job_tree_high_water_bytes": 280944640
+        },
+        {
+          "label": "OuterFamilies19-1796539486742241800",
+          "compiler_exit": 1,
+          "limit_bytes": 8589934592,
+          "reserve_bytes": 8589934592,
+          "job_tree_high_water_bytes": 242110464
+        },
+        {
+          "label": "ProductSupport19-1796539882657597300",
+          "compiler_exit": 1,
+          "limit_bytes": 8589934592,
+          "reserve_bytes": 8589934592,
+          "job_tree_high_water_bytes": 306561024
+        },
+        {
+          "label": "SecondGrid19-1796539533480964400",
+          "compiler_exit": 1,
+          "limit_bytes": 8589934592,
+          "reserve_bytes": 8589934592,
+          "job_tree_high_water_bytes": 233373696
+        },
+        {
+          "label": "Sides19-1796539686728990400",
+          "compiler_exit": 0,
+          "limit_bytes": 8589934592,
+          "reserve_bytes": 8589934592,
+          "job_tree_high_water_bytes": 243195904
+        },
+        {
+          "label": "SignedRows19-1796538933556414900",
+          "compiler_exit": 1,
+          "limit_bytes": 8589934592,
+          "reserve_bytes": 8589934592,
+          "job_tree_high_water_bytes": 242909184
+        },
+        {
+          "label": "SlotGeometry19-1796539438815320200",
+          "compiler_exit": 1,
+          "limit_bytes": 8589934592,
+          "reserve_bytes": 8589934592,
+          "job_tree_high_water_bytes": 262664192
+        },
+        {
+          "label": "Spectrum19-1796539250136394600",
+          "compiler_exit": 1,
+          "limit_bytes": 8589934592,
+          "reserve_bytes": 8589934592,
+          "job_tree_high_water_bytes": 281681920
+        },
+        {
+          "label": "TwoSites19-1796540142635952300",
+          "compiler_exit": 1,
+          "limit_bytes": 8589934592,
+          "reserve_bytes": 8589934592,
+          "job_tree_high_water_bytes": 250544128
+        },
+        {
+          "label": "TwoSites19-1796540191150299900",
+          "compiler_exit": 1,
+          "limit_bytes": 8589934592,
+          "reserve_bytes": 8589934592,
+          "job_tree_high_water_bytes": 250470400
+        }
+      ],
+      "failed_records_reporting_this_same_high_water": 1,
+      "acquisitions_sharing_the_peak": [
+        {
+          "opening_sample": [
+            68304142336,
+            36787933184,
+            22636724224
+          ],
+          "chronological_records": [
+            [
+              "NormMass19",
+              306561024
+            ],
+            [
+              "ProductSupport19-1796539882657597300",
+              306561024
+            ]
+          ]
+        }
+      ]
+    },
+    "lean_processes_started_in_this_independent_audit": 0
+  },
+  "guard_planning_test": {
+    "cold_audit_modules_scheduled": 16,
+    "actual_cold_schedule": [
+      "SignedRows19",
+      "CompleteRows19",
+      "Coordinates19",
+      "Spectrum19",
+      "RealFamilies19",
+      "FamilyRows19",
+      "SlotGeometry19",
+      "SecondGrid19",
+      "OuterFamilies19",
+      "SecondSide19",
+      "Sides19",
+      "NormMass19",
+      "ProductSupport19",
+      "TwoSites19",
+      "OriginalTwo19",
+      "AuditR19"
+    ],
+    "old_bindings": 309,
+    "cached_driver_return": "Existing records agree; no compiler started.",
+    "non_git_subprocesses_attempted": [],
+    "lean_processes_started": 0
+  },
+  "public_payload_check": {
+    "zip_sha256": "a3c7457149b3f4109d5b362065d670a5d9c190d23d65380c20148382c73295e9",
+    "payload_files": 78,
+    "patterns": [
+      "personal_home_or_cloudsync_path",
+      "provider_api_or_vcs_secret",
+      "private_key",
+      "bearer_token_or_webhook",
+      "request_account_or_session_identifier",
+      "uuid",
+      "personal_email_like"
+    ],
+    "findings_no_match_text": []
+  },
+  "publication": {
+    "url": "https://github.com/mh436/Green28-Research/releases/tag/r19",
+    "published_at": "2026-12-06T07:15:36Z",
+    "public_refs_at_check": {
+      "refs/heads/main": "5cc6107410236c6dfe2e3ea89e1c9ce832125d40",
+      "refs/tags/r18": "1b10de6fe500e67f3ee63350cc3e4ee78dc499cd",
+      "refs/tags/r19": "5cc6107410236c6dfe2e3ea89e1c9ce832125d40"
+    },
+    "anonymous_asset_downloads_matched": [
+      {
+        "name": "Green28-R19-review.zip",
+        "bytes": 149838,
+        "sha256": "a3c7457149b3f4109d5b362065d670a5d9c190d23d65380c20148382c73295e9"
+      },
+      {
+        "name": "Green28-R19-review.zip.sha256",
+        "bytes": 89,
+        "sha256": "1498712ea07e8725644c0a8ea5336d4c64104d92bfb33fc7346d23f9abf766af"
+      },
+      {
+        "name": "Green28-R19.bundle",
+        "bytes": 140330,
+        "sha256": "6c21035da8f9a8e995917445c451fff137d7fdbbd7df55a40e3ca0127e014c5e"
+      },
+      {
+        "name": "Green28-R19.bundle.sha256",
+        "bytes": 85,
+        "sha256": "4e2ebde7dfa2bd13bd554db2a8c02d1c78386bd1c5a02970c20887864301534c"
+      }
+    ],
+    "original_candidate_published": true
+  },
+  "scope_assessment": "The three conditional spectra and side counts, the five-unit corollary, and the support bound of 46 concern one strictly fractional coefficient in A and the specified spectrum of B. The two-site theorem identifies the remaining golden family and disjoint translates. Degree and repeated multiplicities are unbounded. No general 18-point fairness or attainable 46-point example is established. There is no priority claim."
+}

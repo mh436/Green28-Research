@@ -1,0 +1,21 @@
+{
+  "geometry": {
+    "closure_cap_1": 1396,
+    "closure_cap_2": 352,
+    "closure_cap_3": 18,
+    "golden_parallel": 6,
+    "golden_progression": 12
+  },
+  "mass": [
+    {
+      "J": 1,
+      "S": 55,
+      "h": 8,
+      "m": 2,
+      "r": 2,
+      "s": 7,
+      "z": 2
+    }
+  ],
+  "row_checks": 294
+}

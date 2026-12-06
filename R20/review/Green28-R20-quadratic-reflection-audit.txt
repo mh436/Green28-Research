@@ -1,0 +1,100 @@
+Green28 R20 · Independent audit of the quadratic reflection obstruction
+6 December 2026 (Hong Kong). Reviewed work/r20_api_mass_answer.txt.
+
+Conclusion. The argument rules out every quadratic algebraic integer at
+the unique fractional coefficient of A in the original nonnegative monic
+binary-product setting. No restriction on the number or multiplicities
+of the fractional coefficients of B enters. The reported Laurent-index
+alignment and the boundary collision are correct. The following equivalent
+proof works throughout with ordinary polynomials and natural exponents.
+
+Normalize. A nonnegative monic factor of a binary product has coefficients
+in [0,1], by pairing each coefficient with the other leading coefficient.
+The lowest nonzero coefficients of A,B multiply to 1, hence both equal 1.
+Remove the lowest monomials from the two factors; the remaining product
+F stays binary. Write A=P+u X^t, where P is binary of degree d=deg A,
+P(0)=1, 0<t<d, and P_t=0. Thus A_0=A_d=B_0=1. Let
+U={i : P_i=1}. Let u' be the other real root of the monic quadratic
+minimal polynomial of u. Then u' is irrational, u+u' and u u' are
+integers, and u' differs from u.
+
+An ordinary integer quotient. Put K=Q(u) and A'=P+u' X^t. Since A is
+monic, division of F by A over K produces the same quotient and zero
+remainder as division over R. Hence B belongs to K[X]. Conjugating
+F=AB shows A' divides F in K[X]. Every common divisor of A and A' divides
+(u-u')X^t. A(0)=1 now shows they are coprime. Thus N=AA' divides F in
+K[X]. The polynomial N=P^2+(u+u')P X^t+u u' X^(2t) is monic integral.
+Monic division of the integer polynomial F by N gives an integer quotient
+and an integer remainder; uniqueness after embedding in K[X] shows the
+remainder vanishes. We obtain C in Z[X] with
+
+                    F=NC,          B=A'C,          C_0=1.
+
+The last equality follows from B_0=A'_0=1. In particular B_i is integral
+for i<t, whereas B_t=(PC)_t+u' is irrational and belongs to (0,1).
+
+Reflection rigidity. For an ordinary polynomial S of degree n, let rev S
+have coefficients S_(n-i) at 0<=i<=n. If H=SV and H'=rev(S)V then
+H(1)=H'(1) and sum H_i^2 = sum H'_i^2. A direct finite proof of the
+second equality expands the square as sum_{a,b} S_a S_b R(a-b),
+where R(j)=sum_k V_k V_(k+j), with out-of-range indices interpreted
+as zero. R is even and replacing a,b by n-a,n-b negates a-b. An
+independent monomial shift on either side also preserves both sums.
+If two finite sequences x_i,y_i have these two equalities, 0<=x_i<=1,
+and y_i-x_i=j_i is integral at every index, then every y_i belongs to
+[0,1] and y_i=x_i at all indices with 0<x_i<1. Indeed the sum of
+
+               y_i(y_i-1)-x_i(x_i-1) = j_i(j_i-1+2x_i)
+
+is zero. Each summand is nonnegative (separate j_i>=1, j_i=0,
+j_i<=-1). At a strict fraction equality forces j_i=0, and at an
+endpoint equality gives y_i in {0,1}. A finite union of supports
+suffices, including implicit zero coefficients.
+
+Apply reflection. Write Atilde=rev A, Btilde=(rev A') C and
+Ftilde=Atilde Btilde=(rev N) C; rev is multiplicative at the
+respective true degrees. Since F is binary and Ftilde is integral,
+the equal sums and sums of squares imply Ftilde is binary. Explicitly,
+sum Ftilde_i(Ftilde_i-1)=0 and each integral term is nonnegative.
+
+For the cofactor compare the ordinary polynomials
+
+                  X^(d-t) B     and     X^t Btilde.
+
+Their coefficient differences are integers, as both have precisely the
+same potentially irrational summand u' X^d C. Their sums and square
+sums agree by reflection of A' and monomial shifts. The first has
+coefficients in [0,1]. Hence Btilde has nonnegative coefficients
+in [0,1]. More precisely, if B_j is a strict fraction, its value is
+preserved in the shifted sequences at index d-t+j. At that index
+the right side reads Btilde_(d-2t+j) whenever the index is natural.
+In particular Btilde_0=1 directly from A'_d=C_0=1. The two shifts
+are essential; unshifted reverse cofactors need not agree at the same
+fractional indices.
+
+One conflicting exponent. In the original product row at exponent 2t,
+the term u B_t lies strictly in (0,1). The other terms are nonnegative
+and their sum, by binarity, is 1-u B_t, strictly in (0,1). Some unit
+p in U therefore gives a strict fractional B_(2t-p)>0. This is an
+actual natural coefficient. Its index is >=t because B has only integral
+coefficients before t. Moreover p is different from t. Thus p<t<d.
+Apply aligned rigidity with j=2t-p; its reflected index is d-p>0,
+so Btilde_(d-p)=B_(2t-p)>0. In row d-p of Ftilde, the two different
+nonnegative summands from unit rows 0 and d-p of Atilde are
+
+               Atilde_0 Btilde_(d-p) + Atilde_(d-p) Btilde_0
+                      = B_(2t-p) + 1 > 1.
+
+This contradicts binarity, as required. Both row exponents 2t and
+d-p are nonnegative. The coefficient at d-p of rev A is A_p=1.
+
+Scope and dependencies. R18's archived derivation of quadratic
+integrality for exactly three fractional values in B makes this branch
+impossible at every support size, without using R19's finer weight
+classification or any small-case enumeration. Prior R17-R18 exclusion
+of smaller cofactor alphabets then implies at least four distinct
+fractional values for every factorization in this one-fraction setting.
+This proof alone does not exclude algebraic degrees greater than two
+or settle the unrestricted binary factorization question. It is an
+independent ordinary-polynomial proof on paper. No new Lean build or
+API request was made for this audit.

@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 18.031,
+  "key": "281587044d1d85390ad8c0245c64465e5a339b9292794ea350dc1e53ee7571ae",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    35027894272,
+    19398029312
+  ],
+  "memory_before": [
+    68304142336,
+    35177136128,
+    20288983040
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    35177152512,
+    20288983040
+  ],
+  "module": "RealNormTest20",
+  "output": "d3a08ff5f6b8e0f994ac098cc7aa21cf4982f67859efab243ee2c1357cbbbd65",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 233185280,
+  "source": "82cff21e680098272ebc82a76077afb8b2ce48567e287ae6c0ef071c3002788c"
+}

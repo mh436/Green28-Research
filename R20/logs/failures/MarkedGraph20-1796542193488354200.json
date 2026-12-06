@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.079,
+  "key": "3dc8c98351606a1525828eafa4c58c6c6d789a33d42bfaae51612290c6c32f67",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    34466136064,
+    19414794240
+  ],
+  "memory_before": [
+    68304142336,
+    34522656768,
+    18817896448
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    34409287680,
+    18871836672
+  ],
+  "module": "MarkedGraph20",
+  "output": "35590c11c0c49aed44e7acc9421f1a050b96bed441fe80eaf95ed759176411cc",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 252514304,
+  "source": "8247180e9ea89c66eb7ee528c04eaafb00de741ee97f34ecaea5f159759b6cc9"
+}

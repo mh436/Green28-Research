@@ -1,0 +1,6 @@
+<R20>\lean\GoldSide20.lean:8:40: error: type mismatch
+  h✝
+has type
+  a ∈ U ∧ b ∈ U ∧ c ∈ U : Prop
+but is expected to have type
+  {a, b, c} ⊆ U : Prop

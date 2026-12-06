@@ -1,0 +1,15 @@
+# From a finite family of real embeddings to the polynomial theorem
+
+The main theorem for a unique fractional coefficient uses explicit quadratic coordinates. The following second interface applies to arbitrary support and field degree.
+
+Choose a field \(K\), an embedding \(\iota:K\to\mathbb R\), a finite nonempty indexing type for maps \(\phi_j:K\to\mathbb R\), and a subring \(S\subseteq\mathbb R\) contained in the image of \(\iota\). Suppose that for every \(x\in K\) with \(\iota(x)\in S\) the reverse orbit polynomial
+\[
+             \prod_j (1-\phi_j(x)X)
+\]
+has integer coefficients. If \(A,B\) are monic nonnegative real factors of a binary product and all coefficients of \(A\) are in \(S\), both factors are binary. The maps occur with their indexing multiplicities. Equal images of a particular coefficient under different maps are allowed. [Original polynomial interface](../lean/OrbitFactors20.lean)
+
+1. The constant term of each orbit polynomial \(P\) is 1. Its integer value \(P(2)\) is odd since \(P(2)-P(0)\) is divisible by two. Consequently \(\prod_j(2\phi_j(x)-1)^2=P(2)^2\ge1\). [Integral orbit lemma](../lean/IntegralOrbit20.lean)
+2. For positive reals with product at least 1 the sum of the deviations from 1 is nonnegative. If both a value below 1 and a value above 1 occur, replacing them by their product strictly decreases that sum, proving the equality condition by induction. Apply this to the squares in step 1. A zero square is incompatible with the product bound. For any finite family \(g_i\in K\) with \(\sum_i(g_i^2-g_i)=0\), apply each map to that equation, then interchange the two finite sums. Every coefficient has zero total deviation across the maps, hence each mapped square equals 1. Injectivity of a chosen map gives \(g_i=0\) or \(g_i=1\). [Finite real embedding test](../lean/RealNormTest20.lean)
+3. The original hypotheses allow stripping both lowest monomials. Constant coefficients become 1. The opposite factor lies in \(S[X]\) by the coefficient recursion for division by a polynomial with constant 1. After flipping \(A\) all resulting coefficients thus lift into \(K\) through \(\iota\). The energy identity supplies the zero sum within \(K\) by injectivity. Applying steps 1–2, followed by the disjoint-support argument and restoring the initial shifts, proves the conclusion. [Original norm-bound interface](../lean/RealEmbeddingFactors20.lean)
+
+For the classical totally real theorem take the full ring of integers \(S=\iota(\mathcal O_K)\) and the full set of embeddings. As a paper specialization, if \(x\) is an algebraic integer its conjugates are the roots of its monic integral minimal polynomial, each repeated \([K:\mathbb Q(x)]\) times in this orbit. Its reverse orbit polynomial therefore has integral coefficients. The same conclusion follows from the characteristic polynomial of multiplication by \(x\). The pinned archive formally verifies steps 1–3; the specialization using the ring of integers and the ordinary full number-field embedding set is supplied on paper. [Totally real field proof](totally-real.md)

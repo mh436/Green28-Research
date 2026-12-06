@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 21.187,
+  "key": "4c408a0b09f6f42f6ac96ec3a2a15f522e88a8cbf5a68168b46ea551f7c0ddc1",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    34599673856,
+    19011690496
+  ],
+  "memory_before": [
+    68304142336,
+    34509094912,
+    19057549312
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    34509086720,
+    19057549312
+  ],
+  "module": "ActualSquare20",
+  "output": "72184cdfbc9ed745df1cb07dad915027277c87749450ec75fb50750761d3243d",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 233041920,
+  "source": "e1833f8ed90e3ff8dabdfabee805e1c6530403e9a6d80a4114a2464b81aea40d"
+}

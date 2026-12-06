@@ -1,0 +1,5 @@
+<R20>\lean\FlipContact20.lean:28:51: error: tactic 'assumption' failed
+A B : Poly
+P : Normalized A B
+separate : ∀ (n : ℕ), 0 < n → coeff A n = 0 ∨ coeff B n = 0
+⊢ Binary (A * B)

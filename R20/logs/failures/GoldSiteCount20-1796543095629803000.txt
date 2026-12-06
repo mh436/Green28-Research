@@ -1,0 +1,23 @@
+<R20>\lean\GoldSiteCount20.lean:52:70: error: tactic 'rewrite' failed, motive is not type correct
+case intro.intro.intro
+A B : Poly
+t h : ℕ
+w : ℝ
+P : Single A B t
+three : (weightValues B).card = 3
+al : Alphabet (coeff A t) w
+wt : w ∈ weightValues B
+all : ∀ x ∈ weightValues B, x = coeff A t ∨ x = 1 - coeff A t ∨ x = w
+bh : coeff B h = w
+ends : 0 < t ∧ t < natDegree A
+hd : h ≤ natDegree B
+cu : (reverse A).coeff (natDegree A - t) = coeff A t
+vr : weightValues (reverse B) = weightValues B
+W : Word ((reverse A).coeff (natDegree A - t)) w
+left✝¹ : W.U = units (reverse A)
+left✝ : W.t = natDegree A - t
+word : W.β = zcoeff (reverse B)
+hrev : W.β ↑(natDegree B - h) = w
+lo : W.t + W.a < natDegree B - h
+c : coeff B (natDegree B - (W.t + W.a)) = (reverse A).coeff (natDegree A - t)
+⊢ ∃ j, h < j ∧ coeff B j = coeff A t

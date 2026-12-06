@@ -1,0 +1,100 @@
+<R20>\lean\Incidence20.lean:15:67: error: unsolved goals
+x : ℤ
+S : Finset ℤ
+K : ℕ
+P : ℤ → Prop
+inst✝ : DecidablePred P
+⊢ (if P x then 1 else 0) = (filter P S).card
+<R20>\lean\Incidence20.lean:26:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 0
+  b ≥ 1
+  a ≥ 0
+  a - b - c ≥ 0
+where
+ a := ↑(∑ i ∈ E, (fun n => (pred D W n).card) i)
+ b := ↑(pred D W y).card
+ c := ↑(∑ x ∈ W, (pred D W x).card)
+ d := ↑(∑ y ∈ E, (pred D W y).card)
+<R20>\lean\Incidence20.lean:35:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 1
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑(∑ i ∈ W, (fun x => K) i)
+ b := ↑(∑ y ∈ E, (pred D W y).card)
+ c := ↑(∑ x ∈ W, K)
+<R20>\lean\Incidence20.lean:59:17: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  ∑ x ∈ ?S, ?K + if ?P ?m.12322 then 1 else 0
+case intro.intro
+D E W : Finset ℤ
+sub : W ⊆ E
+cap : ∀ (y : ℤ), (pred D E y).card ≤ 3
+inside : ∀ (y : ℤ), 2 ≤ (pred D E y).card → y ∈ E
+high : ∀ (y : ℤ), 3 ≤ (pred D E y).card → y ∈ W
+rows : ∀ y ∈ E, (pred D E y).card = 2 + if y ∈ W then 1 else 0
+T : Finset ℤ := filter (fun x => (succ D E x).card = 3) E
+count : T.card ≤ W.card
+bnd : ∀ x ∈ E, (succ D E x).card ≤ 2 + if (succ D E x).card = 3 then 1 else 0
+a : ℤ
+am : a ∈ E
+zero : (succ D E a).card = 0
+strict : ∑ y ∈ E, (pred D E y).card < ∑ i ∈ E, (2 + if (succ D E i).card = 3 then 1 else 0)
+⊢ False
+<R20>\lean\Incidence20.lean:100:6: error: tactic 'split' failed, consider using `set_option trace.split.failure true`
+D E W : Finset ℤ
+K : ℕ
+three : 3 ≤ K
+sub : W ⊆ E
+cap : ∀ (y : ℤ), (pred D E y).card ≤ K + 1
+inside : ∀ (y : ℤ), 2 ≤ (pred D E y).card → y ∈ E
+high : ∀ (y : ℤ), 3 ≤ (pred D E y).card → y ∈ W
+full : ∀ y ∈ W, K ≤ (pred D W y).card
+extra : ∃ y ∈ E, y ∉ W ∧ (pred D W y).Nonempty
+U : Finset ℤ := filter (fun x => (succ D E x).card = K + 1) W
+V : Finset ℤ := filter (fun x => (pred D W x).card = K + 1) W
+count : U.card ≤ V.card
+x : ℤ
+xw : x ∈ W
+this : (succ D E x).card ≤ K + 1
+⊢ (fun x => (succ D E x).card) x ≤ (fun x => K + if (succ D E x).card = K + 1 then 1 else 0) x
+<R20>\lean\Incidence20.lean:105:6: error: tactic 'split' failed, consider using `set_option trace.split.failure true`
+D E W : Finset ℤ
+K : ℕ
+three : 3 ≤ K
+sub : W ⊆ E
+cap : ∀ (y : ℤ), (pred D E y).card ≤ K + 1
+inside : ∀ (y : ℤ), 2 ≤ (pred D E y).card → y ∈ E
+high : ∀ (y : ℤ), 3 ≤ (pred D E y).card → y ∈ W
+full : ∀ y ∈ W, K ≤ (pred D W y).card
+extra : ∃ y ∈ E, y ∉ W ∧ (pred D W y).Nonempty
+U : Finset ℤ := filter (fun x => (succ D E x).card = K + 1) W
+V : Finset ℤ := filter (fun x => (pred D W x).card = K + 1) W
+count : U.card ≤ V.card
+upper : ∑ i ∈ W, (fun x => (succ D E x).card) i ≤ ∑ i ∈ W, (fun x => K + if (succ D E x).card = K + 1 then 1 else 0) i
+y : ℤ
+yw : y ∈ W
+this : K ≤ (pred D W y).card
+⊢ (fun y => K + if (pred D W y).card = K + 1 then 1 else 0) y ≤ (fun y => (pred D W y).card) y
+<R20>\lean\Incidence20.lean:106:17: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  ∑ x ∈ ?S, ?K + if ?P ?m.17901 then 1 else 0
+D E W : Finset ℤ
+K : ℕ
+three : 3 ≤ K
+sub : W ⊆ E
+cap : ∀ (y : ℤ), (pred D E y).card ≤ K + 1
+inside : ∀ (y : ℤ), 2 ≤ (pred D E y).card → y ∈ E
+high : ∀ (y : ℤ), 3 ≤ (pred D E y).card → y ∈ W
+full : ∀ y ∈ W, K ≤ (pred D W y).card
+extra : ∃ y ∈ E, y ∉ W ∧ (pred D W y).Nonempty
+U : Finset ℤ := filter (fun x => (succ D E x).card = K + 1) W
+V : Finset ℤ := filter (fun x => (pred D W x).card = K + 1) W
+count : U.card ≤ V.card
+upper : ∑ y ∈ E, (pred D W y).card ≤ ∑ i ∈ W, (fun x => K + if (succ D E x).card = K + 1 then 1 else 0) i
+lower : ∑ i ∈ W, (fun y => K + if (pred D W y).card = K + 1 then 1 else 0) i ≤ ∑ i ∈ W, (fun y => (pred D W y).card) i
+⊢ False
