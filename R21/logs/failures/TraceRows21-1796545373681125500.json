@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.859,
+  "key": "46afdfebf8ed6ef4f0399a5b9168e0e03e0ad52304afcb147e8a5b9874e2535d",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    38358138880,
+    19270578176
+  ],
+  "memory_before": [
+    68304142336,
+    38423519232,
+    19827658752
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38400253952,
+    19873705984
+  ],
+  "module": "TraceRows21",
+  "output": "cba65595ec2d920f2fd7ed337db2fc40aae308a24a11eb2bd8535ff2cf995b66",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 241844224,
+  "source": "fa26268241113e0c6dbd941accd17351edc9ad394284e40e934d0023cf0908ae"
+}

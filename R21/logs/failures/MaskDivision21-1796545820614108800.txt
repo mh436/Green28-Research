@@ -1,0 +1,53 @@
+<R21>\lean\MaskDivision21.lean:28:35: error: failed to synthesize
+  IsIntegrallyClosed ℤ
+Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<R21>\lean\MaskDivision21.lean:55:55: error: function expected at
+  AdjoinRoot.mk_self
+term has type
+  (AdjoinRoot.mk ?m.33399) ?m.33399 = 0
+<R21>\lean\MaskDivision21.lean:63:46: error: function expected at
+  AdjoinRoot.mk_self
+term has type
+  (AdjoinRoot.mk ?m.41747) ?m.41747 = 0
+<R21>\lean\MaskDivision21.lean:63:67: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  ∑ i ∈ range (?m.41958.natDegree + 1), (Int.castRingHom (AdjoinRoot H)) (?m.41958.coeff i) * ?x ^ i
+P F : ℤ[X]
+u : ℝ
+t : ℕ
+hu : IsIntegral ℤ u
+gt : 0 < t
+p0 : P.coeff 0 = 1
+am : Monic (asReal P + C u * X ^ t)
+div : asReal P + C u * X ^ t ∣ asReal F
+m : ℤ[X] := minpoly ℤ u
+H : ℤ[X] := maskNorm m P t
+ev : AdjoinRoot m →+* ℝ := AdjoinRoot.lift (Int.castRingHom ℝ) u ⋯
+ei : Function.Injective ⇑ev
+I : ℤ →+* AdjoinRoot m := AdjoinRoot.of m
+L : (AdjoinRoot m)[X] := Polynomial.map I P + C (AdjoinRoot.root m) * X ^ t
+comp : ev.comp I = Int.castRingHom ℝ
+leq : Polynomial.map ev L = asReal P + C u * X ^ t
+md : L.Monic
+du : L ∣ Polynomial.map I F
+h : ℤ[X] →+* AdjoinRoot H := AdjoinRoot.mk H
+V : ℤ[X] := -X ^ t
+a : AdjoinRoot H := h X
+b : AdjoinRoot H := -h H.divX
+h0 : H.coeff 0 = 1
+ab : a * b = 1
+w : AdjoinRoot H := -b ^ t
+vw : h V * w = 1
+z : AdjoinRoot H := h P * w
+rel : z * h V = h P
+zero : 0 = h V ^ m.natDegree * ∑ i ∈ range (m.natDegree + 1), ↑(m.coeff i) * z ^ i
+⊢ eval₂ (Int.castRingHom (AdjoinRoot H)) z m = 0
+<R21>\lean\MaskDivision21.lean:74:10: error: function expected at
+  AdjoinRoot.aeval_eq H
+term has type
+  (aeval (AdjoinRoot.root ?m.43819)) H = (AdjoinRoot.mk ?m.43819) H
+<R21>\lean\MaskDivision21.lean:78:4: error: type mismatch
+  this
+has type
+  h P + φ (AdjoinRoot.root m) * a ^ t = 0 : Prop
+but is expected to have type
+  h P + ψ (C (AdjoinRoot.root m)) * ψ X ^ t = 0 : Prop

@@ -1,0 +1,39 @@
+<R21>\lean\SecondRows21.lean:47:38: error: unknown constant 'Int.castRingHom_apply'
+Try this: ring_nf
+<R21>\lean\SecondRows21.lean:42:34: error: unsolved goals
+m P D : ℤ[X]
+A B : Poly
+k t : ℕ
+u : ℝ
+mon : m.coeff (k + 3) = 1
+a0 : coeff A 0 = 1
+a : A = asReal P + C u * X ^ t
+f : A * B = asReal (mix m P (-X ^ t) (k + 3) * D)
+⊢ Polynomial.map (Int.castRingHom ℝ) P * Polynomial.map (Int.castRingHom ℝ) P ^ k *
+                    Polynomial.map (Int.castRingHom ℝ) D *
+                  X ^ (t * 2) *
+                C ((Int.castRingHom ℝ) (m.coeff (1 + k))) -
+              Polynomial.map (Int.castRingHom ℝ) P * Polynomial.map (Int.castRingHom ℝ) P ^ k *
+                    Polynomial.map (Int.castRingHom ℝ) D *
+                  X ^ (t * 2) *
+                C ↑(m.coeff (1 + k)) +
+            Polynomial.map (Int.castRingHom ℝ) P ^ 2 * Polynomial.map (Int.castRingHom ℝ) P ^ k *
+                  Polynomial.map (Int.castRingHom ℝ) D *
+                Polynomial.map (Int.castRingHom ℝ) (-C (m.coeff (2 + k))) *
+              X ^ t +
+          Polynomial.map (Int.castRingHom ℝ) P ^ 2 * Polynomial.map (Int.castRingHom ℝ) P ^ k *
+                Polynomial.map (Int.castRingHom ℝ) D *
+              X ^ t *
+            C ↑(m.coeff (2 + k)) +
+        (-(Polynomial.map (Int.castRingHom ℝ) P ^ k * Polynomial.map (Int.castRingHom ℝ) D * X ^ (t * 3) * C u *
+              C ↑(m.coeff (1 + k))) -
+          Polynomial.map (Int.castRingHom ℝ) P ^ k * Polynomial.map (Int.castRingHom ℝ) D * X ^ (t * 3) * C u ^ 2 *
+            C ↑(m.coeff (2 + k))) +
+      (-(Polynomial.map (Int.castRingHom ℝ) P ^ k * Polynomial.map (Int.castRingHom ℝ) D * X ^ (t * 3) * C u ^ 3) -
+        Polynomial.map (Int.castRingHom ℝ) D * X ^ (t * 3) * Polynomial.map (Int.castRingHom ℝ) (mix m P (-X ^ t) k)) =
+    -(Polynomial.map (Int.castRingHom ℝ) P ^ k * Polynomial.map (Int.castRingHom ℝ) D * X ^ (t * 3) * C u *
+            C ↑(m.coeff (1 + k))) -
+        Polynomial.map (Int.castRingHom ℝ) P ^ k * Polynomial.map (Int.castRingHom ℝ) D * X ^ (t * 3) * C u ^ 2 *
+          C ↑(m.coeff (2 + k)) +
+      (-(Polynomial.map (Int.castRingHom ℝ) P ^ k * Polynomial.map (Int.castRingHom ℝ) D * X ^ (t * 3) * C u ^ 3) -
+        Polynomial.map (Int.castRingHom ℝ) D * X ^ (t * 3) * Polynomial.map (Int.castRingHom ℝ) (mix m P (-X ^ t) k))

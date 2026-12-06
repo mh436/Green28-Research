@@ -1,0 +1,6 @@
+<R21>\lean\ActualLow21.lean:8:77: error: type mismatch
+  rfl
+has type
+  coeff (asReal P) j = coeff (asReal P) j : Prop
+but is expected to have type
+  coeff (asReal P) j = ↑(P.coeff j) : Prop

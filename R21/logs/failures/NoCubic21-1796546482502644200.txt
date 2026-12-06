@@ -1,0 +1,2 @@
+<R21>\lean\NoCubic21.lean:53:13: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

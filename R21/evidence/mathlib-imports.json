@@ -1,0 +1,46 @@
+{
+  "mathlib_revision": "809c3fb3b5c8f5d7dace56e200b426187516535a",
+  "modules": {
+    "Mathlib.Algebra.Algebra.Rat": {
+      "object_sha256": "924a092717385a390e5f47262e74cedd77354888750daffd7e5d6c1b40db440d",
+      "source_sha256": "2313d79cf551e8320fdff0244660795b1474e0e87885554da634eb0694f157ff"
+    },
+    "Mathlib.FieldTheory.Adjoin": {
+      "object_sha256": "bb5e0bce51c781b42b8c3b1bc3f8a4848efabbb1edf58ee1d64a7ce3030ebaee",
+      "source_sha256": "c3a07986caa1fb97ff8778dc19e3d715d432fcfa5ea67c4069827acc744bd941"
+    },
+    "Mathlib.FieldTheory.Minpoly.IsIntegrallyClosed": {
+      "object_sha256": "594012288bd6d77e6cfa0ab4f6b0e1fe3cc0fc12bc1ab01364a6291ef5a48d15",
+      "source_sha256": "e5ec499f73c83f4b930f67b2965670f97dc1e023bb27694ba08ab0f8bdab101a"
+    },
+    "Mathlib.LinearAlgebra.Dimension.Constructions": {
+      "object_sha256": "f669fded9906a2987d598c9a1f86d783b753211689c712e0b60999c0f7c38336",
+      "source_sha256": "efde21200c11a61592f84d309e722ab7743b26c3c8cb18a6b513a44727db56a2"
+    },
+    "Mathlib.NumberTheory.NumberField.Embeddings": {
+      "object_sha256": "bdcd0cf2276e4dcf75e7cc08664afd31a2ec3845a69b729f5908168655664b45",
+      "source_sha256": "209917f8097c95467699b0744d7e2829d493f1dae8be417566df92b1184cdcd1"
+    },
+    "Mathlib.RingTheory.AdjoinRoot": {
+      "object_sha256": "8b11abe817bb19c0ae1363cd9820f0070bb86801f0f3b0531d5f32cee61abb5f",
+      "source_sha256": "9ef94331461b4f64bf0ec10184066efc7a6913861993647185b1f5388bec42ff"
+    },
+    "Mathlib.RingTheory.Polynomial.GaussLemma": {
+      "object_sha256": "34b908171f6c8ee035322e4bebc7bce73569903d1bb11f75bd90b49804df1a0a",
+      "source_sha256": "3975f2f674173637373c0bd7e2b2a343a2ecf4df037b08bdad0fe644c830fdb2"
+    },
+    "Mathlib.RingTheory.Polynomial.RationalRoot": {
+      "object_sha256": "939de5b8b6506249346fddc813552e8bf1bedfc72323a1c776ac5bfb5e5aca5c",
+      "source_sha256": "f7e7a71196b39e726a7bed1032334d37a1659f2c14fee7fef8319fd8405ba837"
+    },
+    "Mathlib.RingTheory.PowerBasis": {
+      "object_sha256": "5440e8ad71480651fc204acedb058e31fe40f82455f6ad9e3071c5017d94b83d",
+      "source_sha256": "d45566f96a28394995b0e3b1fce6c58510d585ce8fdfcce84f7637ec05ec21f2"
+    },
+    "Mathlib.RingTheory.Trace.Basic": {
+      "object_sha256": "d9912dbad150801a5bbab529ac8e75ba1b17b58b05629d60320ee356595a1397",
+      "source_sha256": "d94dae55ab30ffcd8e38f5946ffce863e8c2565930f84ebc66a7e6970e5e48b1"
+    }
+  },
+  "scope": "Direct Mathlib imports of new R21 Lean sources. The pinned transitive package revisions are recorded in verification.json."
+}

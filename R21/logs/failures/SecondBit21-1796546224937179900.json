@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 16.782,
+  "key": "4e94f991dc16dd80bf6a3a9f179f043ce5294a5745dffe0ee7bfa4c88f743f79",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    38463156224,
+    20317822976
+  ],
+  "memory_before": [
+    68304142336,
+    38386900992,
+    20322828288
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38386864128,
+    20322828288
+  ],
+  "module": "SecondBit21",
+  "output": "f6193a3ae24b6379bc9235f16535af1152b86c870402b51e7abb0bbe5b39091a",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 304799744,
+  "source": "242f15ef95beb17e4d7ccd846da7c92aa4271c8dc47b97bb04d7b671fd467a50"
+}

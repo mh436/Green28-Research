@@ -1,0 +1,21 @@
+{
+  "public_parent": "20882fc57ed24b17501abbff562ccb7eae50a59a",
+  "public_r20_bundle_sha256": "96d8a06e989309c9208bf3ec593d8198bbd16233600ce302f7df66a91fc2002c",
+  "review_inputs_sha256": {
+    "Green28-R20-independent-review.json": "10ba6f88ac4da40768485c56c4912e471bd06559c2584e3ee402fd89ed4a7cbe",
+    "Green28-R21-API-receipt.json": "51807613d357deea21792956c68fd87cbb80330c5a82edba31179875c10a5baa",
+    "Green28-R21-cloud-handoff.txt": "17f9955223c5a73add0d49368661e9a64968773e28276fe4024c089f85a089c3",
+    "Green28-R21-cubic-rows.json": "2be4097c7ab443e61c68a755cdf93f63af35de8e954810b564037404699c21e0",
+    "Green28-R21-cubic-rows.txt": "9b793d9b2b0219be7a369140e6ad937e88707c158f2b22ebf08a37900f40020d",
+    "Green28-R21-cubic-shape.txt": "3a8f55d4ad52567356b3b006c34e4f39c0e4dfbedd3ab90fca7fa7754c11fe27",
+    "Green28-R21-five-values-controls.json": "b249182892a85ebd6c3b13c747360181057040913d519db7c106538d824ebc3b",
+    "Green28-R21-five-values-controls.py": "7fe2c6d384637f1d909d27568dcf9c257a73b60c750440195cc29f337aac1c68",
+    "Green28-R21-five-values.txt": "da5280ff6daf441ae3ed66f19432f85497ed073dbff2a896e4814a5dfcf68d7b",
+    "Green28-R21-no-cubic.txt": "967dd1aa360c37cb70fea47995692bb72fcec4f1df1161e5650364e98ea5d623",
+    "Green28-R21-second-trace.txt": "5f3429001e1312c944694f0efa8405605e0e5ded94c71eb027ea19200a3149c1",
+    "Green28-R21-task.txt": "3a019b2a301a685934c256e2c339ef9f33093c5126b22043fa5a947cb895c67c",
+    "Green28-R21-trace.txt": "cf0184d251b215e58af4965f9a92d22434aeba0a6084cc33c1f3057e77ad3d2c",
+    "Green28-R21-trinomial18-controls.json": "a770600bc5610ccfdd6d0a45ac5d6d90ee32c6faaccbfbc98e9b0149326e3e25",
+    "Green28-R21-trinomial18-controls.py": "5b357bcbf34b7e3ee8957c96fcb11fff2b7308c49217e13540973ea27c4b1450"
+  }
+}

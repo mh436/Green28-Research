@@ -1,0 +1,20 @@
+<R21>\lean\NormForm21.lean:40:43: error: unexpected token ':'; expected ')'
+<R21>\lean\NormForm21.lean:40:16: error: typeclass instance problem is stuck, it is often due to metavariables
+  Semiring ?m.12278
+<R21>\lean\NormForm21.lean:58:9: error: unsolved goals
+case zero
+m P V : ℤ[X]
+d : ℕ
+hp : P.natDegree ≤ d
+hv : V.natDegree ≤ d
+⊢ reflect 0 ↑(m.coeff 0) = ↑(m.coeff 0)
+<R21>\lean\NormForm21.lean:67:12: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  reflect (?n * d) (mix ?m.17078 P ?m.17080 ?n)
+m P : ℤ[X]
+d t : ℕ
+pm : P.Monic
+mm : m.Monic
+dp : P.natDegree = d
+td : t < d
+top : (mix m P (-X ^ t) m.natDegree).Monic ∧ (mix m P (-X ^ t) m.natDegree).natDegree = m.natDegree * d
+⊢ reflect (m.natDegree * d) (maskNorm m P t) = maskNorm m P.reverse (d - t)

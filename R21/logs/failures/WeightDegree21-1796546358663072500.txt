@@ -1,0 +1,25 @@
+<R21>\lean\WeightDegree21.lean:32:77: error: linarith failed to find a contradiction
+case h1.h
+A B : Poly
+t : ℕ
+H : Single A B t
+u : ℝ := coeff A t
+W : Finset ℝ := weightValues B
+c : ℝ → ℤ
+z : ℝ
+hz : z ∈ weightValues B
+nz : c z ≠ 0
+S : Submodule ℚ ℝ := Submodule.span ℚ ↑(W.erase z)
+other : ∀ w ∈ W.erase z, w ∈ S
+times : ∀ w ∈ W.erase z, ↑(c w) * w ∈ S
+sm : ∑ w ∈ W.erase z, ↑(c w) * w ∈ S
+re : ∑ x ∈ W.erase z, (fun w => ↑(c w) * w) x + (fun w => ↑(c w) * w) z = ∑ x ∈ W, (fun w => ↑(c w) * w) x
+rel : ∑ w ∈ W, ↑(c w) * w = 0
+a✝ : ↑(c z) * z < -∑ w ∈ W.erase z, ↑(c w) * w
+⊢ False
+failed
+<R21>\lean\WeightDegree21.lean:45:73: error: function expected at
+  linearIndependent_pow ℚ
+term has type
+  LinearIndependent ?m.11112 fun i => ℚ ^ ↑i
+<R21>\lean\WeightDegree21.lean:48:9: error: unknown constant 'Module.finrank'

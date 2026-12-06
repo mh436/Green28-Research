@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 20.172,
+  "key": "c7aba3ffd80d5839f2bc97798b8c1e7dbb5441b3e69d7cd73ff21bbe1ef0bead",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    38578683904,
+    19749474304
+  ],
+  "memory_before": [
+    68304142336,
+    38525571072,
+    19853762560
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38525538304,
+    19853762560
+  ],
+  "module": "NormRows21",
+  "output": "12793c94b93841399a8f18aa567bd72caeae028dd06a928c22a513f1f6ad7a3f",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 233512960,
+  "source": "961bed782dd8da5b5dc1cb53d5c9eb838fcf1c1992e095887914153cf2c95603"
+}

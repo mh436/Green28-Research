@@ -1,0 +1,140 @@
+{
+  "parent": "5cc6107410236c6dfe2e3ea89e1c9ce832125d40",
+  "candidate": "20882fc57ed24b17501abbff562ccb7eae50a59a",
+  "tree": "1532ed69447fd799b86db016f931ac68ed647f4a",
+  "archive_sha256": {
+    "Green28-R20-review.zip": "590793c3103c43db13cb6fbfc8cc818a6fe54425b2f0e9e4cf4c51e867051c6d",
+    "Green28-R20.bundle": "96d8a06e989309c9208bf3ec593d8198bbd16233600ce302f7df66a91fc2002c"
+  },
+  "archive_git_files": 125,
+  "manifest_entries": 124,
+  "reviewer_lean_processes": 0,
+  "zip_regenerated_identically": true,
+  "restored_archive_check": "125 entries; 36 new modules, 157 type/axiom pairs, all exact arithmetic and incidence controls matched; zero Lean processes started.",
+  "source_task_and_inputs_verified": true,
+  "previous_api_prompt_and_answer_hashes_checked": 16,
+  "exact_control_groups": [
+    "cube_boundary",
+    "dual_square_samples",
+    "golden",
+    "independent_K3_rows",
+    "mass",
+    "ordered_graphs",
+    "reflection",
+    "trace_boundary"
+  ],
+  "independent_trace_controls": {
+    "exact_polynomial_reversal_tests": 1584,
+    "hypothesis_controls": {
+      "nonintegral_rational_half_g_squared_minus_g": "-1/4",
+      "nonreal_field_i_trace_of_g_squared_minus_g": -2
+    },
+    "integer_pair_trace_tests": 126852,
+    "ordinary_binary_factor_control": {
+      "F": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "reverseA_times_B": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    "quadratic_minpolys_with_root_between_zero_and_one": 132,
+    "what_was_checked": "The quadratic trace formula and equality case, the coefficient sum and sum of squares of a single-factor reversal. These finite controls illustrate the identities; the unrestricted proof is in the accompanying audit."
+  },
+  "verified_repository_objects": 1847,
+  "publication": {
+    "url": "https://github.com/mh436/Green28-Research/releases/tag/r20",
+    "published_at": "2026-12-06T08:00:40Z",
+    "public_refs_at_check": {
+      "refs/heads/main": "20882fc57ed24b17501abbff562ccb7eae50a59a",
+      "refs/tags/r19": "5cc6107410236c6dfe2e3ea89e1c9ce832125d40",
+      "refs/tags/r20": "20882fc57ed24b17501abbff562ccb7eae50a59a"
+    },
+    "anonymous_asset_downloads_matched": [
+      {
+        "name": "Green28-R20-review.zip",
+        "bytes": 213877,
+        "sha256": "590793c3103c43db13cb6fbfc8cc818a6fe54425b2f0e9e4cf4c51e867051c6d"
+      },
+      {
+        "name": "Green28-R20-review.zip.sha256",
+        "bytes": 89,
+        "sha256": "9063d348e23d1a85890f1deecf8ff32e17b04f556959d7aecc24d0d7a233f43b"
+      },
+      {
+        "name": "Green28-R20.bundle",
+        "bytes": 198340,
+        "sha256": "96d8a06e989309c9208bf3ec593d8198bbd16233600ce302f7df66a91fc2002c"
+      },
+      {
+        "name": "Green28-R20.bundle.sha256",
+        "bytes": 85,
+        "sha256": "f8535da9c1121dc6714f098d067c473b40c8a1ef1787e6760e81ef2dd38eca51"
+      }
+    ],
+    "original_candidate_published": true
+  },
+  "independent_kernel_record_review": {
+    "parent": "5cc6107410236c6dfe2e3ea89e1c9ce832125d40",
+    "candidate": "20882fc57ed24b17501abbff562ccb7eae50a59a",
+    "historical_sources_and_objects_checked": 324,
+    "historical_object_bytes": 921499208,
+    "new_sources_objects_and_build_keys_checked": 36,
+    "closure": 360,
+    "compiler_sha256": "6c452451091de622ead57bcb9e8677dcd20170716c58bee54092d268ee8bc945",
+    "guard_sha256": "6b7eb86a017bd74538bdb5968ca3c4986586ab05a27ac2aa62ea9e7fc30c576e",
+    "pinned_packages": {
+      "Cli": "2cf1030dc2ae6b3632c84a09350b675ef3e347d0",
+      "LeanSearchClient": "2ba60fa2c384a94735454db11a2d523612eaabff",
+      "Qq": "2c8ae451ce9ffc83554322b14437159c1a9703f9",
+      "aesop": "28fa80508edc97d96ed6342c9a771a67189e0baa",
+      "batteries": "4756e0fc48acce0cc808df0ad149de5973240df6",
+      "importGraph": "e285a7ade149c551c17a4b24f127e1ef782e4bb1",
+      "mathlib": "809c3fb3b5c8f5d7dace56e200b426187516535a",
+      "proofwidgets": "eb08eee94098fe530ccd6d8751a86fe405473d4c"
+    },
+    "new_object_bytes": 12735712,
+    "axioms": {
+      "propext, Classical.choice, Quot.sound": 144,
+      "propext, Quot.sound": 10,
+      "propext": 3
+    },
+    "new_declarations": 145,
+    "historical_declarations": 12,
+    "types": {
+      "Green28R20.four_fractional_values": "Green28R20.four_fractional_values {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (one : (Green28R17.fracs A).card = 1) : 4 ≤ (Green28R17.weightValues B).card",
+      "Green28R20.four_fractional_values_right": "Green28R20.four_fractional_values_right {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (one : (Green28R17.fracs B).card = 1) : 4 ≤ (Green28R17.weightValues A).card",
+      "Green28R20.single_fraction_not_quadratic": "Green28R20.single_fraction_not_quadratic {A B : Green28.Poly} {t : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (sole : Green28R17.fracs A = {t}) (T N : ℤ) : Polynomial.coeff A t ^ 2 ≠ ↑T * Polynomial.coeff A t - ↑N",
+      "Green28R20.binary_factors_of_quadratic_order": "Green28R20.binary_factors_of_quadratic_order {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) {u : ℝ} (irr : Green28R18.NoRat u) {T N : ℤ} (q : u ^ 2 = ↑T * u - ↑N) (inside : ∀ (i : ℕ), ∃ a b, Polynomial.coeff A i = ↑a + ↑b * u) : Green28.Binary A ∧ Green28.Binary B",
+      "Green28R20.binary_factors_of_integral_orbits": "Green28R20.binary_factors_of_integral_orbits.{u_1, u_2} {σ : Type u_1} {K : Type u_2} [Fintype σ] [Field K] (v : σ) (ι : K →+* ℝ) (S : Subring ℝ) (sub : ∀ x ∈ S, ∃ y, ι y = x) (φ : σ → K →+* ℝ) (integral : ∀ (x : K), ι x ∈ S → Green28R20.IntegralOrbit fun j => (φ j) x) {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (inside : ∀ (i : ℕ), Polynomial.coeff A i ∈ S) : Green28.Binary A ∧ Green28.Binary B"
+    },
+    "historical_failures_matched": 21,
+    "research_peak_commit_bytes": 269815808,
+    "reviewer_lean_processes": 0
+  },
+  "public_payload_check": {
+    "zip_sha256": "590793c3103c43db13cb6fbfc8cc818a6fe54425b2f0e9e4cf4c51e867051c6d",
+    "payload_files": 125,
+    "patterns": [
+      "personal_home_or_cloudsync_path",
+      "provider_api_or_vcs_secret",
+      "private_key",
+      "bearer_token_or_webhook",
+      "request_account_or_session_identifier",
+      "uuid",
+      "personal_email_like"
+    ],
+    "findings_no_match_text": []
+  },
+  "scope_assessment": "The single-fraction four-distinct-values theorem, exclusion of a quadratic algebraic integer for that fraction, and binary factors for any common real quadratic order are kernel-closed. For any totally real number field the written proof is complete; the R20 Lean theorems consume real-norm or integral-orbit hypotheses, with the canonical number-field specialization still on paper. General support 18 remains open in the project. No external priority claim."
+}

@@ -1,0 +1,25 @@
+<R21>\lean\NormForm21.lean:43:51: error: unknown identifier 'natDegree_pow'
+<R21>\lean\NormForm21.lean:43:51: error: tactic 'rewrite' failed, equality or iff proof expected
+  ?m.13533
+m P : ℤ[X]
+d t : ℕ
+pm : P.Monic
+dp : P.natDegree = d
+td : t < d
+n : ℕ
+top : m.coeff (n + 1) = 1
+last : (-X ^ t).natDegree = t
+small : (-X ^ t * mix m P (-X ^ t) n).natDegree ≤ t + (mix m P (-X ^ t) n).natDegree
+cap : (mix m P (-X ^ t) n).natDegree ≤ n * d
+⊢ (P ^ (n + 1)).natDegree = (n + 1) * d
+<R21>\lean\NormForm21.lean:68:73: error: unknown identifier 'reflect_X_pow'
+<R21>\lean\NormForm21.lean:68:73: error: tactic 'rewrite' failed, equality or iff proof expected
+  ?m.24161
+m P : ℤ[X]
+d t : ℕ
+pm : P.Monic
+mm : m.Monic
+dp : P.natDegree = d
+td : t < d
+top : (mix m P (-X ^ t) m.natDegree).Monic ∧ (mix m P (-X ^ t) m.natDegree).natDegree = m.natDegree * d
+⊢ mix m (reflect d P) (-reflect d (X ^ t)) m.natDegree = mix m P.reverse (-X ^ (d - t)) m.natDegree

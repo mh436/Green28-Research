@@ -1,0 +1,43 @@
+<R21>\lean\SecondBit21.lean:27:37: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 0
+  c - d ≤ 0
+  b ≥ 1
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≤ 0
+where
+ a := ↑s
+ b := ↑t
+ c := ↑j
+ d := ↑?m.4293
+<R21>\lean\SecondBit21.lean:27:4: error: unsolved goals
+case pos
+m P R D : ℤ[X]
+k t s : ℕ
+ts : t < s
+pt : 0 < t
+top : m.coeff (k + 3) = 1
+p0 : P.coeff 0 = 1
+r0 : R.coeff 0 = 1
+d0 : D.coeff 0 = 1
+pb : bitZ P
+rb : bitZ R
+fb : bitZ (mix m P (-X ^ t) (k + 3) * D)
+gb : bitZ (mix m R (-X ^ s) (k + 3) * D)
+trace : -m.coeff (k + 2) = 0 ∨ -m.coeff (k + 2) = 1
+early : ∀ j < t, (P ^ (k + 2) * D).coeff j = 0 ∨ (P ^ (k + 2) * D).coeff j = 1
+mt : (P ^ (k + 2) * D).coeff t = 1 + m.coeff (k + 2)
+gap : shifted (P ^ (k + 2) * D) s (2 * t) = 0
+pair : P.coeff (2 * t) = R.coeff (2 * t)
+occupied : (mix m P (-X ^ t) (k + 3) * D).coeff (2 * t) = 1
+F : ℤ[X] := mix m P (-X ^ t) (k + 3) * D
+G : ℤ[X] := mix m R (-X ^ s) (k + 3) * D
+M : ℤ[X] := P ^ (k + 2) * D
+M' : ℤ[X] := R ^ (k + 2) * D
+rsame : ∀ (i j : ℕ), i < j → (∀ z < j, P.coeff z = R.coeff z) → M'.coeff i = M.coeff i
+j : ℕ
+same : ∀ z < j, P.coeff z = R.coeff z
+lo : s ≤ j
+⊢ M'.coeff (j - s) = M.coeff (j - s)

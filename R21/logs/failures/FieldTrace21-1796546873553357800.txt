@@ -1,0 +1,6 @@
+<R21>\lean\FieldTrace21.lean:30:2: error: mod_cast has type
+  -(minpoly ℤ (coeff A t)).coeff ((minpoly ℤ (coeff A t)).natDegree - 1) = 0 ∨
+    -(minpoly ℤ (coeff A t)).coeff ((minpoly ℤ (coeff A t)).natDegree - 1) = 1 : Prop
+but is expected to have type
+  ↑(-(minpoly ℤ u).coeff ((minpoly ℤ u).natDegree - 1)) = 0 ∨
+    ↑(-(minpoly ℤ u).coeff ((minpoly ℤ u).natDegree - 1)) = 1 : Prop

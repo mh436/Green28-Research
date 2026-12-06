@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 22.453,
+  "key": "a7b1fc301fd800fc3233c9fabdf35932801dccdfc39c6e5173a2b1055d5b589e",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    38404030464,
+    19619868672
+  ],
+  "memory_before": [
+    68304142336,
+    38385565696,
+    19872153600
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38385483776,
+    19872153600
+  ],
+  "module": "SecondRows21",
+  "output": "8b9c0439032b5bf2ec2919bbb94b0e0507ad121201ae19b7616000da45220e9f",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 243503104,
+  "source": "6bd9cf563bb379782123c263436c0c3133dca80c8266b9945aee456472b86282"
+}

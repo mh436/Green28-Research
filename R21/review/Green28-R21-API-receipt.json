@@ -1,0 +1,119 @@
+{
+  "round": "R21 review handoff",
+  "as_of_hong_kong_date": "2026-12-06",
+  "base_tag": "r20",
+  "source": "https://github.com/mh436/Green28-Research/releases/tag/r20",
+  "desktop_model_override_sent": false,
+  "desktop_research_effort_observed": "max",
+  "paid_api_requested": {
+    "model": "gpt-6.2-astra",
+    "mode": "pro",
+    "effort": "max",
+    "nominal_output_tokens_per_request": 48000
+  },
+  "billing_scope": "Estimates calculated from returned aggregate usage at standard token prices. Historical and unresolved API reservations are estimates, not confirmed charges. The remaining actual grant and its expiry are not exposed in this ledger.",
+  "complete_answers": 4,
+  "new_received_estimated_usd": "18.040352",
+  "project_usage_estimated_usd": "51.438584",
+  "all_project_reservations_usd": "1.43",
+  "budget_usd": 80,
+  "available_against_project_cap_usd": "27.131416",
+  "items": [
+    {
+      "topic": "cubicnorm",
+      "status": "accounted",
+      "prompt": {
+        "name": "r21_api_cubicnorm_prompt.txt",
+        "bytes": 1591,
+        "sha256": "76dc73d35747a4d3fa74f53b1e0f802edab145763bd280f3c7ced98d76ffe9a9"
+      },
+      "response_status": "completed",
+      "served_model": "gpt-6.2-astra",
+      "mode": "pro",
+      "effort": "max",
+      "accepted_utc": "2026-12-06T08:03:48.013Z",
+      "estimated_usd": "4.884904",
+      "input_tokens": 52043,
+      "cached_input_tokens": 0,
+      "output_tokens": 111714,
+      "reasoning_tokens": 103460,
+      "answer": {
+        "name": "r21_api_cubicnorm_answer.txt",
+        "bytes": 10807,
+        "sha256": "31a570a5b6483475fedfa01fcce352ac18cf89c22f2765b659cbe093cddd5d91"
+      }
+    },
+    {
+      "topic": "cubicflip",
+      "status": "accounted",
+      "prompt": {
+        "name": "r21_api_cubicflip_prompt.txt",
+        "bytes": 1572,
+        "sha256": "61e2fcf96c489569fa8e2e9b3fb3c27bb79e260fc21794c7361332cbf799e861"
+      },
+      "response_status": "completed",
+      "served_model": "gpt-6.2-astra",
+      "mode": "pro",
+      "effort": "max",
+      "accepted_utc": "2026-12-06T08:03:47.149Z",
+      "estimated_usd": "4.085232",
+      "input_tokens": 51244,
+      "cached_input_tokens": 0,
+      "output_tokens": 91882,
+      "reasoning_tokens": 85565,
+      "answer": {
+        "name": "r21_api_cubicflip_answer.txt",
+        "bytes": 8121,
+        "sha256": "eddf38ba8cd26a6f38b1f442345d7887d867884cd7aaeab6bd4175dc2ad0fb7d"
+      }
+    },
+    {
+      "topic": "cubicweights",
+      "status": "accounted",
+      "prompt": {
+        "name": "r21_api_cubicweights_prompt.txt",
+        "bytes": 1565,
+        "sha256": "9b30d2f139518e11fd52b9320ae65f144e193099b09f246216b977cd5acd67de"
+      },
+      "response_status": "completed",
+      "served_model": "gpt-6.2-astra",
+      "mode": "pro",
+      "effort": "max",
+      "accepted_utc": "2026-12-06T08:03:47.218Z",
+      "estimated_usd": "5.132616",
+      "input_tokens": 53367,
+      "cached_input_tokens": 0,
+      "output_tokens": 117642,
+      "reasoning_tokens": 107728,
+      "answer": {
+        "name": "r21_api_cubicweights_answer.txt",
+        "bytes": 15238,
+        "sha256": "d44701215fc8f27ed05b0181f94b49d9c821033ab78ab1a4d0c38f150ffbea8f"
+      }
+    },
+    {
+      "topic": "eighteen",
+      "status": "accounted",
+      "prompt": {
+        "name": "r21_api_eighteen_prompt.txt",
+        "bytes": 1823,
+        "sha256": "61a3b7b417dbaff4a54d372bd7c33460126e5fb2fc729d0b75524e30ac90228f"
+      },
+      "response_status": "completed",
+      "served_model": "gpt-6.2-astra",
+      "mode": "pro",
+      "effort": "max",
+      "accepted_utc": "2026-12-06T08:03:47.178Z",
+      "estimated_usd": "3.9376",
+      "input_tokens": 50640,
+      "cached_input_tokens": 0,
+      "output_tokens": 88312,
+      "reasoning_tokens": 80197,
+      "answer": {
+        "name": "r21_api_eighteen_answer.txt",
+        "bytes": 14654,
+        "sha256": "318c5625ffa87dad108d53b6c37d47389248692b83f018493d4c857f4defb506"
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.11,
+  "key": "bd2fc2737b68e7e3d7201e93c23ef2c4d95493c26c9103d570d15cf473760670",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    38672203776,
+    19853385728
+  ],
+  "memory_before": [
+    68304142336,
+    38637027328,
+    19834982400
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38636974080,
+    19834982400
+  ],
+  "module": "MaskDivision21",
+  "output": "e57e31d481a485f465538416fc77be273f3257bc5d2bf34d16f2ad2adec7098d",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 254599168,
+  "source": "01fa6a7add8efffaa1eff522a35cf5c436a241b4e20803d1338f0e44c6729f9a"
+}

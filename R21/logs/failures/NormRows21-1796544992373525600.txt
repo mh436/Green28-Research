@@ -1,0 +1,47 @@
+<R21>\lean\NormRows21.lean:16:50: error: unexpected token ',*'; expected ']'
+<R21>\lean\NormRows21.lean:15:2: error: unsolved goals
+case mpr.inl
+P : ℤ[X]
+h : bitZ P
+i : ℕ
+z : P.coeff i = 0
+⊢ P.coeff i = 0 ∨ P.coeff i = 1
+
+case mpr.inr
+P : ℤ[X]
+h : bitZ P
+i : ℕ
+o : P.coeff i = 1
+⊢ P.coeff i = 0 ∨ P.coeff i = 1
+<R21>\lean\NormRows21.lean:23:92: error: application type mismatch
+  natDegree_map_eq_of_injective f
+argument
+  f
+has type
+  ℤ →+* ℝ : Type
+but is expected to have type
+  Function.Injective ⇑?m.2355 : Prop
+<R21>\lean\NormRows21.lean:23:62: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  (Polynomial.map ?m.2355 ?m.4928).natDegree
+case a
+H D : ℤ[X]
+bits : bitZ (H * D)
+f : ℤ →+* ℝ := Int.castRingHom ℝ
+J : ℤ[X] := H.reverse * D
+n : ℕ := (Polynomial.map f H).natDegree + (Polynomial.map f D).natDegree + 1
+i : ℕ
+⊢ f (H.coeff ((revAt H.natDegree) i)) = f (H.coeff ((revAt (Polynomial.map f H).natDegree) i))
+<R21>\lean\NormRows21.lean:62:33: error: unknown identifier 'geom_sum₂_mul'
+<R21>\lean\NormRows21.lean:65:12: error: unknown identifier 'coeff_mul_zero'
+<R21>\lean\NormRows21.lean:65:44: error: unknown identifier 'coeff_zero_pow'
+<R21>\lean\NormRows21.lean:64:33: error: unsolved goals
+P R D : ℤ[X]
+j n : ℕ
+p0 : P.coeff 0 = 1
+r0 : R.coeff 0 = 1
+d0 : D.coeff 0 = 1
+same : ∀ i < j, P.coeff i = R.coeff i
+E : ℤ[X] := ∑ i ∈ range n, P ^ i * R ^ (n - 1 - i)
+factor : E * (P - R) = P ^ n - R ^ n
+hz : ∀ i < j, (P - R).coeff i = 0
+⊢ ∑ x ∈ range n, (P ^ x).coeff 0 * (R ^ (n - 1 - x)).coeff 0 = ↑n

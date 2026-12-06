@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 17.641,
+  "key": "68b2a1c44d58eeb854cdab22e94b0ebe60745cde89971880378388390005048d",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    38782623744,
+    20057862144
+  ],
+  "memory_before": [
+    68304142336,
+    38493016064,
+    19914608640
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38492958720,
+    19914608640
+  ],
+  "module": "ActualMasks21",
+  "output": "c564f5643d5b322a4f0a82a693953db9a871250b809fafcbba8e445ac56dea4b",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 245727232,
+  "source": "83b9f5e325ad2d7dd0f01096ee5e8c09ff55904b237a361f38885fe6f1a43b2f"
+}

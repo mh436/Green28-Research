@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 20.422,
+  "key": "8384dfdc3643fdbb2b7fb779cbf53e57fa0f4d7a863722c8a8658e3f770a9b6b",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37892730880,
+    19550941184
+  ],
+  "memory_before": [
+    68304142336,
+    37863993344,
+    19673477120
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    37863940096,
+    19673477120
+  ],
+  "module": "FieldTrace21",
+  "output": "63a1bfa2156d471ba3ba2744771d45fb6d10dc9db63424f16e8f2839b722bb8f",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 290635776,
+  "source": "6655525b46ee56880545ec969c4acddf490dedf0dcee06426e55c35d4b719f86"
+}

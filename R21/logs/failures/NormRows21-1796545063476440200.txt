@@ -1,0 +1,12 @@
+<R21>\lean\NormRows21.lean:71:17: error: function expected at
+  constantCoeff ?m.26543
+term has type
+  ?m.25889
+<R21>\lean\NormRows21.lean:71:31: error: application type mismatch
+  constantCoeff ℤ
+argument
+  ℤ
+has type
+  Type : Type 1
+but is expected to have type
+  ?m.25889[X] : Type ?u.25888

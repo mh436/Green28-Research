@@ -1,0 +1,43 @@
+<R21>\lean\ActualMasks21.lean:11:11: error: unexpected token ';'; expected '{' or tactic
+<R21>\lean\ActualMasks21.lean:10:97: error: unsolved goals
+A : Poly
+i : ℕ
+⊢ coeff (unitMask A) i = if coeff A i = 1 then 1 else 0
+<R21>\lean\ActualMasks21.lean:29:22: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  asReal (unitMask A)
+A B : Poly
+t : ℕ
+S : Single A B t
+top : coeff (unitMask A) (natDegree A) = 1
+deg : natDegree (unitMask A) = natDegree A
+um : asReal (unitMask A) = ofSet (units A)
+⊢ ofSet (units A) + (monomial t) (coeff A t) =
+    asReal (unitMask (ofSet (units A) + (monomial t) (coeff A t))) +
+      C (coeff (ofSet (units A) + (monomial t) (coeff A t)) t) * X ^ t
+<R21>\lean\ActualMasks21.lean:39:14: error: unknown identifier 'unit_pair_unique'
+<R21>\lean\ActualMasks21.lean:79:45: error: invalid field 'opposite_zero', the environment does not contain 'Green28R17.Single.opposite_zero'
+  S
+has type
+  Single A B t
+<R21>\lean\ActualMasks21.lean:77:43: error: unsolved goals
+A B : Poly
+t k : ℕ
+S : Single A B t
+deg : (minpoly ℤ (coeff A t)).natDegree = k + 2
+orient : t < natDegree A - t
+m : ℤ[X] := minpoly ℤ (coeff A t)
+P : ZPoly := unitMask A
+F : ZPoly := intMask (support (A * B))
+pm : Monic (unitMask A)
+dp : natDegree (unitMask A) = natDegree A
+p0 : coeff (unitMask A) 0 = 1
+right✝ : A = asReal (unitMask A) + C (coeff A t) * X ^ t
+D : ℤ[X]
+d0 : D.coeff 0 = 1
+fb : bitZ (intMask (support (A * B)))
+gb : bitZ (maskNorm (minpoly ℤ (coeff A t)) (reverse (unitMask A)) (natDegree A - t) * D)
+e : F = maskNorm m P t * D
+nr : m.Monic
+e' : F = mix m P (-X ^ t) (k + 2) * D
+f1 : coeff F t = 1
+⊢ 0 = if coeff A (natDegree A - t) = 1 then 1 else 0

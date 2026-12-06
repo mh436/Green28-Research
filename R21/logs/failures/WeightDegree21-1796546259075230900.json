@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 17.484,
+  "key": "0d51a63006f520a90b31787f0b575ff185c9fa640c93f428dd4891195d8f1b1b",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    38485495808,
+    20384575488
+  ],
+  "memory_before": [
+    68304142336,
+    38473461760,
+    20360056832
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38473379840,
+    20360056832
+  ],
+  "module": "WeightDegree21",
+  "output": "19b01073333120fe5963b64076289928d293b8fdca5a141a8c64633e39bf2dfa",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 245575680,
+  "source": "894bcfe97af167c1310601bc16bfaa4c0525df43b1049674a02cf9698d0316bd"
+}

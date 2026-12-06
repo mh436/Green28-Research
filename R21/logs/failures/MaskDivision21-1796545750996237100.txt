@@ -1,0 +1,71 @@
+<R21>\lean\MaskDivision21.lean:25:9: error: failed to elaborate eliminator, insufficient number of arguments, expected type:
+  (AdjoinRoot.lift (Int.castRingHom ℝ) u ⋯) a = 0 → a = 0
+<R21>\lean\MaskDivision21.lean:25:33: error: application type mismatch
+  @AdjoinRoot.induction_on ?m.14974 ?m.14975 a
+argument
+  a
+has type
+  AdjoinRoot (minpoly ℤ u) : Type
+but is expected to have type
+  ?m.14974[X] : Type ?u.14953
+<R21>\lean\MaskDivision21.lean:41:43: error: function expected at
+  AdjoinRoot.lift_comp_of ?m.23501
+term has type
+  (AdjoinRoot.lift ?m.23499 ?m.23500 ?m.23501).comp (AdjoinRoot.of ?m.23497) = ?m.23499
+<R21>\lean\MaskDivision21.lean:43:19: error: ambiguous, possible interpretations 
+  Polynomial.map_map : ∀ (f : ?m.24227 →+* ?m.24228) [inst : Semiring ?m.24229] (g : ?m.24228 →+* ?m.24229)
+    (p : ?m.24227[X]), Polynomial.map g (Polynomial.map f p) = Polynomial.map (g.comp f) p
+  
+  Finset.map_map : ∀ (f : ?m.24336 ↪ ?m.24337) (g : ?m.24337 ↪ ?m.24338) (s : Finset ?m.24336),
+    Finset.map g (Finset.map f s) = Finset.map (f.trans g) s
+<R21>\lean\MaskDivision21.lean:42:40: error: unsolved goals
+P F : ℤ[X]
+u : ℝ
+t : ℕ
+hu : IsIntegral ℤ u
+gt : 0 < t
+p0 : P.coeff 0 = 1
+am : Monic (asReal P + C u * X ^ t)
+div : asReal P + C u * X ^ t ∣ asReal F
+m : ℤ[X] := minpoly ℤ u
+H : ℤ[X] := maskNorm m P t
+ev : AdjoinRoot m →+* ℝ := AdjoinRoot.lift (Int.castRingHom ℝ) u ⋯
+ei : Function.Injective ⇑ev
+I : ℤ →+* AdjoinRoot m := AdjoinRoot.of m
+L : (AdjoinRoot m)[X] := Polynomial.map I P + C (AdjoinRoot.root m) * X ^ t
+comp : ev.comp I = Int.castRingHom ℝ
+⊢ Polynomial.map (AdjoinRoot.lift (Int.castRingHom ℝ) u ⋯) (Polynomial.map I P) = Polynomial.map (Int.castRingHom ℝ) P
+<R21>\lean\MaskDivision21.lean:47:20: error: ambiguous, possible interpretations 
+  Polynomial.map_map : ∀ (f : ?m.26288 →+* ?m.26289) [inst : Semiring ?m.26290] (g : ?m.26289 →+* ?m.26290)
+    (p : ?m.26288[X]), Polynomial.map g (Polynomial.map f p) = Polynomial.map (g.comp f) p
+  
+  Finset.map_map : ∀ (f : ?m.26397 ↪ ?m.26398) (g : ?m.26398 ↪ ?m.26399) (s : Finset ?m.26397),
+    Finset.map g (Finset.map f s) = Finset.map (f.trans g) s
+<R21>\lean\MaskDivision21.lean:47:4: error: type mismatch
+  h✝
+has type
+  asReal P + C u * X ^ t ∣ asReal F : Prop
+but is expected to have type
+  asReal P + C u * X ^ t ∣ Polynomial.map ev (Polynomial.map I F) : Prop
+<R21>\lean\MaskDivision21.lean:34:76: error: unsolved goals
+P F : ℤ[X]
+u : ℝ
+t : ℕ
+hu : IsIntegral ℤ u
+gt : 0 < t
+p0 : P.coeff 0 = 1
+am : Monic (asReal P + C u * X ^ t)
+div : asReal P + C u * X ^ t ∣ asReal F
+m : ℤ[X] := minpoly ℤ u
+H : ℤ[X] := maskNorm m P t
+ev : AdjoinRoot m →+* ℝ := AdjoinRoot.lift (Int.castRingHom ℝ) u ⋯
+ei : Function.Injective ⇑ev
+I : ℤ →+* AdjoinRoot m := AdjoinRoot.of m
+L : (AdjoinRoot m)[X] := Polynomial.map I P + C (AdjoinRoot.root m) * X ^ t
+comp : ev.comp I = Int.castRingHom ℝ
+leq : Polynomial.map ev L = asReal P + C u * X ^ t
+md : L.Monic
+du : L ∣ Polynomial.map I F
+h : ℤ[X] →+* AdjoinRoot H := AdjoinRoot.mk H
+⊢ maskNorm (minpoly ℤ u) P t ∣ F
+<R21>\lean\MaskDivision21.lean:49:15: error: unexpected token ':'; expected command

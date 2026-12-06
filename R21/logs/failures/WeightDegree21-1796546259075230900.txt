@@ -1,0 +1,64 @@
+<R21>\lean\WeightDegree21.lean:15:5: error: failed to synthesize
+  Algebra ℚ ℝ
+Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<R21>\lean\WeightDegree21.lean:16:6: error: failed to synthesize
+  Algebra ℚ ℝ
+Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<R21>\lean\WeightDegree21.lean:16:6: error: tactic 'rewrite' failed, equality or iff proof expected
+  ?m.3027
+u : ℝ
+hu : IsIntegral ℤ u
+⊢ sorryAx ℕ true = (minpoly ℤ u).natDegree
+<R21>\lean\WeightDegree21.lean:24:9: error: failed to synthesize
+  Module ℚ ℝ
+Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<R21>\lean\WeightDegree21.lean:25:47: error: type mismatch
+  Submodule.subset_span hw
+has type
+  w ∈ ↑(Submodule.span ?m.3846 (Membership.mem (W.erase z).val)) : Prop
+but is expected to have type
+  w ∈ S : Prop
+<R21>\lean\WeightDegree21.lean:27:4: error: type mismatch
+  h✝
+has type
+  ↑(c w) • w ∈ S : Prop
+but is expected to have type
+  ↑(c w) * w ∈ S : Prop
+<R21>\lean\WeightDegree21.lean:19:63: error: unsolved goals
+case intro.intro.intro.intro.refine_2
+A B : Poly
+t : ℕ
+H : Single A B t
+u : ℝ := coeff A t
+W : Finset ℝ := weightValues B
+c : ℝ → ℤ
+rel : ∑ x ∈ weightValues B, ↑(c x) * x = 0
+z : ℝ
+hz : z ∈ weightValues B
+nz : c z ≠ 0
+S : Submodule ℚ ℝ := sorryAx (Submodule ℚ ℝ) true
+other : ∀ w ∈ W.erase z, w ∈ S
+times : ∀ w ∈ W.erase z, ↑(c w) * w ∈ S
+⊢ (minpoly ℤ (coeff A t)).natDegree < (weightValues B).card
+<R21>\lean\WeightDegree21.lean:70:4: error: type mismatch
+  this
+has type
+  ↑(m.coeff 0) + ↑(m.coeff 1) * u + u ^ 2 = 0 : Prop
+but is expected to have type
+  m.coeff 0 • 1 + m.coeff 1 • u + 1 • u ^ 2 = 0 : Prop
+<R21>\lean\WeightDegree21.lean:70:4: error: tactic 'changeLocalDecl' failed, given type
+  ↑(m.coeff 0) + ↑(m.coeff 1) * u + u ^ 2 = 0
+is not definitionally equal to
+  m.coeff 0 • 1 + m.coeff 1 • u + 1 • u ^ 2 = 0
+case inr
+A B : Poly
+t : ℕ
+H : Single A B t
+u : ℝ := coeff A t
+m : ℤ[X] := minpoly ℤ u
+hu : IsIntegral ℤ (coeff A t)
+pos : 0 < m.natDegree
+small : m.natDegree < 3
+two : m.natDegree = 2
+top : m.coeff 2 = 1
+⊢ m.coeff 0 • 1 + m.coeff 1 • u + 1 • u ^ 2 = 0 → u ^ 2 = -↑(m.coeff 1) * u - ↑(m.coeff 0)

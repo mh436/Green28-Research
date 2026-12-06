@@ -1,0 +1,12 @@
+{
+  "round": "R21",
+  "research_side_new_paid_calls": 0,
+  "research_side_new_paid_usd": "0",
+  "review_side_complete_answers": 4,
+  "review_side_returned_usage_estimate_usd": "18.040352",
+  "project_returned_usage_estimate_usd": "51.438584",
+  "project_unresolved_reservations_usd": "1.43",
+  "estimate_provenance": "review/Green28-R21-API-receipt.json",
+  "inputs_and_answers_checked_against_receipt": 8,
+  "separate_publication": "Local candidate for the reviewer. Billing estimates are project records."
+}

@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.641,
+  "key": "36eed49b159eafc327cb5676fe7f6e63541b37698d429dd57eafb46c5ae1ac09",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    38522568704,
+    19922374656
+  ],
+  "memory_before": [
+    68304142336,
+    38423740416,
+    19911127040
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38423683072,
+    19911127040
+  ],
+  "module": "NormForm21",
+  "output": "87fb44a22df7e92f54910f600c07824a572360b4b62be5426ad1240d9e1f44e7",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 232218624,
+  "source": "336f32990207a575840828eb062563c992f588cf04d99ee37b0be2af89530d4c"
+}

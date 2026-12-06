@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 18.281,
+  "key": "07906d9ff2b9f15eedcec347fd849ece6605f6cd6aaa9a414971db80cc891eb0",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    38486487040,
+    20342730752
+  ],
+  "memory_before": [
+    68304142336,
+    38373355520,
+    20326649856
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38373044224,
+    20326649856
+  ],
+  "module": "ActualLow21",
+  "output": "d92fd6e3763f5ba29d297d7c49fb2da8e7a97d209e1df1c9ab9592bea30a6d33",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 255029248,
+  "source": "7c686934a3a72381aa65c95caf678016eab5d42e9f2015bf4e34ebc5c74dac24"
+}

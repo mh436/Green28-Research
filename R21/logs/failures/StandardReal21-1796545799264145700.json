@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 16.75,
+  "key": "f03d05ce3beaf2c7309e27025009c922fa29110947051dd329f2faa47fc4ee3d",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    38687948800,
+    19846008832
+  ],
+  "memory_before": [
+    68304142336,
+    38593626112,
+    19774242816
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38593572864,
+    19774242816
+  ],
+  "module": "StandardReal21",
+  "output": "7c8f305604c700ea04fbaa7276a6b74435fbf883e44acaa5ec278ed6356e8d37",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 106934272,
+  "source": "c4a2a29ac9f109129976c10ad4cd15ea6025ea787bbbb86d6daa3e72f32a0b08"
+}

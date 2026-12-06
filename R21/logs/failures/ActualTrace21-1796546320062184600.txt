@@ -1,0 +1,32 @@
+<R21>\lean\ActualTrace21.lean:61:79: error: tactic 'rewrite' failed, equality or iff proof expected
+  ZPoly
+A B : Poly
+t k : ℕ
+S : Single A B t
+deg : (minpoly ℤ (coeff A t)).natDegree = k + 3
+orient : t < natDegree A - t
+m : ℤ[X] := minpoly ℤ (coeff A t)
+P : ZPoly := unitMask A
+F : ZPoly := intMask (support (A * B))
+s : ℕ := natDegree A - t
+ts : t < s
+ends : 0 < t ∧ t < natDegree A
+pm : Monic (unitMask A)
+dp : natDegree (unitMask A) = natDegree A
+p0 : coeff (unitMask A) 0 = 1
+ae : A = asReal (unitMask A) + C (coeff A t) * X ^ t
+D : ℤ[X]
+e : intMask (support (A * B)) = maskNorm (minpoly ℤ (coeff A t)) (unitMask A) t * D
+d0 : D.coeff 0 = 1
+fb : bitZ (intMask (support (A * B)))
+gb : bitZ (maskNorm (minpoly ℤ (coeff A t)) (reverse (unitMask A)) (natDegree A - t) * D)
+e' : F = mix m P (-X ^ t) (k + 3) * D
+be : A * B = asReal (mix m P (-X ^ t) (k + 3) * D)
+top : m.coeff (k + 3) = 1
+lo : ∀ i < t, coeff B i = ↑((unitMask A ^ (k + 2) * D).coeff i) ∧ (coeff B i = 0 ∨ coeff B i = 1)
+mt : (unitMask A ^ (k + 2) * D).coeff t = 1 + m.coeff (k + 2)
+nz : coeff B (2 * t) ≠ 0
+early : ∀ i < t, coeff (P ^ (k + 2) * D) i = 0 ∨ coeff (P ^ (k + 2) * D) i = 1
+gap : shifted (P ^ (k + 2) * D) s (2 * t) = 0
+pz : coeff P (2 * t) = 0
+⊢ coeff P (natDegree A - 2 * t) = 0

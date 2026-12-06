@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 16.938,
+  "key": "ccadef594dbb2866b761932811d8f2df40f2f94ec7aa40465b86140a397d2c74",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    38440701952,
+    20319670272
+  ],
+  "memory_before": [
+    68304142336,
+    38438305792,
+    20342833152
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38438207488,
+    20342833152
+  ],
+  "module": "ActualTrace21",
+  "output": "9d46e35c9d7fb394d750eb78220d7cad8033869bd400dc02f6269fb13970adcf",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 253931520,
+  "source": "1b5c0b15ea9a748a78c7a0fa0682102f51524eee12ad31c4eb285b1e63fdf93a"
+}

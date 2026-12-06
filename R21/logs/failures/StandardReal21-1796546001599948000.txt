@@ -1,0 +1,16 @@
+<R21>\lean\StandardReal21.lean:19:4: error: ring failed, ring expressions not equal
+K : Type u_1
+inst✝¹ : Field K
+inst✝ : NumberField K
+x : 𝓞 K
+z : 2 * x - 1 = 0
+eq : 2 * ↑x = 1
+⊢ -1 / 2 + (↑2)⁻¹ = 0
+<R21>\lean\StandardReal21.lean:40:4: error: type mismatch
+  h✝
+has type
+  ∏ x_1 : K →ₐ[ℚ] ℂ, (x_1 ((algebraMap (𝓞 K) K) 2) * x_1 ((algebraMap (𝓞 K) K) x) - 1) =
+    ↑((Algebra.norm ℤ) (2 * x - 1)) : Prop
+but is expected to have type
+  ∏ x_1 : K →ₐ[ℚ] ℂ, (2 * x_1 ↑x - 1) = ↑((Algebra.norm ℤ) (2 * x - 1)) : Prop
+<R21>\lean\StandardReal21.lean:52:24: error: unknown constant 'Complex.ofRealHom.comp'

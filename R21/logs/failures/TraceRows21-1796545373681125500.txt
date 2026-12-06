@@ -1,0 +1,10 @@
+<R21>\lean\TraceRows21.lean:49:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 1
+  b ≥ 1
+  a ≥ 0
+  a - b ≥ 1
+where
+ a := ↑s
+ b := ↑t
+ c := m.coeff (k + 1)
