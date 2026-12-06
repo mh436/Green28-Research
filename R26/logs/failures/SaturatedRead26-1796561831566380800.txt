@@ -1,0 +1,29 @@
+<R26>\lean\SaturatedRead26.lean:49:61: error: no goals to be solved
+<R26>\lean\SaturatedRead26.lean:49:10: error: unsolved goals
+A B : Poly
+t a : ℕ
+H : Reads A B t a
+j : ℤ
+early : j < ↑t
+band : j < 3 * ↑a
+j0 : atZ B j = 0
+v0 : atZ B (j + ↑a) = 0
+back : atZ B (j + ↑a - ↑t) = 0
+dep : 2 * a ≤ t
+ap : 0 < a
+read : ↑(H.Q 2 (j + ↑a)) = H.U 1 (j + ↑a)
+w : ↑(H.W (j + ↑a)) = atZ B (↑t + (j + ↑a)) - (1 - coeff A t) * H.U 1 (j + ↑a)
+e : H.U 1 (j + ↑a) = 0 - tailRead A B (j + ↑a) + 2 * tailRead A B j - atZ B (j - ↑a) - atZ B (j - 2 * ↑a)
+nn : 0 ≤ tailRead A B (j + ↑a)
+up : tailRead A B j ≤ 1
+n1 : 0 ≤ atZ B (j - ↑a)
+n2 : 0 ≤ atZ B (j - 2 * ↑a)
+ceiling : H.Q 2 (j + ↑a) ≤ 2
+cap : H.Q 2 (j + ↑a) ≤ 1
+bound : H.U 1 (j + ↑a) ≤ 1
+adj : atZ B (j - ↑a) + atZ B (j - 2 * ↑a) ≤ 1
+lo : -2 ≤ H.U 1 (j + ↑a)
+non : 0 ≤ 1 - coeff A t
+nnw : -1 < ↑(H.W (j + ↑a))
+hh : -1 < H.W (j + ↑a)
+⊢ 0 ≤ H.W (j + ↑a)

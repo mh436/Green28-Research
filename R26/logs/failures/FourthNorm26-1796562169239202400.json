@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 30.766,
+  "key": "7a394d1426d85b4bb8aa1d042f19de254a995bf743bcc5a9d6dd1a2ffb7b2fa7",
+  "limit_bytes": 6457135104,
+  "memory_after": [
+    68304142336,
+    36589948928,
+    15000363008
+  ],
+  "memory_before": [
+    68304142336,
+    36446838784,
+    15047069696
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36446785536,
+    15047069696
+  ],
+  "module": "FourthNorm26",
+  "output": "454b2dc8bb94f7e171af81ec492fa5e90701d86f0b62ab56af8233262b88f2f7",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 332705792,
+  "source": "5bfbd438a215ae0385e7ffcde137c265a07dbc6291f527788bd86a9cc83823fb"
+}

@@ -1,0 +1,566 @@
+Green28R26.Reads.initial_values {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) :
+  Green28R24.atZ B ↑t = 1 - Polynomial.coeff A t ∧
+    Green28R24.atZ B (↑t + ↑a) = Polynomial.coeff A t ∧
+      Green28R24.tailRead A B ↑t = 0 ∧
+        Green28R24.atZ B (↑t - ↑a) = 0 ∧ Green28R24.tailRead A B (↑t + ↑a) = 1 - Polynomial.coeff A t
+Green28R26.Reads.nonzero_reads {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) :
+  0 < Green28R24.atZ B (3 * ↑t) ∧ 0 < Green28R24.atZ B (3 * ↑t + ↑a)
+Green28R26.Reads.real_ends {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {h : ℕ}
+  (dim : Polynomial.natDegree A = t + (t + h)) (pos : 0 < h) :
+  let j := ↑t - ↑h;
+  let v := j + ↑a;
+  Green28R24.atZ B j = 0 ∧ Green28R24.atZ B v = 0 ∧ Green28R24.atZ B (v - ↑t) = 0
+Green28R26.Reads.excluded_rows {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {h : ℕ}
+  (dim : Polynomial.natDegree A = t + (t + h)) (pos : 0 < h) (fit : ↑t - ↑h < 3 * ↑a)
+  (deg : (minpoly ℤ (Polynomial.coeff A t)).natDegree = 4) (q0 : H.Q 1 (2 * ↑t) ≤ 1)
+  (qa : 0 ≤ H.Q 1 (2 * ↑t + ↑a) ∧ H.Q 1 (2 * ↑t + ↑a) ≤ 1) : False
+Green28R26.Reads.excluded_gap {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {e h : ℕ}
+  (place : t = 3 * a + e) (small : e < a) (dim : Polynomial.natDegree A = t + (t + h)) (over : e < h)
+  (deg : (minpoly ℤ (Polynomial.coeff A t)).natDegree = 4) (gap : ∀ p ∈ Green28R17.units A, 2 * a < p → 2 * a + e < p) :
+  False
+Green28R26.Reads.swapped_endpoint {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) (place : t = 3 * a)
+  (hole : Polynomial.coeff (Green28R21.unitMask A) (2 * a) = 0) :
+  H.Q 1 (2 * ↑t) = 0 ∧ H.Q 1 (2 * ↑t + ↑a) = 1 ∧ Green28R24.atZ B (2 * ↑t) = Polynomial.coeff A t ^ 2
+Green28R26.Reads.inverse_pair {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {e : ℕ}
+  (place : t = 3 * a + e) (small : e < a) (gap : ∀ p ∈ Green28R17.units A, 2 * a < p → 2 * a + e < p) :
+  let z := ↑(Polynomial.coeff (Green28R21.unitMask A) (2 * a));
+  let E := Polynomial.coeff B (a + e) + (2 * z - 1) * Polynomial.coeff B e;
+  H.U 1 ↑t = 1 - Polynomial.coeff A t + E ∧ H.U 1 (↑t + ↑a) = 2 * Polynomial.coeff A t - 1 - E
+Green28R26.Reads.quotient_options {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {E : ℝ}
+  (first : H.U 1 ↑t = 1 - Polynomial.coeff A t + E) (second : H.U 1 (↑t + ↑a) = 2 * Polynomial.coeff A t - 1 - E)
+  (size : E = -1 ∨ 0 ≤ E ∧ E ≤ 1) :
+  E = -1 ∧ H.Q 1 (2 * ↑t) = 0 ∧ H.Q 1 (2 * ↑t + ↑a) = 1 ∨ 0 ≤ E ∧ H.Q 1 (2 * ↑t) = 1 ∧ H.Q 1 (2 * ↑t + ↑a) = 0
+Green28R26.short_equal_shift {A B : Green28.Poly} {t a x : ℕ} (S : Green28R17.Single A B t)
+  (short : t < Polynomial.natDegree A - t) (au : a ∈ Green28R17.units A) (ap : a ≠ 0)
+  (least : ∀ p ∈ Green28R17.units A, p ≠ 0 → a ≤ p) (deg : (minpoly ℤ (Polynomial.coeff A t)).natDegree = 4)
+  (place : t = 3 * a + x) (small : x < a) (dim : Polynomial.natDegree A = t + (t + x)) :
+  Polynomial.coeff (Green28R21.unitMask A) (2 * a) = 0
+Green28R26.strict_shift_of_second {A B : Green28.Poly} {t a x h : ℕ} (S : Green28R17.Single A B t)
+  (short : t < Polynomial.natDegree A - t) (au : a ∈ Green28R17.units A) (ap : a ≠ 0)
+  (least : ∀ p ∈ Green28R17.units A, p ≠ 0 → a ≤ p) (deg : (minpoly ℤ (Polynomial.coeff A t)).natDegree = 4)
+  (place : t = 3 * a + x) (small : x < a) (dim : Polynomial.natDegree A = t + (t + h))
+  (two : Polynomial.coeff (Green28R21.unitMask A) (2 * a) = 1) : h < x
+Green28R26.Reads.contact_pair {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {x : ℕ}
+  (place : t = 3 * a + x) (small : x < a) (two : Polynomial.coeff (Green28R21.unitMask A) (2 * a) = 1)
+  (deg : (minpoly ℤ (Polynomial.coeff A t)).natDegree = 4) : H.Q 1 (2 * ↑t) = 1 ∧ H.Q 1 (2 * ↑t + ↑a) = 0
+Green28R26.Reads.contact_inverse {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {x : ℕ}
+  (place : t = 3 * a + x) (xp : 0 < x) (small : x < a) (deg : (minpoly ℤ (Polynomial.coeff A t)).natDegree = 4)
+  (two : Polynomial.coeff (Green28R21.unitMask A) (2 * a) = 1)
+  (three : Polynomial.coeff (Green28R21.unitMask A) (3 * a) = 0) (b3 : Green28R24.atZ B (3 * ↑a) = 0)
+  (b4 : Green28R24.atZ B (4 * ↑a) = 0) :
+  H.U 1 (3 * ↑a) = 1 ∧ -2 ≤ H.U 1 (4 * ↑a) ∧ ∀ k < 3 * ↑a, H.U 1 k = Green28R24.atZ B k - Green28R24.atZ B (k - ↑a)
+Green28R26.prefix_by_missing {A B : Green28.Poly} {r a N : ℕ} (H : Green28R24.Grid A B r a) (bound : N ≤ r)
+  (missing :
+    ∀ i < N,
+      a < i →
+        Polynomial.coeff (Green28R21.unitMask A) (i - a) = 1 →
+          Polynomial.coeff (Green28R21.unitMask A) i = 0 → 2 ≤ (H.I ^ 2 * H.G).coeff i → False) :
+  Green28R24.InverseAt (Green28R21.unitMask A) (Green28R24.stepMask a) N
+Green28R26.first_four_prefix {A B : Green28.Poly} {r a N : ℕ} (H : Green28R24.Grid A B r a) (bound : N ≤ r)
+  (early : N ≤ 4 * a) (two : Polynomial.coeff (Green28R21.unitMask A) (2 * a) = 1)
+  (three : Polynomial.coeff (Green28R21.unitMask A) (3 * a) = 1) :
+  Green28R24.InverseAt (Green28R21.unitMask A) (Green28R24.stepMask a) N
+Green28R26.step_coeff {P : Polynomial ℤ} {a n : ℕ} (fit : a ≤ n) :
+  (P * Green28R24.stepMask a).coeff n = P.coeff n - P.coeff (n - a)
+Green28R26.prefix_multiples {P : Polynomial ℤ} {i a : ℕ} (ap : 0 < a)
+  (before : ∀ j < i, (P * Green28R24.stepMask a).coeff j = Polynomial.coeff 1 j) (j : ℕ) :
+  j < i → P.coeff j = if a ∣ j then 1 else 0
+Green28R26.first_loss {A B : Green28.Poly} {r a N : ℕ} (G : Green28R24.Grid A B r a) (cap : N ≤ r)
+  (no : ¬Green28R24.InverseAt (Green28R21.unitMask A) (Green28R24.stepMask a) N) :
+  ∃ i < N,
+    a < i ∧
+      Polynomial.coeff (Green28R21.unitMask A) (i - a) = 1 ∧
+        Polynomial.coeff (Green28R21.unitMask A) i = 0 ∧
+          2 ≤ (G.I ^ 2 * G.G).coeff i ∧
+            ∀ j < i, Polynomial.coeff (Green28R21.unitMask A * Green28R24.stepMask a) j = Polynomial.coeff 1 j
+Green28R26.first_loss_polynomial {P : Polynomial ℤ} {a i : ℕ} (ai : a < i)
+  (before : ∀ j < i, (P * Green28R24.stepMask a).coeff j = Polynomial.coeff 1 j) (prev : P.coeff (i - a) = 1)
+  (absent : P.coeff i = 0) (bits : ∀ (j : ℕ), Green28R22.IsBit (P.coeff j)) (ap : 0 < a) :
+  ∃ L, P * Green28R24.stepMask a = 1 + Polynomial.X ^ i * L ∧ L.coeff 0 = -1 ∧ ∀ (z : ℕ), 0 < z → z ≤ a → 0 ≤ L.coeff z
+Green28R26.four_band_inverse {A B : Green28.Poly} {r a N : ℕ} {I L : Polynomial ℤ} (S : Green28R17.Single A B r)
+  (v : Green28R24.InverseAt (Green28R21.unitMask A) I N)
+  (band : Green28R21.unitMask A - 1 = Polynomial.X ^ a + Polynomial.X ^ (2 * a) * L) {i : ℤ} (fit : i < ↑N)
+  (low : i < 5 * ↑a) :
+  Green28R24.atZ (Green28R17.asReal I * B) i =
+    Green28R24.atZ B i - Green28R24.tailRead A B i + 2 * Green28R24.tailRead A B (i - ↑a) -
+          Green28R24.atZ B (i - 2 * ↑a) -
+        Green28R24.atZ B (i - 3 * ↑a) +
+      Green28R24.atZ (Green28R17.asReal (1 - 3 * L + L ^ 2) * B) (i - 4 * ↑a)
+Green28R26.mask_tail_gap {A B : Green28.Poly} {t a e : ℕ} (H : Green28R26.Reads A B t a)
+  (gap : ∀ p ∈ Green28R17.units A, 2 * a < p → 2 * a + e < p) :
+  let z := Polynomial.coeff (Green28R21.unitMask A) (2 * a);
+  ∃ R,
+    Green28R21.unitMask A - 1 =
+      Polynomial.X ^ a + Polynomial.X ^ (2 * a) * (Polynomial.C z + Polynomial.X ^ (e + 1) * R)
+Green28R26.tail_coefficients {L R : Polynomial ℤ} {e : ℕ} {z : ℤ} (eq : L = Polynomial.C z + Polynomial.X ^ (e + 1) * R)
+  (bit : Green28R22.IsBit z) (B : Green28.Poly) :
+  Green28R24.atZ (Green28R17.asReal L * B) ↑e = ↑z * Polynomial.coeff B e ∧
+    Green28R24.atZ (Green28R17.asReal (1 - 3 * L + L ^ 2) * B) ↑e = (1 - 2 * ↑z) * Polynomial.coeff B e
+Green28R26.inverse_cube_collect (x L Z M K R₂ R₃ R₄ V : Polynomial ℤ) :
+  M - 3 * (Z * M) + 6 * ((x ^ 2 + 2 * x ^ 3 + x ^ 4 * (1 + 2 * L) + x ^ 5 * R₂) * M) -
+          10 * ((x ^ 3 + 3 * x ^ 4 + x ^ 5 * R₃) * M) +
+        15 * ((x ^ 4 + x ^ 5 * R₄) * M) -
+      x ^ 5 * V ^ 5 * K =
+    M - Polynomial.C 3 * (Z * M) + Polynomial.C 6 * (x ^ 2 * M) + Polynomial.C 2 * (x ^ 3 * M) +
+        x ^ 4 * ((Polynomial.C 12 * L - Polynomial.C 9) * M) +
+      x ^ 5 * ((6 * R₂ - 10 * R₃ + 15 * R₄) * M - V ^ 5 * K)
+Green28R26.inverse_cube_fourth {P D L : Polynomial ℤ} {a : ℕ} (ap : 0 < a)
+  (shape : P - 1 = Polynomial.X ^ a + Polynomial.X ^ (2 * a) + Polynomial.X ^ (3 * a) * L) :
+  let M := P ^ 3 * D;
+  D.coeff (4 * a) =
+    M.coeff (4 * a) - 3 * ((P - 1) * M).coeff (4 * a) + 6 * M.coeff (2 * a) + 2 * M.coeff a +
+      (12 * L.coeff 0 - 9) * M.coeff 0
+Green28R26.long_mask {A B : Green28.Poly} {r a : ℕ} (S : Green28R17.Single A B r)
+  (dg : (minpoly ℤ (Polynomial.coeff A r)).natDegree = 4)
+  (pal : Green28R21.unitMask A = Polynomial.reverse (Green28R21.unitMask A)) (au : a ∈ Green28R17.units A) (ap : a ≠ 0)
+  (least : ∀ p ∈ Green28R17.units A, p ≠ 0 → a ≤ p) (long : 3 * a < r)
+  (occ : Polynomial.coeff (Green28R21.unitMask A) (2 * a) = 1) :
+  ∃ L,
+    Green28R21.unitMask A - 1 = Polynomial.X ^ a + Polynomial.X ^ (2 * a) + Polynomial.X ^ (3 * a) * L ∧
+      L.coeff 0 = Polynomial.coeff (Green28R21.unitMask A) (3 * a)
+Green28R26.Reads.W {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) (i : ℤ) : ℤ
+Green28R26.Reads.V {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) (i : ℤ) : ℤ
+Green28R26.Reads.lowQ {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) (k : ℕ) {i : ℤ} (tiny : i < ↑a) :
+  ↑(H.Q (k + 1) i) = Green28R24.atZ B i
+Green28R26.Reads.q2_front {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {i : ℤ} (tiny : i - ↑t < ↑a)
+  (fit : i < 4 * ↑t) : ↑(H.Q 2 i) = H.U 1 i + Polynomial.coeff A t * Green28R24.atZ B (i - ↑t)
+Green28R26.Reads.w_formula {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {i : ℤ} (tiny : i - ↑t < ↑a)
+  (fit : i < 3 * ↑t) (hole : Green28R24.atZ B (i - ↑t) = 0) :
+  ↑(H.Q 2 i) = H.U 1 i ∧ ↑(H.W i) = Green28R24.atZ B (↑t + i) - (1 - Polynomial.coeff A t) * H.U 1 i
+Green28R26.Reads.tail_upper {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) (i : ℤ) :
+  Green28R24.tailRead A B i ≤ 1
+Green28R26.Reads.adjacent {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) (i : ℤ) :
+  Green28R24.atZ B i + Green28R24.atZ B (i - ↑a) ≤ 1
+Green28R26.Reads.early_w {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {j : ℤ} (early : j < ↑t)
+  (band : j < 3 * ↑a) (gone : Green28R24.atZ B j = 0) : 0 ≤ H.W j ∧ H.W j ≤ 1
+Green28R26.Reads.early_j {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {k : ℤ} (early : k < ↑t)
+  (band : k < 3 * ↑a) :
+  -1 ≤ H.Q 2 k ∧
+    (H.Q 2 k = -1 →
+      Green28R24.tailRead A B k = 1 ∧
+        Green28R24.atZ B (k - 2 * ↑a) = 0 ∧ Green28R24.atZ B (↑t + k) = Polynomial.coeff A t)
+Green28R26.third_diff (M : Polynomial ℤ) (a j : ℕ) :
+  (Green28R24.stepMask a ^ 3 * M).coeff j =
+    M.coeff j - 3 * Green28R21.shifted M a j + 3 * Green28R21.shifted M (2 * a) j - Green28R21.shifted M (3 * a) j
+Green28R26.missing_cube_identity {P D L : Polynomial ℤ} {i a : ℕ} (ai : a < i)
+  (shape : P * Green28R24.stepMask a = 1 + Polynomial.X ^ i * L) :
+  let M := P ^ 3 * D;
+  D.coeff (i + a) = (Green28R24.stepMask a ^ 3 * M).coeff (i + a) - 3 * (Green28R24.stepMask a ^ 3 * (L * M)).coeff a
+Green28R26.mass_at_most_one {A B : Green28.Poly} {r a s j : ℕ} {m D : Polynomial ℤ} (G : Green28R24.Grid A B r a)
+  (H : Green28R22.Side A B r s 0 m (Green28R21.unitMask A) D) (tr : m.coeff 3 = -1) (near : j < r + a) :
+  Polynomial.coeff (Green28R21.unitMask A ^ 3 * D) j ≤ 1
+Green28R26.first_loss_cube {A B : Green28.Poly} {r a i s : ℕ} {m D : Polynomial ℤ} (G : Green28R24.Grid A B r a)
+  (H : Green28R22.Side A B r s 0 m (Green28R21.unitMask A) D) (tr : m.coeff 3 = -1) (lo : 2 * a < i) (early : i < r)
+  (prev : Polynomial.coeff (Green28R21.unitMask A) (i - a) = 1)
+  (absent : Polynomial.coeff (Green28R21.unitMask A) i = 0)
+  (before : ∀ j < i, Polynomial.coeff (Green28R21.unitMask A * Green28R24.stepMask a) j = Polynomial.coeff 1 j) :
+  D.coeff (i + a) ≤ -8
+Green28R26.norm_fourth_bound {A B : Green28.Poly} {r a : ℕ} (G : Green28R24.Grid A B r a) {s : ℕ} {m D : Polynomial ℤ}
+  (H : Green28R22.Side A B r s 0 m (Green28R21.unitMask A) D) (tr : m.coeff 3 = -1)
+  (two : Polynomial.coeff (Green28R21.unitMask A) (2 * a) = 1) :
+  D.coeff (4 * a) ≤ 12 * Polynomial.coeff (Green28R21.unitMask A) (3 * a) - 8
+Green28R26.grid_nine_zero (b : Bool) :
+  (Green28R24.gridTags 1 0 (Green28R24.bitInt b) 0).card = 9 ∧
+    ∀ v ∈ Green28R24.gridTags 1 0 (Green28R24.bitInt b) 0, v.1 = 3 → v.2 < 8
+Green28R26.long_ten_of_third_hole {A B : Green28.Poly} {r a : ℕ} (G : Green28R24.Grid A B r a)
+  (two : Polynomial.coeff (Green28R21.unitMask A) (2 * a) = 1)
+  (three : Polynomial.coeff (Green28R21.unitMask A) (3 * a) = 0) : 10 ≤ (Green28R17.weightValues B).card
+Green28R26.QuarticGeometry (A B : Green28.Poly) (t : ℕ) : Prop
+Green28R26.short_geometry {A B : Green28.Poly} {t : ℕ} (S : Green28R17.Single A B t)
+  (short : t < Polynomial.natDegree A - t) (deg : (minpoly ℤ (Polynomial.coeff A t)).natDegree = 4) :
+  Green28R26.QuarticGeometry A B t
+Green28R26.single_fraction_quartic_geometry {A B : Green28.Poly} {t : ℕ} (ma : Polynomial.Monic A)
+  (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (sole : Green28R17.fracs A = {t}) (deg : (minpoly ℚ (Polynomial.coeff A t)).natDegree = 4) :
+  ∃ l r U V j,
+    Polynomial.X ^ l * U = A ∧
+      Polynomial.X ^ r * V = B ∧
+        l + j = t ∧
+          Green28R17.Single U V j ∧
+            Polynomial.coeff U j = Polynomial.coeff A t ∧
+              Green28R17.weightValues V = Green28R17.weightValues B ∧
+                (Green28R26.QuarticGeometry U V j ∨
+                  Green28R26.QuarticGeometry (Polynomial.reverse U) (Polynomial.reverse V) (Polynomial.natDegree U - j))
+Green28R26.short_mask_facts {A B : Green28.Poly} {t a : ℕ} (S : Green28R17.Single A B t)
+  (short : t < Polynomial.natDegree A - t) (au : a ∈ Green28R17.units A) (ap : a ≠ 0)
+  (least : ∀ p ∈ Green28R17.units A, p ≠ 0 → a ≤ p) (deg : (minpoly ℤ (Polynomial.coeff A t)).natDegree = 4) :
+  ¬Green28R24.InverseAt (Green28R21.unitMask A) (Green28R24.stepMask a) (t + 1) ∧
+    (Polynomial.coeff (Green28R21.unitMask A) (2 * a) = 1 →
+        Polynomial.coeff (Green28R21.unitMask A) (3 * a) = 1 → 4 * a < t) ∧
+      ((Green28R17.weightValues B).card ≤ 9 →
+        Polynomial.coeff (Green28R21.unitMask A) (2 * a) = 1 ∧
+          Polynomial.coeff (Green28R21.unitMask A) (3 * a) = 1 ∧ 4 * a < t)
+Green28R26.QuarticMaskGeometry (A B : Green28.Poly) (j : ℕ) : Prop
+Green28R26.mask_geometry {A B : Green28.Poly} {j : ℕ} (S : Green28R17.Single A B j)
+  (short : j < Polynomial.natDegree A - j) (deg : (minpoly ℤ (Polynomial.coeff A j)).natDegree = 4) :
+  Green28R26.QuarticMaskGeometry A B j
+Green28R26.single_fraction_quartic_mask {A B : Green28.Poly} {t : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (sole : Green28R17.fracs A = {t})
+  (deg : (minpoly ℚ (Polynomial.coeff A t)).natDegree = 4) :
+  ∃ l r U V j,
+    Polynomial.X ^ l * U = A ∧
+      Polynomial.X ^ r * V = B ∧
+        l + j = t ∧
+          Green28R17.Single U V j ∧
+            Polynomial.coeff U j = Polynomial.coeff A t ∧
+              Green28R17.weightValues V = Green28R17.weightValues B ∧
+                (Green28R26.QuarticMaskGeometry U V j ∨
+                  Green28R26.QuarticMaskGeometry (Polynomial.reverse U) (Polynomial.reverse V)
+                    (Polynomial.natDegree U - j))
+Green28R26.Reads.prefix_v {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {k : ℤ}
+  (pref : Green28R24.InverseAt (Green28R21.unitMask A) (Green28R24.stepMask a) (t + 1)) (early : k < ↑t) :
+  -1 ≤ H.V (k + ↑a) ∧ (H.Q 2 k = -1 → 1 / 2 < Polynomial.coeff A t → H.V (k + ↑a) ≤ 1)
+Green28R26.Reads.no_step_prefix {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {h : ℕ}
+  (dim : Polynomial.natDegree A = t + (t + h)) (pos : 0 < h) (deg : (minpoly ℤ (Polynomial.coeff A t)).natDegree = 4) :
+  ¬Green28R24.InverseAt (Green28R21.unitMask A) (Green28R24.stepMask a) (t + 1)
+Green28R26.lift_step_inverse {P L : Polynomial ℤ} {a N : ℕ} (band : P - 1 = Polynomial.X ^ a * L)
+  (pref : Green28R24.InverseAt P (Green28R24.stepMask a) N) :
+  Green28R24.InverseAt P (1 - (P - 1) + Polynomial.X ^ a * (P - 1)) (N + a)
+Green28R26.Reads.prefix_read {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {i : ℤ}
+  (pref : Green28R24.InverseAt (Green28R21.unitMask A) (Green28R24.stepMask a) (t + 1)) (fit : i ≤ ↑t + ↑a) :
+  H.U 1 i = Green28R24.atZ B i - Green28R24.tailRead A B i + Green28R24.tailRead A B (i - ↑a)
+Green28R26.Reads.prefix_low {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {i : ℤ}
+  (pref : Green28R24.InverseAt (Green28R21.unitMask A) (Green28R24.stepMask a) (t + 1)) (fit : i ≤ ↑t) :
+  H.U 1 i = Green28R24.atZ B i - Green28R24.atZ B (i - ↑a)
+Green28R26.Reads.prefix_pair {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a)
+  (pref : Green28R24.InverseAt (Green28R21.unitMask A) (Green28R24.stepMask a) (t + 1)) :
+  H.Q 1 (2 * ↑t) = 1 ∧ H.Q 1 (2 * ↑t + ↑a) = 0
+Green28R26.Reads.prefix_w {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {i : ℤ}
+  (pref : Green28R24.InverseAt (Green28R21.unitMask A) (Green28R24.stepMask a) (t + 1)) (fit : i < ↑t + ↑a)
+  (gone : Green28R24.atZ B i = 0) (back : Green28R24.atZ B (i - ↑t) = 0) : 0 ≤ H.W i ∧ H.W i ≤ 1
+Green28R26.Reads.prefix_j {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {k : ℤ}
+  (pref : Green28R24.InverseAt (Green28R21.unitMask A) (Green28R24.stepMask a) (t + 1)) (early : k < ↑t) :
+  -1 ≤ H.Q 2 k ∧ (H.Q 2 k = -1 → Green28R24.atZ B (↑t + k) = Polynomial.coeff A t)
+Green28R26.Reads (A B : Green28.Poly) (t a : ℕ) : Type
+Green28R26.reads_exist {A B : Green28.Poly} {t a : ℕ} (S : Green28R17.Single A B t) (au : a ∈ Green28R17.units A)
+  (ap : a ≠ 0) (least : ∀ p ∈ Green28R17.units A, p ≠ 0 → a ≤ p)
+  (pal : Green28R21.unitMask A = Polynomial.reverse (Green28R21.unitMask A)) (deep : 2 * a ≤ t) :
+  Nonempty (Green28R26.Reads A B t a)
+Green28R26.Reads.U {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) (k : ℕ) (i : ℤ) : ℝ
+Green28R26.Reads.Q {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) (k : ℕ) (i : ℤ) : ℤ
+Green28R26.Reads.base {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) (i : ℤ) :
+  H.U 0 i = Green28R24.atZ B i
+Green28R26.Reads.early {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) (k : ℕ) {i : ℤ} (lo : i < ↑a) :
+  H.U k i = Green28R24.atZ B i
+Green28R26.Reads.quotient {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) (k : ℕ) {i : ℤ}
+  (fit : i < 4 * ↑t) : ↑(H.Q (k + 1) i) = H.U k i + Polynomial.coeff A t * H.U (k + 1) (i - ↑t)
+Green28R26.Reads.first {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {i : ℤ} (fit : i < 4 * ↑t) :
+  ↑(H.Q 1 i) = Green28R24.atZ B i + Polynomial.coeff A t * H.U 1 (i - ↑t)
+Green28R26.Reads.small3 {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {i : ℤ} (low : i < 3 * ↑a) :
+  H.U 1 i = Green28R24.atZ B i - Green28R24.tailRead A B i + Green28R24.atZ B (i - 2 * ↑a)
+Green28R26.Reads.small4 {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {i : ℤ} (low : i < 4 * ↑a) :
+  H.U 1 i =
+    Green28R24.atZ B i - Green28R24.tailRead A B i + 2 * Green28R24.tailRead A B (i - ↑a) -
+        Green28R24.atZ B (i - 2 * ↑a) -
+      Green28R24.atZ B (i - 3 * ↑a)
+Green28R26.Reads.contact {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {e : ℤ} (tiny : e < ↑a)
+  (hit : Green28R24.atZ B e = 1) :
+  Green28R24.atZ B (↑t + e) = 1 - Polynomial.coeff A t ∧ Green28R24.atZ B (↑t + e + ↑a) = Polynomial.coeff A t
+Green28R26.Reads.reflected_hole {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {e : ℤ} (tiny : e < ↑a)
+  (hit : Green28R24.atZ B e = 1) {p : ℕ} (pu : p ∈ Green28R17.units A) (pp : p ≠ 0) (pa : p ≠ a) :
+  Green28R24.atZ B (↑t + e + ↑p) = 0
+Green28R26.Reads.third_at_unit {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) : H.Q 3 ↑a = -2
+Green28R26.Reads.actual_fill {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {i : ℤ}
+  (nz : 0 < Green28R24.atZ B i) : Green28R24.atZ (Green28R24.actualWord A B) i = 1
+Green28R26.Reads.reflected_rows {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {h : ℕ}
+  {m D : Polynomial ℤ} (pos : 0 < h) (side : Green28R22.Side A B t (t + h) 0 m (Green28R21.unitMask A) D)
+  (tr : m.coeff 3 = -1) (sec : m.coeff 2 = 1) :
+  let c := -m.coeff 1;
+  let j := ↑t - ↑h;
+  let k := ↑t - 2 * ↑h;
+  let b := H.Q 3 (↑a - 3 * ↑h);
+  Green28R22.IsBit (2 - c - H.Q 1 (2 * ↑t) + H.W j + H.Q 2 k) ∧
+    Green28R22.IsBit ((2 + b) * c - 1 - H.Q 1 (2 * ↑t + ↑a) + H.W (j + ↑a) + H.V (k + ↑a))
+Green28R26.Reads.later_w {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {j : ℤ} (early : j < ↑t)
+  (band : j < 3 * ↑a) (j0 : Green28R24.atZ B j = 0) (v0 : Green28R24.atZ B (j + ↑a) = 0)
+  (back : Green28R24.atZ B (j + ↑a - ↑t) = 0) : 0 ≤ H.W (j + ↑a) ∧ (1 / 2 < Polynomial.coeff A t → H.W (j + ↑a) ≤ 1)
+Green28R26.wide_unit {A B : Green28.Poly} {t a x h : ℕ} (S : Green28R17.Single A B t)
+  (short : t < Polynomial.natDegree A - t) (au : a ∈ Green28R17.units A) (ap : a ≠ 0)
+  (least : ∀ p ∈ Green28R17.units A, p ≠ 0 → a ≤ p) (deg : (minpoly ℤ (Polynomial.coeff A t)).natDegree = 4)
+  (place : t = 3 * a + x) (small : x < a) (dim : Polynomial.natDegree A = t + (t + h)) (wide : x < h) :
+  ∃ p ∈ Green28R17.units A,
+    2 * a < p ∧
+      p < 2 * a + x ∧ Polynomial.coeff B (p - 2 * a) = 1 ∧ Polynomial.coeff (Green28R21.unitMask A) (2 * a) = 0
+Green28R26.short_quartic_strict {A B : Green28.Poly} {t a : ℕ} (S : Green28R17.Single A B t)
+  (short : t < Polynomial.natDegree A - t) (au : a ∈ Green28R17.units A) (ap : a ≠ 0)
+  (least : ∀ p ∈ Green28R17.units A, p ≠ 0 → a ≤ p) (deg : (minpoly ℤ (Polynomial.coeff A t)).natDegree = 4) : 3 * a < t
+Green28R26.StrictGeometry (A B : Green28.Poly) (t : ℕ) : Prop
+Green28R26.normalized_strict {A B : Green28.Poly} {t : ℕ} (S : Green28R17.Single A B t)
+  (short : t < Polynomial.natDegree A - t) (deg : (minpoly ℤ (Polynomial.coeff A t)).natDegree = 4) :
+  Green28R26.StrictGeometry A B t
+Green28R26.single_fraction_quartic_strict {A B : Green28.Poly} {t : ℕ} (ma : Polynomial.Monic A)
+  (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (sole : Green28R17.fracs A = {t}) (deg : (minpoly ℚ (Polynomial.coeff A t)).natDegree = 4) :
+  ∃ l r U V j,
+    Polynomial.X ^ l * U = A ∧
+      Polynomial.X ^ r * V = B ∧
+        l + j = t ∧
+          Green28R17.Single U V j ∧
+            Polynomial.coeff U j = Polynomial.coeff A t ∧
+              Green28R17.weightValues V = Green28R17.weightValues B ∧
+                (Green28R26.StrictGeometry U V j ∨
+                  Green28R26.StrictGeometry (Polynomial.reverse U) (Polynomial.reverse V) (Polynomial.natDegree U - j))
+Green28R26.occupied_tags {A B : Green28.Poly} {r a : ℕ} (G : Green28R24.Grid A B r a)
+  (two : Polynomial.coeff (Green28R21.unitMask A) (2 * a) = 1)
+  (three : Polynomial.coeff (Green28R21.unitMask A) (3 * a) = 1) :
+  Green28R24.Witnessed A B r (Green28R24.gridTags 1 0 0 1)
+Green28R26.grid_cubic_upper (w : ℕ × ℤ) : w ∈ Green28R24.gridTags 1 0 0 1 → w.1 = 3 → w.2 ≤ 3
+Green28R26.least_loss_ten {A B : Green28.Poly} {r a i : ℕ} (G : Green28R24.Grid A B r a) (after : 2 * a < i)
+  (early : i < r) (prev : Polynomial.coeff (Green28R21.unitMask A) (i - a) = 1)
+  (absent : Polynomial.coeff (Green28R21.unitMask A) i = 0) (quadratic : 2 ≤ (G.I ^ 2 * G.G).coeff i)
+  (before : ∀ j < i, Polynomial.coeff (Green28R21.unitMask A * Green28R24.stepMask a) j = Polynomial.coeff 1 j)
+  (tags : Green28R24.Witnessed A B r (Green28R24.gridTags 1 0 0 1)) : 10 ≤ (Green28R17.weightValues B).card
+Green28R26.quartic_short_ten {A B : Green28.Poly} {t : ℕ} (S : Green28R17.Single A B t)
+  (short : t < Polynomial.natDegree A - t) (deg : (minpoly ℤ (Polynomial.coeff A t)).natDegree = 4) :
+  10 ≤ (Green28R17.weightValues B).card
+Green28R26.normalized_ten {A B : Green28.Poly} {t : ℕ} (S : Green28R17.Single A B t) :
+  10 ≤ (Green28R17.weightValues B).card
+Green28R26.single_fraction_ten {A B : Green28.Poly} {t : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (sole : Green28R17.fracs A = {t}) :
+  max 10 (3 * (minpoly ℚ (Polynomial.coeff A t)).natDegree - 5) ≤ (Green28R17.weightValues B).card
+Green28R26.single_fraction_ten_right {A B : Green28.Poly} {t : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (sole : Green28R17.fracs B = {t}) :
+  max 10 (3 * (minpoly ℚ (Polynomial.coeff B t)).natDegree - 5) ≤ (Green28R17.weightValues A).card
+Green28R26.Reads.v_measure {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {k : ℤ} (early : k < ↑t)
+  (band : k < 3 * ↑a) :
+  ∃ T,
+    -1 ≤ T ∧
+      T ≤ 1 ∧
+        (T = 1 → Green28R24.atZ B (k + ↑a) = 1) ∧
+          ↑(H.V (k + ↑a)) =
+            ↑T + 2 * Green28R24.tailRead A B k - Green28R24.atZ B (k - ↑a) - Green28R24.atZ B (k - 2 * ↑a)
+Green28R26.Reads.v_bounds {A B : Green28.Poly} {t a : ℕ} (H : Green28R26.Reads A B t a) {k : ℤ} (early : k < ↑t)
+  (band : k < 3 * ↑a) : -2 ≤ H.V (k + ↑a) ∧ (H.Q 2 k = -1 → 1 / 2 < Polynomial.coeff A t → H.V (k + ↑a) ≤ 1)
+Green28R26.Reads.toWindow {A B : Green28.Poly} {t a : ℕ} (self : Green28R26.Reads A B t a) :
+  Green28R25.Window A B t a (4 * t)
+Green28R26.Reads.au {A B : Green28.Poly} {t a : ℕ} (self : Green28R26.Reads A B t a) : a ∈ Green28R17.units A
+Green28R26.Reads.least {A B : Green28.Poly} {t a : ℕ} (self : Green28R26.Reads A B t a) (p : ℕ) :
+  p ∈ Green28R17.units A → p ≠ 0 → a ≤ p
+Green28R26.Reads.pal {A B : Green28.Poly} {t a : ℕ} (self : Green28R26.Reads A B t a) :
+  Green28R21.unitMask A = Polynomial.reverse (Green28R21.unitMask A)
+Green28R26.Reads.deep {A B : Green28.Poly} {t a : ℕ} (self : Green28R26.Reads A B t a) : 2 * a ≤ t
+Green28.Poly : Type
+Green28.Nonneg (F : Green28.Poly) : Prop
+Green28.Binary (F : Green28.Poly) : Prop
+Green28R17.fracs (P : Green28.Poly) : Finset ℕ
+Green28R17.units (P : Green28.Poly) : Finset ℕ
+Green28R17.weightValues (B : Green28.Poly) : Finset ℝ
+Green28R17.Single (A B : Green28.Poly) (t : ℕ) : Prop
+Green28R17.Single.least_unit_contact {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) {a : ℕ}
+  (ha : a ∈ Green28R17.units A) (ap : a ≠ 0) (least : ∀ i ∈ Green28R17.units A, i ≠ 0 → a ≤ i) :
+  Polynomial.coeff B a = 0 ∧ Polynomial.coeff B (a + t) = Polynomial.coeff A t
+Green28R18.reverse_values (P : Green28.Poly) :
+  Green28R17.weightValues (Polynomial.reverse P) = Green28R17.weightValues P
+Green28R21.unitMask (A : Green28.Poly) : Green28R17.ZPoly
+Green28R21.normalize_single {A B : Green28.Poly} {t : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (sole : Green28R17.fracs A = {t}) :
+  ∃ U V j,
+    Green28R17.Single U V j ∧
+      Polynomial.coeff U j = Polynomial.coeff A t ∧ Green28R17.weightValues V = Green28R17.weightValues B
+Green28R21.normalized_degree_ge_four {A B : Green28.Poly} {t : ℕ} (S : Green28R17.Single A B t) :
+  4 ≤ (minpoly ℤ (Polynomial.coeff A t)).natDegree
+Green28R22.side_exists {A B : Green28.Poly} {r k : ℕ} (S : Green28R17.Single A B r)
+  (deg : (minpoly ℤ (Polynomial.coeff A r)).natDegree = k + 4) :
+  ∃ D, Green28R22.Side A B r (Polynomial.natDegree A - r) k (minpoly ℤ (Polynomial.coeff A r)) (Green28R21.unitMask A) D
+Green28R22.quartic_cofactor {A B : Green28.Poly} {t : ℕ} {D : Polynomial ℤ} (S : Green28R17.Single A B t)
+  (deg : (minpoly ℤ (Polynomial.coeff A t)).natDegree = 4)
+  (e :
+    Green28R17.intMask (Polynomial.support (A * B)) =
+      Green28R21.mix (minpoly ℤ (Polynomial.coeff A t)) (Green28R21.unitMask A) (-Polynomial.X ^ t) 4 * D)
+  (i : ℕ) : Green28R22.Rep (Polynomial.coeff A t) 3 (-Green28R21.shifted D (3 * t) i) (Polynomial.coeff B i)
+Green28R22.quartic_trace_and_second {A B : Green28.Poly} {t : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (sole : Green28R17.fracs A = {t})
+  (deg : (minpoly ℚ (Polynomial.coeff A t)).natDegree = 4) :
+  -(minpoly ℤ (Polynomial.coeff A t)).coeff 3 = 1 ∧ (minpoly ℤ (Polynomial.coeff A t)).coeff 2 = 1
+Green28R22.short_quartic_shape {A B : Green28.Poly} {t a : ℕ} (S : Green28R17.Single A B t)
+  (short : t < Polynomial.natDegree A - t) (au : a ∈ Green28R17.units A) (ap : a ≠ 0)
+  (least : ∀ i ∈ Green28R17.units A, i ≠ 0 → a ≤ i) (deg : (minpoly ℤ (Polynomial.coeff A t)).natDegree = 4) :
+  2 * a ≤ t ∧
+    Polynomial.natDegree A - t < 2 * t + a ∧ Green28R21.unitMask A = Polynomial.reverse (Green28R21.unitMask A)
+Green28R22.quartic_last_small {u : ℝ} (hu : IsIntegral ℤ u) (pos : 0 < u) (below : u < 1)
+  (deg : (minpoly ℤ u).natDegree = 4) (tr : (minpoly ℤ u).coeff 3 = -1) (sec : (minpoly ℤ u).coeff 2 = 1)
+  (lo : 0 ≤ -(minpoly ℤ u).coeff 1) (up : -(minpoly ℤ u).coeff 1 ≤ 2) : False
+Green28R23.reciprocal_contact_hole {A B : Green28.Poly} {t a p : ℕ} (S : Green28R17.Single A B t)
+  (pal : Green28R21.unitMask A = Polynomial.reverse (Green28R21.unitMask A)) (au : a ∈ Green28R17.units A) (ap : a ≠ 0)
+  (least : ∀ i ∈ Green28R17.units A, i ≠ 0 → a ≤ i) (pu : p ∈ Green28R17.units A) (pp : p ≠ 0) (diff : p ≠ a) :
+  Polynomial.coeff B (p + t) = 0
+Green28R23.third_band_unique {A B : Green28.Poly} {t a p q : ℕ} (S : Green28R17.Single A B t)
+  (pal : Green28R21.unitMask A = Polynomial.reverse (Green28R21.unitMask A)) (au : a ∈ Green28R17.units A) (ap : a ≠ 0)
+  (least : ∀ i ∈ Green28R17.units A, i ≠ 0 → a ≤ i) (deep : 3 * a ≤ t)
+  (dg : (minpoly ℤ (Polynomial.coeff A t)).natDegree = 4) (pu : p ∈ Green28R17.units A) (pl : 2 * a ≤ p)
+  (pr : p < 3 * a) (qu : q ∈ Green28R17.units A) (ql : 2 * a ≤ q) (qr : q < 3 * a) : p = q
+Green28R23.single_fraction_quartic_gap {A B : Green28.Poly} {t : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (sole : Green28R17.fracs A = {t})
+  (deg : (minpoly ℚ (Polynomial.coeff A t)).natDegree = 4) :
+  ∃ l r U V j,
+    Polynomial.X ^ l * U = A ∧
+      Polynomial.X ^ r * V = B ∧
+        l + j = t ∧
+          Green28R17.Single U V j ∧
+            Polynomial.coeff U j = Polynomial.coeff A t ∧
+              Green28R17.weightValues V = Green28R17.weightValues B ∧
+                (Green28R23.GapGeometry U j ∨
+                  Green28R23.GapGeometry (Polynomial.reverse U) (Polynomial.natDegree U - j))
+Green28R24.InverseAt (P I : Polynomial ℤ) (N : ℕ) : Prop
+Green28R24.norm_flip_row {m P D I : Polynomial ℤ} {t s : ℕ} (v : Green28R24.InverseAt P I (4 * t)) (ts : t ≤ s)
+  (top : m.coeff 4 = 1) (tr : m.coeff 3 = -1) (sec : m.coeff 2 = 1) {i : ℤ} (low : i < 4 * ↑t) :
+  let F := Green28R22.word m P D 0 t;
+  let c := -m.coeff 1;
+  let q := fun k j => Green28R24.atZ (I ^ k * F) j;
+  Green28R24.atZ (Green28R22.word m P D 0 s) i =
+    Green28R24.atZ F i + q 1 (i - ↑s) - q 1 (i - ↑t) + q 2 (i - 2 * ↑s) - q 2 (i - ↑t - ↑s) +
+          (1 - c) * q 3 (i - 3 * ↑t) -
+        q 3 (i - ↑t - 2 * ↑s) +
+      c * q 3 (i - 3 * ↑s)
+Green28R24.first_departure {P I G : Polynomial ℤ} {i a N : ℕ} (v : Green28R24.InverseAt P I N) (p0 : P.coeff 0 = 1)
+  (g0 : G.coeff 0 = 1) (ap : a ≠ 0) (fit : i < N)
+  (before : ∀ j < i, (P * Green28R24.stepMask a).coeff j = Polynomial.coeff 1 j) (k : ℕ) :
+  (Green28R24.stepMask a ^ k * G).coeff i - (I ^ k * G).coeff i =
+    ↑k * ((P * Green28R24.stepMask a).coeff i - Polynomial.coeff 1 i)
+Green28R24.Grid.witnesses {A B : Green28.Poly} {r a : ℕ} (H : Green28R24.Grid A B r a) :
+  Green28R24.Witnessed A B r (Green28R24.gridTags H.z H.e H.x H.y)
+Green28R24.grid_count_exact : (Green28R24.gridTags 1 0 0 1).card = 8
+Green28R24.tag_bound {A B : Green28.Poly} {r : ℕ} (S : Green28R17.Single A B r) {T : Finset (ℕ × ℤ)}
+  (good : Green28R24.Witnessed A B r T) : T.card ≤ (Green28R17.weightValues B).card
+Green28R24.quartic_minus_one {u : ℝ} (hi : IsIntegral ℤ u) (pos : 0 < u) (lt : u < 1)
+  (deg : (minpoly ℤ u).natDegree = 4) (tr : (minpoly ℤ u).coeff 3 = -1) (sec : (minpoly ℤ u).coeff 2 = 1)
+  (bad : -(minpoly ℤ u).coeff 1 = -1) : 1 / 2 < u
+Green28R24.short_quartic_three {A B : Green28.Poly} {t a : ℕ} (S : Green28R17.Single A B t)
+  (orient : t < Polynomial.natDegree A - t) (au : a ∈ Green28R17.units A) (ap : a ≠ 0)
+  (least : ∀ p ∈ Green28R17.units A, p ≠ 0 → a ≤ p) (deg : (minpoly ℤ (Polynomial.coeff A t)).natDegree = 4) : 3 * a ≤ t
+Green28R25.short_quartic_hole {A B : Green28.Poly} {t a : ℕ} (S : Green28R17.Single A B t)
+  (orient : t < Polynomial.natDegree A - t) (au : a ∈ Green28R17.units A) (ap : a ≠ 0)
+  (least : ∀ i ∈ Green28R17.units A, i ≠ 0 → a ≤ i) (deg : (minpoly ℤ (Polynomial.coeff A t)).natDegree = 4) :
+  Polynomial.coeff (Green28R21.unitMask A) (t - a) = 0
+Green28R25.short_quartic_ten_of_hole {A B : Green28.Poly} {t a : ℕ} (S : Green28R17.Single A B t)
+  (short : t < Polynomial.natDegree A - t) (au : a ∈ Green28R17.units A) (ap : a ≠ 0)
+  (least : ∀ i ∈ Green28R17.units A, i ≠ 0 → a ≤ i) (deg : (minpoly ℤ (Polynomial.coeff A t)).natDegree = 4)
+  (hole : Polynomial.coeff (Green28R21.unitMask A) (2 * a) = 0) : 10 ≤ (Green28R17.weightValues B).card
+Green28R25.normalized_three_columns {A B : Green28.Poly} {r : ℕ} (S : Green28R17.Single A B r) :
+  3 * (minpoly ℤ (Polynomial.coeff A r)).natDegree - 5 ≤ (Green28R17.weightValues B).card
+Green28R25.single_fraction_three_columns {A B : Green28.Poly} {t : ℕ} (ma : Polynomial.Monic A)
+  (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (sole : Green28R17.fracs A = {t}) :
+  max 9 (3 * (minpoly ℚ (Polynomial.coeff A t)).natDegree - 5) ≤ (Green28R17.weightValues B).card
+'Green28R26.Reads.initial_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.nonzero_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.real_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.excluded_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.excluded_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.swapped_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.inverse_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.quotient_options' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.short_equal_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.strict_shift_of_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.contact_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.contact_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.prefix_by_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.first_four_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.step_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.prefix_multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.first_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.first_loss_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.four_band_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.mask_tail_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.tail_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.inverse_cube_collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.inverse_cube_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.long_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.W' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.V' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.lowQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.q2_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.w_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.tail_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.early_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.early_j' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.third_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.missing_cube_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.mass_at_most_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.first_loss_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.norm_fourth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.grid_nine_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.long_ten_of_third_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.QuarticGeometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.short_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.single_fraction_quartic_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.short_mask_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.QuarticMaskGeometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.mask_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.single_fraction_quartic_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.prefix_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.no_step_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.lift_step_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.prefix_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.prefix_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.prefix_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.prefix_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.prefix_j' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.reads_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.small3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.small4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.reflected_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.third_at_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.actual_fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.reflected_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.later_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.wide_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.short_quartic_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.StrictGeometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.normalized_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.single_fraction_quartic_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.occupied_tags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.grid_cubic_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.least_loss_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.quartic_short_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.normalized_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.single_fraction_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.single_fraction_ten_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.v_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.v_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.toWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.au' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.pal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R26.Reads.deep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28.Poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28.Nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28.Binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.fracs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.weightValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R17.Single.least_unit_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R18.reverse_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R21.unitMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R21.normalize_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R21.normalized_degree_ge_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R22.side_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R22.quartic_cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R22.quartic_trace_and_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R22.short_quartic_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R22.quartic_last_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R23.reciprocal_contact_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R23.third_band_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R23.single_fraction_quartic_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R24.InverseAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R24.norm_flip_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R24.first_departure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R24.Grid.witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R24.grid_count_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R24.tag_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R24.quartic_minus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R24.short_quartic_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R25.short_quartic_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R25.short_quartic_ten_of_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R25.normalized_three_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R25.single_fraction_three_columns' depends on axioms: [propext, Classical.choice, Quot.sound]

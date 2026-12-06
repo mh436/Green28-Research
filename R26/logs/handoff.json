@@ -1,0 +1,19 @@
+{
+  "public_parent": "35d7fbce23c28cb15bcd6e0222672bee26c4a5ee",
+  "public_r25_bundle_sha256": "c5853ec69a514ca9bae8f2fa013b650a97ec5e6f05e3ecbb5ee7204c37994885",
+  "review_inputs_sha256": {
+    "Green28-R25-independent-review.json": "7c595b750214a4ce7fd35371591b38abe78f51dff1c599443f773af4ee357fac",
+    "Green28-R26-API-receipt.json": "6f97c89e28c830a4658ad4727e4e6b8f1c034e4361a646156f396af54fa1a24a",
+    "Green28-R26-cloud-results.txt": "132b3f4ffac87415e3b12b51ac301b8ef06bc313ecf5a6c0ea8fb0d4d8fe495f",
+    "Green28-R26-fourth-norm-read.txt": "38d27994228d81b737a93336c4a621b16e432dc11a91ee4bf140e395c792ac23",
+    "Green28-R26-grid-exclusion.txt": "5cfb2f275d9ac85cb45c19d54630caf180d214f369fefabe2910206c1f83eca2",
+    "Green28-R26-nine-grid.txt": "5adf75d7d10db62aca385e80650278ca8be408bda11813946217b7f6f11a712f",
+    "Green28-R26-quartic-endpoint.txt": "fc936d9de8449fe7d4f1906ea724edee58a19ab1c59f607d23bfe49c4fab02ef",
+    "Green28-R26-task.txt": "3d509f885523b605f780b221b16bff647a565c84afab5811fbcd8e22e27bed56",
+    "Green28-R26-wide-shift.txt": "e098517370217ea9169472d4bd74799e46bd7af8a9906a2bcf784713de3e44d2",
+    "r26_api_band_answer.txt": "1a85aeeb4ddc28b1beccde58d9f1970a91fd93e13d915922fd9d00dca2bf5e03",
+    "r26_api_band_prompt.txt": "0e3a5024efba5006b31cb31b40f074a08d791772c0e8685dc305a7f16a8d3be8",
+    "r26_api_quartic_nine_answer.txt": "d6c1c2e86ca5c92c58e2e2e90acf5b7db12d683ea3f576e9c1b294c78d0daa44",
+    "r26_api_quartic_nine_prompt.txt": "192f7df2ef7632c5ee6c16a374b7cd3a98a06f0b9a0e3c96f292a88265df94b4"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "parent": "8b85a95f972ff8f5a7c1c7763ee44c1dd5ccc1fc",
+  "candidate": "35d7fbce23c28cb15bcd6e0222672bee26c4a5ee",
+  "tree": "343a915fcfe7baa6b816e4d25e79c4e5e027dc75",
+  "archive_sha256": {
+    "Green28-R25-review.zip": "3aa85e6af2174dbc829749785467ab80bead82b2ba17b9f5674e364311f2f050",
+    "Green28-R25.bundle": "c5853ec69a514ca9bae8f2fa013b650a97ec5e6f05e3ecbb5ee7204c37994885"
+  },
+  "archive_git_files": 89,
+  "manifest_entries": 88,
+  "reviewer_lean_processes": 0,
+  "zip_regenerated_identically": true,
+  "restored_archive_check": "89 entries; 16 new modules, 124 type/axiom pairs, source bindings, raw-factor spectrum, quartic conditions and exact controls matched; zero Lean processes started.",
+  "source_task_and_inputs_verified": true,
+  "previous_api_prompt_and_answer_hashes_checked": 4,
+  "exact_control_groups": [
+    "coefficient_pairs",
+    "examples",
+    "local_prefixes",
+    "reviewer_replay",
+    "ternary_layers_by_index",
+    "two_contact_reductions_by_mass"
+  ],
+  "exact_control_summary": {
+    "local_prefixes": 199,
+    "coefficient_pairs": 1393,
+    "trinomial_layers": 1974,
+    "two_contact_reductions": 1062,
+    "original_reviewer_control_groups": 2
+  },
+  "verified_repository_objects": 2429,
+  "lean_objects_and_types": {
+    "parent": "8b85a95f972ff8f5a7c1c7763ee44c1dd5ccc1fc",
+    "candidate": "35d7fbce23c28cb15bcd6e0222672bee26c4a5ee",
+    "historical_sources_and_objects_checked": 411,
+    "historical_object_bytes": 959755216,
+    "new_sources_objects_and_build_keys_checked": 16,
+    "closure": 427,
+    "compiler_sha256": "6c452451091de622ead57bcb9e8677dcd20170716c58bee54092d268ee8bc945",
+    "guard_sha256": "6b7eb86a017bd74538bdb5968ca3c4986586ab05a27ac2aa62ea9e7fc30c576e",
+    "pinned_packages": {
+      "Cli": "2cf1030dc2ae6b3632c84a09350b675ef3e347d0",
+      "LeanSearchClient": "2ba60fa2c384a94735454db11a2d523612eaabff",
+      "Qq": "2c8ae451ce9ffc83554322b14437159c1a9703f9",
+      "aesop": "28fa80508edc97d96ed6342c9a771a67189e0baa",
+      "batteries": "4756e0fc48acce0cc808df0ad149de5973240df6",
+      "importGraph": "e285a7ade149c551c17a4b24f127e1ef782e4bb1",
+      "mathlib": "809c3fb3b5c8f5d7dace56e200b426187516535a",
+      "proofwidgets": "eb08eee94098fe530ccd6d8751a86fe405473d4c"
+    },
+    "new_object_bytes": 6320880,
+    "axioms": {
+      "propext, Classical.choice, Quot.sound": 124
+    },
+    "new_declarations": 92,
+    "historical_declarations": 32,
+    "direct_mathlib_source_object_pairs": 0,
+    "types": {
+      "Green28R25.overlap_bounds": "Green28R25.overlap_bounds {A B : Green28.Poly} {r a : ℕ} (S : Green28R17.Single A B r) (au : a ∈ Green28R17.units A) (ap : a ≠ 0) (least : ∀ i ∈ Green28R17.units A, i ≠ 0 → a ≤ i) (early : a < r) (over : r < 2 * a) : let n := (minpoly ℤ (Polynomial.coeff A r)).natDegree; let q := (Green28R17.weightValues B).card; 3 * n - 5 ≤ q ∧ (Polynomial.coeff B (2 * a - r) = 1 ∨ Green28R24.tailRead A B ↑(2 * a) = 0 → 3 * n - 4 ≤ q)",
+      "Green28R25.early_bound": "Green28R25.early_bound {A B : Green28.Poly} {r a : ℕ} (S : Green28R17.Single A B r) (au : a ∈ Green28R17.units A) (ap : a ≠ 0) (least : ∀ i ∈ Green28R17.units A, i ≠ 0 → a ≤ i) (early : a < r) : 3 * (minpoly ℤ (Polynomial.coeff A r)).natDegree - 5 ≤ (Green28R17.weightValues B).card",
+      "Green28R25.quartic_data": "Green28R25.quartic_data {A B : Green28.Poly} {r : ℕ} (S : Green28R17.Single A B r) (short : r < Polynomial.natDegree A - r) (deg : (minpoly ℤ (Polynomial.coeff A r)).natDegree = 4) : Green28R25.QuarticHoleData A r (Green28R17.weightValues B).card",
+      "Green28R25.single_fraction_quartic_hole": "Green28R25.single_fraction_quartic_hole {A B : Green28.Poly} {t : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (sole : Green28R17.fracs A = {t}) (deg : (minpoly ℚ (Polynomial.coeff A t)).natDegree = 4) : ∃ l r U V j, Polynomial.X ^ l * U = A ∧ Polynomial.X ^ r * V = B ∧ l + j = t ∧ Green28R17.Single U V j ∧ Polynomial.coeff U j = Polynomial.coeff A t ∧ Green28R17.weightValues V = Green28R17.weightValues B ∧ (Green28R25.QuarticHoleData U j (Green28R17.weightValues B).card ∨ Green28R25.QuarticHoleData (Polynomial.reverse U) (Polynomial.natDegree U - j) (Green28R17.weightValues B).card)",
+      "Green28R25.normalized_three_columns": "Green28R25.normalized_three_columns {A B : Green28.Poly} {r : ℕ} (S : Green28R17.Single A B r) : 3 * (minpoly ℤ (Polynomial.coeff A r)).natDegree - 5 ≤ (Green28R17.weightValues B).card",
+      "Green28R25.single_fraction_three_columns": "Green28R25.single_fraction_three_columns {A B : Green28.Poly} {t : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (sole : Green28R17.fracs A = {t}) : max 9 (3 * (minpoly ℚ (Polynomial.coeff A t)).natDegree - 5) ≤ (Green28R17.weightValues B).card",
+      "Green28R25.single_fraction_three_columns_right": "Green28R25.single_fraction_three_columns_right {A B : Green28.Poly} {t : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (sole : Green28R17.fracs B = {t}) : max 9 (3 * (minpoly ℚ (Polynomial.coeff B t)).natDegree - 5) ≤ (Green28R17.weightValues A).card",
+      "Green28R25.grid_hole_ten": "Green28R25.grid_hole_ten (e x y : Bool) : Green28R24.bitInt e ≤ Green28R24.bitInt y → Green28R24.bitInt x + Green28R24.bitInt y ≤ 1 → 10 ≤ (Green28R24.gridTags 0 (Green28R24.bitInt e) (Green28R24.bitInt x) (Green28R24.bitInt y)).card",
+      "Green28R25.short_quartic_ten_of_hole": "Green28R25.short_quartic_ten_of_hole {A B : Green28.Poly} {t a : ℕ} (S : Green28R17.Single A B t) (short : t < Polynomial.natDegree A - t) (au : a ∈ Green28R17.units A) (ap : a ≠ 0) (least : ∀ i ∈ Green28R17.units A, i ≠ 0 → a ≤ i) (deg : (minpoly ℤ (Polynomial.coeff A t)).natDegree = 4) (hole : Polynomial.coeff (Green28R21.unitMask A) (2 * a) = 0) : 10 ≤ (Green28R17.weightValues B).card",
+      "Green28R25.short_quartic_endpoint": "Green28R25.short_quartic_endpoint {A B : Green28.Poly} {t a : ℕ} (S : Green28R17.Single A B t) (orient : t < Polynomial.natDegree A - t) (au : a ∈ Green28R17.units A) (ap : a ≠ 0) (least : ∀ i ∈ Green28R17.units A, i ≠ 0 → a ≤ i) (deg : (minpoly ℤ (Polynomial.coeff A t)).natDegree = 4) (contact : t = 3 * a) : Polynomial.coeff (Green28R21.unitMask A) (2 * a) = 0 ∧ 10 ≤ (Green28R17.weightValues B).card",
+      "Green28R25.quartic_hole_row": "Green28R25.quartic_hole_row {A B : Green28.Poly} {t s a : ℕ} {m P D : Polynomial ℤ} (H : Green28R22.Side A B t s 0 m P D) (ts : t < s) (at' : a < t) (ap : a ≠ 0) (au : a ∈ Green28R17.units A) (least : ∀ i ∈ Green28R17.units A, i ≠ 0 → a ≤ i) (narrow : s + a < 2 * t) (pal : P = P.reverse) (tr : m.coeff 3 = -1) (sec : m.coeff 2 = 1) : Polynomial.coeff A (s + a) ≠ 1",
+      "Green28R25.short_quartic_hole": "Green28R25.short_quartic_hole {A B : Green28.Poly} {t a : ℕ} (S : Green28R17.Single A B t) (orient : t < Polynomial.natDegree A - t) (au : a ∈ Green28R17.units A) (ap : a ≠ 0) (least : ∀ i ∈ Green28R17.units A, i ≠ 0 → a ≤ i) (deg : (minpoly ℤ (Polynomial.coeff A t)).natDegree = 4) : Polynomial.coeff (Green28R21.unitMask A) (t - a) = 0"
+    },
+    "historical_failures_matched": 14,
+    "research_peak_commit_bytes": 284020736,
+    "reviewer_lean_processes": 0
+  },
+  "public_payload_check": {
+    "zip_sha256": "3aa85e6af2174dbc829749785467ab80bead82b2ba17b9f5674e364311f2f050",
+    "payload_files": 89,
+    "patterns": [
+      "personal_home_or_cloudsync_path",
+      "provider_api_or_vcs_secret",
+      "private_key",
+      "bearer_token_or_webhook",
+      "request_account_or_session_identifier",
+      "uuid",
+      "personal_email_like"
+    ],
+    "findings_no_match_text": []
+  },
+  "publication": {
+    "url": "https://github.com/mh436/Green28-Research/releases/tag/r25",
+    "published_at": "2026-12-06T12:50:18Z",
+    "public_refs_at_check": {
+      "refs/heads/main": "35d7fbce23c28cb15bcd6e0222672bee26c4a5ee",
+      "refs/tags/r24": "8b85a95f972ff8f5a7c1c7763ee44c1dd5ccc1fc",
+      "refs/tags/r25": "35d7fbce23c28cb15bcd6e0222672bee26c4a5ee"
+    },
+    "anonymous_asset_downloads_matched": [
+      {
+        "name": "Green28-R25-review.zip",
+        "bytes": 164647,
+        "sha256": "3aa85e6af2174dbc829749785467ab80bead82b2ba17b9f5674e364311f2f050"
+      },
+      {
+        "name": "Green28-R25-review.zip.sha256",
+        "bytes": 89,
+        "sha256": "e88184a034de496f06f55eabe05ca1bc7c6dc3b96623a17095a6787b9458ec63"
+      },
+      {
+        "name": "Green28-R25.bundle",
+        "bytes": 153622,
+        "sha256": "c5853ec69a514ca9bae8f2fa013b650a97ec5e6f05e3ecbb5ee7204c37994885"
+      },
+      {
+        "name": "Green28-R25.bundle.sha256",
+        "bytes": 85,
+        "sha256": "ec0ba78abbfe3ef369fb8416932ff89b6c2bfbd0e68ea518802ee8f023932f9a"
+      }
+    ],
+    "original_candidate_published": true
+  },
+  "scope_assessment": "The original real-factor theorem gives q >= max(9,3n-5), including initial zeros and either placement of the single fraction. At quartic short orientation P_(t-a)=0 and a hole at 2a gives q>=10. At t=3a both conclusions hold. Exclusion of this endpoint, general quartic exclusion, 18-term fairness and general Green-28 are open in R25. The reviewer matched successful build records to source and objects and launched no Lean process."
+}

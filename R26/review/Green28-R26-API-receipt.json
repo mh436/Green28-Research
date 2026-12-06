@@ -1,0 +1,75 @@
+{
+  "round": "R26 review handoff",
+  "base_tag": "r25",
+  "base_commit": "35d7fbce23c28cb15bcd6e0222672bee26c4a5ee",
+  "source": "https://github.com/mh436/Green28-Research/releases/tag/r25",
+  "local_model_override_sent": false,
+  "local_effort_observed": "max",
+  "billing_basis": "User reported remaining platform balance of 15 USD. New charges estimated from returned aggregate usage. Historical unresolved reservations remain separate. No actual final debit was independently obtained.",
+  "reported_balance_usd": "15.00",
+  "historical_pending_at_checkpoint_usd": "1.43",
+  "new_call_limit_usd": "13.57",
+  "complete_answers": 1,
+  "new_received_estimated_usd": "4.500488",
+  "cumulative_metered_estimated_usd": "84.556568",
+  "all_pending_usd": "1.430000",
+  "available_for_further_calls_usd": "4.440720",
+  "items": [
+    {
+      "topic": "quartic_nine",
+      "status": "accounted",
+      "requested_effort": "highest",
+      "requested_mode": "pro",
+      "output_limit": 23500,
+      "accepted_utc": "2026-12-06T12:57:45.595Z",
+      "prompt": {
+        "name": "r26_api_quartic_nine_prompt.txt",
+        "bytes": 2328,
+        "sha256": "192f7df2ef7632c5ee6c16a374b7cd3a98a06f0b9a0e3c96f292a88265df94b4"
+      },
+      "served_model": "gpt-6.2-astra",
+      "effort": "max",
+      "mode": "pro",
+      "response_status": "incomplete",
+      "incomplete_reason": "max_output_tokens",
+      "input_tokens": 44688,
+      "cached_input_tokens": 0,
+      "output_tokens": 49301,
+      "reasoning_tokens": 48655,
+      "estimated_usd": "2.329544",
+      "answer": {
+        "name": "r26_api_quartic_nine_answer.txt",
+        "bytes": 1599,
+        "sha256": "d6c1c2e86ca5c92c58e2e2e90acf5b7db12d683ea3f576e9c1b294c78d0daa44"
+      }
+    },
+    {
+      "topic": "band",
+      "status": "accounted",
+      "requested_effort": "highest",
+      "requested_mode": "pro",
+      "output_limit": 24000,
+      "accepted_utc": "2026-12-06T12:57:45.713Z",
+      "prompt": {
+        "name": "r26_api_band_prompt.txt",
+        "bytes": 1987,
+        "sha256": "0e3a5024efba5006b31cb31b40f074a08d791772c0e8685dc305a7f16a8d3be8"
+      },
+      "served_model": "gpt-6.2-astra",
+      "effort": "max",
+      "mode": "pro",
+      "response_status": "completed",
+      "incomplete_reason": null,
+      "input_tokens": 34633,
+      "cached_input_tokens": 0,
+      "output_tokens": 47347,
+      "reasoning_tokens": 45275,
+      "estimated_usd": "2.170944",
+      "answer": {
+        "name": "r26_api_band_answer.txt",
+        "bytes": 2343,
+        "sha256": "1a85aeeb4ddc28b1beccde58d9f1970a91fd93e13d915922fd9d00dca2bf5e03"
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+<R26>\lean\FirstLoss26.lean:22:28: error: invalid field 'not_gt', the environment does not contain 'LE.le.not_gt'
+  Nat.le_of_dvd (Nat.pos_of_ne_zero z) dv
+has type
+  a ≤ j
+<R26>\lean\FirstLoss26.lean:22:28: error: invalid field 'not_gt', the environment does not contain 'Nat.le.not_gt'
+  Nat.le_of_dvd (Nat.pos_of_ne_zero z) dv
+has type
+  a.le j
+<R26>\lean\FirstLoss26.lean:28:35: error: tactic 'rewrite' failed, motive is not type correct
+case neg
+P : ℤ[X]
+i a : ℕ
+ap : 0 < a
+before : ∀ j < i, (P * stepMask a).coeff j = coeff 1 j
+j : ℕ
+ih : ∀ m < j, m < i → P.coeff m = if a ∣ m then 1 else 0
+low : j < i
+e : P.coeff j = P.coeff (j - a)
+early : ¬j < a
+fit : a ≤ j
+sub : j - a < j
+same : a ∣ j - a ↔ a ∣ j
+⊢ (if a ∣ j - a then 1 else 0) = if a ∣ j then 1 else 0
+<R26>\lean\FirstLoss26.lean:52:20: error: function expected at
+  missing gt past empty high
+term has type
+  ∃ j < i, coeff (unitMask A * stepMask a) j ≠ coeff 1 j
+<R26>\lean\FirstLoss26.lean:81:14: error: invalid field 'not_ge', the environment does not contain 'LT.lt.not_ge'
+  lt
+has type
+  z < a
+<R26>\lean\FirstLoss26.lean:81:14: error: invalid field 'not_ge', the environment does not contain 'Nat.lt.not_ge'
+  lt
+has type
+  z.lt a
+<R26>\lean\FirstLoss26.lean:81:14: error: invalid field 'not_ge', the environment does not contain 'Nat.le.not_ge'
+  lt
+has type
+  z.succ.le a

@@ -1,0 +1,22 @@
+# Strict endpoint and the next band
+
+Let \(j=t-h,\ k=t-2h,\ v=j+a,\ y=k+a,\ h=s-t>0\), with signed zero extension. Use \(Q,J,K,W,V,\tau\) as in [the prefix proof](prefix-obstruction.md). In any short quartic in this branch the two norm rows read
+\[
+ G_{3t}=2-C-Q_{2t}+W_j+J_k,\qquad
+ G_{3t+a}=(2+b_{a-3h})C-1-Q_{2t+a}+W_v+V_y .
+\]
+Both rows use the same integer norm quotient. The construction proves their binarity even though reversing just the coefficient word of \(F\) would give different equations. The declared signed reads retain the constants at \(2h=a\) and \(3h=a\). [Exact real and reflected rows](../lean/ReflectedRows26.lean)
+
+**Endpoint.** R24 gives \(3a\le t\). At \(t=3a\), R25 gives \(P_{2a}=P_{t-a}=0\). The short inverse at \(t,t+a\) reads \(-u,2u\), so \(Q_{2t}=b_{2t}-u^2\) is an integer strictly between \(-1\) and 1. Hence \(b_{2t}=u^2\). The two actual contributions \(b_{2t},u b_{t+a}\) at \(2t+a\) then give \(0<Q_{2t+a}=b_{2t+a}+2u^2\le1\). The quotient pair is \((0,1)\). [Endpoint statement](../lean/BandExclusion26.lean)
+
+For \(j<3a\) the early inverse expansion gives \(J_k\ge-1,\ W_j\ge0,\ V_y\ge-2\). The real endpoints give \(b_j=b_v=b_{v-t}=0\). At \(v\) the integer
+\[
+ J_v=-\tau_v+2\tau_j-b_{j-a}-b_{j-2a}
+\]
+is at most 2. Equality would force \(\tau_j=1\) and zeroes at \(j-a,j-2a\). At \(j\) the shorter inverse then gives \(J_j=-1\), hence \(b_{t+j}=u\). Choose \(p>0\) a unit of \(P\) contributing \(b_{j-p}=1\) to \(\tau_j\), possible because \(j<t\). The hole at \(j-a\) excludes \(p=a\); R23's unit gap yields \(p\ge2a\). Thus \(0\le e=j-p<a\), and reflected saturation gives \(b_{t+e+p}=0\). These are opposite values at the very same position. Consequently \(J_v\le1\) and integer \(W_v=b_{t+v}-(1-u)J_v\) is nonnegative. At the endpoint the first norm row forces \(C\ge0\); the second excludes \(C\ge3\). The known quartic restriction rules out \(0,1,2\). This proves \(3a<t\). [Saturation](../lean/SaturatedRead26.lean) · [Root comparison](../lean/BandExclusion26.lean)
+
+**Wide shift.** Put \(t=3a+x,\ 0<x<a\). For \(h>x\) we still have \(j,k<3a\). If no unit lies in \((2a,2a+x]\), let \(z=P_{2a}\) and \(E=b_{a+x}+(2z-1)b_x\). Algebraic division with the unchanged low mask yields the two inverse reads \(1-u+E,\,2u-1-E\). The early bits and adjacent row give \(E\in\{-1,0,1\}\). The two quotient pairs are \((0,1)\) for \(E=-1\), \((1,0)\) otherwise. For \((1,0)\) the first norm row also allows \(C=-1\). This requires \(u>1/2,\ J_k=-1\). The two actual saturated rows then give \(W_v,V_y\le1\), contradicting the second norm row. All other possibilities fall under the same bounds used at the endpoint. Thus a true unit \(p\) must satisfy \(2a<p\le2a+x\). R25's hole at \(t-a\) makes the upper inequality strict. The R23 unit witness gives \(b_{p-2a}=1\); uniqueness in \([2a,3a)\) forces \(P_{2a}=0\). [Inverse pairs](../lean/BandValues26.lean) · [Wide-shift theorem](../lean/StrictQuartic26.lean)
+
+**Contact \(h=x\).** Suppose \(P_{2a}=1\). The prefix obstruction and the first-deviation lemma give \(P_{3a}=0\) throughout \(3a<t<4a\) when \(P_{2a}=1\). Indeed if all four starting multiples are present, an earliest discrepancy below \(4a\) could only add a unit, which reciprocal contact excludes. Applying this on the long side gives agreement through short position \(t\). The reciprocal mask is the same. At \(t=4a\) the old hole at \(t-a\) already excludes the fourth occupied multiple. [Raw mask theorem](../lean/OriginalGrid26.lean)
+
+Here \(j=3a,v=4a,k=3a-x\). We get \(Q_{2t}=1,Q_{2t+a}=0\) since \(E=b_{a+x}+b_x\in[0,1]\). The direct inverse reads give \(U_j=1,\ U_v\ge-2,\ J_k=b_k-b_{k-a}\in[-1,1]\). For \(U_j\), the ordinary mass at \(2a\) is 1 and at \(3a\) is 0. For \(U_v\), the first nontruncated fourth-order correction is \(-b_0=-1\); the other possible negative contribution is at least \(-\tau_v\ge-1\). Integer \(W_j=b_{t+j}-(1-u)\) must be zero. The first norm row now bounds \(-1\le C\le2\). At \(C=-1\), \(J_k=-1\), \(u>1/2\), and the estimate on \(U_v\) gives \(W_v\le1\). The old bound \(V_y\le1\) still applies because \(k<3a\). The second row is then negative. This proves \(P_{2a}=0\) at contact. Combining contact with the wide shift proves \(P_{2a}=1\Rightarrow h<x\) throughout the open band. [Contact reads](../lean/ContactReads26.lean) · [Contact proof](../lean/ContactBand26.lean) · [Original real-factor interface](../lean/OriginalBand26.lean)

@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.36,
+  "key": "65f05e6f119b33f8838de9d652c74b743caf2979a52dacc63899257f37331175",
+  "limit_bytes": 6542163968,
+  "memory_after": [
+    68304142336,
+    36622008320,
+    15078957056
+  ],
+  "memory_before": [
+    68304142336,
+    36478164992,
+    15132098560
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36478242816,
+    15132098560
+  ],
+  "module": "FirstLoss26",
+  "output": "12bb96d7c8f90ef004d3742b261b4ab9f0ef900a185e98a86e10f3e6527ed4bd",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 264794112,
+  "source": "3e0be88d985285014df81e9ac6dac4f1566d4d480e55642261f6ce4beb424ce8"
+}

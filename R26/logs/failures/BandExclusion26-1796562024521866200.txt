@@ -1,0 +1,15 @@
+<R26>\lean\BandExclusion26.lean:56:9: error: unknown identifier 'B.coeff'
+<R26>\lean\BandExclusion26.lean:56:35: error: unknown identifier 'B.coeff'
+<R26>\lean\BandExclusion26.lean:57:13: error: unknown identifier 'H.inverse_pair'
+<R26>\lean\BandExclusion26.lean:54:89: error: unsolved goals
+A : Poly
+t a e h : ℕ
+place : t = 3 * a + e
+small : e < a
+dim : natDegree A = t + (t + h)
+over : e < h
+deg : (minpoly ℤ (coeff A t)).natDegree = 4
+gap : ∀ p ∈ units A, 2 * a < p → 2 * a + e < p
+z : ℤ := coeff (unitMask A) (2 * a)
+E : ℝ := sorryAx ℝ true + (2 * ↑z - 1) * sorryAx ℝ true
+⊢ False

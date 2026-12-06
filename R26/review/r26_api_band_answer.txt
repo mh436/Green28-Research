@@ -1,0 +1,42 @@
+**On the boundary \(h=x\), one must have \(P_{2a}=0\).** Suppose instead \(p=2a\), so the given reads have \(m=1,\ l=0\). We have \(0<u<1\) from \(b_t,b_{t+a}\) and irrationality. Also \(C,N\in\mathbb Z\): the roots of the monic \(A\) are roots of the monic integral \(F\), so its coefficients and thus \(u\) are algebraic integers.
+
+Put \(z=X^a,\ q=P_{3a}\), and write \(P=1+z+z^2+qz^3+S\), where \(S\) is nonnegative and supported above \(3a\). Multiplication gives
+\[
+P^{-1}\equiv 1-z+(1-q)z^3+(2q-1)z^4-S\pmod{X^{4a+1}}.
+\]
+Let \(H=B/P\), so \(Q=B+uX^tH\) and \(J=H+uX^tB/P^2\). For \(0\le r\le v=4a\), we have \(r-t<a\), giving
+\[
+Q_r=b_r+u b_{r-t}\in\{0,1\},\qquad J_r=H_r+u b_{r-t}.
+\]
+Indeed \(Q_r\) is integral and this sum is between zero and \(f_r\). Negative subscripts read zero throughout.
+
+The unit rows give \(b_a=b_{2a}=0\). At \(j=3a\) we therefore have \(J_j=H_j=b_j+1-q\). Actual convolution gives
+\[
+1\ge f_{t+j}\ge b_{t+j}+u b_j+b_{t+a}+q b_t=Q_{t+j}+q .
+\]
+Since \(Q_{t+j}=b_{t+j}+uH_j\ge0\), strictly positive for \(q=0\), integrality forces \(Q_{t+j}=1-q\). Thus the exact boundary correction is **\(W_j=-b_j\)**. Also \(J_k=b_k-b_{k-a}\le1\) since \(2a<k<3a\). Nonnegativity of \(g_{3t}\) now gives \(C\le1-b_j+J_k\le2\), hence \(C\le-1\). The \(g_{3t+a}\) read requires
+\[
+W_v+V_y\ \ge\ 1-(2+b_{a-3x})C\ \ge\ 3. \tag{1}
+\]
+
+Set \(\alpha=b_{v-t}=b_{a-x}\), \(n=Q_v\), and \(D_r=(SB)_r\ge0\). The inverse expansion and the actual row at \(v\) give
+\[
+J_v=n-b_j+2q-1-D_v,\qquad n+b_j+D_v\le1 .
+\]
+In particular \(J_v\ge-2\). If \(\alpha=1\), then \(n=b_v+u\alpha=1\), forcing \(b_j=D_v=0\) and \(J_v=2q\). At \(y=4a-x\) the expansion gives
+\[
+J_y=Q_y-b_k+(1-q)\alpha-D_y.
+\]
+Since \(K_{y-t}=b_{y-t}\ge0\) (including \(y-t=a-2x<0\) by zero extension), we obtain \(V_y\le1+\alpha\).
+
+Retaining the shift because \(v>t\), we have
+\[
+W_v=b_{t+v}-(1-u)J_v-u^2\alpha\in\mathbb Z .
+\]
+If \(\alpha=1\), then \(J_v=2q\ge0\), so \(W_v\le1-u^2<1\); consequently \(W_v+V_y\le2\), contrary to (1). Thus \(\alpha=0\). Now \(V_y\le1\) and \(W_v\le1+2(1-u)=3-2u<3\), so \(W_v\le2\). Equality throughout (1) is necessary, forcing \(C=-1\) and \(W_v=2\), hence \(u\le1/2\).
+
+But the minimal polynomial then gives
+\[
+0<-N=u+u^2(1-u+u^2)\le u+u^2<1,
+\]
+contradicting \(N\in\mathbb Z\). This excludes both \(P_{3a}\) branches for \(p=2a\).

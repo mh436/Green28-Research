@@ -1,0 +1,62 @@
+<R26>\lean\NormSpectrum26.lean:50:23: error: unexpected token '('; expected ']'
+<R26>\lean\NormSpectrum26.lean:49:74: error: linarith failed to find a contradiction
+case a
+A B : Poly
+r a : ℕ
+G : Grid A B r a
+s : ℕ
+m D : ℤ[X]
+H : Side A B r s 0 m (unitMask A) D
+tr : m.coeff 3 = -1
+two : coeff (unitMask A) (2 * a) = 1
+P : ZPoly := unitMask A
+M : ZPoly := P ^ 3 * D
+long : 3 * a < r
+ap : a ≠ 0
+L : ℤ[X]
+shape : unitMask A - 1 = X ^ a + X ^ (2 * a) + X ^ (3 * a) * L
+l0 : L.coeff 0 = coeff (unitMask A) (3 * a)
+un : coeff A (2 * a) = 1
+ba : coeff B a = 0
+b2 : coeff B (2 * a) = 0
+low : ∀ j < r, coeff B j = ↑(coeff M j)
+m0 : coeff M 0 = 1
+ma : coeff M a = 0
+m2 : coeff M (2 * a) = 0
+nz : 0 ≤ coeff ((P - 1) * M) (4 * a)
+nn : 0 ≤ shifted (P ^ 2 * D) r (4 * a)
+row : coeff B (4 * a) = ↑(coeff M (4 * a)) + (1 - coeff A r) * ↑(shifted (P ^ 2 * D) r (4 * a))
+a✝ : ↑(coeff M (4 * a)) > 1
+⊢ False
+failed
+<R26>\lean\NormSpectrum26.lean:11:50: error: unsolved goals
+case intro.intro
+A B : Poly
+r a : ℕ
+G : Grid A B r a
+s : ℕ
+m D : ℤ[X]
+H : Side A B r s 0 m (unitMask A) D
+tr : m.coeff 3 = -1
+two : coeff (unitMask A) (2 * a) = 1
+P : ZPoly := unitMask A
+M : ZPoly := P ^ 3 * D
+long : 3 * a < r
+ap : a ≠ 0
+L : ℤ[X]
+shape : unitMask A - 1 = X ^ a + X ^ (2 * a) + X ^ (3 * a) * L
+l0 : L.coeff 0 = coeff (unitMask A) (3 * a)
+un : coeff A (2 * a) = 1
+ba : coeff B a = 0
+b2 : coeff B (2 * a) = 0
+low : ∀ j < r, coeff B j = ↑(coeff M j)
+m0 : coeff M 0 = 1
+ma : coeff M a = 0
+m2 : coeff M (2 * a) = 0
+nz : 0 ≤ coeff ((P - 1) * M) (4 * a)
+nn : 0 ≤ shifted (P ^ 2 * D) r (4 * a)
+row : coeff B (4 * a) = ↑(coeff M (4 * a)) + (1 - coeff A r) * ↑(shifted (P ^ 2 * D) r (4 * a))
+mm : coeff M (4 * a) ≤ 1
+⊢ D.coeff (4 * a) ≤ 12 * coeff (unitMask A) (3 * a) - 8
+<R26>\lean\NormSpectrum26.lean:92:16: error: expected type must not contain free or meta variables
+  0 < (3, -D.coeff (4 * a)).1

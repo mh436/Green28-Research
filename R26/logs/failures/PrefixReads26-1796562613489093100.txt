@@ -1,0 +1,22 @@
+<R26>\lean\PrefixReads26.lean:32:54: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  b - 2*c ≥ 0
+  b + c - d ≥ 0
+  4*b - d ≤ 0
+where
+ b := ↑t
+ c := ↑a
+ d := i
+<R26>\lean\PrefixReads26.lean:40:55: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  b ≥ 0
+  b - c ≥ 0
+  b - 2*d ≥ 0
+  4*b - c ≤ 0
+where
+ b := ↑t
+ c := i
+ d := ↑a

@@ -1,0 +1,2 @@
+<R26>\lean\PrefixExclusion26.lean:60:7: warning: unused variable `dep`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

@@ -1,0 +1,17 @@
+{
+  "allowance_at_r26_start_usd": "8.941208",
+  "balance_checkpoint_usd": "15.00",
+  "billing_basis": "Estimated from returned usage. Reviewer ledger includes one completed answer and one answer capped at the output limit. Final platform debit unverified.",
+  "new_allowance_at_checkpoint_usd": "13.57",
+  "r25_estimate_since_balance_checkpoint_usd": "4.628792",
+  "remaining_estimate_at_checkpoint_usd": "4.440720",
+  "research_side_estimated_usd": "0.000000",
+  "research_side_new_paid_calls": 0,
+  "review_side_complete_answers": 1,
+  "review_side_partial_answers": 1,
+  "review_side_prior_pending_usd": "1.43",
+  "review_side_returned_answers": 2,
+  "review_side_returned_usage_estimate_usd": "4.500488",
+  "round": "R26",
+  "source": "review/Green28-R26-API-receipt.json"
+}

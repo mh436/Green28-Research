@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.781,
+  "key": "8033208a5b8ea480b1988f2fcaf8aa0e74b7f10f473339c4693f03d31af2495b",
+  "limit_bytes": 6414598144,
+  "memory_after": [
+    68304142336,
+    36576505856,
+    14893834240
+  ],
+  "memory_before": [
+    68304142336,
+    36632756224,
+    15061577728
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36452413440,
+    15004532736
+  ],
+  "module": "NormSpectrum26",
+  "output": "cd8d09a25fe72b6b858bd44a4a728a2513d18c0196303a83ec80c59449a917e9",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 283791360,
+  "source": "63849ca2e97fc70c18d824c5d215c81bcfbf925c237a07c3b423de65aebb5015"
+}

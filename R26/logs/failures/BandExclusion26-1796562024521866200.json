@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 20.047,
+  "key": "30b7f58067c88d3185b4b5fbe26c7dd980dc831aca175077a6eb7422a45acf7c",
+  "limit_bytes": 6377869312,
+  "memory_after": [
+    68304142336,
+    36626841600,
+    15056080896
+  ],
+  "memory_before": [
+    68304142336,
+    36519837696,
+    14967803904
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36519919616,
+    14967803904
+  ],
+  "module": "BandExclusion26",
+  "output": "8f7bfa53fffc89402d29acf4d1c835f82aac8b7b2d31ab88e869aeb2889cd35a",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 274657280,
+  "source": "a085c0a65c98f2250fdc7e4fc63186461ea10d454c0c77068fde23897dce9270"
+}

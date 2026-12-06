@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 20.532,
+  "key": "41066c617ce4f5cd485ac4d03aee3c47d67bd8644e317781bfe549814359d899",
+  "limit_bytes": 6484795392,
+  "memory_after": [
+    68304142336,
+    36750974976,
+    15242592256
+  ],
+  "memory_before": [
+    68304142336,
+    36597551104,
+    15074729984
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36597493760,
+    15074664448
+  ],
+  "module": "SaturatedRead26",
+  "output": "2beabf101a397e202aa5489a6a170fcd1080ff0519b53ee63e05fcfa9615021f",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 265416704,
+  "source": "af045b460dff4e332dcd0f6cdfbed0963baac2301cad99f6cd37bf68ea53f637"
+}

@@ -1,0 +1,27 @@
+# Scope, sources and attribution as of 6 December 2026
+
+## Increment against the fixed parent
+
+| Quantity in the same factorization | Public R25 | R26 research candidate |
+|---|---|---|
+| Different strict values in the opposite factor when one position is fractional | At least \(\max(9,3n-5)\) | At least \(\max(10,3n-5)\). The numerical increase occurs exactly at \(n=4\). |
+| Position of the quartic coefficient on its shorter side | \(3a\le t\), with a hole at \(t-a\) | \(3a<t\). The mask already departs from its geometric prefix by degree \(t\). |
+| Next open band \(3a<t=3a+x<4a\) | Hole at \(t-a\); a missing unit at \(2a\) forces at least ten values | If \(P_{2a}=1\), then \(h=s-t<x\). If \(h>x\), an actual unit lies strictly between \(2a\) and \(2a+x\), with cofactor value one at the translated position. |
+| First missing unit in a hypothetical quartic nine-value branch | Four grid columns and prior value counts | The loss gives a previously absent quadratic leading coefficient, and one step later a cubic leading coefficient at least eight. These witnesses exclude the entire branch. |
+
+The R25 inequality already gives ten at degree five and at least thirteen at degree six. The new proof supplies the missing fourth-degree case at arbitrary polynomial degrees. The count concerns distinct values even when many positions have the same value. No distribution or polynomial realizing equality is known from this research. [R25 theorem](https://github.com/mh436/Green28-Research/blob/35d7fbce23c28cb15bcd6e0222672bee26c4a5ee/R25/lean/OriginalSpectrum25.lean) · [R25 review record](review/Green28-R25-independent-review.json)
+
+## External comparison
+
+- The original MathOverflow discussion specifies monic nonnegative **real** factors and arbitrary binary product support. It notes the interval-support and reciprocal-product cases and reports bounded-degree searches. A reciprocal **unit mask** of a factor with a single fractional coefficient does not supply a reciprocal product. [MathOverflow question and subsequent report](https://mathoverflow.net/questions/339137/why-do-polynomials-with-coefficients-0-1-like-to-have-only-factors-with-0-1)
+- Ghidelli studies a particular trinomial factor; Hare's computational study uses bounded-degree coefficient patterns. The Hexagon v2 preprint treats trinomial factors with arbitrary exponents. R26 permits an arbitrary number of unit coefficients in the factor with one fractional position. The proof uses these actual unit positions and puts no upper bound on product degree. [Ghidelli](https://arxiv.org/abs/2209.09843) · [Hare](https://arxiv.org/abs/2307.07363) · [Hexagon trinomial preprint](https://hexagonmath.org/2611.00674v2)
+- Hasanbegović gives structural and separated-block criteria. In particular the two-block result assumes a binary product assembled with a gap and a fair lower block. The hypotheses here place the single fractional coefficient in a *factor*, with unrestricted product support. [Hasanbegović preprint](https://arxiv.org/abs/2611.14596)
+- A 3 December preprint indexed as **aiXiv 2612.01362** reports that one submaximal atom on one side requires at least six submaximal atoms on the other. Its indexed statement also constrains a subset sum. Counting positions permits repeated weights. It supplies neither the ten distinct values nor their algebraic-degree dependence in the indexed statement. A 4 December item, aiXiv 2612.01977, gives a support-cut criterion ending in symmetry. These comparisons use indexed claims; the underlying proofs have not been independently audited here. [Indexed statements](https://aixiv.online/problems/unfair-0-1-polynomial-conjecture) · [Support-cut record](https://aixiv.online/abs/2612.01977)
+
+Search terms included the conjecture name with “single fractional coefficient”, “distinct fractional values”, “quartic” and “submaximal atoms”. The closest established project result is R25. No reviewed source supplied the two missing-unit tags with the quantifiers of the new theorem. Priority outside the project and independent mathematical peer review remain open.
+
+## Contributions and verification levels
+
+The reviewer supplied the endpoint swap, the saturated-row argument, the wide-shift argument, the fourth norm read, and a proof excluding complete progression masks through the long position. The reviewer also supplied candidate prefix classifications, parity comparisons, a contact proof from a complete paid response and a modulo-three proof finished by the reviewer after a partial response. The research-side Lean proof of the contact uses the already-proved short-prefix obstruction to remove one of the two mask bits. The local candidate includes the dated handoff and the two returned texts. [Reviewer's initial proof](review/Green28-R26-quartic-endpoint.txt) · [Cloud review](review/Green28-R26-cloud-results.txt) · [Full-prefix argument](review/Green28-R26-grid-exclusion.txt)
+
+The research-side contributions include the one-step inverse update through \(t+a\) from agreement through \(t\), the signed first-loss correction in the inverse cube, its bound across the fractional-position crossing, and the unconditional ten-value conclusion. They also include the Lean implementations, arithmetic controls and local restoration. The reviewer’s alternative classification and modulo-three route are archived as paper arguments. R26 has research-side kernel and reproducibility records; the independent-review JSON in this package covers its **R25 parent**. Publication remains with the project reviewer.

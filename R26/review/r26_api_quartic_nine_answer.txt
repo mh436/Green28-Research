@@ -1,0 +1,18 @@
+**Two-index obstruction.** For either stated mask, at least one of the short-side coefficients \(b_{4t},b_{4t+a}\) has \(u^2\)-coordinate congruent to \(2\bmod 3\). This forces a tenth strictly fractional value.
+
+**Proof.** Work with \(r=t\), write \(f_n=[X^n]F\), and take negative-index coefficients as zero. Formal division gives
+\[
+b_n=\sum_{k=0}^{\lfloor n/t\rfloor}(-u)^k[X^{n-kt}]\frac{F}{P^{k+1}},
+\tag{1}
+\]
+with integral scalar coefficients. The mask hypothesis gives \(P^{-1}\equiv 1-X^a\bmod X^s\). Cubing in characteristic three therefore yields
+\[
+[X^h]\frac{F}{P^3}\equiv f_h-f_{h-3a}\pmod 3\qquad(0\le h<3s).
+\tag{2}
+\]
+
+We first record the forced digits. Since \(0\le b_i\le f_i\le1\) and \(b_i\) is integral for \(i<t\), the contribution \(u b_0=u\) at \(f_t\) rules out any positive \(P_i b_{t-i}\) with \(i>0\). Thus \(b_t=1-u\), and \(b_{t-\ell a}=0\) for every \(\ell\ge1\), by the complete grid through degree \(t\). Below \(t\) only that grid contributes, so also \(f_{t-\ell a}=0\). For \(0\le j\le3\) we have \(f_{ja}=f_{t+ja}=1\) since \(P_{ja}=1\) and \(b_0,b_t>0\). Moreover, (1) gives \(b_{t+a}\in\mathbb Z+u\) because \([X^a]F/P^2=f_a-2f_0=-1\). Hence \(b_{t+a}=u\), and the shifted \(u\)-term forces \(f_{2t}=f_{2t+a}=1\).
+
+Let \(q(b)\) denote the \(u^2\)-coordinate in the power basis. We have \(t>3a\), since equality contradicts \(P_{t-a}=0\). Thus at \(3t+ja\), \(0\le j\le3\), (1) is at most cubic. Its cubic coefficients \(-[X^{ja}]F(1-X^a)^4\) are respectively \((-1,3,-3,1)\), while by (2) the \(q\)-coordinates are congruent to
+\[
+f_{t+ja}-f_{t+(j-3)a},\qqu

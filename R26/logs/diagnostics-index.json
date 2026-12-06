@@ -1,0 +1,37 @@
+{
+  "BandExclusion26-1796562024521866200": {
+    "portable_sha256": "ca7144292746deda97130aab9e7e6fd757259133ecb63d944509fa2f2f87d561",
+    "raw_bytes": 851,
+    "raw_sha256": "8f7bfa53fffc89402d29acf4d1c835f82aac8b7b2d31ab88e869aeb2889cd35a"
+  },
+  "FirstLoss26-1796563115642081000": {
+    "portable_sha256": "8ac791264161ac33bfb3477d1bc1c209e5c592ac05ba1ef7f67f8f18bc7d1f0d",
+    "raw_bytes": 1807,
+    "raw_sha256": "12bb96d7c8f90ef004d3742b261b4ab9f0ef900a185e98a86e10f3e6527ed4bd"
+  },
+  "FourthNorm26-1796562169239202400": {
+    "portable_sha256": "0e46c65992387316fdb2e3fe0bcf211ee133ddf091dc3067c63233c9fb6f4cea",
+    "raw_bytes": 703,
+    "raw_sha256": "454b2dc8bb94f7e171af81ec492fa5e90701d86f0b62ab56af8233262b88f2f7"
+  },
+  "NormSpectrum26-1796562279653253000": {
+    "portable_sha256": "a23d7d4b1d590dfc38e620535c88e15caed24a758b27f2a6bccd1b6f680839fc",
+    "raw_bytes": 2164,
+    "raw_sha256": "cd8d09a25fe72b6b858bd44a4a728a2513d18c0196303a83ec80c59449a917e9"
+  },
+  "PrefixExclusion26-1796562702079050600": {
+    "portable_sha256": "c45e35da3454235213a3905939a041ae1466f29c745587bd80e7a8ee34010374",
+    "raw_bytes": 213,
+    "raw_sha256": "2d6387de2485e1372abfc6cfa2929f8004613780aea25fdb5b7763c2263bc888"
+  },
+  "PrefixReads26-1796562613489093100": {
+    "portable_sha256": "8416fa516beed27f0e68c33e2ccd186d89ca5ce90e6896d5396c3243954e19a8",
+    "raw_bytes": 590,
+    "raw_sha256": "1ea69103f1c4e68213e34afaea5bd47d8c6c6db6db6f8f794cdacd047c807c41"
+  },
+  "SaturatedRead26-1796561831566380800": {
+    "portable_sha256": "7e53863acbd34bf7872d79eadacf6807725eb62c9977ceb7fd2fd2699ae5ff5b",
+    "raw_bytes": 1095,
+    "raw_sha256": "2beabf101a397e202aa5489a6a170fcd1080ff0519b53ee63e05fcfa9615021f"
+  }
+}

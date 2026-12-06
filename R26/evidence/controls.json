@@ -1,0 +1,70 @@
+{
+  "adjacent_quotients": {
+    "admissible": {
+      "E=-1, pair=0,1": 68,
+      "E=0, pair=1,0": 48,
+      "E=1, pair=1,0": 95
+    },
+    "unique_rational_probes": 95
+  },
+  "exhaustive_loss_boundary": {
+    "local_boundary_assignments": 2720,
+    "with_relaxed_negative_edge_mass": 1360
+  },
+  "first_missing": {
+    "counts": {
+      "above": 420,
+      "below": 700,
+      "contact": 140,
+      "words": 1260
+    },
+    "largest_fourth_read": -8,
+    "sharp_local_example": {
+      "a": 1,
+      "cubic_lead": 8,
+      "i": 4,
+      "mass": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "quadratic_lead": 2,
+      "r": 5,
+      "units": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "inverse_update": {
+    "exact_coefficients": 15050,
+    "first_index_outside_guarantee": {
+      "a": 1,
+      "actual": -3,
+      "index": 5,
+      "t": 3,
+      "truncated_claim": -2
+    }
+  },
+  "signed_flip": {
+    "deleted_slot_control": {
+      "a": 3,
+      "actual": 5,
+      "after_deleting_third_slot": 7,
+      "c": -2,
+      "h": 1,
+      "t": 9
+    },
+    "rows": {
+      "2h=a": 80,
+      "3h=a": 36,
+      "h=x": 112,
+      "signed_rows": 2976
+    }
+  }
+}

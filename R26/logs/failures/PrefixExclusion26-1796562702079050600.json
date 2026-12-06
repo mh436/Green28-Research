@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 20.078,
+  "key": "0b5cd16b3b70059172de5f9ff43ce52adf3fbf9bc6cca761d3ae3b396aad7d63",
+  "limit_bytes": 6521520128,
+  "memory_after": [
+    68304142336,
+    36608868352,
+    15077924864
+  ],
+  "memory_before": [
+    68304142336,
+    36649099264,
+    15206694912
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36469485568,
+    15111454720
+  ],
+  "module": "PrefixExclusion26",
+  "output": "2d6387de2485e1372abfc6cfa2929f8004613780aea25fdb5b7763c2263bc888",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 290729984,
+  "source": "607d9cdc96323c70358f80e0cbf99643994e7606892be9ad53b06088b685e377"
+}
