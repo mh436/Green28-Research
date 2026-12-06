@@ -1,6 +1,6 @@
 # Reproducing R17
 
-The self-contained review ZIP and the one-commit Git bundle provide two entry points. The latter requires the R16 parent `23e09ec84e5d408fcccb34a28262c1966d99e6f0`. Each file has a SHA-256 sidecar. Extract the ZIP and open its Green28-R17 directory, or start in a disposable clone containing that parent and run:
+The self-contained review ZIP and the Git bundle provide two entry points. The published bundle includes the research candidate and a release correction for clean, optional Lean builds. The latter requires the R16 parent `23e09ec84e5d408fcccb34a28262c1966d99e6f0`. Each file has a SHA-256 sidecar. Extract the ZIP and open its Green28-R17 directory, or start in a disposable clone containing that parent and run:
 
 ~~~sh
 git bundle verify ../Green28-R17.bundle
@@ -26,7 +26,7 @@ The main mathematical entry points are in lean/SparseFractions.lean, lean/Double
 
 ## Targeted independent kernel work
 
-R17 uses the fixed Windows Lean 4.12.0 compiler, pinned dependencies and the R16 project objects listed in logs/verification.json. In a clean checkout, copy scripts/site.example.json to site.json and set the compiler, Lake package directory, R16 Git history and verified object directories. Paths in the site file are resolved from the directory in which the command runs. The included guard has the same SHA-256 and Windows global lock name as the shared research installation. A complete first-time network installation of all previous rounds is outside the tested replay.
+R17 uses the fixed Windows Lean 4.12.0 compiler, pinned dependencies and the R16 project objects listed in logs/verification.json. In a clean checkout, copy scripts/site.example.json to site.json and set the compiler, Lake package directory, R16 Git history and verified object directories. Paths in the site file are resolved from the directory in which the command runs. The driver identifies a previous failed build by both its module name and its input digest. This lets a clean checkout load the pinned Fin source under its successful project module name. The included guard has the same SHA-256 and Windows global lock name as the shared research installation. A complete first-time network installation of all previous rounds is outside the tested replay.
 
 ~~~sh
 python -B scripts/check.py --config site.json AuditR17
@@ -40,4 +40,4 @@ The recorded Windows interpreter is Python 3.12.14 with zlib 1.3.2. The project 
 
 The plain Python transcripts reproduce the proof from stored certificates. New discovery can use Z3 and PySAT plus a CaDiCaL executable with textual LRAT output. scripts/sectors.py accepts the public R16 directory (including its seed certificates), the local third-party Python library directory, the CaDiCaL executable and optional pairs such as 4,8. It skips already stored certificates. To experiment, use a separate checkout. A fresh solver may find different witnesses. scripts/frontier.py can likewise generate new integer gaps or dual witnesses with its explicit --generate-with-z3 option.
 
-After freeze and packaging, scripts/candidate.py --parent-repo PATH creates the single incremental commit in an isolated local object directory, verifies the bundle, restores it into another temporary checkout, byte-compares its files, reruns the complete seventeen-position frontier, and repacks the review ZIP. Both restored checks disable site packages. The Git bundle contains R17 source, certificates, and records. The optional private site settings, dependency caches, raw local-path diagnostics and compiled objects remain on the research machine. All ordinary review commands operate offline.
+For assembling a new local research candidate after freeze and packaging, scripts/candidate.py --parent-repo PATH creates the single incremental commit in an isolated local object directory, verifies the bundle, restores it into another temporary checkout, byte-compares its files, reruns the complete seventeen-position frontier, and repacks the review ZIP. Both restored checks disable site packages. The Git bundle contains R17 source, certificates, and records. The optional private site settings, dependency caches, raw local-path diagnostics and compiled objects remain on the research machine. All ordinary review commands operate offline.

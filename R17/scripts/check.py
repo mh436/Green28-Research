@@ -70,12 +70,12 @@ def run(site,targets):
     for t in targets:visit(t)
     prev.update(reused);save(cachelog,prev);save(runlog/"history-latest.json",reused)
     pending=[]
-    failed_keys={d["key"] for p in (ROOT/"logs/failures").glob("*.json")
+    failed_inputs={(d["module"],d["key"]) for p in (ROOT/"logs/failures").glob("*.json")
                  for d in [json.loads(p.read_bytes())]}
     for n in order:
         path=runlog/(n+".json");oo=out/Path(*n.split(".")).with_suffix(".olean");raw=runlog/(n+".txt");r=json.loads(path.read_bytes()) if path.exists() else {}
         if r.get("key")==keys[n] and oo.is_file() and raw.is_file() and digest(oo.read_bytes())==r["object"] and digest(raw.read_bytes())==r["output"]:continue
-        require(keys[n] not in failed_keys,"Previously failed unchanged input; correct "+n+" before another compiler call")
+        require((n,keys[n]) not in failed_inputs,"Previously failed unchanged input; correct "+n+" before another compiler call")
         pending.append(n)
     if not pending:print("Existing records agree; no compiler started.");return
     env=dict(os.environ,LEAN_PATH=os.pathsep.join(map(str,[out,*cache,*libs])),LEAN_NUM_THREADS="1")
