@@ -1,0 +1,194 @@
+{
+  "field": "u^4-u^3+u^2-3u+1=0, 0<u<1/2",
+  "units": [
+    0,
+    2,
+    15,
+    17
+  ],
+  "t": 7,
+  "scope": "Actual forward binary convolution through the indicated degree; degrees of subsequent cofactors unrestricted, B(0)=1.",
+  "rows": [
+    {
+      "j": 1,
+      "incoming": 1,
+      "branches": {
+        "free": 1
+      },
+      "outgoing": 2
+    },
+    {
+      "j": 2,
+      "incoming": 2,
+      "branches": {
+        "forced": 2
+      },
+      "outgoing": 2
+    },
+    {
+      "j": 3,
+      "incoming": 2,
+      "branches": {
+        "free": 1,
+        "forced": 1
+      },
+      "outgoing": 3
+    },
+    {
+      "j": 4,
+      "incoming": 3,
+      "branches": {
+        "free": 3
+      },
+      "outgoing": 6
+    },
+    {
+      "j": 5,
+      "incoming": 6,
+      "branches": {
+        "free": 4,
+        "forced": 2
+      },
+      "outgoing": 10
+    },
+    {
+      "j": 6,
+      "incoming": 10,
+      "branches": {
+        "free": 5,
+        "forced": 5
+      },
+      "outgoing": 15
+    },
+    {
+      "j": 7,
+      "incoming": 15,
+      "branches": {
+        "forced": 9,
+        "oversaturated": 6
+      },
+      "outgoing": 9
+    },
+    {
+      "j": 8,
+      "incoming": 9,
+      "branches": {
+        "free": 4,
+        "forced": 4,
+        "oversaturated": 1
+      },
+      "outgoing": 12
+    },
+    {
+      "j": 9,
+      "incoming": 12,
+      "branches": {
+        "forced": 12
+      },
+      "outgoing": 12
+    },
+    {
+      "j": 10,
+      "incoming": 12,
+      "branches": {
+        "free": 3,
+        "forced": 7,
+        "oversaturated": 2
+      },
+      "outgoing": 13
+    },
+    {
+      "j": 11,
+      "incoming": 13,
+      "branches": {
+        "forced": 13
+      },
+      "outgoing": 13
+    },
+    {
+      "j": 12,
+      "incoming": 13,
+      "branches": {
+        "free": 5,
+        "forced": 8
+      },
+      "outgoing": 18
+    },
+    {
+      "j": 13,
+      "incoming": 18,
+      "branches": {
+        "forced": 18
+      },
+      "outgoing": 18
+    },
+    {
+      "j": 14,
+      "incoming": 18,
+      "branches": {
+        "forced": 13,
+        "oversaturated": 5
+      },
+      "outgoing": 13
+    },
+    {
+      "j": 15,
+      "incoming": 13,
+      "branches": {
+        "oversaturated": 10,
+        "forced": 3
+      },
+      "outgoing": 3
+    },
+    {
+      "j": 16,
+      "incoming": 3,
+      "branches": {
+        "forced": 3
+      },
+      "outgoing": 3
+    },
+    {
+      "j": 17,
+      "incoming": 3,
+      "branches": {
+        "forced": 1,
+        "oversaturated": 2
+      },
+      "outgoing": 1
+    },
+    {
+      "j": 18,
+      "incoming": 1,
+      "branches": {
+        "forced": 1
+      },
+      "outgoing": 1
+    },
+    {
+      "j": 19,
+      "incoming": 1,
+      "branches": {
+        "free": 1
+      },
+      "outgoing": 2
+    },
+    {
+      "j": 20,
+      "incoming": 2,
+      "branches": {
+        "forced": 2
+      },
+      "outgoing": 2
+    },
+    {
+      "j": 21,
+      "incoming": 2,
+      "branches": {
+        "oversaturated": 2
+      },
+      "outgoing": 0
+    }
+  ],
+  "remaining": 0
+}

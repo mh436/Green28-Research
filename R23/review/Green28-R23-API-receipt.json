@@ -1,0 +1,71 @@
+{
+  "round": "R23 review handoff",
+  "as_of_hong_kong_date": "2026-12-06",
+  "base_tag": "r22",
+  "source": "https://github.com/mh436/Green28-Research/releases/tag/r22",
+  "desktop_model_override_sent": false,
+  "desktop_research_effort_observed": "max",
+  "paid_api_requested": {
+    "model": "gpt-6.2-astra",
+    "mode": "pro",
+    "effort": "max",
+    "nominal_output_tokens_per_request": 40000
+  },
+  "billing_scope": "Estimates calculated from returned aggregate usage at standard token prices. Historical and unresolved API reservations are estimates, not confirmed charges. The remaining actual grant and its expiry are not exposed in this ledger.",
+  "complete_answers": 2,
+  "new_received_estimated_usd": "7.087872",
+  "project_usage_estimated_usd": "70.292304",
+  "all_project_reservations_usd": "1.43",
+  "budget_usd": 80,
+  "available_against_project_cap_usd": "8.277696",
+  "items": [
+    {
+      "topic": "overlap",
+      "status": "accounted",
+      "prompt": {
+        "name": "r23_api_overlap_prompt.txt",
+        "bytes": 1404,
+        "sha256": "50a511d5d4b3c6e0ed7395a9bcbbc1a1ab25019b0e7177e69a0643754c34ad95"
+      },
+      "response_status": "completed",
+      "served_model": "gpt-6.2-astra",
+      "mode": "pro",
+      "effort": "max",
+      "accepted_utc": "2026-12-06T10:04:14.731Z",
+      "estimated_usd": "4.171312",
+      "input_tokens": 50829,
+      "cached_input_tokens": 0,
+      "output_tokens": 94117,
+      "reasoning_tokens": 88148,
+      "answer": {
+        "name": "r23_api_overlap_answer.txt",
+        "bytes": 6856,
+        "sha256": "2fdd4a4fff9729731770a556270275a547368b471f7dfdccd915b1addfa308d3"
+      }
+    },
+    {
+      "topic": "spectral",
+      "status": "accounted",
+      "prompt": {
+        "name": "r23_api_spectral_prompt.txt",
+        "bytes": 1673,
+        "sha256": "929737cfd1e1342c11f2586e37af532d1311891ac56bfcd6d736e4bc2bbd45f5"
+      },
+      "response_status": "completed",
+      "served_model": "gpt-6.2-astra",
+      "mode": "pro",
+      "effort": "max",
+      "accepted_utc": "2026-12-06T10:04:14.755Z",
+      "estimated_usd": "2.91656",
+      "input_tokens": 44630,
+      "cached_input_tokens": 0,
+      "output_tokens": 63988,
+      "reasoning_tokens": 59099,
+      "answer": {
+        "name": "r23_api_spectral_answer.txt",
+        "bytes": 3741,
+        "sha256": "017dd97faee92c3fd793cfa52a80e66a49d314d417ea65cdfca51928b6e12e9c"
+      }
+    }
+  ]
+}

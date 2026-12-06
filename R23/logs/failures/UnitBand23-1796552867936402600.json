@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 20.094,
+  "key": "5a87ee2e56cdd1e8b6d3bb359a27609384140093712c0d03734bcfddfcb1d9b5",
+  "limit_bytes": 8510472192,
+  "memory_after": [
+    68304142336,
+    35326423040,
+    17164144640
+  ],
+  "memory_before": [
+    68304142336,
+    34977751040,
+    17100406784
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    34977767424,
+    17100406784
+  ],
+  "module": "UnitBand23",
+  "output": "8173ea896e06b04beb763b45bbce1b70b01e10f0cddf096607c74c05fb41b92c",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 265097216,
+  "source": "86e5e3cf9d655431067c3bc393a18766093ef640f9766bec22bc60a057ddfa75"
+}

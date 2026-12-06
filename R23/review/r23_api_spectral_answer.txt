@@ -1,0 +1,74 @@
+**The quartic case satisfies \(q\ge 8\).** In fact, there is a four-position certificate at the opposite end of \(B\). Write \(r=s\) and \(\widehat b_j=b_{\deg B-j}\). Then at least one of the following holds:
+- One of \(\widehat b_{3r+2a},\widehat b_{3r+3a}\) has cubic coordinate outside \(\{0,-1,3,-K\}\), where \(K=D_{2a}\).
+- One of \(\widehat b_{2r+2a},\widehat b_{2r+3a}\) has **zero cubic coordinate and quadratic coordinate \(3\) or \(4\)**.
+
+Either outcome gives a strict value outside the stated seven: among those seven, the ones with zero cubic coordinate have quadratic coordinate in \(\{0,1,-2\}\).
+
+### Reversal and a binary prefix
+
+Reverse the actual factorization, writing \(\widehat D\) for the reversal of \(D\). Since \(P\) is reciprocal, the formulas for \(\widehat F,\widehat B\) are the given ones with \(t\) replaced by \(r\) and \(D\) by \(\widehat D\). Here \(\widehat D_0=1\) by monicity, and crucially \(r>2a\), even when \(t=2a\).
+
+Set
+\[
+Q=P-1,\qquad E=P^3\widehat D,\qquad W=P\widehat D.
+\]
+Reading coordinates in the quartic basis gives
+\[
+[u^3]\widehat b_{3r+k}=-\widehat D_k,\qquad
+[u^3]\widehat b_{2r+k}=-\widehat D_{k-r},\qquad
+[u^2]\widehat b_{2r+k}=W_k+\widehat D_{k-r}. \tag{1}
+\]
+
+The useful prefix property is
+\[
+E_j\in\{0,1\},\qquad E_j+(QE)_j+E_{j-r}\le 1
+\qquad(0\le j\le 3a). \tag{2}
+\]
+Indeed, \(j<2r\) and \(j-r<a\) throughout this range. Below degree \(a\), the coefficients of \(P^2\widehat D,\ E,\ \widehat D\) coincide. Thus
+\[
+\widehat b_j=E_j+(1-u)E_{j-r}.
+\]
+Here \(E_{j-r}\) is zero for a negative subscript and otherwise is an integral coefficient of \(\widehat B\) below degree \(r\), hence is \(0\) or \(1\). Since \(E_j\) is integral and \(0\le\widehat b_j\le1\), this gives \(E_j\in\{0,1\}\). Now \(\widehat f_j=(PE)_j+E_{j-r}\) gives the inequality in (2). In particular \(E_0=1\) and \(E_a=0\), since \((QE)_a=1\).
+
+### The obstruction at \(2a\) and \(3a\)
+
+Suppose the first outcome of the certificate does not hold. By (1),
+\[
+\widehat D_{2a},\widehat D_{3a}\in\{0,1,-3,K\}. \tag{3}
+\]
+Since \(Q\) starts with \(X^a\), the inverse-power transforms through degree \(3a\) are
+\[
+\begin{aligned}
+W&\equiv (1-2Q+3Q^2-4Q^3)E,\\
+\widehat D&\equiv (1-3Q+6Q^2-10Q^3)E
+\end{aligned}
+\pmod {X^{3a+1}}. \tag{4}
+\]
+
+At \(2a\), write \(x=(QE)_{2a}\) and \(z=E_{2a}\). By (2), \(x,z\) are nonnegative integers with \(x+z\le1\). As \((Q^2E)_{2a}=1\), (4) gives
+\[
+W_{2a}=z-2x+3,\qquad \widehat D_{2a}=z-3x+6.
+\]
+If \(x=0\), then \(W_{2a}\in\{3,4\}\). Since \(2a-r<0\), (1) gives exactly the claimed new quadratic coordinate at \(2r+2a\).
+
+It remains that \(x=1,\ z=0\). Then \(\widehat D_{2a}=3\), so (3) forces **\(K=3\)**. Also, the representation counted by \((QE)_{2a}=1\) uses a mask exponent \(p>a\): it cannot use \(p=a\) because \(E_a=0\). Consequently
+\[
+n:=(Q^2E)_{3a}\ge2.
+\]
+Indeed, the ordered mask pairs \((a,p)\) and \((p,a)\) both contribute using \(E_{2a-p}=1\), and all contributions here are nonnegative by the prefix property.
+
+Now \((Q^3E)_{3a}=1\), so (4) yields the mod-three constraint
+\[
+\widehat D_{3a}\equiv E_{3a}-1\pmod 3.
+\]
+The alphabet in (3), now \(\{0,1,-3,3\}\), omits residue \(2\). Hence \(E_{3a}=1\). By (2) this forces
+\[
+(QE)_{3a}=E_{3a-r}=0.
+\]
+In particular \(\widehat D_{3a-r}=0\), since \(3a-r<a\). Evaluating (4) exactly now gives
+\[
+\widehat D_{3a}=6n-9,\qquad W_{3a}=3n-3.
+\]
+Since \(n\ge2\) and \(\widehat D_{3a}\le3\) by (3), necessarily \(n=2\). Thus \(W_{3a}=3\), and (1) gives zero cubic coordinate and quadratic coordinate \(3\) at \(2r+3a\).
+
+This proves the certificate and therefore \(q\ge8\). The positivity used in the ordered-pair count is only that of the proved prefix of \(P^3\widehat D\); no sign assumption on \(D\) is needed.

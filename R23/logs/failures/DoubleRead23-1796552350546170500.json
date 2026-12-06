@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 20.641,
+  "key": "ef106b8c783f7b5450339bd27a6452c1a9cacebf9af8b22f7e1faefe318de5a2",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36840390656,
+    18676248576
+  ],
+  "memory_before": [
+    68304142336,
+    36791046144,
+    18741227520
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36790988800,
+    18741227520
+  ],
+  "module": "DoubleRead23",
+  "output": "fd854fe59f563f64ed50eeb8b78707efb2a2c9b5e1b41f1af50f8a685632fe41",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 255225856,
+  "source": "59a5f08b720ca2c3f820076c6537e4768249ff760e0bfe22e100e41bbaed62b6"
+}

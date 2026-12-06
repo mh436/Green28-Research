@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 20.875,
+  "key": "0072f11bb7d45ad81b18685defd1c16e8ae241715f004a67924ddf2bfa5d51f8",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36945186816,
+    18935119872
+  ],
+  "memory_before": [
+    68304142336,
+    36830109696,
+    18901594112
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36830056448,
+    18901594112
+  ],
+  "module": "GapResult23",
+  "output": "f982d0b15be0df539398e08bca404408d20132f78583ae5c2b02696ef6bb2516",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 283684864,
+  "source": "22a0065553dc89b5c124f70b21bbf1876c69b2669d758129f165d62a539547a6"
+}

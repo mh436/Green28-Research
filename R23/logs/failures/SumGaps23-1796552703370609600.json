@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 23.875,
+  "key": "0d61cefb418e9a3904c57373f7ddc5070e85352df6f73df33cadd8dbc2d1ed6c",
+  "limit_bytes": 8451309568,
+  "memory_after": [
+    68304142336,
+    35642683392,
+    17051799552
+  ],
+  "memory_before": [
+    68304142336,
+    35470979072,
+    17041244160
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    35470925824,
+    17041244160
+  ],
+  "module": "SumGaps23",
+  "output": "4f9b13c1ab8568e103989fca5cff5960074f77d17b5a4cd941a8d264df887f9b",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 285741056,
+  "source": "967e70288117b0565cf3cde3731a792f4e3d4360f2a88a0e241909dd3e5ebe89"
+}

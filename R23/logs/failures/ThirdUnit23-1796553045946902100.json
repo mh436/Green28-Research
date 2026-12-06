@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 17.547,
+  "key": "fd02a3bca685da5f3cd0db932703b21178c109795f5cc7444f9b38ad39b1f251",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37176229888,
+    20500545536
+  ],
+  "memory_before": [
+    68304142336,
+    37005676544,
+    20355932160
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    37005623296,
+    20355932160
+  ],
+  "module": "ThirdUnit23",
+  "output": "7cc21d3c9dc37e513f078609a1edad9af562f5a6c8c8acea1843521be4f3c4a9",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 273973248,
+  "source": "d9215164012c65fb3b15aa218b4d7a1c79d9888fb68b7f9f105d648ff8a990c5"
+}

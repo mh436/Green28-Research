@@ -1,0 +1,20 @@
+<R23>\lean\LongBand23.lean:60:65: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  h + i + k ≥ 2
+  e ≤ 1
+  e - f - g ≥ 0
+  d ≥ 0
+  c ≥ 0
+  3*c - d ≥ 0
+  b ≥ 0
+  b - 2*c ≥ 1
+where
+ b := ↑r
+ c := ↑a
+ d := ↑j
+ e := (word m P D 0 r).coeff j
+ f := M.coeff j
+ g := shifted M r j
+ h := (P ^ 3 * D).coeff j
+ i := ((P - 1) * (P ^ 3 * D)).coeff j
+ k := shifted (P ^ 3 * D) r j

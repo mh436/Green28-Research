@@ -1,0 +1,151 @@
+<R23>\lean\FirstBand23.lean:71:49: error: don't know how to synthesize implicit argument 'b'
+  @Or.inr (2 * a < 2 * a) (?m.31742 = ?m.31742 ∧ coeff B (2 * a) = 0) ⟨rfl, zero⟩
+context:
+A B : Poly
+t s a : ℕ
+m P D : ℤ[X]
+H : Side A B t s 0 m P D
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+tr : m.coeff 3 = -1
+sec : m.coeff 2 = 1
+i : ℕ
+early : i < 2 * t
+S : Single A B t
+before : ¬i < t
+fit : t ≤ i
+eq : i = t + 2 * a
+zero : coeff B (2 * a) = 0
+⊢ Prop
+<R23>\lean\FirstBand23.lean:71:70: error: don't know how to synthesize implicit argument 'a'
+  @And.intro (?m.31742 = ?m.31742) (coeff B (2 * a) = 0) rfl zero
+context:
+A B : Poly
+t s a : ℕ
+m P D : ℤ[X]
+H : Side A B t s 0 m P D
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+tr : m.coeff 3 = -1
+sec : m.coeff 2 = 1
+i : ℕ
+early : i < 2 * t
+S : Single A B t
+before : ¬i < t
+fit : t ≤ i
+eq : i = t + 2 * a
+zero : coeff B (2 * a) = 0
+⊢ Prop
+<R23>\lean\FirstBand23.lean:71:80: error: don't know how to synthesize implicit argument 'a'
+  @rfl ?m.31741 ?m.31742
+context:
+A B : Poly
+t s a : ℕ
+m P D : ℤ[X]
+H : Side A B t s 0 m P D
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+tr : m.coeff 3 = -1
+sec : m.coeff 2 = 1
+i : ℕ
+early : i < 2 * t
+S : Single A B t
+before : ¬i < t
+fit : t ≤ i
+eq : i = t + 2 * a
+zero : coeff B (2 * a) = 0
+⊢ ?m.31741
+<R23>\lean\FirstBand23.lean:71:80: error: don't know how to synthesize implicit argument 'α'
+  @rfl ?m.31741 ?m.31742
+context:
+A B : Poly
+t s a : ℕ
+m P D : ℤ[X]
+H : Side A B t s 0 m P D
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+tr : m.coeff 3 = -1
+sec : m.coeff 2 = 1
+i : ℕ
+early : i < 2 * t
+S : Single A B t
+before : ¬i < t
+fit : t ≤ i
+eq : i = t + 2 * a
+zero : coeff B (2 * a) = 0
+⊢ Sort ?u.31740
+<R23>\lean\FirstBand23.lean:68:4: error: don't know how to synthesize placeholder
+context:
+A B : Poly
+t s a : ℕ
+m P D : ℤ[X]
+H : Side A B t s 0 m P D
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+tr : m.coeff 3 = -1
+sec : m.coeff 2 = 1
+i : ℕ
+early : i < 2 * t
+range : i < t + 2 * a ∨ i = t + 2 * a ∧ coeff B (2 * a) = 0
+S : Single A B t
+before : ¬i < t
+fit : t ≤ i
+⊢ i - t < 2 * a ∨ i - t = 2 * a ∧ coeff B (i - t) = 0
+<R23>\lean\FirstBand23.lean:67:4: error: don't know how to synthesize placeholder
+context:
+case neg
+A B : Poly
+t s a : ℕ
+m P D : ℤ[X]
+H : Side A B t s 0 m P D
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+tr : m.coeff 3 = -1
+sec : m.coeff 2 = 1
+i : ℕ
+early : i < 2 * t
+range : i < t + 2 * a ∨ i = t + 2 * a ∧ coeff B (2 * a) = 0
+S : Single A B t
+before : ¬i < t
+fit : t ≤ i
+⊢ 0 ≤ (P ^ 3 * D).coeff i
+<R23>\lean\FirstBand23.lean:64:2: error: don't know how to synthesize placeholder
+context:
+case neg
+A B : Poly
+t s a : ℕ
+m P D : ℤ[X]
+H : Side A B t s 0 m P D
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+tr : m.coeff 3 = -1
+sec : m.coeff 2 = 1
+i : ℕ
+early : i < 2 * t
+range : i < t + 2 * a ∨ i = t + 2 * a ∧ coeff B (2 * a) = 0
+S : Single A B t
+before : ¬i < t
+⊢ 0 ≤ (P ^ 3 * D).coeff i
+<R23>\lean\FirstBand23.lean:63:2: error: don't know how to synthesize placeholder
+context:
+A B : Poly
+t s a : ℕ
+m P D : ℤ[X]
+H : Side A B t s 0 m P D
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+tr : m.coeff 3 = -1
+sec : m.coeff 2 = 1
+i : ℕ
+early : i < 2 * t
+range : i < t + 2 * a ∨ i = t + 2 * a ∧ coeff B (2 * a) = 0
+S : Single A B t
+⊢ 0 ≤ (P ^ 3 * D).coeff i

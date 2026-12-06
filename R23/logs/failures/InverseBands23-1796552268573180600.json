@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 23.843,
+  "key": "3b040b647fa46ec6c3add8c0cfb23c9c088c3f1457e66eac83c0b2c6a86bb04f",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36726943744,
+    18366328832
+  ],
+  "memory_before": [
+    68304142336,
+    36549820416,
+    18570280960
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36549779456,
+    18570280960
+  ],
+  "module": "InverseBands23",
+  "output": "8d3d2bdca4f81013b3a364e33c7b679ef40de14db327e0763219086f0f18cf39",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 264863744,
+  "source": "54544a7da7986432af88406d1cd4730398cb7fce7858d063e6be7abc54bcbdea"
+}

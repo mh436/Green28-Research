@@ -1,0 +1,7 @@
+<R23>\lean\LastRead23.lean:15:29: error: invalid `▸` notation, expected result type of cast is 
+  0 ≤ Z.coeff i
+however, the equality 
+  H.mask
+of type 
+  P = unitMask A
+does not contain the expected result type on either the left or the right hand side

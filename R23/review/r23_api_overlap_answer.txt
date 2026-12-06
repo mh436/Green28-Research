@@ -1,0 +1,143 @@
+**Theorem (exclusion of the \(2a\le t<3a\) region).** Under the stated quartic hypotheses, the oriented exponent must satisfy
+\[
+t\ge 3a.
+\]
+In particular, the whole band \(2a\le t<3a,\ t<s<2t+a\) is excluded, with no restriction on how small \(h=s-t>0\) is. The proof obtains \(0\le C\le 2\) in this band.
+
+**Inputs.** Use the actual factorization \(F=(P+uX^t)B\), with \(0<u<1\), \(B\ge0\) coefficientwise, \(b_0=1\), and \(F\) binary. The support of \(P\) is reciprocal about degree \(d=t+s\), with endpoints \(0,d\) and least positive exponent \(a\). Use \(2a\le t<s\) and the supplied strictness of \(b_{3t},b_{3t+a}\). On the integral side use \(F=H_tD,\ G=H_sD\) with \(G\) binary, and the given irreducible \(m\) with \(m(u)=0\). In particular, \(G\) uses \(D\), whereas \(F^*=H_sD^*\); no nonnegative factorization of \(G\) is assumed.
+
+### 1. A reciprocal saturation rule
+
+Put \(U=P-1\), and use the integral formal series
+\[
+Q=F/P,\qquad J=F/P^2,\qquad K=F/P^3.
+\]
+The actual factorization gives
+\[
+Q=B+uX^t B/P,\qquad J=B/P+uX^t B/P^2.
+\]
+All \(b_i\) lie in \([0,1]\), and for \(i<t\), \(b_i=Q_i\) is binary. Also, for \(0\le i<t\),
+\[
+Q_{t+i}=b_{t+i}+uJ_i.
+\]
+Thus \(J_i=1\) forces \(b_{t+i}=1-u\), and \(J_i=-1\) forces \(b_{t+i}=u\).
+
+Suppose \(0\le e<a\) and \(b_e=1\). Then \(J_e=1\). The actual row \(e+a\) contains \(P_a b_e=1\), so \(b_{e+a}=0\) and \((UB)_{e+a}=1\). Since \(e+a<2a\le t\), this gives \(J_{e+a}=(B/P)_{e+a}=-1\). Consequently
+\[
+b_{t+e}=1-u,\qquad b_{t+e+a}=u.
+\]
+These two values saturate row \(t+e+d\), using \(P_d=P_{d-a}=1\). For each other \(p\in\operatorname{supp}P\), the reflected unit \(P_{d-p}\) therefore gives
+\[
+b_{t+e+p}=0\qquad(p\ne 0,a). \tag{1}
+\]
+
+Taking \(e=0\) shows that **\(P\) has no unit in \((a,2a)\)**. Indeed, such a unit \(p\) would give \(b_p=0,\ (UB)_p=1\) by row \(p\), hence \(J_p=-1\) since \(p<2a\le t\). This would give \(b_{t+p}=u\), contrary to (1).
+
+We also have \(b_t=1-u,\ b_{t+a}=u\). Thus the actual rows \(t,t+a\) give
+\[
+(UB)_t=0,\qquad b_{t-a}=0,\qquad (UB)_{t+a}=1-u. \tag{2}
+\]
+
+### 2. Fixing the two \(Q\)-coefficients
+
+Assume henceforth \(t<3a\). By the unit gap just proved, \(U-X^a\) starts in degree at least \(2a\). Expanding \(B/P=B/(1+U)\) gives two useful formulas:
+\[
+\begin{aligned}
+(B/P)_n&=b_n-(UB)_n+b_{n-2a} &&(n<3a),\\
+(B/P)_n&=b_n-(UB)_n+2(UB)_{n-a}-b_{n-2a}-b_{n-3a}
+&&(n<4a).
+\end{aligned} \tag{3}
+\]
+For the second, \(U^2\equiv 2X^aU-X^{2a}\) and \(U^3\equiv X^{3a}\pmod{X^{4a}}\).
+
+Let \(\epsilon=b_{t-2a}\in\{0,1\}\). Equations (2)–(3) give
+\[
+(B/P)_t=1-u+\epsilon,\qquad (B/P)_{t+a}=2u-1-\epsilon.
+\]
+It follows that \(Q_{2t}=b_{2t}+u(1-u+\epsilon)\) is positive and, by the actual bound \(b_{2t}+u b_t\le1\), is at most \(1+u\epsilon<2\). Hence \(Q_{2t}=1\). Next,
+\[
+Q_{2t+a}=b_{2t+a}+u(2u-1-\epsilon).
+\]
+This is at least \(2u^2-2u>-1\). It is at most zero: use
+\(b_{2t+a}+b_{2t}+u b_{t+a}\le1\) and substitute \(b_{2t}=1-u(1-u+\epsilon)\). Integrality has therefore fixed both rows:
+\[
+Q_{2t}=1,\qquad Q_{2t+a}=0. \tag{4}
+\]
+
+### 3. The two reflected shifts and the two binary tests
+
+Write
+\[
+j=t-h,\quad v=j+a,\qquad k=t-2h,\quad y=k+a.
+\]
+Negative subscripts are zero throughout. Row \(3t\) of \(F\) contains \(b_{3t}>0\) and, from \(P_d\), the term \(b_j\). Since \(j<t\), this forces \(b_j=0\).
+
+Row \(3t+a\) contains \(b_{3t+a}>0\) and, from **both** \(P_d,P_{d-a}\), the terms \(b_v,b_{v+a}\). Hence
+\[
+b_v+b_{v+a}<1.
+\]
+If \(v<t\), this gives \(b_v=0\). If \(v\ge t\), put \(\ell=v-t=a-h\in[0,a)\). Were \(b_\ell=1\), the saturation rule of Section 1 would give \(b_v=1-u,\ b_{v+a}=u\), impossible. Thus \(b_\ell=0\), and then \(Q_v=b_v+u b_\ell=b_v\) is integral, forcing \(b_v=0\) again. In all cases,
+\[
+b_j=b_v=b_{v-t}=0. \tag{5}
+\]
+
+Now expand \(G=(H_s/H_t)F\) modulo \(X^{4t}\):
+\[
+G\equiv F+(X^s-X^t)Q+(X^{2s}-X^{s+t})J
++\big((1-C)X^{3t}-X^{t+2s}+CX^{3s}\big)K. \tag{6}
+\]
+Indeed, the inverse of \(1+z+z^2+Cz^3+Nz^4\) starts \(1-z+(1-C)z^3\). Both test rows are below \(4t\).
+
+Set \(W_i=Q_{t+i}-J_i,\ V_i=J_i-K_{i-t}\). We have \(K_0=1,\ K_a=-2\) and \(K_i=b_i\) for \(i<a\). Using (4) and \(F_{3t}=F_{3t+a}=1\), equation (6) gives
+\[
+\boxed{\begin{aligned}
+G_{3t}&=1-C+W_j+J_k,\\
+G_{3t+a}&=(2+b_{a-3h})C-1+W_v+V_y .
+\end{aligned}} \tag{7}
+\]
+In particular, the \(3s\) term when \(3h\le a\) is \(C b_{a-3h}\), not discarded. The \(-X^{t+2s}\) term is included as \(-K_{a-2h}\) in \(V_y\).
+
+### 4. Bounding \(C\)
+
+For \(j,k<t\), the first formula in (3) applies to \(J_j,J_k\). Since \(b_j=0\) and \(0\le(UB)_n\le1\), it gives
+\[
+-1\le J_j\le1,\qquad J_k\ge-1.
+\]
+Thus \(W_j=b_{t+j}-(1-u)J_j\) is an integer strictly between \(-1\) and \(2\), so \(W_j\in\{0,1\}\).
+
+Since \(v-t<a\) and \(b_{v-t}=0\), we have \(J_v=(B/P)_v\). By (3) and (5),
+\[
+J_v=-(UB)_v+2(UB)_j-b_{j-a}-b_{j-2a}.
+\]
+Here \(b_{j-a}+b_{j-2a}\le1\) by the actual row \(j-a\). Therefore \(-2\le J_v\le2\). The integer \(W_v=b_{t+v}-(1-u)J_v\) satisfies
+\[
+W_v\ge-1,\qquad W_v\le1\ \text{if }u>1/2. \tag{8}
+\]
+
+For \(V_y\), note that \(y-t<a\), so \(Q_y=b_y+u b_{y-t}\) is an integer in \([0,F_y]\), and \(Q_y\ge b_{y-t}\). Define
+\[
+T_y=Q_y-(UB)_y-b_{y-t}.
+\]
+This is an integer because \((UB)_y=F_y-Q_y\); it lies in \([-1,1]\), and \(T_y=1\) requires \(b_y=1\). Applying the second formula in (3) at \(y=k+a\) gives
+\[
+V_y=T_y+2(UB)_k-b_{k-a}-b_{k-2a}\ \ge -2, \tag{9}
+\]
+since \(b_{k-a}+b_{k-2a}\le1\).
+
+The first binary row in (7) now implies \(C\ge-1\). The second excludes \(C\ge3\): its right side would be at least \(6-1-1-2=2\). It remains to eliminate just \(C=-1\).
+
+If \(C=-1\), then \(N=-u-u^2(1-u+u^2)\) is a negative integer, which requires \(u>1/2\). Also, the first row in (7) requires \(J_k=-1\). Formula (3) then forces
+\[
+(UB)_k=1,\qquad b_k=b_{k-2a}=0,\qquad b_{t+k}=u,
+\]
+where the last equality follows from \(J_k=-1\). Since \(k<t\), the unit contribution to \((UB)_k\) comes from a \(p>0\) in \(\operatorname{supp}P\) with \(b_{k-p}=1\). If \(p\ne a\), then \(p\ge2a\), and \(e=k-p<t-2a<a\). Rule (1) would force \(b_{t+k}=b_{t+e+p}=0\). Thus \(p=a\), so \(b_{k-a}=1\).
+
+Consequently (9) gives \(V_y=T_y+1\). But \(b_y=1\) is impossible: the actual row \(t+y=t+k+a\) would contain
+\[
+u b_y+P_a b_{t+k}=2u>1.
+\]
+Hence \(T_y\le0\) and \(V_y\le1\). Together with \(W_v\le1\) from (8), the second row of (7) is now **negative** for \(C=-1\), a contradiction. This proves \(0\le C\le2\).
+
+Finally \(N=Cu-u^2(1-u+u^2)\), with the subtracted quantity strictly between \(0\) and \(u\). Neither \(C=0\) nor \(C=1\) permits integral \(N\). For \(C=2\) one must have \(N=1\), giving \(m(1)=1-C+N=0\), contrary to irreducibility.
+
+Thus no actual quartic pair lies in the claimed band. The argument leaves \(t\ge3a\) open; the cutoff enters in (3), where the two local inverse rows at \(t\) and \(t+a\) are still controlled by the reciprocal unit gap.

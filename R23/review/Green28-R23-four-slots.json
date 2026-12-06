@@ -1,0 +1,7 @@
+{
+  "scope": "Exact finite formal prefixes, with representatives for every possible equality test against K>=3.",
+  "control_counts": {
+    "third_coordinate": 44952,
+    "second_coordinate": 1077
+  }
+}

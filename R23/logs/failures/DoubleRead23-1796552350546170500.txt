@@ -1,0 +1,143 @@
+<R23>\lean\DoubleRead23.lean:44:13: error: don't know how to synthesize implicit argument 'L'
+  @seven_table A B r a (3 * r + 2 * a) (-D.coeff (2 * a)) S au ap least
+    (Decidable.byContradiction fun a_1 =>
+      Lean.Omega.Constraint.not_sat'_of_isImpossible (of_decide_eq_true (id (Eq.refl true)))
+        (Lean.Omega.Constraint.combine_sat'
+          (Lean.Omega.tidy_sat
+            (Lean.Omega.Constraint.addInequality_sat
+              (le_of_le_of_eq (Int.sub_nonneg_of_le (Lean.Omega.Int.le_of_not_lt a_1))
+                (Eq.trans
+                  (Lean.Omega.Int.sub_congr
+                    (Eq.trans (Lean.Omega.Int.neg_congr (Eq.symm Lean.Omega.LinearCombo.coordinate_eval_1))
+                      (Eq.symm
+                        (Lean.Omega.LinearCombo.neg_eval { const := 0, coeffs := [0, 1] }
+                          (Lean.Omega.Coeffs.ofList
+                            [↑(minpoly ℤ (coeff A r)).natDegree, D.coeff (2 * a), ↑(weightValues B).card]))))
+                    (id (Eq.refl (-1))))
+                  (Eq.symm
+                    (Lean.Omega.LinearCombo.sub_eval { const := 0, coeffs := [0, -1] } { const := -1, coeffs := [] }
+                      (Lean.Omega.Coeffs.ofList
+                        [↑(minpoly ℤ (coeff A r)).natDegree, D.coeff (2 * a), ↑(weightValues B).card])))))))
+          (Lean.Omega.Constraint.addInequality_sat
+            (le_of_le_of_eq (Int.sub_nonneg_of_le ge)
+              (Eq.trans (Lean.Omega.Int.sub_congr (Eq.symm Lean.Omega.LinearCombo.coordinate_eval_1) (id (Eq.refl 3)))
+                (Eq.symm
+                  (Lean.Omega.LinearCombo.sub_eval { const := 0, coeffs := [0, 1] } { const := 3, coeffs := [] }
+                    (Lean.Omega.Coeffs.ofList
+                      [↑(minpoly ℤ (coeff A r)).natDegree, D.coeff (2 * a), ↑(weightValues B).card]))))))))
+    extra count ?m.10251 ?m.10252 ?m.10253
+context:
+A B : Poly
+r a : ℕ
+D : ℤ[X]
+S : Single A B r
+dg : (minpoly ℤ (coeff A r)).natDegree = 4
+e : intMask (support (A * B)) = mix (minpoly ℤ (coeff A r)) (unitMask A) (-X ^ r) 4 * D
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+ge : 3 ≤ D.coeff (2 * a)
+count : (weightValues B).card = 7
+extra : Rep (coeff A r) 3 (-D.coeff (2 * a)) (coeff B (3 * r + 2 * a))
+⊢ ℤ
+<R23>\lean\DoubleRead23.lean:44:13: error: don't know how to synthesize implicit argument 'i'
+  @seven_table A B r a (3 * r + 2 * a) (-D.coeff (2 * a)) S au ap least
+    (Decidable.byContradiction fun a_1 =>
+      Lean.Omega.Constraint.not_sat'_of_isImpossible (of_decide_eq_true (id (Eq.refl true)))
+        (Lean.Omega.Constraint.combine_sat'
+          (Lean.Omega.tidy_sat
+            (Lean.Omega.Constraint.addInequality_sat
+              (le_of_le_of_eq (Int.sub_nonneg_of_le (Lean.Omega.Int.le_of_not_lt a_1))
+                (Eq.trans
+                  (Lean.Omega.Int.sub_congr
+                    (Eq.trans (Lean.Omega.Int.neg_congr (Eq.symm Lean.Omega.LinearCombo.coordinate_eval_1))
+                      (Eq.symm
+                        (Lean.Omega.LinearCombo.neg_eval { const := 0, coeffs := [0, 1] }
+                          (Lean.Omega.Coeffs.ofList
+                            [↑(minpoly ℤ (coeff A r)).natDegree, D.coeff (2 * a), ↑(weightValues B).card]))))
+                    (id (Eq.refl (-1))))
+                  (Eq.symm
+                    (Lean.Omega.LinearCombo.sub_eval { const := 0, coeffs := [0, -1] } { const := -1, coeffs := [] }
+                      (Lean.Omega.Coeffs.ofList
+                        [↑(minpoly ℤ (coeff A r)).natDegree, D.coeff (2 * a), ↑(weightValues B).card])))))))
+          (Lean.Omega.Constraint.addInequality_sat
+            (le_of_le_of_eq (Int.sub_nonneg_of_le ge)
+              (Eq.trans (Lean.Omega.Int.sub_congr (Eq.symm Lean.Omega.LinearCombo.coordinate_eval_1) (id (Eq.refl 3)))
+                (Eq.symm
+                  (Lean.Omega.LinearCombo.sub_eval { const := 0, coeffs := [0, 1] } { const := 3, coeffs := [] }
+                    (Lean.Omega.Coeffs.ofList
+                      [↑(minpoly ℤ (coeff A r)).natDegree, D.coeff (2 * a), ↑(weightValues B).card]))))))))
+    extra count ?m.10251 ?m.10252 ?m.10253
+context:
+A B : Poly
+r a : ℕ
+D : ℤ[X]
+S : Single A B r
+dg : (minpoly ℤ (coeff A r)).natDegree = 4
+e : intMask (support (A * B)) = mix (minpoly ℤ (coeff A r)) (unitMask A) (-X ^ r) 4 * D
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+ge : 3 ≤ D.coeff (2 * a)
+count : (weightValues B).card = 7
+extra : Rep (coeff A r) 3 (-D.coeff (2 * a)) (coeff B (3 * r + 2 * a))
+⊢ ℕ
+<R23>\lean\DoubleRead23.lean:44:13: error: don't know how to synthesize implicit argument 'k'
+  @seven_table A B r a (3 * r + 2 * a) (-D.coeff (2 * a)) S au ap least
+    (Decidable.byContradiction fun a_1 =>
+      Lean.Omega.Constraint.not_sat'_of_isImpossible (of_decide_eq_true (id (Eq.refl true)))
+        (Lean.Omega.Constraint.combine_sat'
+          (Lean.Omega.tidy_sat
+            (Lean.Omega.Constraint.addInequality_sat
+              (le_of_le_of_eq (Int.sub_nonneg_of_le (Lean.Omega.Int.le_of_not_lt a_1))
+                (Eq.trans
+                  (Lean.Omega.Int.sub_congr
+                    (Eq.trans (Lean.Omega.Int.neg_congr (Eq.symm Lean.Omega.LinearCombo.coordinate_eval_1))
+                      (Eq.symm
+                        (Lean.Omega.LinearCombo.neg_eval { const := 0, coeffs := [0, 1] }
+                          (Lean.Omega.Coeffs.ofList
+                            [↑(minpoly ℤ (coeff A r)).natDegree, D.coeff (2 * a), ↑(weightValues B).card]))))
+                    (id (Eq.refl (-1))))
+                  (Eq.symm
+                    (Lean.Omega.LinearCombo.sub_eval { const := 0, coeffs := [0, -1] } { const := -1, coeffs := [] }
+                      (Lean.Omega.Coeffs.ofList
+                        [↑(minpoly ℤ (coeff A r)).natDegree, D.coeff (2 * a), ↑(weightValues B).card])))))))
+          (Lean.Omega.Constraint.addInequality_sat
+            (le_of_le_of_eq (Int.sub_nonneg_of_le ge)
+              (Eq.trans (Lean.Omega.Int.sub_congr (Eq.symm Lean.Omega.LinearCombo.coordinate_eval_1) (id (Eq.refl 3)))
+                (Eq.symm
+                  (Lean.Omega.LinearCombo.sub_eval { const := 0, coeffs := [0, 1] } { const := 3, coeffs := [] }
+                    (Lean.Omega.Coeffs.ofList
+                      [↑(minpoly ℤ (coeff A r)).natDegree, D.coeff (2 * a), ↑(weightValues B).card]))))))))
+    extra count ?m.10251 ?m.10252 ?m.10253
+context:
+A B : Poly
+r a : ℕ
+D : ℤ[X]
+S : Single A B r
+dg : (minpoly ℤ (coeff A r)).natDegree = 4
+e : intMask (support (A * B)) = mix (minpoly ℤ (coeff A r)) (unitMask A) (-X ^ r) 4 * D
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+ge : 3 ≤ D.coeff (2 * a)
+count : (weightValues B).card = 7
+extra : Rep (coeff A r) 3 (-D.coeff (2 * a)) (coeff B (3 * r + 2 * a))
+⊢ ℕ
+<R23>\lean\DoubleRead23.lean:44:7: error: failed to infer 'let' declaration type
+<R23>\lean\DoubleRead23.lean:41:111: error: unsolved goals
+A B : Poly
+r a : ℕ
+D : ℤ[X]
+S : Single A B r
+dg : (minpoly ℤ (coeff A r)).natDegree = 4
+e : intMask (support (A * B)) = mix (minpoly ℤ (coeff A r)) (unitMask A) (-X ^ r) 4 * D
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+ge : 3 ≤ D.coeff (2 * a)
+count : (weightValues B).card = 7
+extra : Rep (coeff A r) 3 (-D.coeff (2 * a)) (coeff B (3 * r + 2 * a))
+⊢ (∀ (j : ℕ), D.coeff j = 0 ∨ D.coeff j = 1 ∨ D.coeff j = -3 ∨ D.coeff j = D.coeff (2 * a)) ∧
+    ∀ (j : ℕ),
+      shifted D r j = 0 → coeff (unitMask A * D) j = 0 ∨ coeff (unitMask A * D) j = 1 ∨ coeff (unitMask A * D) j = -2

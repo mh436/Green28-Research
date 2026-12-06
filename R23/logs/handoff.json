@@ -1,0 +1,29 @@
+{
+  "public_parent": "6d98f67add35cbf4056cc1f46659fc3889a1ff27",
+  "public_r22_bundle_sha256": "e291cfdb76fde8b0a719d444ec1e5938da2165d09eb53e51e0e94d877a87dc0b",
+  "review_inputs_sha256": {
+    "Green28-R22-independent-review.json": "ec8c762dfaca169cacc5a2413eb516bdf3c51fb517c3a2dcc53159d6be395f21",
+    "Green28-R23-API-receipt.json": "a41c831994beac75c1edd3ce7802ffa421348968ef164878cd124bb238fd03e3",
+    "Green28-R23-cloud-handoff.txt": "6262954cf4500ce3802c57887e48f3d371c8525477fe4d070f5b24b598148a11",
+    "Green28-R23-eight-controls.json": "9c7403f65ac30aec0079b40ef48f83d30ca8b2bfc87716eed49b5308809f72d2",
+    "Green28-R23-eight-controls.py": "6a7bba0d49c266c6b860d413de832ad41d1375abb8a6e4c1111abf8ea5cf0ece",
+    "Green28-R23-eight-values.txt": "fc45ede1f9f78c484a0aab14f3d13b83bfb8a591e34e8db6864d5ff299687651",
+    "Green28-R23-four-slots.json": "461414288d092572123317822e3978d2040cf879d1b575a743dd71daa9f63505",
+    "Green28-R23-four-slots.py": "a59dc7cb34f67cec9176636f40cf60dc1caf795223185fa0766fc2a9983f9b5b",
+    "Green28-R23-mask-control.json": "9c5a8c4747a081f794fe1be3b12602fafc1494733c5a25911603a2ad285cdaa1",
+    "Green28-R23-mask-control.py": "98c8f6a4b03c040a29a6e15e2c350b4d66066710a24c845a14508f72b77cc697",
+    "Green28-R23-mask-proof.txt": "93292ff4c8654413fe6f5f5a8874101525c22e49430625b5d9e7a2b050c9f720",
+    "Green28-R23-next-unit.txt": "0c89a716b68ffe0d58cb97c2f3786e2cc3b3e5d50999c64578db5006b5960f0a",
+    "Green28-R23-reflected-identity.json": "bbeaa35fe3b9112eb2b01540283bcf3c533718386852cd88bc222829c9ea0315",
+    "Green28-R23-reflected-identity.py": "e232bd49853ef0e30cb0d1af70bc857b8ccde5e597e586cf33849e711958afe1",
+    "Green28-R23-sum-gaps.txt": "fc76de2795b23678e807a51d02d5dd4d79cbf6237934b57399e9e5fa2cbfb0cb",
+    "Green28-R23-task.txt": "c05fdd8b3e0901bb71e8e62f98281f86b3c11a9a64eb2bbd7dd04c92932e1fd4",
+    "Green28-R23-third-sequence.txt": "b11adc8aa220ec96bf3eacefb731069496b661be504b6abb4a446e6fc8393580",
+    "Green28-R23-upper-gap-sharp.txt": "64c2208f5f243749fafd5326d25c652ab08555e686c84361fcf2fba9082a1f9d",
+    "Green28-R23-upper-gap.txt": "438a8c116b4e088c635da525b1e1e2fb5cda1a0b028006955942296337b1c2d8",
+    "r23_api_overlap_answer.txt": "2fdd4a4fff9729731770a556270275a547368b471f7dfdccd915b1addfa308d3",
+    "r23_api_overlap_prompt.txt": "50a511d5d4b3c6e0ed7395a9bcbbc1a1ab25019b0e7177e69a0643754c34ad95",
+    "r23_api_spectral_answer.txt": "017dd97faee92c3fd793cfa52a80e66a49d314d417ea65cdfca51928b6e12e9c",
+    "r23_api_spectral_prompt.txt": "929737cfd1e1342c11f2586e37af532d1311891ac56bfcd6d736e4bc2bbd45f5"
+  }
+}

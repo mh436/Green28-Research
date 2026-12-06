@@ -1,0 +1,12 @@
+<R23>\lean\SumGaps23.lean:12:2: error: tactic 'apply' failed, failed to unify
+  f ?m.739 ≤ ∑ x ∈ antidiagonal ?m.738, f x
+with
+  P.coeff p * V.coeff v ≤ ∑ x ∈ antidiagonal (p + v), P.coeff x.1 * V.coeff x.2
+P V : ℤ[X]
+p v : ℕ
+p0 : ∀ i ≤ p + v, 0 ≤ P.coeff i
+v0 : ∀ i ≤ p + v, 0 ≤ V.coeff i
+f : ℕ × ℕ → ℤ := fun q => P.coeff q.1 * V.coeff q.2
+⊢ P.coeff p * V.coeff v ≤ ∑ x ∈ antidiagonal (p + v), P.coeff x.1 * V.coeff x.2
+<R23>\lean\SumGaps23.lean:57:7: warning: unused variable `zmax`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

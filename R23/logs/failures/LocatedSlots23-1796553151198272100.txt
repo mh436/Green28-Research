@@ -1,0 +1,2 @@
+<R23>\lean\LocatedSlots23.lean:27:7: warning: unused variable `d2`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

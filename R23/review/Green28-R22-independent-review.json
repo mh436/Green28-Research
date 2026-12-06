@@ -1,0 +1,128 @@
+{
+  "parent": "00afda5ffa3eac73d74620a509e61b565616b416",
+  "candidate": "6d98f67add35cbf4056cc1f46659fc3889a1ff27",
+  "tree": "13ed81dffde30f400b9cbc9f8b0807868a1cfb74",
+  "archive_sha256": {
+    "Green28-R22-review.zip": "e6dda1062142ca4ab78746163db28cd970de007542aa28269fef17731bce4901",
+    "Green28-R22.bundle": "e291cfdb76fde8b0a719d444ec1e5938da2165d09eb53e51e0e94d877a87dc0b"
+  },
+  "archive_git_files": 121,
+  "manifest_entries": 120,
+  "reviewer_lean_processes": 0,
+  "zip_regenerated_identically": true,
+  "restored_archive_check": "121 entries; 29 new modules, 148 type/axiom pairs, integer reflection, value towers, quartic controls and finite prefix replays matched; zero Lean processes started.",
+  "source_task_and_inputs_verified": true,
+  "previous_api_prompt_and_answer_hashes_checked": 6,
+  "exact_control_groups": [
+    "integer_reflection",
+    "inverse_cube",
+    "quartic_shape_control",
+    "scope",
+    "three_layer_prefixes",
+    "two_towers"
+  ],
+  "exact_control_summary": {
+    "tower_pairs": 4992,
+    "prefix_configurations": 1884,
+    "signed_reflection_indexes": [
+      2,
+      0,
+      -2
+    ],
+    "observed_inverse_cube": [
+      3,
+      6,
+      7
+    ]
+  },
+  "verified_repository_objects": 2084,
+  "lean_objects_and_types": {
+    "parent": "00afda5ffa3eac73d74620a509e61b565616b416",
+    "candidate": "6d98f67add35cbf4056cc1f46659fc3889a1ff27",
+    "historical_sources_and_objects_checked": 334,
+    "historical_object_bytes": 924036488,
+    "new_sources_objects_and_build_keys_checked": 29,
+    "closure": 363,
+    "compiler_sha256": "6c452451091de622ead57bcb9e8677dcd20170716c58bee54092d268ee8bc945",
+    "guard_sha256": "6b7eb86a017bd74538bdb5968ca3c4986586ab05a27ac2aa62ea9e7fc30c576e",
+    "pinned_packages": {
+      "Cli": "2cf1030dc2ae6b3632c84a09350b675ef3e347d0",
+      "LeanSearchClient": "2ba60fa2c384a94735454db11a2d523612eaabff",
+      "Qq": "2c8ae451ce9ffc83554322b14437159c1a9703f9",
+      "aesop": "28fa80508edc97d96ed6342c9a771a67189e0baa",
+      "batteries": "4756e0fc48acce0cc808df0ad149de5973240df6",
+      "importGraph": "e285a7ade149c551c17a4b24f127e1ef782e4bb1",
+      "mathlib": "809c3fb3b5c8f5d7dace56e200b426187516535a",
+      "proofwidgets": "eb08eee94098fe530ccd6d8751a86fe405473d4c"
+    },
+    "new_object_bytes": 12796864,
+    "axioms": {
+      "propext, Classical.choice, Quot.sound": 141,
+      "": 3,
+      "propext, Quot.sound": 3,
+      "propext": 1
+    },
+    "new_declarations": 134,
+    "historical_declarations": 14,
+    "direct_mathlib_source_object_pairs": 0,
+    "types": {
+      "Green28R22.single_fraction_spectrum": "Green28R22.single_fraction_spectrum {A B : Green28.Poly} {t : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (sole : Green28R17.fracs A = {t}) : 2 * ((minpoly ℚ (Polynomial.coeff A t)).natDegree - 1) ≤ (Green28R17.weightValues B).card",
+      "Green28R22.seven_fractional_values": "Green28R22.seven_fractional_values {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (one : (Green28R17.fracs A).card = 1) : 7 ≤ (Green28R17.weightValues B).card",
+      "Green28R22.seven_fractional_values_right": "Green28R22.seven_fractional_values_right {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (one : (Green28R17.fracs B).card = 1) : 7 ≤ (Green28R17.weightValues A).card",
+      "Green28R22.quartic_trace_and_second": "Green28R22.quartic_trace_and_second {A B : Green28.Poly} {t : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (sole : Green28R17.fracs A = {t}) (deg : (minpoly ℚ (Polynomial.coeff A t)).natDegree = 4) : -(minpoly ℤ (Polynomial.coeff A t)).coeff 3 = 1 ∧ (minpoly ℤ (Polynomial.coeff A t)).coeff 2 = 1",
+      "Green28R22.single_third_coefficients": "Green28R22.single_third_coefficients {A B : Green28.Poly} {t : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (sole : Green28R17.fracs A = {t}) : let m := minpoly ℤ (Polynomial.coeff A t); let n := m.natDegree; let c := -m.coeff (n - 3); (m.coeff (n - 1) = 0 → m.coeff (n - 2) = 0 → Green28R22.IsBit c) ∧ (m.coeff (n - 1) = 0 → m.coeff (n - 2) = 1 → -1 ≤ c ∧ c ≤ 1) ∧ (m.coeff (n - 1) = -1 → m.coeff (n - 2) = 0 → -1 ≤ c ∧ c ≤ 1)",
+      "Green28R22.single_fraction_quartic_geometry": "Green28R22.single_fraction_quartic_geometry {A B : Green28.Poly} {t : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (sole : Green28R17.fracs A = {t}) (deg : (minpoly ℚ (Polynomial.coeff A t)).natDegree = 4) : ∃ l r U V j, Polynomial.X ^ l * U = A ∧ Polynomial.X ^ r * V = B ∧ l + j = t ∧ Green28R17.Single U V j ∧ Polynomial.coeff U j = Polynomial.coeff A t ∧ Green28R17.weightValues V = Green28R17.weightValues B ∧ (Green28R22.ShortQuarticGeometry U j ∨ Green28R22.ShortQuarticGeometry (Polynomial.reverse U) (Polynomial.natDegree U - j))",
+      "Green28R22.short_quartic_shape": "Green28R22.short_quartic_shape {A B : Green28.Poly} {t a : ℕ} (S : Green28R17.Single A B t) (short : t < Polynomial.natDegree A - t) (au : a ∈ Green28R17.units A) (ap : a ≠ 0) (least : ∀ i ∈ Green28R17.units A, i ≠ 0 → a ≤ i) (deg : (minpoly ℤ (Polynomial.coeff A t)).natDegree = 4) : 2 * a ≤ t ∧ Polynomial.natDegree A - t < 2 * t + a ∧ Green28R21.unitMask A = Polynomial.reverse (Green28R21.unitMask A)"
+    },
+    "historical_failures_matched": 25,
+    "research_peak_commit_bytes": 315584512,
+    "reviewer_lean_processes": 0
+  },
+  "public_payload_check": {
+    "zip_sha256": "e6dda1062142ca4ab78746163db28cd970de007542aa28269fef17731bce4901",
+    "payload_files": 121,
+    "patterns": [
+      "personal_home_or_cloudsync_path",
+      "provider_api_or_vcs_secret",
+      "private_key",
+      "bearer_token_or_webhook",
+      "request_account_or_session_identifier",
+      "uuid",
+      "personal_email_like"
+    ],
+    "findings_no_match_text": []
+  },
+  "publication": {
+    "url": "https://github.com/mh436/Green28-Research/releases/tag/r22",
+    "published_at": "2026-12-06T10:01:08Z",
+    "public_refs_at_check": {
+      "refs/heads/main": "6d98f67add35cbf4056cc1f46659fc3889a1ff27",
+      "refs/tags/r21": "00afda5ffa3eac73d74620a509e61b565616b416",
+      "refs/tags/r22": "6d98f67add35cbf4056cc1f46659fc3889a1ff27"
+    },
+    "anonymous_asset_downloads_matched": [
+      {
+        "name": "Green28-R22-review.zip",
+        "bytes": 199132,
+        "sha256": "e6dda1062142ca4ab78746163db28cd970de007542aa28269fef17731bce4901"
+      },
+      {
+        "name": "Green28-R22-review.zip.sha256",
+        "bytes": 89,
+        "sha256": "dd99c6a171dfe7ec64e9c121d482755aabee48fe6cb6e63be5a50806d6f001c5"
+      },
+      {
+        "name": "Green28-R22.bundle",
+        "bytes": 183731,
+        "sha256": "e291cfdb76fde8b0a719d444ec1e5938da2165d09eb53e51e0e94d877a87dc0b"
+      },
+      {
+        "name": "Green28-R22.bundle.sha256",
+        "bytes": 85,
+        "sha256": "34e3e1dc23e0518c978ddb32dd923f35c843ca30c481606585f8782f4bb15798"
+      }
+    ],
+    "original_candidate_published": true
+  },
+  "scope_assessment": "The reviewed statements prove the joint spectrum bound for an arbitrary monic nonnegative real factorization with one strict fractional position. A possible quartic has T=Q=1 and the stated necessary geometry for its reciprocal unit mask. General quartic exclusion, arbitrary eighteen-term fairness, and priority remain open in this release. The review used recorded Lean runs and current source/object hashes. No clean online toolchain install was performed."
+}

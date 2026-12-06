@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 19.343,
+  "key": "8f312fe9db0c7155658e2d525dff20aa50c69365b1171d58a6b46e2da5f317ab",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36829769728,
+    19959885824
+  ],
+  "memory_before": [
+    68304142336,
+    36549799936,
+    19878248448
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36549746688,
+    19878248448
+  ],
+  "module": "LocatedSlots23",
+  "output": "8f848a790ab978089239a8264a280189c27cf04c16b3418ba693a0515acfa1c4",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 325615616,
+  "source": "6c518fc35b07595d35287e29d68dccc43d67e319f243940f355c77570f9a531b"
+}

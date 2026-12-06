@@ -1,0 +1,1 @@
+<R23>\lean\GapResult23.lean:33:50: error: invalid argument name 'j' for function 'Green28R22.equal_prefix_powers'

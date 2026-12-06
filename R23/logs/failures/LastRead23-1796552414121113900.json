@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 23.0,
+  "key": "ebbb59e4dbcaf8304c63b47cebb41b2e275ea3305837e4c3cfae76f9e926b2e6",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    35926228992,
+    17283399680
+  ],
+  "memory_before": [
+    68304142336,
+    35835453440,
+    17788354560
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    35835346944,
+    17788354560
+  ],
+  "module": "LastRead23",
+  "output": "217328e20245293316f76a4e0bacea336f7964bc8ec63556ce1302a9e780a453",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 330309632,
+  "source": "0fd6a4114f393a4938f3d5f0e75f2a71f44b70f193413f65f7374b3a2694d437"
+}

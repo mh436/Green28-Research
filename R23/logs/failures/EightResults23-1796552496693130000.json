@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 23.953,
+  "key": "8dd56bd3aa07a97e11053982746b5649fc41a1d6e280d55461f4e11784e14853",
+  "limit_bytes": 8361762816,
+  "memory_after": [
+    68304142336,
+    35672322048,
+    17102659584
+  ],
+  "memory_before": [
+    68304142336,
+    35509764096,
+    16951697408
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    35509710848,
+    16951697408
+  ],
+  "module": "EightResults23",
+  "output": "05713d29e930af4ff8ad6fc1e11bc3a3528dc138ab938617a0d685a3c7f94d40",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 255000576,
+  "source": "784b77a446a890d4fea980d038b6752cbe9457a58ab11104a76fd200d5834eb0"
+}

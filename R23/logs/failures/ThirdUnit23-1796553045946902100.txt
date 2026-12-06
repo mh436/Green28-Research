@@ -1,0 +1,33 @@
+Try this: ring_nf
+<R23>\lean\ThirdUnit23.lean:44:34: error: unsolved goals
+A B : Poly
+t a p : ℕ
+S : Single A B t
+pal : unitMask A = reverse (unitMask A)
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+deep : 3 * a ≤ t
+pu : p ∈ units A
+lo : 2 * a ≤ p
+up : p < 3 * a
+dg : (minpoly ℤ (coeff A t)).natDegree = 4
+P : ZPoly := unitMask A
+Z : ZPoly := P - 1
+m : ℤ[X] := minpoly ℤ (coeff A t)
+D : ℤ[X]
+H : Side A B t (natDegree A - t) 0 (minpoly ℤ (coeff A t)) (unitMask A) D
+hi : IsIntegral ℤ (coeff A t)
+tr' : -(minpoly ℤ (coeff A t)).coeff 3 = 1
+sec : (minpoly ℤ (coeff A t)).coeff 2 = 1
+tr : m.coeff 3 = -1
+gap : ∀ i < 2 * a, i ≠ a → coeff Z i = 0
+za : coeff Z a = 1
+L : ℤ[X]
+shape : Z = X ^ a + X ^ (2 * a) * L
+E : ZPoly := P ^ 2 * D
+M : ZPoly := P ^ 3 * D
+ep : coeff E p = 0
+mp : coeff M p = 0
+full : coeff (P ^ 4 * D) p = 1
+⊢ P ^ 2 * D = P ^ 2 * D - P ^ 3 * D * 2 + P ^ 3 * D * C 2

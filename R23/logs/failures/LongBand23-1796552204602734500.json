@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 21.329,
+  "key": "79100c93a374df819867bf3722933dbbf64a369584d1a55ccc9d86f5920dbbe6",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36914331648,
+    18670813184
+  ],
+  "memory_before": [
+    68304142336,
+    36821487616,
+    18969939968
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36821413888,
+    18970992640
+  ],
+  "module": "LongBand23",
+  "output": "f679442a54e69783a2b8cb155d7a8c830da5d166c65675d0b897eddac4e5e805",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 254685184,
+  "source": "0f6f65fd30b822ba27e03ca4ca2910f1a488289058037b3b1efce34d0e3efd81"
+}

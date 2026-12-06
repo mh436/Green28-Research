@@ -1,0 +1,62 @@
+{
+  "scope": "Finite prefix relaxation only. M and (P+X^rho)M are binary through 3a. These data are not a real product or a Lean build.",
+  "a_range": [
+    1,
+    4
+  ],
+  "prefixes": 10964,
+  "stages": {
+    "new_at_2rho_plus_2a": 6553,
+    "new_cubic_coordinate_through_3a": 4070,
+    "new_at_2rho_plus_3a": 341
+  },
+  "three_a_vs_rho": {
+    "equal": {
+      "prefixes": 994
+    },
+    "below": {
+      "prefixes": 7434,
+      "one_row_from_contradiction": 276
+    },
+    "above": {
+      "prefixes": 2536,
+      "one_row_from_contradiction": 65
+    }
+  },
+  "last_row_examples": {
+    "below": {
+      "a": 1,
+      "rho": 4,
+      "mask": [
+        0,
+        1,
+        2
+      ],
+      "M": [
+        0,
+        3
+      ],
+      "final_coordinates": [
+        0,
+        3
+      ]
+    },
+    "above": {
+      "a": 2,
+      "rho": 5,
+      "mask": [
+        0,
+        2,
+        4
+      ],
+      "M": [
+        0,
+        6
+      ],
+      "final_coordinates": [
+        0,
+        3
+      ]
+    }
+  }
+}

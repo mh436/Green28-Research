@@ -1,0 +1,6 @@
+<R23>\lean\MaskExample23.lean:35:72: error: invalid `▸` notation, the equality
+  b9
+has type 
+  coeff B (9 * n) = u
+but neither side of the equality is mentioned in the type
+  coeff A (7 * n) ≠ 0

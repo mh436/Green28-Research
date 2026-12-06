@@ -1,0 +1,116 @@
+{
+  "fixed_quartic_control": {
+    "last_row": 21,
+    "remaining": 0
+  },
+  "four_slot_comparisons": {
+    "second_coordinate": 1077,
+    "third_coordinate": 44952
+  },
+  "local_unit_shift": {
+    "b_j_minus_h": "1/2",
+    "b_j_plus_h": 0,
+    "nonbinary_row": [
+      6,
+      "1/2"
+    ],
+    "reversal_pulls_back_to": 53,
+    "saturated_rows": [
+      50,
+      52,
+      63,
+      65
+    ],
+    "scope": "Local saturation rows only"
+  },
+  "long_prefixes": {
+    "stages": {
+      "new_at_2rho_plus_2a": 6553,
+      "new_at_2rho_plus_3a": 341,
+      "new_cubic_coordinate_through_3a": 4070
+    },
+    "three_a_vs_rho": {
+      "above": {
+        "one_row_from_contradiction": 65,
+        "prefixes": 2536
+      },
+      "below": {
+        "one_row_from_contradiction": 276,
+        "prefixes": 7434
+      },
+      "equal": {
+        "prefixes": 994
+      }
+    },
+    "total": 10964
+  },
+  "reflected_integer_identity": {
+    "coefficients": 16920,
+    "mixed_cubic_nonzero_at_endpoint": 80,
+    "omission_controls": {
+      "mixed_cubic": {
+        "C": -1,
+        "N": -1,
+        "a": 2,
+        "cutoff": 14,
+        "s": 5,
+        "t": 4,
+        "term": -1
+      },
+      "reverse_cubic": {
+        "C": -1,
+        "N": -1,
+        "a": 3,
+        "cutoff": 21,
+        "s": 7,
+        "t": 6,
+        "term": -1
+      }
+    },
+    "parameter_sets": 500,
+    "reverse_cubic_nonzero_at_endpoint": 12,
+    "scope": "Formal integer identity with general signed D. No positivity or actual-product assertion."
+  },
+  "third_slot": [
+    {
+      "a": 4,
+      "coefficient_of_C_in_G_minus_F": 2,
+      "h": 1,
+      "j_minus_2s": 12,
+      "j_minus_3s": 1,
+      "t": 10
+    },
+    {
+      "a": 4,
+      "coefficient_of_C_in_G_minus_F": 3,
+      "h": 1,
+      "j_minus_2s": 12,
+      "j_minus_3s": 1,
+      "t": 10
+    },
+    {
+      "a": 3,
+      "coefficient_of_C_in_G_minus_F": 3,
+      "h": 1,
+      "j_minus_2s": 9,
+      "j_minus_3s": 0,
+      "t": 8
+    },
+    {
+      "a": 2,
+      "coefficient_of_C_in_G_minus_F": 2,
+      "h": 1,
+      "j_minus_2s": 8,
+      "j_minus_3s": -1,
+      "t": 8
+    },
+    {
+      "a": 2,
+      "coefficient_of_C_in_G_minus_F": 2,
+      "h": 5,
+      "j_minus_2s": 0,
+      "j_minus_3s": -13,
+      "t": 8
+    }
+  ]
+}

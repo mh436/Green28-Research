@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 21.578,
+  "key": "e4ce9772d69bb408c1435a3063d2755cdd0a1c389c81bd7d463e9d0ce0e7e260",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36940906496,
+    18923855872
+  ],
+  "memory_before": [
+    68304142336,
+    36877570048,
+    18909732864
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36877574144,
+    18909732864
+  ],
+  "module": "FirstBand23",
+  "output": "43ea7b9c4e0773cd56745e5e606574b3b6237977e9804eedfdf98966e2cece25",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 255655936,
+  "source": "db620f0ff1485fa54550d6e3e41277d209dbff383aacabaa4df3d2ab95019072"
+}

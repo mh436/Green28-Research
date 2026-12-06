@@ -1,0 +1,14 @@
+<R23>\lean\InverseBands23.lean:62:47: error: type mismatch
+  (Z - X ^ a).coeff i
+has type
+  ℤ : Type
+but is expected to have type
+  ℕ : Type
+<R23>\lean\InverseBands23.lean:65:14: error: simp made no progress
+<R23>\lean\InverseBands23.lean:66:6: error: simp made no progress
+<R23>\lean\InverseBands23.lean:62:35: error: type mismatch
+  this
+has type
+  ∀ i < 2 * a, ?m.29640 i = 0 : Prop
+but is expected to have type
+  ∀ d < ?m.28732, ?m.28731.coeff d = 0 : Prop

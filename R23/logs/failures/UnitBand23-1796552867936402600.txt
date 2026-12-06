@@ -1,0 +1,2 @@
+<R23>\lean\UnitBand23.lean:9:36: warning: unused variable `deep`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

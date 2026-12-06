@@ -1,0 +1,27 @@
+{
+  "scope": "Formal integer identity with general signed D. No positivity or actual-product assertion.",
+  "coefficients": 16920,
+  "parameter_sets": 500,
+  "mixed_cubic_nonzero_at_endpoint": 80,
+  "reverse_cubic_nonzero_at_endpoint": 12,
+  "omission_controls": {
+    "mixed_cubic": {
+      "a": 2,
+      "t": 4,
+      "s": 5,
+      "C": -1,
+      "N": -1,
+      "cutoff": 14,
+      "term": -1
+    },
+    "reverse_cubic": {
+      "a": 3,
+      "t": 6,
+      "s": 7,
+      "C": -1,
+      "N": -1,
+      "cutoff": 21,
+      "term": -1
+    }
+  }
+}

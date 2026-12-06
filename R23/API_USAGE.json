@@ -1,0 +1,13 @@
+{
+  "available_against_project_cap_usd": "8.277696",
+  "billing_status": "Estimates from the shared review ledger. Actual billing, remaining grant and expiry were outside this run.",
+  "budget_usd": 80,
+  "project_reservations_usd": "1.43",
+  "project_usage_estimated_usd": "70.292304",
+  "research_side_new_paid_calls": 0,
+  "research_side_new_paid_usd": "0.000000",
+  "review_side_complete_answers": 2,
+  "review_side_partial_answers": 0,
+  "review_side_returned_answers": 2,
+  "review_side_returned_usage_estimate_usd": "7.087872"
+}
