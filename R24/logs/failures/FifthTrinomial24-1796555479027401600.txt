@@ -1,0 +1,2 @@
+<R24>\lean\FifthTrinomial24.lean:37:7: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

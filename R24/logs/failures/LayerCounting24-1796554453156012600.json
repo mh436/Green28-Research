@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 17.656,
+  "key": "c51be89adfa2d932921ae7e8034580afbec854c18b470d3ba0b7d5daae64ab63",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    35735101440,
+    18364825600
+  ],
+  "memory_before": [
+    68304142336,
+    35613216768,
+    18267963392
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    35612405760,
+    18267963392
+  ],
+  "module": "LayerCounting24",
+  "output": "94e5d8af5a565d66df76fa161eeb2082c7c37faccf29f587e0034d197d24766c",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 245706752,
+  "source": "98e5caf85efa4c3c8a309dd7b176a3f116fadd2fe9eedfe24d7d4340a68737f2"
+}

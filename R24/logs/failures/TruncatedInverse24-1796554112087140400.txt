@@ -1,0 +1,8 @@
+<R24>\lean\TruncatedInverse24.lean:14:7: warning: unused variable `form`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R24>\lean\TruncatedInverse24.lean:28:2: error: type mismatch
+  h✝
+has type
+  I.coeff 0 = 1 + if 0 = N then T.coeff 0 else 0 : Prop
+but is expected to have type
+  I.coeff 0 = 1 : Prop

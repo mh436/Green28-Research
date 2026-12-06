@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 18.859,
+  "key": "f14dc897f731f79db23dd5d5177390d2f7b27acfb887cbbcc373984869f299cc",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    35546349568,
+    18592968704
+  ],
+  "memory_before": [
+    68304142336,
+    35430109184,
+    18473349120
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    35430055936,
+    18473349120
+  ],
+  "module": "Frame24",
+  "output": "18cbbf88a865cdf1981705e7296c7637c1c1966121d89a1d45d2433765ed8320",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 266076160,
+  "source": "43a04ea1850513f2b14ae0759819dbd7c4b59bcbc16b939f805d9144f15ba050"
+}

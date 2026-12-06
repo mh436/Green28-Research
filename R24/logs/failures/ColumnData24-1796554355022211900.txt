@@ -1,0 +1,16 @@
+<R24>\lean\ColumnData24.lean:37:29: error: type mismatch
+  ((I - 1) ^ 1 * G).coeff (2 * a)
+has type
+  ℤ : Type
+but is expected to have type
+  ℕ : Type
+<R24>\lean\ColumnData24.lean:37:2: error: type mismatch
+  this
+has type
+  0 ≤ G.coeff (2 * a) ∧ 0 ≤ ?m.18237 : Prop
+but is expected to have type
+  0 ≤ G.coeff (2 * a) ∧ 0 ≤ localEntry I G a 2 1 : Prop
+<R24>\lean\ColumnData24.lean:46:38: error: failed to synthesize
+  HPow ℤ[X] ℚ ?m.21034
+Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<R24>\lean\ColumnData24.lean:53:8: warning: declaration uses 'sorry'

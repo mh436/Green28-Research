@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 18.656,
+  "key": "aa3ce6ed2cdd215f50b3a0641fb8bbc88d9d3d954b635b9fb09df96279ac19d6",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    35518963712,
+    18181148672
+  ],
+  "memory_before": [
+    68304142336,
+    35425746944,
+    18277859328
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    35425693696,
+    18277859328
+  ],
+  "module": "FifthInterior24",
+  "output": "77043b57a08fdc08d2c1fca2a454664ed501132146f5b383f769635b469ee6e1",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 273453056,
+  "source": "24a94406bc1e7d8116f97f1649b819a55482e219f7c9a238dc9d72243be35785"
+}

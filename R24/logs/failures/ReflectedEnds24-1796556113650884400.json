@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 16.734,
+  "key": "6124c75c6694ba0f0d7514bc7cfe7f1280603e5c657ab14585edabd56db85eb7",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36988174336,
+    20877447168
+  ],
+  "memory_before": [
+    68304142336,
+    36870586368,
+    20967448576
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36870529024,
+    20967448576
+  ],
+  "module": "ReflectedEnds24",
+  "output": "946f776292a49b6d83912640e969616eadd3a860df2dff906f35783ef3f1bd27",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 255107072,
+  "source": "88a5f0944c88224451c68be3afa336aeb24325bf94709e5bbc25f1904b289409"
+}

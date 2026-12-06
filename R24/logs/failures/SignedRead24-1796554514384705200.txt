@@ -1,0 +1,217 @@
+<R24>\lean\SignedRead24.lean:21:49: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 1
+  a - b ≥ 0
+where
+ a := i
+ b := ↑n
+ c := ↑i.toNat
+<R24>\lean\SignedRead24.lean:21:86: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 0
+  c - d ≤ 0
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 1
+  a + c - d ≥ 0
+where
+ a := i
+ b := ↑(i - ↑n).toNat
+ c := ↑(i.toNat - n)
+ d := ↑i.toNat
+<R24>\lean\SignedRead24.lean:20:2: error: unsolved goals
+case pos
+R : Type u_1
+inst✝ : Semiring R
+P : R[X]
+n : ℕ
+i : ℤ
+h : ↑n ≤ i
+⊢ (if n ≤ i.toNat then P.coeff (i.toNat - n) else 0) = P.coeff (i - ↑n).toNat
+<R24>\lean\SignedRead24.lean:24:56: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≤ 0
+where
+ a := ↑n
+ b := i
+ c := ↑i.toNat
+<R24>\lean\SignedRead24.lean:24:4: error: unsolved goals
+case pos
+R : Type u_1
+inst✝ : Semiring R
+P : R[X]
+n : ℕ
+i : ℤ
+h : ¬↑n ≤ i
+pos : 0 ≤ i
+⊢ ↑n ≤ i → P.coeff (i.toNat - n) = 0
+<R24>\lean\SignedRead24.lean:27:60: error: application type mismatch
+  atZ P
+argument
+  P
+has type
+  ℤ[X] : Type
+but is expected to have type
+  ℝ[X] : Type
+<R24>\lean\SignedRead24.lean:27:68: error: unsolved goals
+case pos
+P : ℤ[X]
+i : ℤ
+h : 0 ≤ i
+⊢ ↑(P.coeff i.toNat) = (sorryAx ℝ[X] true).coeff i.toNat
+<R24>\lean\SignedRead24.lean:30:69: error: unsolved goals
+case pos
+B : Poly
+hb : Nonneg B
+i : ℤ
+h : 0 ≤ i
+⊢ 0 ≤ coeff B i.toNat
+<R24>\lean\SignedRead24.lean:34:83: error: unsolved goals
+case pos
+F : Poly
+bits : Binary F
+i : ℤ
+h : 0 ≤ i
+⊢ coeff F i.toNat = 0 ∨ coeff F i.toNat = 1
+<R24>\lean\SignedRead24.lean:39:53: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≤ 0
+where
+ a := ↑r
+ b := i
+ c := ↑i.toNat
+<R24>\lean\SignedRead24.lean:45:59: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≤ 0
+where
+ a := ↑N
+ b := i
+ c := ↑i.toNat
+<R24>\lean\SignedRead24.lean:50:10: error: type mismatch
+  R * I * actualWord A B
+has type
+  ℤ[X] : outParam Type
+but is expected to have type
+  ℝ[X] : Type
+<R24>\lean\SignedRead24.lean:52:51: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 1
+  a - c ≤ 0
+where
+ a := ↑N
+ b := i
+ c := ↑i.toNat
+<R24>\lean\SignedRead24.lean:55:41: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 1
+  b ≥ 0
+  b - c ≥ 0
+  a ≥ 0
+  a - b ≥ 1
+where
+ a := ↑N
+ b := i
+ c := ↑r
+ d := ↑i.toNat
+<R24>\lean\SignedRead24.lean:55:101: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≥ 0
+  d ≥ 0
+  d - e ≤ 0
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 1
+  b ≥ 0
+  b + d - e ≥ 0
+  a ≥ 0
+  a - b ≥ 1
+where
+ a := ↑N
+ b := i
+ c := ↑(i - ↑r).toNat
+ d := ↑(i.toNat - r)
+ e := ↑i.toNat
+<R24>\lean\SignedRead24.lean:55:6: error: unsolved goals
+case pos
+A B : Poly
+r N : ℕ
+I : ℤ[X]
+S : Single A B r
+v : InverseAt (unitMask A) I N
+R : ℤ[X]
+i : ℤ
+bound : i < ↑N
+h : 0 ≤ i
+eq :
+  coeff (asReal R * B) i.toNat =
+    ↑((R * I * actualWord A B).coeff i.toNat) - coeff A r * slot (asReal (R * I) * B) r i.toNat
+fit : ↑r ≤ i
+⊢ i.toNat < r → 0 = coeff (asReal (R * I) * B) (i.toNat - r)
+<R24>\lean\SignedRead24.lean:56:42: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 0
+  c - d ≤ 0
+  b ≥ 0
+  b - c ≤ -1
+  a ≥ 0
+  a - b ≥ 1
+where
+ a := ↑N
+ b := i
+ c := ↑r
+ d := ↑i.toNat
+<R24>\lean\SignedRead24.lean:56:6: error: unsolved goals
+case neg
+A B : Poly
+r N : ℕ
+I : ℤ[X]
+S : Single A B r
+v : InverseAt (unitMask A) I N
+R : ℤ[X]
+i : ℤ
+bound : i < ↑N
+h : 0 ≤ i
+eq :
+  coeff (asReal R * B) i.toNat =
+    ↑((R * I * actualWord A B).coeff i.toNat) - coeff A r * slot (asReal (R * I) * B) r i.toNat
+fit : ¬↑r ≤ i
+⊢ r ≤ i.toNat → coeff (asReal (R * I) * B) (i.toNat - r) = 0
+<R24>\lean\SignedRead24.lean:59:4: error: linarith failed to find a contradiction
+case pos.h1.h
+A B : Poly
+r N : ℕ
+I : ℤ[X]
+S : Single A B r
+v : InverseAt (unitMask A) I N
+R : ℤ[X]
+i : ℤ
+bound : i < ↑N
+h : 0 ≤ i
+eq :
+  coeff (asReal R * B) i.toNat =
+    ↑((R * I * actualWord A B).coeff i.toNat) - coeff A r * atZ (asReal (R * I) * B) (i - ↑r)
+eq' : slot (asReal (R * I) * B) r i.toNat = atZ (asReal (R * I) * B) (i - ↑r)
+a✝ : (sorryAx ℝ[X] true).coeff i.toNat < coeff (asReal R * B) i.toNat + coeff A r * atZ (asReal (R * I) * B) (i - ↑r)
+⊢ False
+failed

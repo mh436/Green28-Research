@@ -1,0 +1,20 @@
+Try this: ring_nf
+<R24>\lean\ColumnRead24.lean:15:44: error: unsolved goals
+A B : Poly
+t N : ℕ
+S : Single A B t
+I : ℤ[X]
+v : InverseAt (unitMask A) I N
+R : ℤ[X]
+i : ℕ
+small : i < N
+word : Polynomial.map (Int.castRingHom ℝ) (actualWord A B) = A * B
+⊢ Polynomial.map (Int.castRingHom ℝ) R * Polynomial.map (Int.castRingHom ℝ) I *
+          Polynomial.map (Int.castRingHom ℝ) (unitMask A) *
+        B +
+      Polynomial.map (Int.castRingHom ℝ) R * Polynomial.map (Int.castRingHom ℝ) I * C (coeff A t) * X ^ t * B =
+    Polynomial.map (Int.castRingHom ℝ) R * Polynomial.map (Int.castRingHom ℝ) I * X ^ t * B *
+        C (coeff (Polynomial.map (Int.castRingHom ℝ) (unitMask A) + C (coeff A t) * X ^ t) t) +
+      Polynomial.map (Int.castRingHom ℝ) R * Polynomial.map (Int.castRingHom ℝ) I * B *
+        Polynomial.map (Int.castRingHom ℝ)
+          (unitMask (Polynomial.map (Int.castRingHom ℝ) (unitMask A) + C (coeff A t) * X ^ t))

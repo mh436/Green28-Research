@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 20.734,
+  "key": "94427595bca33afa5b5dc257953510751cfe37f9e7744184f28e9aa1999d1523",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37014237184,
+    21053194240
+  ],
+  "memory_before": [
+    68304142336,
+    36864151552,
+    20749475840
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36864098304,
+    20749475840
+  ],
+  "module": "QuarticGrid24",
+  "output": "5dfd65bf1aa0d9d54113a6f74463391a6cac3c3a9381948b8cf95b338ed2ccae",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 274268160,
+  "source": "ed32537d173be69782ab2a9acc4c5bb37f94642154b84650885a366fef71a004"
+}

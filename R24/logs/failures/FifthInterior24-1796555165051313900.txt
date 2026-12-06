@@ -1,0 +1,254 @@
+<R24>\lean\FifthInterior24.lean:20:41: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 1
+where
+ b := ↑a
+ c := i
+<R24>\lean\FifthInterior24.lean:20:48: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  ?a + 0
+case intro
+I K : ℤ[X]
+a : ℕ
+shape : I = 1 + X ^ a * K
+k : ℕ
+B : Poly
+i : ℤ
+h : i < ↑a
+T : ℤ[X]
+e : I ^ k = 1 + X ^ a * T
+eq : asReal (I ^ k) * B = B + X ^ a * (asReal T * B)
+⊢ 0 + atZ (asReal T * B) (i - ↑a) = 0
+<R24>\lean\FifthInterior24.lean:25:76: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 1
+where
+ b := ↑a
+ c := i
+<R24>\lean\FifthInterior24.lean:25:83: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  ?a + 0
+case intro
+I K : ℤ[X]
+a : ℕ
+shape : I = 1 + X ^ a * K
+k : ℕ
+G : ℤ[X]
+i : ℤ
+h : i < ↑a
+T : ℤ[X]
+e : I ^ k = 1 + X ^ a * T
+⊢ 0 + atZ (T * G) (i - ↑a) = 0
+<R24>\lean\FifthInterior24.lean:40:2: error: type mismatch
+  this
+has type
+  ↑(G.coeff (2 * a)) = coeff B (2 * a) + coeff A r * atZ (asReal I * B) i : Prop
+but is expected to have type
+  ↑((I * actualWord A B).coeff (2 * a)) =
+    coeff (Polynomial.map (Int.castRingHom ℝ) 1 * B) (2 * a) +
+      coeff A r * atZ (Polynomial.map (Int.castRingHom ℝ) I * B) (↑(2 * a) - ↑r) : Prop
+<R24>\lean\FifthInterior24.lean:40:2: error: tactic 'changeLocalDecl' failed, given type
+  ↑(G.coeff (2 * a)) = coeff B (2 * a) + coeff A r * atZ (asReal I * B) i
+is not definitionally equal to
+  ↑((I * actualWord A B).coeff (2 * a)) =
+    coeff (Polynomial.map (Int.castRingHom ℝ) 1 * B) (2 * a) +
+      coeff A r * atZ (Polynomial.map (Int.castRingHom ℝ) I * B) (↑(2 * a) - ↑r)
+A B : Poly
+r a N : ℕ
+I K L : ℤ[X]
+S : Single A B r
+early : a < r
+ap : 0 < a
+mask : unitMask A = 1 + X ^ a * L
+l0 : L.coeff 0 = 1
+flip : I = 1 + X ^ a * K
+k0 : K.coeff 0 = -1
+v : InverseAt (unitMask A) I N
+big : 2 * a < N
+G : ℤ[X] := I * actualWord A B
+P : ZPoly := unitMask A
+i : ℤ := ↑(2 * a) - ↑r
+small : i < ↑a
+lt : i < ↑r
+back : atZ (asReal I * B) i = atZ B i
+⊢ ↑((I * actualWord A B).coeff (2 * a)) =
+      coeff (Polynomial.map (Int.castRingHom ℝ) 1 * B) (2 * a) +
+        coeff A r * atZ (Polynomial.map (Int.castRingHom ℝ) I * B) (↑(2 * a) - ↑r) →
+    let G := I * actualWord A B;
+    6 ≤ (I ^ 4 * G).coeff (2 * a) ∧ (atZ (I ^ 5 * G) (↑(2 * a) - ↑r) = 0 ∨ atZ (I ^ 5 * G) (↑(2 * a) - ↑r) = 1)
+<R24>\lean\FifthInterior24.lean:110:50: error: tactic 'rewrite' failed, equality or iff proof expected
+  ?m.34090
+case intro.inl
+A B : Poly
+r a : ℕ
+S : Single A B r
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+early : a < r
+deg : (minpoly ℤ (coeff A r)).natDegree = 5
+m : ℤ[X] := minpoly ℤ (coeff A r)
+N : ℕ := 4 * r + 2 * a + 1
+L : ℤ[X]
+mask : unitMask A = 1 + X ^ a * L
+l0 : L.coeff 0 = 1
+I K : ℤ[X]
+v : InverseAt (unitMask A) I N
+flip : I = 1 + X ^ a * K
+k0 : K.coeff 0 = -1
+G : ℤ[X] := I * actualWord A B
+i : ℕ := 4 * r + 2 * a
+f : ℤ[X] := rowSeries I (actualWord A B) r 1 (↑i) 5
+actual : (aeval (coeff A r)) (rowSeries I (actualWord A B) r 1 (↑i) 5) = atZ (asReal 1 * B) ↑i
+act : (aeval (coeff A r)) f = coeff B i
+c4 :
+  (rowSeries I (actualWord A B) r 1 (↑i) 5).coeff 4 = (-1) ^ 4 * atZ (1 * I ^ (4 + 1) * actualWord A B) (↑i - ↑4 * ↑r)
+c5 :
+  (rowSeries I (actualWord A B) r 1 (↑i) 5).coeff 5 = (-1) ^ 5 * atZ (1 * I ^ (5 + 1) * actualWord A B) (↑i - ↑5 * ↑r)
+F4 : f.coeff 4 = (I ^ 4 * G).coeff (2 * a)
+F5 : f.coeff 5 = -atZ (I ^ 5 * G) (↑(2 * a) - ↑r)
+hi : IsIntegral ℤ (coeff A r)
+c : ℤ := (I ^ 4 * G).coeff (2 * a) - -atZ (I ^ 5 * G) (↑(2 * a) - ↑r) * m.coeff 4
+rep : Rep (coeff A r) 4 c (coeff B i)
+tr : -m.coeff 4 = 0 ∨ -m.coeff 4 = 1
+v0 : 6 ≤ (I ^ 4 * G).coeff (2 * a)
+z : atZ (I ^ 5 * G) (↑(2 * a) - ↑r) = 0
+⊢ 5 ≤ (I ^ 4 * G).coeff (2 * a) - -atZ (I ^ 5 * G) (↑(2 * a) - ↑r) * m.coeff 4
+<R24>\lean\FifthInterior24.lean:110:50: error: tactic 'rewrite' failed, equality or iff proof expected
+  ?m.34093
+case intro.inr
+A B : Poly
+r a : ℕ
+S : Single A B r
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+early : a < r
+deg : (minpoly ℤ (coeff A r)).natDegree = 5
+m : ℤ[X] := minpoly ℤ (coeff A r)
+N : ℕ := 4 * r + 2 * a + 1
+L : ℤ[X]
+mask : unitMask A = 1 + X ^ a * L
+l0 : L.coeff 0 = 1
+I K : ℤ[X]
+v : InverseAt (unitMask A) I N
+flip : I = 1 + X ^ a * K
+k0 : K.coeff 0 = -1
+G : ℤ[X] := I * actualWord A B
+i : ℕ := 4 * r + 2 * a
+f : ℤ[X] := rowSeries I (actualWord A B) r 1 (↑i) 5
+actual : (aeval (coeff A r)) (rowSeries I (actualWord A B) r 1 (↑i) 5) = atZ (asReal 1 * B) ↑i
+act : (aeval (coeff A r)) f = coeff B i
+c4 :
+  (rowSeries I (actualWord A B) r 1 (↑i) 5).coeff 4 = (-1) ^ 4 * atZ (1 * I ^ (4 + 1) * actualWord A B) (↑i - ↑4 * ↑r)
+c5 :
+  (rowSeries I (actualWord A B) r 1 (↑i) 5).coeff 5 = (-1) ^ 5 * atZ (1 * I ^ (5 + 1) * actualWord A B) (↑i - ↑5 * ↑r)
+F4 : f.coeff 4 = (I ^ 4 * G).coeff (2 * a)
+F5 : f.coeff 5 = -atZ (I ^ 5 * G) (↑(2 * a) - ↑r)
+hi : IsIntegral ℤ (coeff A r)
+c : ℤ := (I ^ 4 * G).coeff (2 * a) - -atZ (I ^ 5 * G) (↑(2 * a) - ↑r) * m.coeff 4
+rep : Rep (coeff A r) 4 c (coeff B i)
+tr : -m.coeff 4 = 0 ∨ -m.coeff 4 = 1
+v0 : 6 ≤ (I ^ 4 * G).coeff (2 * a)
+o : atZ (I ^ 5 * G) (↑(2 * a) - ↑r) = 1
+⊢ 5 ≤ (I ^ 4 * G).coeff (2 * a) - -atZ (I ^ 5 * G) (↑(2 * a) - ↑r) * m.coeff 4
+<R24>\lean\FifthInterior24.lean:110:59: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≥ 6
+  e - g ≤ 4
+  d ≥ 1
+  b ≥ 0
+  b - d ≥ 1
+where
+ b := ↑r
+ d := ↑a
+ e := (I ^ 4 * G).coeff (2 * a)
+ g := -atZ (I ^ 5 * G) (↑(2 * a) - ↑r) * m.coeff 4
+<R24>\lean\FifthInterior24.lean:110:59: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≥ 6
+  e - g ≤ 4
+  d ≥ 1
+  b ≥ 0
+  b - d ≥ 1
+where
+ b := ↑r
+ d := ↑a
+ e := (I ^ 4 * G).coeff (2 * a)
+ g := -atZ (I ^ 5 * G) (↑(2 * a) - ↑r) * m.coeff 4
+<R24>\lean\FifthInterior24.lean:107:18: error: unsolved goals
+case intro.inl
+A B : Poly
+r a : ℕ
+S : Single A B r
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+early : a < r
+deg : (minpoly ℤ (coeff A r)).natDegree = 5
+m : ℤ[X] := minpoly ℤ (coeff A r)
+N : ℕ := 4 * r + 2 * a + 1
+L : ℤ[X]
+mask : unitMask A = 1 + X ^ a * L
+l0 : L.coeff 0 = 1
+I K : ℤ[X]
+v : InverseAt (unitMask A) I N
+flip : I = 1 + X ^ a * K
+k0 : K.coeff 0 = -1
+G : ℤ[X] := I * actualWord A B
+i : ℕ := 4 * r + 2 * a
+f : ℤ[X] := rowSeries I (actualWord A B) r 1 (↑i) 5
+actual : (aeval (coeff A r)) (rowSeries I (actualWord A B) r 1 (↑i) 5) = atZ (asReal 1 * B) ↑i
+act : (aeval (coeff A r)) f = coeff B i
+c4 :
+  (rowSeries I (actualWord A B) r 1 (↑i) 5).coeff 4 = (-1) ^ 4 * atZ (1 * I ^ (4 + 1) * actualWord A B) (↑i - ↑4 * ↑r)
+c5 :
+  (rowSeries I (actualWord A B) r 1 (↑i) 5).coeff 5 = (-1) ^ 5 * atZ (1 * I ^ (5 + 1) * actualWord A B) (↑i - ↑5 * ↑r)
+F4 : f.coeff 4 = (I ^ 4 * G).coeff (2 * a)
+F5 : f.coeff 5 = -atZ (I ^ 5 * G) (↑(2 * a) - ↑r)
+hi : IsIntegral ℤ (coeff A r)
+c : ℤ := (I ^ 4 * G).coeff (2 * a) - -atZ (I ^ 5 * G) (↑(2 * a) - ↑r) * m.coeff 4
+rep : Rep (coeff A r) 4 c (coeff B i)
+tr : -m.coeff 4 = 0 ∨ -m.coeff 4 = 1
+v0 : 6 ≤ (I ^ 4 * G).coeff (2 * a)
+z : atZ (I ^ 5 * G) (↑(2 * a) - ↑r) = 0
+⊢ 5 ≤ (I ^ 4 * G).coeff (2 * a) - -atZ (I ^ 5 * G) (↑(2 * a) - ↑r) * m.coeff 4
+
+case intro.inr
+A B : Poly
+r a : ℕ
+S : Single A B r
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+early : a < r
+deg : (minpoly ℤ (coeff A r)).natDegree = 5
+m : ℤ[X] := minpoly ℤ (coeff A r)
+N : ℕ := 4 * r + 2 * a + 1
+L : ℤ[X]
+mask : unitMask A = 1 + X ^ a * L
+l0 : L.coeff 0 = 1
+I K : ℤ[X]
+v : InverseAt (unitMask A) I N
+flip : I = 1 + X ^ a * K
+k0 : K.coeff 0 = -1
+G : ℤ[X] := I * actualWord A B
+i : ℕ := 4 * r + 2 * a
+f : ℤ[X] := rowSeries I (actualWord A B) r 1 (↑i) 5
+actual : (aeval (coeff A r)) (rowSeries I (actualWord A B) r 1 (↑i) 5) = atZ (asReal 1 * B) ↑i
+act : (aeval (coeff A r)) f = coeff B i
+c4 :
+  (rowSeries I (actualWord A B) r 1 (↑i) 5).coeff 4 = (-1) ^ 4 * atZ (1 * I ^ (4 + 1) * actualWord A B) (↑i - ↑4 * ↑r)
+c5 :
+  (rowSeries I (actualWord A B) r 1 (↑i) 5).coeff 5 = (-1) ^ 5 * atZ (1 * I ^ (5 + 1) * actualWord A B) (↑i - ↑5 * ↑r)
+F4 : f.coeff 4 = (I ^ 4 * G).coeff (2 * a)
+F5 : f.coeff 5 = -atZ (I ^ 5 * G) (↑(2 * a) - ↑r)
+hi : IsIntegral ℤ (coeff A r)
+c : ℤ := (I ^ 4 * G).coeff (2 * a) - -atZ (I ^ 5 * G) (↑(2 * a) - ↑r) * m.coeff 4
+rep : Rep (coeff A r) 4 c (coeff B i)
+tr : -m.coeff 4 = 0 ∨ -m.coeff 4 = 1
+v0 : 6 ≤ (I ^ 4 * G).coeff (2 * a)
+o : atZ (I ^ 5 * G) (↑(2 * a) - ↑r) = 1
+⊢ 5 ≤ (I ^ 4 * G).coeff (2 * a) - -atZ (I ^ 5 * G) (↑(2 * a) - ↑r) * m.coeff 4

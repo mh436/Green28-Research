@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 17.359,
+  "key": "934b7abab859ce19abdf657dee68f8ef9d5833094cb543e57f41cc3f8d482923",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37010403328,
+    20906061824
+  ],
+  "memory_before": [
+    68304142336,
+    36846563328,
+    20870983680
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36846751744,
+    20870983680
+  ],
+  "module": "LastResidual24",
+  "output": "452af6733d9dc997af29f544048100458acb24a5f969633b5551d79cf0b4497a",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 277200896,
+  "source": "04f3b2c36bf7578fd2834add4dafbcdae9e70eebb6aaff8544e3b8bd19eb7409"
+}

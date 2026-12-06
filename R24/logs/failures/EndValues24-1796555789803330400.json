@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 19.984,
+  "key": "0c248e150b2a71f8819791e4827759fa37707142a36fce03b38b2c48bf2ab3b1",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    35452960768,
+    18223636480
+  ],
+  "memory_before": [
+    68304142336,
+    35214680064,
+    18165829632
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    35213602816,
+    18162118656
+  ],
+  "module": "EndValues24",
+  "output": "f1ec9b7f464c8d5539574b3c390b654f893825b542d853c1b747c5c5916499c3",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 274051072,
+  "source": "587c325528fe5931d7baa22e0fed10c9dee2587c296027e7813d05ac71335acc"
+}

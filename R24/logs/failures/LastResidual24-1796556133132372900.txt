@@ -1,0 +1,2 @@
+<R24>\lean\LastResidual24.lean:53:7: warning: unused variable `deep`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

@@ -1,0 +1,116 @@
+<R24>\lean\QuarticParity24.lean:83:32: error: tactic 'simp' failed, nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+<R24>\lean\QuarticParity24.lean:83:32: error: tactic 'simp' failed, nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+<R24>\lean\QuarticParity24.lean:83:32: error: tactic 'simp' failed, nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+<R24>\lean\QuarticParity24.lean:83:32: error: tactic 'simp' failed, nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+<R24>\lean\QuarticParity24.lean:78:45: error: unsolved goals
+case pos
+A B : Poly
+t : ℕ
+S : Single A B t
+short : t < natDegree A - t
+deg : (minpoly ℤ (coeff A t)).natDegree = 4
+eight : 8 ≤ (weightValues B).card
+small : (weightValues B).card < 9
+count : (weightValues B).card = 8
+s : ℕ := natDegree A - t
+a : ℕ
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+band : 3 * a ≤ t
+left✝¹ : 2 * a ≤ t
+left✝ : natDegree A - t < 2 * t + a
+pal : unitMask A = reverse (unitMask A)
+mirrored : unitMask (reverse A) = unitMask A
+i : ℕ
+p : (reverse A).coeff i = 1
+q : coeff A i = 1
+e : 1 = 1
+⊢ (reverse A).coeff i = 1 ↔ coeff A i = 1
+
+case neg
+A B : Poly
+t : ℕ
+S : Single A B t
+short : t < natDegree A - t
+deg : (minpoly ℤ (coeff A t)).natDegree = 4
+eight : 8 ≤ (weightValues B).card
+small : (weightValues B).card < 9
+count : (weightValues B).card = 8
+s : ℕ := natDegree A - t
+a : ℕ
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+band : 3 * a ≤ t
+left✝¹ : 2 * a ≤ t
+left✝ : natDegree A - t < 2 * t + a
+pal : unitMask A = reverse (unitMask A)
+mirrored : unitMask (reverse A) = unitMask A
+i : ℕ
+p : (reverse A).coeff i = 1
+q : ¬coeff A i = 1
+e : 1 = 0
+⊢ (reverse A).coeff i = 1 ↔ coeff A i = 1
+
+case pos
+A B : Poly
+t : ℕ
+S : Single A B t
+short : t < natDegree A - t
+deg : (minpoly ℤ (coeff A t)).natDegree = 4
+eight : 8 ≤ (weightValues B).card
+small : (weightValues B).card < 9
+count : (weightValues B).card = 8
+s : ℕ := natDegree A - t
+a : ℕ
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+band : 3 * a ≤ t
+left✝¹ : 2 * a ≤ t
+left✝ : natDegree A - t < 2 * t + a
+pal : unitMask A = reverse (unitMask A)
+mirrored : unitMask (reverse A) = unitMask A
+i : ℕ
+p : ¬(reverse A).coeff i = 1
+h✝ : coeff A i = 1
+e : 0 = 1
+⊢ (reverse A).coeff i = 1 ↔ coeff A i = 1
+
+case neg
+A B : Poly
+t : ℕ
+S : Single A B t
+short : t < natDegree A - t
+deg : (minpoly ℤ (coeff A t)).natDegree = 4
+eight : 8 ≤ (weightValues B).card
+small : (weightValues B).card < 9
+count : (weightValues B).card = 8
+s : ℕ := natDegree A - t
+a : ℕ
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+band : 3 * a ≤ t
+left✝¹ : 2 * a ≤ t
+left✝ : natDegree A - t < 2 * t + a
+pal : unitMask A = reverse (unitMask A)
+mirrored : unitMask (reverse A) = unitMask A
+i : ℕ
+p : ¬(reverse A).coeff i = 1
+h✝ : ¬coeff A i = 1
+e : 0 = 0
+⊢ (reverse A).coeff i = 1 ↔ coeff A i = 1

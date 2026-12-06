@@ -1,0 +1,11 @@
+<R24>\lean\ActualSeries24.lean:17:4: error: tactic 'apply' failed, failed to unify
+  (?p - ?q).natDegree ≤ max ?m ?n
+with
+  (rowSeries I F r R i (k + 1)).natDegree ≤ k + 1
+case succ
+I F : ℤ[X]
+r k : ℕ
+ih : ∀ (R : ℤ[X]) (i : ℤ), (rowSeries I F r R i k).natDegree ≤ k
+R : ℤ[X]
+i : ℤ
+⊢ (rowSeries I F r R i (k + 1)).natDegree ≤ k + 1

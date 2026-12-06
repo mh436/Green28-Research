@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 18.218,
+  "key": "ea004003c073d398291bb376df5a2cde303f5f0bd1ecb5926938a954ffd398ec",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    35666247680,
+    17472323584
+  ],
+  "memory_before": [
+    68304142336,
+    35382419456,
+    17665359872
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    35382575104,
+    17665359872
+  ],
+  "module": "TruncatedInverse24",
+  "output": "79f03752cde42a72869f0a534583efea3ce1ed6bdc5b8b12328716f0452e97df",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 246345728,
+  "source": "1f91ff92c4384d0e81f55957b67c3e85d8881b9be5297553d299150040927601"
+}

@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 18.563,
+  "key": "510733050eb160549796fbe64ff0ccacd76531617a547ee1fbd787925beb638d",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    35340529664,
+    17750683648
+  ],
+  "memory_before": [
+    68304142336,
+    35371270144,
+    17483415552
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    35371212800,
+    17483415552
+  ],
+  "module": "ShiftHoles24",
+  "output": "61eae604df71b51e79274e6ee692369d817b78634498cb4527eec74ce45fa578",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 273969152,
+  "source": "e9a412f95cf7c69baf61eef02be989402a04e75ec578f0b8452785a5faf54446"
+}

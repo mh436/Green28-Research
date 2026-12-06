@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 18.015,
+  "key": "103bacb4ea3ca93368448c4c20fdc08e03fe45497f9a5fac389aadc836af5156",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    35980746752,
+    18416402432
+  ],
+  "memory_before": [
+    68304142336,
+    35797434368,
+    17928110080
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    35797377024,
+    17928110080
+  ],
+  "module": "ColumnRead24",
+  "output": "151c3a05a74dbe4b275bd8be3af37894dc50ebbafbd56c5668dd8bf1b191521e",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 254763008,
+  "source": "bb3d525f56d7e1d0b3552df7eb3681af095d2bbc00a11e8ca33b46202a3c09df"
+}

@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.469,
+  "key": "41204016e60c27348869d2abd6a2c739485cd86f25e184c4ee0e06e1f56d0511",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    35316981760,
+    17622740992
+  ],
+  "memory_before": [
+    68304142336,
+    34994237440,
+    17531813888
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    34994225152,
+    17531813888
+  ],
+  "module": "SignedRead24",
+  "output": "d5a74a38eb3fd32db9b6eaea7613f05c4521dcd9b167a80f7e4e79b986899ee0",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 254644224,
+  "source": "010e147bfad7f693705e59a27c87b6e8ac31d2ecfab7aaf5da0df22acc41d5fa"
+}

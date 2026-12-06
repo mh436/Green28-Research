@@ -1,0 +1,39 @@
+{
+  "first_departure_check": {
+    "2": {
+      "excluded_by_contact": 3,
+      "excluded_by_second_coordinate": 36,
+      "surviving_prefixes": 7
+    },
+    "3": {
+      "excluded_by_contact": 33,
+      "excluded_by_second_coordinate": 122,
+      "surviving_prefixes": 49
+    },
+    "4": {
+      "excluded_by_contact": 230,
+      "excluded_by_second_coordinate": 682,
+      "surviving_prefixes": 294
+    }
+  },
+  "four_column_check": {
+    "classes": {
+      "1000": 9,
+      "1001": 8,
+      "1010": 9,
+      "0000": 10,
+      "0001": 11,
+      "0010": 10,
+      "0101": 12
+    },
+    "frequency": {
+      "8": 341,
+      "9": 682,
+      "10": 2506,
+      "11": 1584,
+      "12": 1253
+    },
+    "prefixes": 6366
+  },
+  "scope": "Binary local prefixes and exact integer coordinates, not actual polynomial factorizations."
+}

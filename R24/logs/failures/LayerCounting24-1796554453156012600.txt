@@ -1,0 +1,89 @@
+<R24>\lean\LayerCounting24.lean:16:5: error: application type mismatch
+  filter (fun k => eval k p = 0) (Ico 1 n)
+argument
+  Ico 1 n
+has type
+  Finset ℕ : Type
+but is expected to have type
+  Finset ℚ : Type
+<R24>\lean\LayerCounting24.lean:17:9: error: application type mismatch
+  filter (fun k => eval k p = 0) (Ico 1 n)
+argument
+  Ico 1 n
+has type
+  Finset ℕ : Type
+but is expected to have type
+  Finset ℚ : Type
+<R24>\lean\LayerCounting24.lean:19:54: error: mod_cast has type
+  castN i = castN j : Prop
+but is expected to have type
+  i = j : Prop
+<R24>\lean\LayerCounting24.lean:20:14: error: application type mismatch
+  image castN T
+argument
+  T
+has type
+  Finset ℚ : Type
+but is expected to have type
+  Finset ℕ : Type
+<R24>\lean\LayerCounting24.lean:22:44: error: application type mismatch
+  image castN T
+argument
+  T
+has type
+  Finset ℚ : Type
+but is expected to have type
+  Finset ℕ : Type
+<R24>\lean\LayerCounting24.lean:25:2: error: tactic 'assumption' failed
+p : ℚ[X]
+nz : p ≠ 0
+n : ℕ
+T : Finset ℚ := filter (fun k => eval k p = 0) (sorryAx (Finset ℚ) true)
+castN : ℕ → ℚ := fun k => ↑k
+inj : Function.Injective castN
+sub : (image castN (sorryAx (Finset ℕ) true)).val ⊆ p.roots
+h : (sorryAx (Finset ℕ) true).card ≤ p.natDegree
+⊢ (filter (fun k => eval k p = 0) (sorryAx (Finset ℚ) true)).card ≤ p.natDegree
+<R24>\lean\LayerCounting24.lean:30:18: error: application type mismatch
+  filter (fun k => eval k f = 0) (Ico 1 n)
+argument
+  Ico 1 n
+has type
+  Finset ℕ : Type
+but is expected to have type
+  Finset ℚ : Type
+<R24>\lean\LayerCounting24.lean:32:41: error: application type mismatch
+  Union.union (R (p j))
+argument
+  R (p j)
+has type
+  Finset ℚ : Type
+but is expected to have type
+  Finset ℕ : Type
+<R24>\lean\LayerCounting24.lean:35:68: error: application type mismatch
+  ⟨hk, z⟩
+argument
+  z
+has type
+  eval (↑k) (p j) = 0 : Prop
+but is expected to have type
+  ?m.8484 k : Prop
+<R24>\lean\LayerCounting24.lean:41:28: error: simp made no progress
+<R24>\lean\LayerCounting24.lean:79:42: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i ≤ -1
+  f ≥ 0
+  e ≥ 0
+  d ≥ 0
+  d - e ≥ 0
+  d - f ≤ -1
+  c ≥ 0
+  b ≥ 1
+  b - c ≤ -1
+where
+ b := ↑⟨j, k⟩.snd
+ c := ↑(minpoly ℤ u).natDegree
+ d := ↑m
+ e := ↑⟨j, k⟩.fst
+ f := ↑j
+ i := (D.I ^ k * D.G).coeff (j * a)

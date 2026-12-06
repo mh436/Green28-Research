@@ -1,0 +1,27 @@
+<R24>\lean\InverseRows24.lean:27:2: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+Try this: ring_nf
+<R24>\lean\InverseRows24.lean:57:86: error: unsolved goals
+A B : Poly
+r a N : ℕ
+I L : ℤ[X]
+S : Single A B r
+v : InverseAt (unitMask A) I N
+band : unitMask A - 1 = X ^ a + X ^ (2 * a) * L
+i : ℤ
+fit : i < ↑N
+P : ZPoly := unitMask A
+Z : ZPoly := P - 1
+x : ℤ[X] := X ^ a
+form : P = 1 + (x + x ^ 2 * L)
+rel : Z = x + x ^ 2 * L
+powers : ∀ (k : ℕ), x ^ k = X ^ (k * a)
+lt : i < 4 * ↑a
+T : ZPoly := 1 - Z + C 2 * x * Z - x ^ 2 - x ^ 3
+inv : InverseAt P T (4 * a)
+⊢ Polynomial.map (Int.castRingHom ℝ) (-1 + P) * X ^ a * B * 2 - Polynomial.map (Int.castRingHom ℝ) (-1 + P) * B +
+        (-(X ^ (a * 2) * B) - X ^ (a * 3) * B) +
+      B =
+    Polynomial.map (Int.castRingHom ℝ) (-1 + P) * X ^ a * B * C 2 - Polynomial.map (Int.castRingHom ℝ) (-1 + P) * B +
+        (-(X ^ (a * 2) * B) - X ^ (a * 3) * B) +
+      B

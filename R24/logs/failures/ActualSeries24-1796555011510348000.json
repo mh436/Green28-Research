@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 18.266,
+  "key": "2b1c329fe07cedfc2cf0dbaa4a23635931354d47b5e6dbe99b0551ae9faf468d",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    35507425280,
+    18242109440
+  ],
+  "memory_before": [
+    68304142336,
+    35442843648,
+    18366267392
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    35442397184,
+    18366267392
+  ],
+  "module": "ActualSeries24",
+  "output": "a5b16d573532e70f71e315e45b8fca99d5a3a1b1a5ad4ff38f1808523dd2b91c",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 254685184,
+  "source": "0747e5d546d393e89648e0d17b5e05bd15cf620c874537f30bca507debf205f3"
+}

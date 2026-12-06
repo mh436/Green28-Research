@@ -1,0 +1,117 @@
+<R24>\lean\ReflectedEnds24.lean:24:25: error: unknown identifier 'H.S'
+<R24>\lean\ReflectedEnds24.lean:23:75: error: unsolved goals
+A B : Poly
+i : ℤ
+nz : 0 < atZ B i
+⊢ atZ (actualWord A B) i = 1
+<R24>\lean\ReflectedEnds24.lean:50:8: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  atZ (intMask (support (A * B))) i + atZ (H.I ^ 1 * intMask (support (A * B))) (i - (↑t + ↑h)) -
+              atZ (H.I ^ 1 * intMask (support (A * B))) (i - ↑t) +
+            atZ (H.I ^ 2 * intMask (support (A * B))) (i - 2 * (↑t + ↑h)) -
+          atZ (H.I ^ 2 * intMask (support (A * B))) (i - ↑t - (↑t + ↑h)) +
+        (1 - -m.coeff 1) * atZ (H.I ^ 3 * intMask (support (A * B))) (i - 3 * ↑t) -
+      atZ (H.I ^ 3 * intMask (support (A * B))) (i - ↑t - 2 * (↑t + ↑h)) +
+    -m.coeff 1 * atZ (H.I ^ 3 * intMask (support (A * B))) (i - 3 * (↑t + ↑h))
+A B : Poly
+t a : ℕ
+H : Frame A B t a
+h : ℕ
+m D : ℤ[X]
+pos : 0 < h
+side : Side A B t (t + h) 0 m (unitMask A) D
+tr : m.coeff 3 = -1
+sec : m.coeff 2 = 1
+dep : 2 * a ≤ t
+ap : a ≠ 0
+qr : H.Q 1 (2 * ↑t) = 1 ∧ H.Q 1 (2 * ↑t + ↑a) = 0
+nz : 0 < atZ B (3 * ↑t) ∧ 0 < atZ B (3 * ↑t + ↑a)
+i : ℤ
+lo : i < 4 * ↑t
+hi : 0 ≤ i
+ratio :
+  atZ (word m (unitMask A) D 0 (t + h)) i =
+    atZ (intMask (support (A * B))) i + atZ (H.I ^ 1 * intMask (support (A * B))) (i - (↑t + ↑h)) -
+                atZ (H.I ^ 1 * intMask (support (A * B))) (i - ↑t) +
+              atZ (H.I ^ 2 * intMask (support (A * B))) (i - 2 * (↑t + ↑h)) -
+            atZ (H.I ^ 2 * intMask (support (A * B))) (i - ↑t - (↑t + ↑h)) +
+          (1 - -m.coeff 1) * atZ (H.I ^ 3 * intMask (support (A * B))) (i - 3 * ↑t) -
+        atZ (H.I ^ 3 * intMask (support (A * B))) (i - ↑t - 2 * (↑t + ↑h)) +
+      -m.coeff 1 * atZ (H.I ^ 3 * intMask (support (A * B))) (i - 3 * (↑t + ↑h))
+⊢ IsBit
+    (atZ (actualWord A B) i + H.Q 1 (i - (↑t + ↑h)) - H.Q 1 (i - ↑t) + H.Q 2 (i - 2 * (↑t + ↑h)) -
+            H.Q 2 (i - ↑t - (↑t + ↑h)) +
+          (1 - -m.coeff 1) * H.Q 3 (i - 3 * ↑t) -
+        H.Q 3 (i - ↑t - 2 * (↑t + ↑h)) +
+      -m.coeff 1 * H.Q 3 (i - 3 * (↑t + ↑h)))
+<R24>\lean\ReflectedEnds24.lean:62:6: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  3 * ↑t - ↑t - (↑t + ↑h)
+case left
+A B : Poly
+t a : ℕ
+H : Frame A B t a
+h : ℕ
+m D : ℤ[X]
+pos : 0 < h
+side : Side A B t (t + h) 0 m (unitMask A) D
+tr : m.coeff 3 = -1
+sec : m.coeff 2 = 1
+dep : 2 * a ≤ t
+ap : a ≠ 0
+qr : H.Q 1 (2 * ↑t) = 1 ∧ H.Q 1 (2 * ↑t + ↑a) = 0
+nz : 0 < atZ B (3 * ↑t) ∧ 0 < atZ B (3 * ↑t + ↑a)
+row :
+  ∀ i < 4 * ↑t,
+    0 ≤ i →
+      IsBit
+        (atZ (actualWord A B) i + H.Q 1 (i - (↑t + ↑h)) - H.Q 1 (i - ↑t) + H.Q 2 (i - 2 * (↑t + ↑h)) -
+                H.Q 2 (i - ↑t - (↑t + ↑h)) +
+              (1 - -m.coeff 1) * H.Q 3 (i - 3 * ↑t) -
+            H.Q 3 (i - ↑t - 2 * (↑t + ↑h)) +
+          -m.coeff 1 * H.Q 3 (i - 3 * (↑t + ↑h)))
+q0 : ↑(H.Q (2 + 1) 0) = 1
+q00 : H.Q 3 0 = 1
+qneg : ∀ i < 0, H.Q 3 i = 0
+main :
+  IsBit
+    (atZ (actualWord A B) (3 * ↑t) + H.Q 1 (↑t + (↑t - ↑h)) - H.Q 1 (2 * ↑t) + H.Q 2 (↑t - 2 * ↑h) -
+            H.Q 2 (2 * ↑t - (↑t + ↑h)) +
+          (1 - -m.coeff 1) * H.Q 3 (3 * ↑t - 3 * ↑t) -
+        H.Q 3 (2 * ↑t - 2 * (↑t + ↑h)) +
+      -m.coeff 1 * H.Q 3 (3 * ↑t - 3 * (↑t + ↑h)))
+⊢ IsBit (1 - -m.coeff 1 + H.W (↑t - ↑h) + H.Q 2 (↑t - 2 * ↑h))
+<R24>\lean\ReflectedEnds24.lean:71:6: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  3 * ↑t + ↑a - ↑t - (↑t + ↑h)
+case right
+A B : Poly
+t a : ℕ
+H : Frame A B t a
+h : ℕ
+m D : ℤ[X]
+pos : 0 < h
+side : Side A B t (t + h) 0 m (unitMask A) D
+tr : m.coeff 3 = -1
+sec : m.coeff 2 = 1
+dep : 2 * a ≤ t
+ap : a ≠ 0
+qr : H.Q 1 (2 * ↑t) = 1 ∧ H.Q 1 (2 * ↑t + ↑a) = 0
+nz : 0 < atZ B (3 * ↑t) ∧ 0 < atZ B (3 * ↑t + ↑a)
+row :
+  ∀ i < 4 * ↑t,
+    0 ≤ i →
+      IsBit
+        (atZ (actualWord A B) i + H.Q 1 (i - (↑t + ↑h)) - H.Q 1 (i - ↑t) + H.Q 2 (i - 2 * (↑t + ↑h)) -
+                H.Q 2 (i - ↑t - (↑t + ↑h)) +
+              (1 - -m.coeff 1) * H.Q 3 (i - 3 * ↑t) -
+            H.Q 3 (i - ↑t - 2 * (↑t + ↑h)) +
+          -m.coeff 1 * H.Q 3 (i - 3 * (↑t + ↑h)))
+q0 : ↑(H.Q (2 + 1) 0) = 1
+q00 : H.Q 3 0 = 1
+qneg : ∀ i < 0, H.Q 3 i = 0
+main :
+  IsBit
+    (atZ (actualWord A B) (3 * ↑t + ↑a) + H.Q 1 (↑t + (↑t - ↑h + ↑a)) - H.Q 1 (2 * ↑t + ↑a) + H.Q 2 (↑t - 2 * ↑h + ↑a) -
+            H.Q 2 (2 * ↑t + ↑a - (↑t + ↑h)) +
+          (1 - -m.coeff 1) * H.Q 3 (3 * ↑t + ↑a - 3 * ↑t) -
+        H.Q 3 (2 * ↑t + ↑a - 2 * (↑t + ↑h)) +
+      -m.coeff 1 * H.Q 3 (3 * ↑t + ↑a - 3 * (↑t + ↑h)))
+⊢ IsBit ((2 + H.Q 3 (↑a - 3 * ↑h)) * -m.coeff 1 - 1 + H.W (↑t - ↑h + ↑a) + H.V (↑t - 2 * ↑h + ↑a))

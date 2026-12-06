@@ -1,0 +1,9 @@
+{
+  "scope": "Parity of two linear reads in generic truncated words, signed integer norm inversion, and exact index ranges. The generic words need not come from actual products.",
+  "quartic_parity_pairs": 672,
+  "signed_inverse_coefficients": 528,
+  "trinomial_index_ranges": {
+    "integer_pairs": 79800,
+    "resonant_pairs": 200
+  }
+}

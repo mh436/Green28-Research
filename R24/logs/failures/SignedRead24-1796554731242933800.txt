@@ -1,0 +1,4 @@
+<R24>\lean\SignedRead24.lean:66:8: error: tactic 'simp' failed, nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information

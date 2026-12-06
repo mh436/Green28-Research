@@ -1,0 +1,45 @@
+<R24>\lean\FifthInterior24.lean:64:13: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  k ≤ 5
+  j ≥ 0
+  g ≥ 0
+  4*g - h + j ≤ 0
+  f + 4*g - h + j ≥ 0
+  d ≥ 0
+  c ≥ 1
+  2*c - d ≤ -1
+  b ≥ 0
+  b - c ≥ 1
+where
+ b := ↑r
+ c := ↑a
+ d := ↑N
+ f := ((I - 1) * G).coeff (2 * a)
+ g := localEntry I G a 2 1
+ h := (I ^ 4 * G).coeff (2 * a)
+ j := ↑(Nat.choose 4 2)
+ k := (I ^ 4 * (I * actualWord A B)).coeff (2 * a)
+<R24>\lean\FifthInterior24.lean:111:17: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≥ 6
+  e + g ≤ 4
+  d ≥ 1
+  b ≥ 0
+  b - d ≥ 1
+where
+ b := ↑r
+ d := ↑a
+ e := (I ^ 4 * G).coeff (2 * a)
+ g := atZ (I ^ 5 * G) (2 * ↑a - ↑r) * m.coeff 4
+<R24>\lean\FifthInterior24.lean:112:17: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≥ 6
+  e + g ≤ 4
+  d ≥ 1
+  b ≥ 0
+  b - d ≥ 1
+where
+ b := ↑r
+ d := ↑a
+ e := (I ^ 4 * G).coeff (2 * a)
+ g := atZ (I ^ 5 * G) (2 * ↑a - ↑r) * m.coeff 4

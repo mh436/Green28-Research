@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 19.547,
+  "key": "939669de965a049b9e4cff89f3b3a80042279486db84920aba230362c8b059a8",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36117999616,
+    19511717888
+  ],
+  "memory_before": [
+    68304142336,
+    36237500416,
+    19527667712
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36237516800,
+    19527667712
+  ],
+  "module": "EqualityPrefix24",
+  "output": "ad0cfc0d63032034370d58ba8831487d4f9958a3c37272d29860af78c012d71e",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 290787328,
+  "source": "e22b287f2e299b025f5d7824bc1f2cc9ec218f288ba37a065ca69c099aa567f8"
+}

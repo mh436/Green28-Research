@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 17.093,
+  "key": "8497326d98217dfd83503102abb62ac53f71b9bab64e9ea61dc8b299addf4d8f",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    35434827776,
+    18421747712
+  ],
+  "memory_before": [
+    68304142336,
+    35325890560,
+    17900232704
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    35325792256,
+    17900232704
+  ],
+  "module": "TrinomialRows24",
+  "output": "82873f23d0d64f25ee5f72dd0eb90601121b168d7e1c30b673661dbeff3b301d",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 246841344,
+  "source": "e0c9a99304ab314ca63810165ee4eeece044a9805c8b251fcae7222a7af5f235"
+}

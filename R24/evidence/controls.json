@@ -1,0 +1,149 @@
+{
+  "arbitrary_columns": 128,
+  "next_band_affine_prefixes": {
+    "E_histogram": {
+      "-1": 106,
+      "0": 217,
+      "1": 170,
+      "2": 6
+    },
+    "examples": {
+      "E=-1": {
+        "a": 2,
+        "delta": 0,
+        "early_B_units": [
+          0
+        ],
+        "p": null,
+        "t": 6,
+        "units": [
+          0,
+          2
+        ]
+      },
+      "E=0": {
+        "a": 2,
+        "delta": 0,
+        "early_B_units": [
+          0
+        ],
+        "p": null,
+        "t": 7,
+        "units": [
+          0,
+          2
+        ]
+      },
+      "E=1": {
+        "a": 2,
+        "delta": 0,
+        "early_B_units": [
+          0
+        ],
+        "p": 4,
+        "t": 6,
+        "units": [
+          0,
+          2,
+          4
+        ]
+      },
+      "E=2": {
+        "a": 3,
+        "delta": 0,
+        "early_B_units": [
+          0,
+          1
+        ],
+        "p": 7,
+        "t": 11,
+        "units": [
+          0,
+          3,
+          7
+        ]
+      },
+      "two_later_units": {
+        "a": 3,
+        "early_B_units": [
+          0
+        ],
+        "t": 9,
+        "units": [
+          0,
+          3,
+          10,
+          11
+        ]
+      }
+    },
+    "prefixes": 499
+  },
+  "signed_endpoint_rows": {
+    "contact_example": {
+      "C": 3,
+      "a": 3,
+      "h": 1,
+      "mixed": -1,
+      "reflected_rows": [
+        -55,
+        -24
+      ],
+      "reverse_cubic": 3,
+      "t": 7
+    },
+    "signed_words": {
+      "3h<a": 63,
+      "3h=a": 21,
+      "3h>a": 336
+    }
+  },
+  "supplied_ninth": {
+    "quartic_parity_pairs": 672,
+    "scope": "Parity of two linear reads in generic truncated words, signed integer norm inversion, and exact index ranges. The generic words need not come from actual products.",
+    "signed_inverse_coefficients": 528,
+    "trinomial_index_ranges": {
+      "integer_pairs": 79800,
+      "resonant_pairs": 200
+    }
+  },
+  "supplied_prefix": {
+    "first_departure_check": {
+      "2": {
+        "excluded_by_contact": 3,
+        "excluded_by_second_coordinate": 36,
+        "surviving_prefixes": 7
+      },
+      "3": {
+        "excluded_by_contact": 33,
+        "excluded_by_second_coordinate": 122,
+        "surviving_prefixes": 49
+      },
+      "4": {
+        "excluded_by_contact": 230,
+        "excluded_by_second_coordinate": 682,
+        "surviving_prefixes": 294
+      }
+    },
+    "four_column_check": {
+      "classes": {
+        "0000": 10,
+        "0001": 11,
+        "0010": 10,
+        "0101": 12,
+        "1000": 9,
+        "1001": 8,
+        "1010": 9
+      },
+      "frequency": {
+        "10": 2506,
+        "11": 1584,
+        "12": 1253,
+        "8": 341,
+        "9": 682
+      },
+      "prefixes": 6366
+    },
+    "scope": "Binary local prefixes and exact integer coordinates, not actual polynomial factorizations."
+  }
+}

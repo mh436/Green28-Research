@@ -1,0 +1,14 @@
+<R24>\lean\QuarticParity24.lean:29:9: error: type mismatch
+  h✝
+has type
+  (rowSeries I F t 1 (↑(2 * t + j)) 2).coeff 1 = -atZ (I ^ (1 + 1) * F) (↑(2 * t + j) - ↑t) : Prop
+but is expected to have type
+  (rowSeries I F t 1 (↑(2 * t + j)) 2).coeff 1 = -(I ^ 2 * F).coeff (t + j) : Prop
+<R24>\lean\QuarticParity24.lean:68:14: error: unknown identifier 'normalized_eight'
+<R24>\lean\QuarticParity24.lean:67:77: error: unsolved goals
+A B : Poly
+t : ℕ
+S : Single A B t
+short : t < natDegree A - t
+deg : (minpoly ℤ (coeff A t)).natDegree = 4
+⊢ 9 ≤ (weightValues B).card

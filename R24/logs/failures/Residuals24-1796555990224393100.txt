@@ -1,0 +1,29 @@
+<R24>\lean\Residuals24.lean:76:32: error: linarith failed to find a contradiction
+case h
+A B : Poly
+t a : ℕ
+H : Frame A B t a
+j : ℤ
+early : j < ↑t
+gone : atZ B (j + ↑a) = 0
+back : atZ B (j + ↑a - ↑t) = 0
+dep : 2 * a ≤ t
+sh : t < 3 * a
+v : ℝ := 1 - coeff A t
+positive : 0 ≤ v
+lt : v < 1
+left✝ : ↑(H.Q 2 (j + ↑a)) = H.U 1 (j + ↑a)
+w : ↑(H.W (j + ↑a)) = atZ B (↑t + (j + ↑a)) - v * H.U 1 (j + ↑a)
+e : H.U 1 (j + ↑a) = 0 - tailRead A B (j + ↑a) + 2 * tailRead A B j - atZ B (j - ↑a) - atZ B (j - 2 * ↑a)
+adj : atZ B (j - ↑a) + atZ B (j - 2 * ↑a) ≤ 1
+up : H.U 1 (j + ↑a) ≤ 2
+lo : -2 ≤ H.U 1 (j + ↑a)
+z : -2 < ↑(H.W (j + ↑a))
+zi : -2 < H.W (j + ↑a)
+half : 1 / 2 < coeff A t
+small : v < 1 / 2
+convertLo : -2 * v ≤ v * H.U 1 (j + ↑a)
+upper : ↑(H.W (j + ↑a)) ≤ 1 + 2 * v
+a✝ : ↑(H.W (j + ↑a)) ≥ 2
+⊢ False
+failed

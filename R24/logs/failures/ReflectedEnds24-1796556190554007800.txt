@@ -1,0 +1,12 @@
+<R24>\lean\ReflectedEnds24.lean:30:6: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  Polynomial.map (Int.castRingHom ℝ) (intMask (support (A * B)))
+A B : Poly
+t a : ℕ
+H : Frame A B t a
+i : ℤ
+nz : 0 < atZ B i
+cap : 0 ≤ tailRead A B i
+pos : 0 ≤ coeff A t * atZ B (i - ↑t)
+fill : atZ (A * B) i = 1
+e : atZ (asReal (actualWord A B)) i = ↑(atZ (actualWord A B) i)
+⊢ atZ (actualWord A B) i = 1

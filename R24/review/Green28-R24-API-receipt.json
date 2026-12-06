@@ -1,0 +1,95 @@
+{
+  "round": "R24 review handoff",
+  "as_of_hong_kong_date": "2026-12-06",
+  "base_tag": "r23",
+  "source": "https://github.com/mh436/Green28-Research/releases/tag/r23",
+  "desktop_model_override_sent": false,
+  "desktop_research_effort_observed": "max",
+  "paid_api_requested": {
+    "model": "gpt-6.2-astra",
+    "mode": "pro",
+    "effort": "highest accepted by endpoint",
+    "nominal_output_tokens": {
+      "band": 24200,
+      "columns": 18800,
+      "fifth": 20700
+    }
+  },
+  "billing_scope": "Estimates calculated from returned aggregate usage at standard token prices. Historical and unresolved API reservations are estimates, not confirmed charges. The remaining actual grant and its expiry are not exposed in this ledger.",
+  "complete_answers": 1,
+  "new_received_estimated_usd": "5.134984",
+  "project_usage_estimated_usd": "75.427288",
+  "all_project_reservations_usd": "1.43",
+  "budget_usd": 80,
+  "available_against_project_cap_usd": "3.142712",
+  "items": [
+    {
+      "topic": "band",
+      "status": "accounted",
+      "prompt": {
+        "name": "r24_api_band_prompt.txt",
+        "bytes": 1416,
+        "sha256": "ab0a18afc3fd01137e5738034c57deb9b15d40b138b4bfec399e156cba9477aa"
+      },
+      "response_status": "incomplete",
+      "served_model": "gpt-6.2-astra",
+      "mode": "pro",
+      "effort": "max",
+      "accepted_utc": "2026-12-06T10:46:22.796Z",
+      "estimated_usd": "2.305328",
+      "input_tokens": 43346,
+      "cached_input_tokens": 0,
+      "output_tokens": 48964,
+      "reasoning_tokens": 48947,
+      "incomplete_reason": "max_output_tokens",
+      "accepted_effort": "max"
+    },
+    {
+      "topic": "columns",
+      "status": "accounted",
+      "prompt": {
+        "name": "r24_api_columns_prompt.txt",
+        "bytes": 1257,
+        "sha256": "639eed8b94f0a2082b19bb6cdb602031a1a9980f131d0cb2a3d5a408769de4a0"
+      },
+      "response_status": "incomplete",
+      "served_model": "gpt-6.2-astra",
+      "mode": "pro",
+      "effort": "max",
+      "accepted_utc": "2026-12-06T10:46:23.170Z",
+      "estimated_usd": "1.8486",
+      "input_tokens": 39805,
+      "cached_input_tokens": 0,
+      "output_tokens": 38254,
+      "reasoning_tokens": 38237,
+      "incomplete_reason": "max_output_tokens",
+      "accepted_effort": "max"
+    },
+    {
+      "topic": "fifth",
+      "status": "accounted",
+      "prompt": {
+        "name": "r24_api_fifth_prompt.txt",
+        "bytes": 740,
+        "sha256": "a35fe27a26bddc7c73d49b38a0db285443a2f71833b3cab6fc21c2107e8fa270"
+      },
+      "response_status": "completed",
+      "served_model": "gpt-6.2-astra",
+      "mode": "pro",
+      "effort": "max",
+      "accepted_utc": "2026-12-06T10:57:45.120Z",
+      "estimated_usd": "0.981056",
+      "input_tokens": 13987,
+      "cached_input_tokens": 0,
+      "output_tokens": 21729,
+      "reasoning_tokens": 20875,
+      "incomplete_reason": null,
+      "accepted_effort": "max",
+      "answer": {
+        "name": "r24_api_fifth_answer.txt",
+        "bytes": 845,
+        "sha256": "db912ee23038e4022552da89635bfc9056752bbff101366e45581e01afeca298"
+      }
+    }
+  ]
+}

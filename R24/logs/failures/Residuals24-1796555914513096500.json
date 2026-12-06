@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.844,
+  "key": "9fe934a034838faa2134dea5ae52dfd9040720ff40c5e9a1f47c3fbc6b090237",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36919263232,
+    19837743104
+  ],
+  "memory_before": [
+    68304142336,
+    35308503040,
+    17844862976
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    35308449792,
+    17844862976
+  ],
+  "module": "Residuals24",
+  "output": "c3c34a16982c78c5e2ff9e590e7e60b77872a1b78d8eb27f1aa4cd5d9c37224d",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 264896512,
+  "source": "850e9193b2845923ad53cee77b630fa1af91699370e3a23582b50c334094ec76"
+}

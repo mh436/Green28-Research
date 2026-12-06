@@ -1,0 +1,45 @@
+<R24>\lean\GridTable24.lean:59:47: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≤ -1
+  0 ≤ c ≤ 3
+  0 ≤ b ≤ 2
+where
+ b := ↑↑g.1
+ c := ↑↑g.2
+ d := (gridTag H.z H.e H.x H.y g).2
+<R24>\lean\GridTable24.lean:59:58: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≤ -1
+  d ≥ 4
+  0 ≤ c ≤ 3
+  0 ≤ b ≤ 2
+where
+ b := ↑↑g.1
+ c := ↑↑g.2
+ d := ↑(gridTag H.z H.e H.x H.y g).1
+ f := (gridTag H.z H.e H.x H.y g).2
+<R24>\lean\GridTable24.lean:83:110: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c + d ≤ 1
+  b ≥ 0
+  b - c ≥ 0
+  b ≤ 1
+where
+ b := H.y
+ c := H.e
+ d := H.z
+<R24>\lean\GridTable24.lean:83:24: error: unsolved goals
+case inl
+A B : Poly
+r a : ℕ
+H : Grid A B r a
+cap : (weightValues B).card = 8
+bz : IsBit H.z
+be : IsBit H.e
+yy : 0 ≤ H.y
+ey : H.e ≤ H.y
+ze : H.z + H.e ≤ 1
+xy : H.x + H.y ≤ 1
+ib : ∀ (i : ℤ), IsBit i → ∃ b, bitInt b = i
+z : H.x = 0
+⊢ IsBit H.y

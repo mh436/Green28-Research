@@ -1,0 +1,24 @@
+<R24>\lean\Frame24.lean:58:12: error: unknown identifier 'H.deep'
+<R24>\lean\Frame24.lean:57:65: error: unsolved goals
+A B : Poly
+t a : ℕ
+e : ℤ
+tiny : e < ↑a
+hit : atZ B e = 1
+⊢ atZ B (↑t + e) = 1 - coeff A t ∧ atZ B (↑t + e + ↑a) = coeff A t
+<R24>\lean\Frame24.lean:79:55: error: unknown identifier 'H.au'
+<R24>\lean\Frame24.lean:81:11: error: unknown identifier 'H.ap'
+<R24>\lean\Frame24.lean:77:27: error: unsolved goals
+A B : Poly
+t a : ℕ
+e : ℤ
+tiny : e < ↑a
+hit : atZ B e = 1
+p : ℕ
+pu : p ∈ units A
+pp : p ≠ 0
+pa : p ≠ a
+d : ℕ := natDegree A
+ad : a ≤ d
+pd : p ≤ d
+⊢ atZ B (↑t + e + ↑p) = 0

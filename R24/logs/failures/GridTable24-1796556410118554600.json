@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 16.39,
+  "key": "9c43595e278670e852e40bc79d1e0397ab71dae27af2ee5bf46767fd248e2f24",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37091606528,
+    21011341312
+  ],
+  "memory_before": [
+    68304142336,
+    36869779456,
+    20969160704
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36870078464,
+    20969160704
+  ],
+  "module": "GridTable24",
+  "output": "908cd0d6e6fa5767ee2b314c41d2920aa3fc21e48e610666118bcc6f76db6b8e",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 298119168,
+  "source": "7f85128ae1a93f8ed0493518b3fcf07bb8ed7e000e4732f15f6bdfe13bc54bc8"
+}

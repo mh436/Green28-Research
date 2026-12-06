@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 20.781,
+  "key": "d35e100e1a34f02b9da3b18bd5cacb5080c8fcf8333fdf6a061c5bb86bff9119",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    35291340800,
+    18192551936
+  ],
+  "memory_before": [
+    68304142336,
+    35136421888,
+    17865617408
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    35136385024,
+    17865617408
+  ],
+  "module": "InverseRows24",
+  "output": "14cd83a04371247085ce055c89a48a91eb6a97ec80c2b547eaca00f1423b96de",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 263970816,
+  "source": "323d45ad465098fdc35d41d2aad984f4601a2dd076192e5e7e14ee3e217cca0f"
+}

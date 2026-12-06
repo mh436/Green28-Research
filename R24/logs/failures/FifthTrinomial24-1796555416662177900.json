@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 22.812,
+  "key": "896170a9f2b527f30f2f15112fc85ba00cadc0a04da1fa373b134b31938e2849",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    35299725312,
+    17515331584
+  ],
+  "memory_before": [
+    68304142336,
+    35363651584,
+    18372046848
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    35363999744,
+    18369949696
+  ],
+  "module": "FifthTrinomial24",
+  "output": "343eaf688da0af71086918cce9273b0f22102bb15047c345f2c812e02ac2f103",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 273924096,
+  "source": "1374e3b7b6c6b6074be76247c9d561c385f42cfa8af872eabfc620b683286b0d"
+}

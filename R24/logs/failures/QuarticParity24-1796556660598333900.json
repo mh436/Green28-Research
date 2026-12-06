@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 17.359,
+  "key": "ce4855f5f4c7b5d08922d984f81969f55bd368ae5c9dec60c2285acf5e7935e6",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    35839705088,
+    19898642432
+  ],
+  "memory_before": [
+    68304142336,
+    35829981184,
+    19850063872
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    35829948416,
+    19850063872
+  ],
+  "module": "QuarticParity24",
+  "output": "43d738099d21f7dcf6ffca16a99fbdd3971893b441d8b1edf860192859333cef",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 274747392,
+  "source": "97679e6e20c678ae42060081c26a22893919e838dee147e6b372f2b4479807dd"
+}

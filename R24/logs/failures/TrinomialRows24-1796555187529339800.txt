@@ -1,0 +1,91 @@
+<R24>\lean\TrinomialRows24.lean:72:67: error: don't know how to synthesize implicit argument 'b'
+  @mul_nonneg ℝ u (b ?m.21496) NonUnitalNonAssocSemiring.toMulZeroClass Real.instPreorder OrderedSemiring.toPosMulMono
+    (LT.lt.le H.pos) (H.non ?m.21496)
+context:
+b f : ℤ → ℝ
+u : ℝ
+r d : ℤ
+H : TernaryRows b f u r d
+rd : r < d
+long : d < 2 * r
+R0 : f r = b r + u
+F0 : f r = 1
+br : b r = 1 - u
+D : f d = b d + u * b (d - r) + 1
+bd : b d = 0
+e1 : f (r + d) = b (r + d) + (1 - u)
+f1 : f (r + d) = 1
+b1 : b (r + d) = u
+e2 : f (2 * r) = b (2 * r) + u * (1 - u)
+z2 : b (2 * r - d) = 0
+f2 : f (2 * r) = 1
+b2 : b (2 * r) = 1 - u + u ^ 2
+b2pos : 0 < b (2 * r)
+e3 : f (3 * r - d) = b (3 * r - d) + b (3 * r - d - d)
+old : b (3 * r - d - d) = 0 ∨ b (3 * r - d - d) = 1
+bit3 : b (3 * r - d) = 0 ∨ b (3 * r - d) = 1
+end3 : f (3 * r) = b (3 * r) + u * b (2 * r) + b (3 * r - d)
+z3 : b (3 * r - d) = 0
+e4 : f (2 * r + d) = b (2 * r + d) + u * u + b (2 * r)
+f4 : f (2 * r + d) = 1
+e5 : f (r + 2 * d) = b (r + 2 * d) + u * b (2 * d) + u
+⊢ ℝ
+<R24>\lean\TrinomialRows24.lean:72:94: error: don't know how to synthesize placeholder for argument 'i'
+context:
+b f : ℤ → ℝ
+u : ℝ
+r d : ℤ
+H : TernaryRows b f u r d
+rd : r < d
+long : d < 2 * r
+R0 : f r = b r + u
+F0 : f r = 1
+br : b r = 1 - u
+D : f d = b d + u * b (d - r) + 1
+bd : b d = 0
+e1 : f (r + d) = b (r + d) + (1 - u)
+f1 : f (r + d) = 1
+b1 : b (r + d) = u
+e2 : f (2 * r) = b (2 * r) + u * (1 - u)
+z2 : b (2 * r - d) = 0
+f2 : f (2 * r) = 1
+b2 : b (2 * r) = 1 - u + u ^ 2
+b2pos : 0 < b (2 * r)
+e3 : f (3 * r - d) = b (3 * r - d) + b (3 * r - d - d)
+old : b (3 * r - d - d) = 0 ∨ b (3 * r - d - d) = 1
+bit3 : b (3 * r - d) = 0 ∨ b (3 * r - d) = 1
+end3 : f (3 * r) = b (3 * r) + u * b (2 * r) + b (3 * r - d)
+z3 : b (3 * r - d) = 0
+e4 : f (2 * r + d) = b (2 * r + d) + u * u + b (2 * r)
+f4 : f (2 * r + d) = 1
+e5 : f (r + 2 * d) = b (r + 2 * d) + u * b (2 * d) + u
+⊢ ℤ
+<R24>\lean\TrinomialRows24.lean:72:32: error: unsolved goals
+b f : ℤ → ℝ
+u : ℝ
+r d : ℤ
+H : TernaryRows b f u r d
+rd : r < d
+long : d < 2 * r
+R0 : f r = b r + u
+F0 : f r = 1
+br : b r = 1 - u
+D : f d = b d + u * b (d - r) + 1
+bd : b d = 0
+e1 : f (r + d) = b (r + d) + (1 - u)
+f1 : f (r + d) = 1
+b1 : b (r + d) = u
+e2 : f (2 * r) = b (2 * r) + u * (1 - u)
+z2 : b (2 * r - d) = 0
+f2 : f (2 * r) = 1
+b2 : b (2 * r) = 1 - u + u ^ 2
+b2pos : 0 < b (2 * r)
+e3 : f (3 * r - d) = b (3 * r - d) + b (3 * r - d - d)
+old : b (3 * r - d - d) = 0 ∨ b (3 * r - d - d) = 1
+bit3 : b (3 * r - d) = 0 ∨ b (3 * r - d) = 1
+end3 : f (3 * r) = b (3 * r) + u * b (2 * r) + b (3 * r - d)
+z3 : b (3 * r - d) = 0
+e4 : f (2 * r + d) = b (2 * r + d) + u * u + b (2 * r)
+f4 : f (2 * r + d) = 1
+e5 : f (r + 2 * d) = b (r + 2 * d) + u * b (2 * d) + u
+⊢ 0 < f (r + 2 * d)

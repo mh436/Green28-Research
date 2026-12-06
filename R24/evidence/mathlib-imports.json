@@ -1,0 +1,14 @@
+{
+  "mathlib_revision": "809c3fb3b5c8f5d7dace56e200b426187516535a",
+  "modules": {
+    "Mathlib.Algebra.Polynomial.Roots": {
+      "object_sha256": "65620c336eec5455f53df199d7d2e3bc6a9be27e9c2ac85cfa963e0e475ce5f5",
+      "source_sha256": "05555bed105ce3859e8d6ecd9fb18d4866939cce730bd11dd62901f500d331e6"
+    },
+    "Mathlib.RingTheory.Polynomial.Pochhammer": {
+      "object_sha256": "b5a7391a4f40c6475d16cc2d6b49fa63f51b1be50da5e175b782546d628e5693",
+      "source_sha256": "649514bde3a8a65c1b0e30b1bc989c709efc461d992b3b5667dcf6612c43630a"
+    }
+  },
+  "scope": "Direct Mathlib imports of new R24 Lean sources. The pinned transitive package revisions are recorded in verification.json."
+}

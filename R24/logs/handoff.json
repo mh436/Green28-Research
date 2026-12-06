@@ -1,0 +1,23 @@
+{
+  "public_parent": "0a06b0a5ad1ae50c6451a6512242a8f9ee2b2a69",
+  "public_r23_bundle_sha256": "3c68251334264557bf3002336c68874680d98a1a3a6bd11e3bfed0b695783f25",
+  "review_inputs_sha256": {
+    "Green28-R23-independent-review.json": "827f19a7964a22fea56758a9134fc3d5b9899476a0a9fb34e14438ce05c52ac9",
+    "Green28-R24-API-receipt.json": "cf3b04a5420452d9aa68ab37877aea8c42d5edeb56ed5fbfc84da31b03a31b18",
+    "Green28-R24-cloud-handoff.txt": "9ed1266effc9e84a42d7b7e9151560106c1cd6e9c82c4bb298698ba5abc504de",
+    "Green28-R24-fifth-ninth.txt": "8b9a53e0ef085d54df6ed5a73284198dd6d0d403fe2a3371f9ab6e11cabe8da6",
+    "Green28-R24-ninth-controls.json": "a6ea483816c667a9dd9ac8b72e11531758cbc805d10da788c11a6a063742627a",
+    "Green28-R24-ninth-controls.py": "71b0453b0efccf3b8aa453c7e0c343ff83b930261d9f7370b69a22d74f015ab3",
+    "Green28-R24-quartic-eight-prefix.txt": "2f365c0b361b113aa250998a7d6973d05ff9221adcf336238c69548e7bfe36a8",
+    "Green28-R24-quartic-mask-shapes.txt": "fa6d08b6832e6661be81676ab990cfb5ae09a1a9819f872b1e7e1fb03281124e",
+    "Green28-R24-quartic-ninth-parity.txt": "47ecbaa594fdf8036297a5190ff5c3e9dfd8d06004d0ea85ec23b134d55d189f",
+    "Green28-R24-quartic-prefix-control.json": "79019aac3e7d5999b9137f13dd94b640cdf86143abcd1340cfc96d28e74afbcc",
+    "Green28-R24-quartic-prefix-control.py": "fb43e4fa4226b0322737be15963c2b7fed732f04e4a6949aac506e572cfe9fa2",
+    "Green28-R24-task-addendum.txt": "b2c46d85c6532714c5a51f274ba8d2d6e125432dc162b54f88c64b664f53a328",
+    "Green28-R24-task.txt": "6f85ff2e00a683d9f86030ecccba2b03bb403100f522818fbdd53037e04ff93c",
+    "r24_api_band_prompt.txt": "ab0a18afc3fd01137e5738034c57deb9b15d40b138b4bfec399e156cba9477aa",
+    "r24_api_columns_prompt.txt": "639eed8b94f0a2082b19bb6cdb602031a1a9980f131d0cb2a3d5a408769de4a0",
+    "r24_api_fifth_answer.txt": "db912ee23038e4022552da89635bfc9056752bbff101366e45581e01afeca298",
+    "r24_api_fifth_prompt.txt": "a35fe27a26bddc7c73d49b38a0db285443a2f71833b3cab6fc21c2107e8fa270"
+  }
+}

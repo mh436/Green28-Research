@@ -1,0 +1,17 @@
+Yes. Since \(2r>2a\), the conjugate product gives
+\[
+F\equiv (P+TX^r)M\pmod{X^{2a+1}}.
+\]
+For \(0\le k<a\), we have \(D_k=M_k=F_k=B_k\in\{0,1\}\). At \(a\), \(1+M_a=F_a=1+B_a\); binarity and \(B_a\ge0\) force \(M_a=B_a=0\), hence \(D_a=-4\).
+
+Set \(b=B_{2a-r}\in\{0,1\}\), since \(0\le2a-r<a\), and let
+\[
+S=\sum_{a<i\le2a}P_iB_{2a-i}\in\mathbb Z_{\ge0}.
+\]
+The congruence gives \(F_{2a}=M_{2a}+S+Tb\), while the genuine convolution gives \(F_{2a}=B_{2a}+S+ub\). Thus \(F_{2a}-S\ge b\): it is a nonnegative integer, strictly positive if \(b=1\) because \(u>0\). Consequently \(S\le1\) and \(M_{2a}\ge(1-T)b\ge0\).
+
+Now \(P-1\) starts with \(X^a\), so expanding \(P^4D\) gives
+\[
+M_{2a}=D_{2a}+4(D_a+S)+6D_0=D_{2a}-10+4S.
+\]
+Therefore \(D_{2a}=10+M_{2a}-4S\ge6\). At \(r=2a\), \(b=B_0=1\) forces \(S=0\) and \(F_{2a}=1\), giving \(D_{2a}=11-T\).

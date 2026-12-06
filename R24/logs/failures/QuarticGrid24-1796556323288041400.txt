@@ -1,0 +1,110 @@
+Try this: ring_nf
+<R24>\lean\QuarticGrid24.lean:41:4: error: unsolved goals
+case «1»
+P I Z L G : ℤ[X]
+N a : ℕ
+v : InverseAt P I N
+p : P = 1 + Z
+z : Z = X ^ a * L
+k i : ℕ
+low : i < 4 * a
+fit : i < N
+T : ℤ[X] := 1 - C ↑k * Z + C (sym2 k) * Z ^ 2 - C (sym3 k) * Z ^ 3
+kp : 1 ≤ 1
+kb : 1 ≤ 3
+⊢ 1 + Z + (-(Z * ↑k) - Z ^ 2 * ↑k) + Z ^ 2 * ↑(sym2 k) + Z ^ 3 * ↑(sym2 k) +
+      (-(Z ^ 3 * ↑(sym3 k)) - Z ^ 4 * ↑(sym3 k)) =
+    1 - Z ^ 4
+Try this: ring_nf
+<R24>\lean\QuarticGrid24.lean:42:4: error: unsolved goals
+case «2»
+P I Z L G : ℤ[X]
+N a : ℕ
+v : InverseAt P I N
+p : P = 1 + Z
+z : Z = X ^ a * L
+k i : ℕ
+low : i < 4 * a
+fit : i < N
+T : ℤ[X] := 1 - C ↑k * Z + C (sym2 k) * Z ^ 2 - C (sym3 k) * Z ^ 3
+kp : 1 ≤ 2
+kb : 2 ≤ 3
+⊢ 1 + (Z * 2 - Z * ↑k) + (Z ^ 2 - Z ^ 2 * ↑k * 2) + (Z ^ 2 * ↑(sym2 k) - Z ^ 3 * ↑k) +
+          (Z ^ 3 * ↑(sym2 k) * 2 - Z ^ 3 * ↑(sym3 k)) +
+        Z ^ 4 * ↑(sym2 k) +
+      (-(Z ^ 4 * ↑(sym3 k) * 2) - Z ^ 5 * ↑(sym3 k)) =
+    1 + (-(Z ^ 4 * 5) - Z ^ 5 * 4)
+Try this: ring_nf
+<R24>\lean\QuarticGrid24.lean:43:4: error: unsolved goals
+case «3»
+P I Z L G : ℤ[X]
+N a : ℕ
+v : InverseAt P I N
+p : P = 1 + Z
+z : Z = X ^ a * L
+k i : ℕ
+low : i < 4 * a
+fit : i < N
+T : ℤ[X] := 1 - C ↑k * Z + C (sym2 k) * Z ^ 2 - C (sym3 k) * Z ^ 3
+kp : 1 ≤ 3
+kb : 3 ≤ 3
+⊢ 1 + (Z * 3 - Z * ↑k) + (Z ^ 2 * 3 - Z ^ 2 * ↑k * 3) + Z ^ 2 * ↑(sym2 k) + (Z ^ 3 - Z ^ 3 * ↑k * 3) +
+              Z ^ 3 * ↑(sym2 k) * 3 +
+            (-(Z ^ 3 * ↑(sym3 k)) - Z ^ 4 * ↑k) +
+          (Z ^ 4 * ↑(sym2 k) * 3 - Z ^ 4 * ↑(sym3 k) * 3) +
+        Z ^ 5 * ↑(sym2 k) +
+      (-(Z ^ 5 * ↑(sym3 k) * 3) - Z ^ 6 * ↑(sym3 k)) =
+    1 - Z ^ 4 * 15 + (-(Z ^ 5 * 24) - Z ^ 6 * 10)
+<R24>\lean\QuarticGrid24.lean:47:12: error: unknown identifier 'read_approx'
+<R24>\lean\QuarticGrid24.lean:37:99: error: unsolved goals
+case intro
+P I Z L G : ℤ[X]
+N a : ℕ
+v : InverseAt P I N
+p : P = 1 + Z
+z : Z = X ^ a * L
+k : ℕ
+kp : 1 ≤ k
+kb : k ≤ 3
+i : ℕ
+low : i < 4 * a
+fit : i < N
+T : ℤ[X] := 1 - C ↑k * Z + C (sym2 k) * Z ^ 2 - C (sym3 k) * Z ^ 3
+U : ℤ[X]
+eq : P ^ k * T = 1 + Z ^ 4 * U
+relation : G = P ^ k * (T * G) + X ^ (4 * a) * -(L ^ 4 * U * G)
+⊢ (I ^ k * G).coeff i = G.coeff i - ↑k * (Z * G).coeff i + sym2 k * (Z ^ 2 * G).coeff i - sym3 k * (Z ^ 3 * G).coeff i
+<R24>\lean\QuarticGrid24.lean:117:2: error: type mismatch
+  this
+has type
+  ↑((actualWord A B).coeff (3 * a)) = ?m.95480 : Prop
+but is expected to have type
+  (Polynomial.map (Int.castRingHom ℝ) (intMask (support (A * B)))).coeff (3 * a) =
+    ↑(H.G.coeff (3 * a)) + tailRead A B ↑(3 * a) : Prop
+<R24>\lean\QuarticGrid24.lean:95:96: error: unsolved goals
+case intro.intro.intro.intro
+A B : Poly
+r a : ℕ
+H : Grid A B r a
+long : 3 * a < r
+ap : a ≠ 0
+left✝¹ : H.G.coeff 0 = 1
+left✝ : H.G.coeff a = 0
+zl : coeff (unitMask A) (2 * a) = H.z
+ze : coeff ((unitMask A - 1) * H.G) (2 * a) = H.z
+right✝ :
+  coeff ((unitMask A - 1) ^ 2 * H.G) (2 * a) = 1 ∧
+    coeff ((unitMask A - 1) ^ 3 * H.G) (2 * a) = 0 ∧
+      coeff ((unitMask A - 1) ^ 2 * H.G) (3 * a) = 2 * H.z ∧ coeff ((unitMask A - 1) ^ 3 * H.G) (3 * a) = 1
+v : coeff (unitMask A) (2 * a) = 0 ∨ coeff (unitMask A) (2 * a) = 1
+bit : ∀ i < r, IsBit (H.G.coeff i)
+mass : ∀ i < r, coeff ((unitMask A - 1) * H.G) i + H.G.coeff i = (actualWord A B).coeff i
+cap : ∀ (i : ℕ), (actualWord A B).coeff i ≤ 1
+two : coeff ((unitMask A - 1) * H.G) (2 * a) + H.G.coeff (2 * a) = (actualWord A B).coeff (2 * a)
+three : coeff ((unitMask A - 1) * H.G) (3 * a) + H.G.coeff (3 * a) = (actualWord A B).coeff (3 * a)
+row :
+  (Polynomial.map (Int.castRingHom ℝ) (intMask (support (A * B)))).coeff (3 * a) =
+    ↑(H.G.coeff (3 * a)) + tailRead A B ↑(3 * a)
+fill : (Polynomial.map (Int.castRingHom ℝ) (intMask (support (A * B)))).coeff (3 * a) = coeff (A * B) (3 * a)
+pair : ↑(H.G.coeff (2 * a)) ≤ tailRead A B ↑(3 * a)
+⊢ IsBit H.z ∧ IsBit H.e ∧ IsBit H.x ∧ 0 ≤ H.y ∧ H.e ≤ H.y ∧ H.z + H.e ≤ 1 ∧ H.x + H.y ≤ 1
