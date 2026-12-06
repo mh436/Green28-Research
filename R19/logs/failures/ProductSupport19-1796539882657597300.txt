@@ -1,0 +1,24 @@
+<R19>\lean\ProductSupport19.lean:27:12: error: unknown identifier 'card_support_shift'
+<R19>\lean\ProductSupport19.lean:27:12: error: tactic 'rewrite' failed, equality or iff proof expected
+  ?m.4275
+case intro.intro.intro.intro.intro.intro.intro
+A B : Poly
+ma : Monic A
+mb : Monic B
+ha : Nonneg A
+hb : Nonneg B
+bits : Binary (A * B)
+a b : ℕ
+U : Poly
+one : (fracs U).card = 1
+V : Poly
+three : (weightValues V).card = 3
+su : X ^ a * U = A
+sv : X ^ b * V = B
+N : Green28R06.Normalized U V
+inj : Function.Injective fun x => a + x
+t : ℕ
+sole : fracs U = {t}
+prod : X ^ (a + b) * (U * V) = A * B
+⊢ (units A).card * ((units A).card + 2) ≤ 2 * ((support (X ^ (a + b) * (U * V))).card + 1) ∧
+    46 ≤ (support (X ^ (a + b) * (U * V))).card

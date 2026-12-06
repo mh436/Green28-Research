@@ -1,0 +1,82 @@
+<R19>\lean\SignedRows19.lean:83:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g ≥ 0
+  f ≥ 0
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 1
+  c - f ≥ 1
+  c - g ≤ 0
+  b ≥ 1
+  b - c ≤ -1
+  b - d ≥ 0
+where
+ b := ↑i
+ c := ↑t
+ d := ↑a
+ f := z
+ g := ↑z.toNat
+<R19>\lean\SignedRows19.lean:89:6: error: tactic 'assumption' failed
+A B : Poly
+t : ℕ
+P : Single A B t
+three : (weightValues B).card = 3
+w : ℝ
+alpha : Alphabet (coeff A t) w
+wt : w ∈ weightValues B
+all : ∀ x ∈ weightValues B, x = coeff A t ∨ x = 1 - coeff A t ∨ x = w
+u : ℝ := coeff A t
+a : ℕ
+small : FirstUnit A a
+i : ℕ
+ui : i ∈ units A
+ip : 0 < i
+it : i < t
+le : a ≤ i
+at' : a < t
+early : ∀ z < ↑t, zcoeff B z = 0 ∨ zcoeff B z = 1
+z : ℤ
+before : z < ↑t + ↑a
+nz : zcoeff B z ≠ 0
+nu : zcoeff B z ≠ 1
+n : 0 ≤ z
+⊢ zcoeff B z ≠ 0 ∧ zcoeff B z ≠ 1
+<R19>\lean\SignedRows19.lean:92:42: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  e ≥ 0
+  e - f ≥ 0
+  d ≥ 0
+  d - e ≤ -1
+  c ≥ 0
+  c - d + e - f ≥ 1
+  c - e + f ≤ -1
+  b ≥ 1
+  b - c ≥ 0
+  b - e + f ≤ -1
+where
+ b := ↑i
+ c := ↑a
+ d := z
+ e := ↑z.toNat
+ f := ↑(z.toNat - t)
+<R19>\lean\SignedRows19.lean:137:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  k ≥ 0
+  h ≥ 0
+  g ≥ 0
+  g - h ≥ 1
+  g - k ≤ 0
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 1
+  b ≥ 1
+  b - c ≤ -1
+  b - d ≥ 0
+where
+ b := ↑i
+ c := ↑t
+ d := ↑a
+ g := ↑(S.min' m)
+ h := v
+ k := ↑v.toNat

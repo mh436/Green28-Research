@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 21.063,
+  "key": "6044617eec438f9a9b610ff013996f33fc8529df2141d42485d7b2558f0abc77",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    35756802048,
+    20034211840
+  ],
+  "memory_before": [
+    68304142336,
+    35716489216,
+    19337785344
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    35716521984,
+    19337785344
+  ],
+  "module": "TwoSites19",
+  "output": "80e884fcf3763d294ba1f73dee73aa41ad0c567e2a3d98f4dde154d896a599b6",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 250544128,
+  "source": "a8a0fb9a504b58a010282635e0a84c97fb059b19169c3a360e1ab78ddf3d11f6"
+}

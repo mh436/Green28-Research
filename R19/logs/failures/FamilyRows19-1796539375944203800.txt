@@ -1,0 +1,111 @@
+<R19>\lean\FamilyRows19.lean:58:48: error: type mismatch
+  Y
+has type
+  ℝ : Type
+but is expected to have type
+  ℤ : Type
+<R19>\lean\FamilyRows19.lean:59:34: error: type mismatch
+  X
+has type
+  ℝ : Type
+but is expected to have type
+  ℤ : Type
+<R19>\lean\FamilyRows19.lean:62:8: error: application type mismatch
+  @coordinates u w W z live (1 - ↑K) (1 - ↑K) (1 - ↑K) (↑K) X
+argument
+  X
+has type
+  ℝ : Type
+but is expected to have type
+  ℤ : Type
+<R19>\lean\FamilyRows19.lean:68:41: error: unsolved goals
+case left
+u w : ℝ
+W : Word u w
+K : ℕ
+z : ℤ
+F : Family.Matches u w (Family.second K)
+h : W.β z = 1 - u
+live : W.Live z
+l : ↑(W.cnt z (1 - u)) + (1 - ↑K) * ↑(W.cnt z w) = 1 + sorryAx ℤ true * (1 - ↑K)
+r : ↑(W.cnt z u) + ↑(W.cnt z w) = 1 - sorryAx ℤ true
+⊢ W.cnt z w = 0
+
+case right
+u w : ℝ
+W : Word u w
+K : ℕ
+z : ℤ
+F : Family.Matches u w (Family.second K)
+h : W.β z = 1 - u
+live : W.Live z
+l : ↑(W.cnt z (1 - u)) + (1 - ↑K) * ↑(W.cnt z w) = 1 + sorryAx ℤ true * (1 - ↑K)
+r : ↑(W.cnt z u) + ↑(W.cnt z w) = 1 - sorryAx ℤ true
+⊢ W.cnt z u = 0
+<R19>\lean\FamilyRows19.lean:78:51: error: unsolved goals
+case intro.inl
+u w : ℝ
+W : Word u w
+K : ℕ
+z : ℤ
+F : Family.Matches u w (Family.second K)
+h : W.β z = u
+has : 0 < W.cnt z (1 - u)
+live : W.Live z
+k2 : 2 ≤ K
+e : W.cnt z w = 0
+l : ↑(W.cnt z (1 - u)) = 1 + sorryAx ℤ true * (1 - ↑K)
+r : ↑(W.cnt z u) = 1 - sorryAx ℤ true
+⊢ W.cnt z u = 0 ∧ W.cnt z (1 - u) = 1 ∧ W.cnt z w = 1
+
+case intro.inr
+u w : ℝ
+W : Word u w
+K : ℕ
+z : ℤ
+F : Family.Matches u w (Family.second K)
+h : W.β z = u
+has : 0 < W.cnt z (1 - u)
+live : W.Live z
+k2 : 2 ≤ K
+e : W.cnt z w = 1
+l : ↑(W.cnt z (1 - u)) + (1 - ↑K) = 1 + sorryAx ℤ true * (1 - ↑K)
+r : ↑(W.cnt z u) + 1 = 1 - sorryAx ℤ true
+⊢ W.cnt z u = 0 ∧ W.cnt z (1 - u) = 1 ∧ W.cnt z w = 1
+<R19>\lean\FamilyRows19.lean:93:4: error: linarith failed to find a contradiction
+u w : ℝ
+W : Word u w
+K : ℕ
+z : ℤ
+F : Family.Matches u w (Family.second K)
+h : W.β z = w
+has : 0 < W.cnt z (1 - u)
+live : W.Live z
+l : ↑(W.cnt z (1 - u)) + (1 - ↑K) * ↑(W.cnt z w) = 1 + sorryAx ℤ true * (1 - ↑K)
+r : ↑(W.cnt z u) + ↑(W.cnt z w) = 1 - sorryAx ℤ true
+k2 : 2 ≤ K
+small : W.cnt z w < K
+bad : (↑K - 1) * ↑(W.cnt z w) ≤ (↑K - 1) * (↑K - 1)
+⊢ False
+failed
+<R19>\lean\FamilyRows19.lean:96:12: error: linarith failed to find a contradiction
+case h1.h
+u w : ℝ
+W : Word u w
+K : ℕ
+z : ℤ
+F : Family.Matches u w (Family.second K)
+h : W.β z = w
+has : 0 < W.cnt z (1 - u)
+live : W.Live z
+l : ↑(W.cnt z (1 - u)) + (1 - ↑K) * ↑K = 1 + sorryAx ℤ true * (1 - ↑K)
+r : ↑(W.cnt z u) + ↑(W.cnt z w) = 1 - sorryAx ℤ true
+k2 : 2 ≤ K
+ge : K ≤ W.cnt z w
+eq : W.cnt z w = K
+a✝ : W.cnt z (1 - u) < 1
+⊢ False
+failed
+<R19>\lean\FamilyRows19.lean:98:8: warning: declaration uses 'sorry'
+<R19>\lean\FamilyRows19.lean:111:7: warning: unused variable `zero`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

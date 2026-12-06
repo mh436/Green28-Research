@@ -1,0 +1,23 @@
+{
+  "public_parent": "1b10de6fe500e67f3ee63350cc3e4ee78dc499cd",
+  "public_r18_bundle_sha256": "62039b405e202b765643c4c1b84eff79071773e80cb38181f5f9cce090dc8cf9",
+  "source_task_sha256": "c30d4a4f20033ce4ffc9dd83c349542e64a4f8b72ad50ebd21b434e681334a56",
+  "review_inputs_sha256": {
+    "Green28-R18-independent-review.json": "dccfb7334795d5ba4076af149371e1f3f8b55ad0be22856883c98ee4270c1854",
+    "Green28-R19-five-side-bounds.txt": "e3c507d4111cb01502a5f698243ae69a82ea1dee278267b4504c6aed9f73df8a",
+    "Green28-R19-five-side-controls.py": "f455352dbc867a768d99f53702930c81162881bc977e67722c59712ab7bd21ae",
+    "Green28-R19-five-side-evidence.json": "5816e328615fd9c7e7314880f663111b67881885735eb1a1bbfdfd997cd1f689",
+    "Green28-R19-five-units-check.py": "f4bffb6edc2c320e5a7d08c26ae96c0dedcb9beb7be9661fcfe542343e514113",
+    "Green28-R19-five-units-evidence.json": "28afe6712f278b0e6190528eab2e165ca76be576145b12291f48496a91e99b65",
+    "Green28-R19-five-units.txt": "a049a98b3764e6d5ac06024a39c8e8b80e061808c19bb8d9d882854d0824cdb2",
+    "Green28-R19-support-count.txt": "1948215d09487b3d6ba0501fa2c4d7cef066ea6d9364e14c64f5548250f65b03",
+    "Green28-R19-weight-families.txt": "48566e79a22ab62d5b556d0659664b6f43655d554e1bf4a545b354ad83d2964a",
+    "r19_structural_check.py": "aeb18d25f4b691baf7771b43af7f07c6fefc78bbfd5633c00b89ae8aaf0b9c7e"
+  },
+  "review_side_mathematical_responses_sha256": {
+    "r19_api_balanced_answer.txt": "e8eb65c83de4ea653ad730efcc48a6b681acd6c0e14fc78c0f99204adf741bdf",
+    "r19_api_double_answer.txt": "987176750e2541c1c15d4f747349b490ded577736b00b32f48c98f597085f7be",
+    "r19_api_extreme_answer.txt": "f093b9dcaef89b8d06dfcd8889c193999e7daad3b87d5908f982d9e20628b4c4",
+    "r19_api_global_answer.txt": "5806686f76a08629557b255ae12e46005b9e2504a1c12bbefea46cc69935636b"
+  }
+}

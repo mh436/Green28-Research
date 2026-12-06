@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 18.125,
+  "key": "7de22be3fa7b8223e6a17502f21050febcc47407fa423d25237a516a2b7b4787",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36876169216,
+    22803591168
+  ],
+  "memory_before": [
+    68304142336,
+    36792750080,
+    22813057024
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36792696832,
+    22813057024
+  ],
+  "module": "Sides19",
+  "output": "0f0fe75672248425b3b46780f2591671b85daf1733e0b181aa2cce567701977e",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 243195904,
+  "source": "416ed2e54df98aa85d442af0d2bd4be8dc7175dad5fc477ef73a36c90099fdad"
+}

@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 18.86,
+  "key": "fc3d4905fc0587ee99bee6897e3564ae6d63c28182f299577d99fa8e34db8ac3",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36895875072,
+    21974298624
+  ],
+  "memory_before": [
+    68304142336,
+    36923412480,
+    22737588224
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36800929792,
+    22009581568
+  ],
+  "module": "SlotGeometry19",
+  "output": "721c139ef317dbb22d34905f7de5f7fc6f21405631f31e02b7b1fe8d07fbc3f5",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 262664192,
+  "source": "bdfb5cee9a58170dde377a426a90105cadac674908bc8c9396651c15ca48b2ba"
+}

@@ -1,0 +1,29 @@
+{
+  "round": "R19",
+  "research": {
+    "new_gateway_requests": 0,
+    "model_tokens_billed_by_project_api": 0,
+    "returned_usage_estimate_usd": 0,
+    "timeout_reserve_usd": 0,
+    "route": "existing Codex session and shared local Lean guard"
+  },
+  "review_handoff": {
+    "requests_reported": 4,
+    "responses_with_mathematical_text": 4,
+    "output_limit": 1,
+    "estimated_usd_reported": 0.544752,
+    "scope": [
+      "unbounded spectrum",
+      "support norm",
+      "exactly two third-weight positions",
+      "three units on either side"
+    ],
+    "provenance": "response digests in logs/handoff.json"
+  },
+  "previous_round_pending": {
+    "round": "R18",
+    "usd": 0.313,
+    "actual_charge_unconfirmed": true
+  },
+  "proof_dependency_on_api": false
+}

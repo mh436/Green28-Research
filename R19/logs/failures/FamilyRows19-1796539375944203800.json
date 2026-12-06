@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 25.485,
+  "key": "ba64accd49e8480264dbc6a55030efaee32130e916b9427422be0f83345c3867",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36919091200,
+    22764670976
+  ],
+  "memory_before": [
+    68304142336,
+    36985626624,
+    22010015744
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36849283072,
+    22007422976
+  ],
+  "module": "FamilyRows19",
+  "output": "c53cedfd3df2d87e5356779d368177d47eaa127480669d9beb28e77533cb0f35",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 281038848,
+  "source": "5d6b3998d1d0433a0b80d0752416cb5578f5cd0d3a9c362788d4277b09b0b1db"
+}

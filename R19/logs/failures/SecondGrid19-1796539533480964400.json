@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.532,
+  "key": "97a0a0148496c0ee7940e375400b445ed02153a29c973b75222b813609798d93",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36867788800,
+    21829758976
+  ],
+  "memory_before": [
+    68304142336,
+    36775915520,
+    22704128000
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36775870464,
+    22706253824
+  ],
+  "module": "SecondGrid19",
+  "output": "7c9e8fb8b37dfe52a1930833148e83fd571de47fea02eb7ded9d340a112a534e",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 233373696,
+  "source": "eb40af3a0701c65e67da50df2d0550eecd2eae462a32205bfff8b575f853ee9d"
+}

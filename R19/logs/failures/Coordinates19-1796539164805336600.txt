@@ -1,0 +1,1 @@
+<R19>\lean\Coordinates19.lean:83:30: error: invalid `▸` notation, failed to compute motive for the substitution

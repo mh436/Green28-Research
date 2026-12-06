@@ -1,0 +1,12 @@
+<R19>\lean\NormMass19.lean:61:15: error: tactic 'rewrite' failed, motive is not type correct
+u w : ℝ
+h S : ℤ
+C : Counts u w h S
+irr : NoRat u
+T N a c : ℤ
+q : u ^ 2 = ↑T * u - ↑N
+co : w = ↑a + ↑c * u
+D : ℤ := C.z + C.s + a * C.m
+J : ℤ := C.J c
+⊢ (↑h + u) * (↑C.z + ↑C.r * u + ↑C.s * (1 - u) + ↑C.m * w) =
+    (↑h + u) * (↑(C.z + C.s + a * C.m) - ↑(C.s - C.r - c * C.m) * u)

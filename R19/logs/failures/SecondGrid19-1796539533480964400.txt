@@ -1,0 +1,7 @@
+<R19>\lean\SecondGrid19.lean:86:4: error: invalid `▸` notation, expected result type of cast is 
+  W.slot (W.xIndex i) p ≠ 1 - u
+however, the equality 
+  cross i hi p hp
+of type 
+  W.xx i p = 0
+does not contain the expected result type on either the left or the right hand side

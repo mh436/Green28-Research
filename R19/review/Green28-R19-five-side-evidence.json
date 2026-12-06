@@ -1,0 +1,13 @@
+{
+  "integer_parameters": [
+    2,
+    40
+  ],
+  "parameters_tested": 39,
+  "row_laws_per_parameter": 6,
+  "relaxed_positive_rows_per_parameter": 3,
+  "third_family": "coordinate identities passed",
+  "signed_index_checks": 4131,
+  "same_high_index": 1377,
+  "checks_with_negative_subscript": 2654
+}

@@ -1,0 +1,20 @@
+<R19>\lean\Coordinates19.lean:33:6: error: tactic 'rewrite' failed, motive is not type correct
+u w x : ℝ
+R : Residual u w x
+irr : NoRat u
+T N a c X Y : ℤ
+quad : u ^ 2 = ↑T * u - ↑N
+coord : w = ↑a + ↑c * u
+center : x = ↑X + ↑Y * u
+scaled : ↑Y * u ^ 2 = ↑Y * (↑T * u - ↑N)
+eq : u * x + ↑R.i * u + ↑R.j * (1 - u) + ↑R.k * w = 1
+⊢ R.j + a * R.k = 1 + Y * N ∧ R.i + (a + c) * R.k = 1 - X + Y * (N - T)
+<R19>\lean\Coordinates19.lean:66:11: warning: unused variable `R`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R19>\lean\Coordinates19.lean:67:11: warning: unused variable `R`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R19>\lean\Coordinates19.lean:81:30: error: invalid `▸` notation, failed to compute motive for the substitution
+<R19>\lean\Coordinates19.lean:87:126: error: mod_cast has type
+  0 < W.cnt z w : Prop
+but is expected to have type
+  1 ≤ { i := ↑(W.cnt z u), j := ↑(W.cnt z (1 - u)), k := ↑(W.cnt z w), ni := ⋯, nj := ⋯, nk := ⋯, mass := ⋯ }.k : Prop

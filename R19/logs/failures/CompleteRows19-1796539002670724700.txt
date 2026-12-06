@@ -1,0 +1,23 @@
+<R19>\lean\CompleteRows19.lean:22:10: error: typeclass instance problem is stuck, it is often due to metavariables
+  Preorder ?m.2157
+<R19>\lean\CompleteRows19.lean:23:4: error: type mismatch
+  zero_le_one
+has type
+  0 ≤ 1 : Prop
+but is expected to have type
+  0 ≤ u : Prop
+<R19>\lean\CompleteRows19.lean:24:4: error: type mismatch
+  LT.lt.le W.alpha.up
+has type
+  0 ≤ u : Prop
+but is expected to have type
+  0 ≤ 1 - u : Prop
+<R19>\lean\CompleteRows19.lean:25:4: error: type mismatch
+  sub_nonneg.mpr (LT.lt.le W.alpha.ub)
+has type
+  0 ≤ 1 - u : Prop
+but is expected to have type
+  0 ≤ w : Prop
+<R19>\lean\CompleteRows19.lean:26:2: error: no goals to be solved
+<R19>\lean\CompleteRows19.lean:78:43: error: invalid `▸` notation, failed to compute motive for the substitution
+<R19>\lean\CompleteRows19.lean:78:61: error: invalid `▸` notation, failed to compute motive for the substitution

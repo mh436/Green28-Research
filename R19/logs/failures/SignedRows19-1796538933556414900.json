@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.484,
+  "key": "f78d635e64282a2fa22eadea927004951b157480b8adaf3c1eb2ed7cd4783a25",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37010620416,
+    22092492800
+  ],
+  "memory_before": [
+    68304142336,
+    36977061888,
+    21393833984
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36977008640,
+    21393833984
+  ],
+  "module": "SignedRows19",
+  "output": "88f3193a4f56da37f24911a0fa476e6e5b96559665938e383dc67d2134b6b105",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 242909184,
+  "source": "2361c1198354c2a7c22a263d8f0161d4412d7cdf3d0b99ebd0d6780e00a8db16"
+}

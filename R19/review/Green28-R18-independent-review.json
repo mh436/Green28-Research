@@ -1,0 +1,488 @@
+{
+  "candidate": "1b10de6fe500e67f3ee63350cc3e4ee78dc499cd",
+  "parent": "6ef79842075830c5e7b9518ddf90409dc4ddcab5",
+  "tree": "5395b54f7eb8adcd63ff1e15c052feb2eb785b48",
+  "outer_sha256": {
+    "Green28-R18-review.zip": "393ecab2b5bd0e63bbf075b7eb7886fcae6ebc7c1fd2c5377d52ac5e77933d10",
+    "Green28-R18.bundle": "62039b405e202b765643c4c1b84eff79071773e80cb38181f5f9cce090dc8cf9"
+  },
+  "archive_git_files": 102,
+  "manifest_entries": 101,
+  "source_task_and_inputs_byte_verified": true,
+  "reviewer_lean_processes": 0,
+  "zip_regenerated_identically": true,
+  "regenerated_lean_files": 15,
+  "restored_archive_check": "102 entries; 32 new modules, 76 type/axiom pairs, 9 contradictions and 33 deletion controls; zero Lean processes started.",
+  "local_systems": {
+    "alphabets": 9,
+    "results": [
+      {
+        "trace": -3,
+        "norm": -1,
+        "third_value": [
+          "1",
+          "-3"
+        ],
+        "centers": 5,
+        "sites": 15,
+        "contradiction_nodes": 1,
+        "deletion_controls": 5
+      },
+      {
+        "trace": -2,
+        "norm": -1,
+        "third_value": [
+          "1",
+          "-2"
+        ],
+        "centers": 2,
+        "sites": 9,
+        "contradiction_nodes": 1,
+        "deletion_controls": 2
+      },
+      {
+        "trace": -1,
+        "norm": -1,
+        "third_value": [
+          "-3",
+          "5"
+        ],
+        "centers": 2,
+        "sites": 9,
+        "contradiction_nodes": 1,
+        "deletion_controls": 2
+      },
+      {
+        "trace": -1,
+        "norm": -1,
+        "third_value": [
+          "-1",
+          "2"
+        ],
+        "centers": 13,
+        "sites": 33,
+        "contradiction_nodes": 5,
+        "deletion_controls": 13
+      },
+      {
+        "trace": -1,
+        "norm": -1,
+        "third_value": [
+          "-1/5",
+          "3/5"
+        ],
+        "centers": 2,
+        "sites": 9,
+        "contradiction_nodes": 1,
+        "deletion_controls": 2
+      },
+      {
+        "trace": -1,
+        "norm": -1,
+        "third_value": [
+          "3/11",
+          "-1/11"
+        ],
+        "centers": 2,
+        "sites": 9,
+        "contradiction_nodes": 1,
+        "deletion_controls": 2
+      },
+      {
+        "trace": -1,
+        "norm": -1,
+        "third_value": [
+          "2/5",
+          "-1/5"
+        ],
+        "centers": 2,
+        "sites": 9,
+        "contradiction_nodes": 1,
+        "deletion_controls": 2
+      },
+      {
+        "trace": -1,
+        "norm": -1,
+        "third_value": [
+          "3/5",
+          "-4/5"
+        ],
+        "centers": 2,
+        "sites": 9,
+        "contradiction_nodes": 1,
+        "deletion_controls": 2
+      },
+      {
+        "trace": -1,
+        "norm": -1,
+        "third_value": [
+          "2",
+          "-3"
+        ],
+        "centers": 3,
+        "sites": 13,
+        "contradiction_nodes": 1,
+        "deletion_controls": 3
+      }
+    ]
+  },
+  "geometric_controls": {
+    "aliased_geometries": 126,
+    "centers_above_degree": 91,
+    "negative_centers": 485,
+    "negative_centers_with_nonzero_output": 258,
+    "unit_geometries": 126,
+    "verified_rows": 1764
+  },
+  "norm_controls": {
+    "integer_pair_residuals": 0,
+    "integer_slope_range": [
+      -8,
+      8
+    ],
+    "norm_range": [
+      -8,
+      8
+    ],
+    "real_roots_tested": 57,
+    "relaxed_row": {
+      "i": 0,
+      "intercept": 0,
+      "j": 2,
+      "norm": 2,
+      "root": "2-sqrt(2)",
+      "slope": "1/2",
+      "trace": 4
+    },
+    "third_weights_tested": 798,
+    "trace_range": [
+      -8,
+      8
+    ]
+  },
+  "theorem_types": {
+    "Green28R18.four_values_of_small_unit_count": "Green28R18.four_values_of_small_unit_count {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (binary : Green28.Binary (A * B)) (single : (Green28R17.fracs A).card = 1) (units_le : (Green28R17.units A).card ≤ 4) : 4 ≤ (Green28R17.weightValues B).card",
+    "Green28R18.five_units_of_three_values": "Green28R18.five_units_of_three_values {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (binary : Green28.Binary (A * B)) (single : (Green28R17.fracs A).card = 1) (three : (Green28R17.weightValues B).card = 3) : 5 ≤ (Green28R17.units A).card",
+    "Green28R18.original_values_repeat": "Green28R18.original_values_repeat {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (binary : Green28.Binary (A * B)) (single : (Green28R17.fracs A).card = 1) (three : (Green28R17.weightValues B).card = 3) {w : ℝ} (wt : w ∈ Green28R17.weightValues B) : ∃ n m, n < m ∧ Polynomial.coeff B n = w ∧ Polynomial.coeff B m = w",
+    "Green28R18.two_sites_force_midpoint": "Green28R18.two_sites_force_midpoint {A B : Green28.Poly} {t : ℕ} (P : Green28R17.Single A B t) (three : (Green28R17.weightValues B).card = 3) {l h : ℕ} (order : l < h) (frac : l ∈ Green28R17.fracs B) (nu : Polynomial.coeff B l ≠ Polynomial.coeff A t) (nv : Polynomial.coeff B l ≠ 1 - Polynomial.coeff A t) (same : Polynomial.coeff B h = Polynomial.coeff B l) (only : ∀ (z : ℕ), Polynomial.coeff B z = Polynomial.coeff B l → z = l ∨ z = h) : ∃ i ∈ Green28R17.units A, ∃ j ∈ Green28R17.units A, i < t ∧ t < j ∧ t - i = h - l ∧ j - t = h - l",
+    "Green28R18.partner_span": "Green28R18.partner_span {A B : Green28.Poly} {t : ℕ} (P : Green28R17.Single A B t) (three : (Green28R17.weightValues B).card = 3) : ∃ a b i j, Green28R18.FirstUnit A a ∧ Green28R18.FirstUnit (Polynomial.reverse A) b ∧ i ∈ Green28R17.units A ∧ j ∈ Green28R17.units A ∧ i < t ∧ t < j ∧ Polynomial.natDegree A + a + b + 2 + max (t - i) (j - t) ≤ Polynomial.natDegree B",
+    "Green28R18.third_weight_partner": "Green28R18.third_weight_partner {A B : Green28.Poly} {t : ℕ} (P : Green28R17.Single A B t) (three : (Green28R17.weightValues B).card = 3) {n : ℕ} (frac : n ∈ Green28R17.fracs B) (nu : Polynomial.coeff B n ≠ Polynomial.coeff A t) (nv : Polynomial.coeff B n ≠ 1 - Polynomial.coeff A t) : ∃ m ∈ Green28R17.fiber (Green28R17.units A) (Green28R17.fracs B) (t + n), m ≠ n ∧ Polynomial.coeff B m = Polynomial.coeff B n",
+    "Green28R18.three_value_quadratic": "Green28R18.three_value_quadratic {A B : Green28.Poly} {t : ℕ} (P : Green28R17.Single A B t) (three : (Green28R17.weightValues B).card = 3) : ∃ T N, Polynomial.coeff A t ^ 2 = ↑T * Polynomial.coeff A t - ↑N"
+  },
+  "independent_kernel_record_review": {
+    "parent": "6ef79842075830c5e7b9518ddf90409dc4ddcab5",
+    "candidate": "1b10de6fe500e67f3ee63350cc3e4ee78dc499cd",
+    "old_source_from_public_git_and_first_resolved_object": 296,
+    "historical_object_bytes": 905152856,
+    "new_source_object_output_dependency_keys_verified": 32,
+    "new_object_bytes": 18909160,
+    "complete_audit_closure": 328,
+    "upstream_imports": 11,
+    "upstream_resolution": {
+      "package object directories": 8,
+      "compiler distribution": 3
+    },
+    "verified_package_revisions": {
+      "Cli": "2cf1030dc2ae6b3632c84a09350b675ef3e347d0",
+      "LeanSearchClient": "2ba60fa2c384a94735454db11a2d523612eaabff",
+      "Qq": "2c8ae451ce9ffc83554322b14437159c1a9703f9",
+      "aesop": "28fa80508edc97d96ed6342c9a771a67189e0baa",
+      "batteries": "4756e0fc48acce0cc808df0ad149de5973240df6",
+      "importGraph": "e285a7ade149c551c17a4b24f127e1ef782e4bb1",
+      "mathlib": "809c3fb3b5c8f5d7dace56e200b426187516535a",
+      "proofwidgets": "eb08eee94098fe530ccd6d8751a86fe405473d4c"
+    },
+    "compiler_sha256": "6c452451091de622ead57bcb9e8677dcd20170716c58bee54092d268ee8bc945",
+    "shared_guard_sha256": "6b7eb86a017bd74538bdb5968ca3c4986586ab05a27ac2aa62ea9e7fc30c576e",
+    "audit_sha256": "60f19eb0c35e3615c4aea4a8f7b07e35a99b4f189a3d54cf94f4686a644b8ff0",
+    "new_queries": 61,
+    "old_queries": 15,
+    "axioms": {
+      "propext, Classical.choice, Quot.sound": 72,
+      "propext, Quot.sound": 4
+    },
+    "verified_types": {
+      "four_values_of_small_unit_count": "Green28R18.four_values_of_small_unit_count {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (binary : Green28.Binary (A * B)) (single : (Green28R17.fracs A).card = 1) (units_le : (Green28R17.units A).card ≤ 4) : 4 ≤ (Green28R17.weightValues B).card",
+      "four_values_when_right_sparse": "Green28R18.four_values_when_right_sparse {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (binary : Green28.Binary (A * B)) (single : (Green28R17.fracs B).card = 1) (units_le : (Green28R17.units B).card ≤ 4) : 4 ≤ (Green28R17.weightValues A).card",
+      "original_values_repeat": "Green28R18.original_values_repeat {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (binary : Green28.Binary (A * B)) (single : (Green28R17.fracs A).card = 1) (three : (Green28R17.weightValues B).card = 3) {w : ℝ} (wt : w ∈ Green28R17.weightValues B) : ∃ n m, n < m ∧ Polynomial.coeff B n = w ∧ Polynomial.coeff B m = w",
+      "third_weight_partner": "Green28R18.third_weight_partner {A B : Green28.Poly} {t : ℕ} (P : Green28R17.Single A B t) (three : (Green28R17.weightValues B).card = 3) {n : ℕ} (frac : n ∈ Green28R17.fracs B) (nu : Polynomial.coeff B n ≠ Polynomial.coeff A t) (nv : Polynomial.coeff B n ≠ 1 - Polynomial.coeff A t) : ∃ m ∈ Green28R17.fiber (Green28R17.units A) (Green28R17.fracs B) (t + n), m ≠ n ∧ Polynomial.coeff B m = Polynomial.coeff B n",
+      "two_sites_force_midpoint": "Green28R18.two_sites_force_midpoint {A B : Green28.Poly} {t : ℕ} (P : Green28R17.Single A B t) (three : (Green28R17.weightValues B).card = 3) {l h : ℕ} (order : l < h) (frac : l ∈ Green28R17.fracs B) (nu : Polynomial.coeff B l ≠ Polynomial.coeff A t) (nv : Polynomial.coeff B l ≠ 1 - Polynomial.coeff A t) (same : Polynomial.coeff B h = Polynomial.coeff B l) (only : ∀ (z : ℕ), Polynomial.coeff B z = Polynomial.coeff B l → z = l ∨ z = h) : ∃ i ∈ Green28R17.units A, ∃ j ∈ Green28R17.units A, i < t ∧ t < j ∧ t - i = h - l ∧ j - t = h - l",
+      "partner_span": "Green28R18.partner_span {A B : Green28.Poly} {t : ℕ} (P : Green28R17.Single A B t) (three : (Green28R17.weightValues B).card = 3) : ∃ a b i j, Green28R18.FirstUnit A a ∧ Green28R18.FirstUnit (Polynomial.reverse A) b ∧ i ∈ Green28R17.units A ∧ j ∈ Green28R17.units A ∧ i < t ∧ t < j ∧ Polynomial.natDegree A + a + b + 2 + max (t - i) (j - t) ≤ Polynomial.natDegree B",
+      "three_value_quadratic": "Green28R18.three_value_quadratic {A B : Green28.Poly} {t : ℕ} (P : Green28R17.Single A B t) (three : (Green28R17.weightValues B).card = 3) : ∃ T N, Polynomial.coeff A t ^ 2 = ↑T * Polynomial.coeff A t - ↑N"
+    },
+    "source_of_unconditional_results": [
+      "FourValues.four_values_of_small_unit_count strips independent initial powers and obtains one actual signed word for all 9 local cores.",
+      "Occurrences.original_values_repeat uses actual normalized third-weight fibers and shifts two distinct witnesses back to the original cofactor.",
+      "ThirdPartner.third_weight_partner and Occurrences.two_sites_force_midpoint use normalized Single. The latter needs exactly two occurrences of the third value."
+    ],
+    "failures_examined": 19,
+    "compiler_zero_exit_with_rejected_warning": [
+      "ActualWord-1796534615002817000",
+      "Contact0-1796534816554865900",
+      "Family3-1796535439570339600",
+      "FourWord-1796534122619173100",
+      "Occurrences-1796536109373468700",
+      "ThirdPartner-1796535946390075700"
+    ],
+    "failed_with_memory_exhaustion_diagnostic": [],
+    "failed_with_search_or_stack_limit_diagnostic": [],
+    "jobs": {
+      "limit_bytes": 8589934592,
+      "reserve_bytes": 8589934592,
+      "machine_physical_bytes": 68304142336,
+      "opening_commit_headroom_range_bytes": [
+        23321669632,
+        25259773952
+      ],
+      "success_max_tree_commit": 7827881984,
+      "all_attempt_max_tree_commit": 7827881984,
+      "successful_records_reporting_this_same_high_water": 12,
+      "failed_records_reporting_this_same_high_water": 1,
+      "acquisitions_sharing_the_peak": [
+        {
+          "opening_sample": [
+            68304142336,
+            39064580096,
+            23879401472
+          ],
+          "chronological_records": [
+            [
+              "Contact0",
+              1343041536
+            ],
+            [
+              "Contact1",
+              7827881984
+            ],
+            [
+              "Contact2",
+              7827881984
+            ],
+            [
+              "Contact3",
+              7827881984
+            ],
+            [
+              "Contact4",
+              7827881984
+            ],
+            [
+              "Contact5",
+              7827881984
+            ],
+            [
+              "Contact6",
+              7827881984
+            ],
+            [
+              "Contact7",
+              7827881984
+            ],
+            [
+              "Contact8",
+              7827881984
+            ],
+            [
+              "EndBands",
+              7827881984
+            ],
+            [
+              "Family0",
+              7827881984
+            ],
+            [
+              "Family1",
+              7827881984
+            ],
+            [
+              "Family2",
+              7827881984
+            ],
+            [
+              "Family3-1796535439570339600",
+              7827881984
+            ]
+          ]
+        }
+      ]
+    },
+    "lean_processes_started_in_this_independent_audit": 0
+  },
+  "guard_planning_test": {
+    "cold_audit_modules_scheduled": 32,
+    "actual_cold_schedule": [
+      "RationalStep",
+      "ThreeAlphabet",
+      "ResidualMass",
+      "EndpointUnits",
+      "FourWord",
+      "ActualWord",
+      "ScalarRows",
+      "Candidates",
+      "Family0",
+      "Family1",
+      "Family2",
+      "Family3",
+      "Family4",
+      "LocalTable",
+      "Contact0",
+      "Contact1",
+      "Contact2",
+      "Contact3",
+      "Contact4",
+      "Contact5",
+      "Contact6",
+      "Contact7",
+      "Contact8",
+      "FourValues",
+      "IntegralQuadratic",
+      "EndBands",
+      "SpanCount",
+      "ThirdPartner",
+      "OriginalEnds",
+      "ExtremePartners",
+      "Occurrences",
+      "AuditR18"
+    ],
+    "old_bindings": 296,
+    "cached_driver_return": "Existing records agree; no compiler started.",
+    "non_git_subprocesses_attempted": [],
+    "lean_processes_started": 0
+  },
+  "independent_local_sat": {
+    "engine": "MiniSat 2.2 and independent exact real-coordinate row decoder",
+    "contradictions": 9,
+    "deletion_witnesses": 33,
+    "results": [
+      {
+        "trace": -3,
+        "norm": -1,
+        "w": [
+          "1",
+          "-3"
+        ],
+        "tiles": 63,
+        "cores": 5,
+        "sites": 15
+      },
+      {
+        "trace": -2,
+        "norm": -1,
+        "w": [
+          "1",
+          "-2"
+        ],
+        "tiles": 91,
+        "cores": 2,
+        "sites": 9
+      },
+      {
+        "trace": -1,
+        "norm": -1,
+        "w": [
+          "-3",
+          "5"
+        ],
+        "tiles": 37,
+        "cores": 2,
+        "sites": 9
+      },
+      {
+        "trace": -1,
+        "norm": -1,
+        "w": [
+          "-1",
+          "2"
+        ],
+        "tiles": 79,
+        "cores": 13,
+        "sites": 33
+      },
+      {
+        "trace": -1,
+        "norm": -1,
+        "w": [
+          "-1/5",
+          "3/5"
+        ],
+        "tiles": 35,
+        "cores": 2,
+        "sites": 9
+      },
+      {
+        "trace": -1,
+        "norm": -1,
+        "w": [
+          "3/11",
+          "-1/11"
+        ],
+        "tiles": 32,
+        "cores": 2,
+        "sites": 9
+      },
+      {
+        "trace": -1,
+        "norm": -1,
+        "w": [
+          "2/5",
+          "-1/5"
+        ],
+        "tiles": 35,
+        "cores": 2,
+        "sites": 9
+      },
+      {
+        "trace": -1,
+        "norm": -1,
+        "w": [
+          "3/5",
+          "-4/5"
+        ],
+        "tiles": 35,
+        "cores": 2,
+        "sites": 9
+      },
+      {
+        "trace": -1,
+        "norm": -1,
+        "w": [
+          "2",
+          "-3"
+        ],
+        "tiles": 67,
+        "cores": 3,
+        "sites": 13
+      }
+    ]
+  },
+  "publication": {
+    "url": "https://github.com/mh436/Green28-Research/releases/tag/r18",
+    "published_at": "2026-12-06T06:24:25Z",
+    "public_tag_and_main": "1b10de6fe500e67f3ee63350cc3e4ee78dc499cd",
+    "preceding_public_tag": "6ef79842075830c5e7b9518ddf90409dc4ddcab5",
+    "anonymous_asset_downloads_matched": [
+      {
+        "name": "Green28-R18-review.zip",
+        "bytes": 174790,
+        "sha256": "393ecab2b5bd0e63bbf075b7eb7886fcae6ebc7c1fd2c5377d52ac5e77933d10"
+      },
+      {
+        "name": "Green28-R18-review.zip.sha256",
+        "bytes": 89,
+        "sha256": "cb160cec316edfdb60235d4cce57649969c5aff86785b396a1da0468dbe99ab7"
+      },
+      {
+        "name": "Green28-R18.bundle",
+        "bytes": 155835,
+        "sha256": "62039b405e202b765643c4c1b84eff79071773e80cb38181f5f9cce090dc8cf9"
+      },
+      {
+        "name": "Green28-R18.bundle.sha256",
+        "bytes": 85,
+        "sha256": "906239e93a38a0c0dda30f67256cf6f6f57752ec067857aba1d18d6db9bed8dc"
+      }
+    ],
+    "archived_candidate_released_as_received": true
+  },
+  "scope_assessment": "The single-fraction/at-most-four-units theorem and unrestricted repetition are kernel theorems about the original factors. The midpoint uses normalized factors and exactly two third-value sites. Finitely many support positions in the checker do not bound polynomial degrees. The support cutoff for all binary products remains 17 in the project. The release makes no priority claim."
+}

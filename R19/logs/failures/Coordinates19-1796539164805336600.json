@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 21.406,
+  "key": "a2720f170477b4da5d0e2006f5bf8ebb7fc63a1a39340d36f6a3a61b568640ee",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36985868288,
+    21874360320
+  ],
+  "memory_before": [
+    68304142336,
+    36807507968,
+    21877198848
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36807454720,
+    21877198848
+  ],
+  "module": "Coordinates19",
+  "output": "78b366d8dae67b405a8c231559fd969215cee20cd058af59c47505781db44f6a",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 242548736,
+  "source": "bfb942c373794c12a9c33a6db368cb2acaede441d6cd1bb5ab5ae59618671733"
+}

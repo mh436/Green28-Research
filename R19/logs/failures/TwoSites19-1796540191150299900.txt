@@ -1,0 +1,24 @@
+<R19>\lean\TwoSites19.lean:111:34: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ f ≤ 1
+  d ≥ 0
+  c ≥ 2
+  b ≥ 0
+  b - d ≤ -1
+where
+ b := ↑r
+ c := ↑(W.cnt z w)
+ d := ↑W.t
+ f := ↑(W.cnt l w)
+<R19>\lean\TwoSites19.lean:112:70: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ f ≤ 1
+  d ≥ 0
+  c ≥ 2
+  b ≥ 0
+  b - d ≥ 1
+where
+ b := ↑p
+ c := ↑(W.cnt z w)
+ d := ↑W.t
+ f := ↑(W.cnt h w)

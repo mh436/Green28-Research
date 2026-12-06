@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 20.922,
+  "key": "98240e24a761fb82c6b52d5516e4065ce1b007fcf90154dad866e4d69680418e",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36808998912,
+    21044695040
+  ],
+  "memory_before": [
+    68304142336,
+    36766744576,
+    22381162496
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36731080704,
+    21907374080
+  ],
+  "module": "NormMass19",
+  "output": "9ba6b2cd6773b651897b44e96ac6bb77aac3eeb9f347e4afe2a83cdc1f14b129",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 280944640,
+  "source": "17fbb078f1487d48b6ba7deeea7db74a48613f1e38f75abef40b10dee8f6ae67"
+}

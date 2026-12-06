@@ -1,0 +1,72 @@
+{
+  "CompleteRows19-1796539002670724700": {
+    "portable_sha256": "f322fea069e2bcd2b8f32aec98aac8077ca1a59b8dea7e19c5a336f38336ac70",
+    "raw_bytes": 1330,
+    "raw_sha256": "b452afc2fe95a7808ae1ac19d75fbff0d359fcd10f3bfe3440d44a4aa4472c98"
+  },
+  "Coordinates19-1796539093551245900": {
+    "portable_sha256": "e2665b479f4d9f526f2122fbf9fa246078e1fd7d7b4860816581ed83137ddc75",
+    "raw_bytes": 1394,
+    "raw_sha256": "22fa0a9efc76c1c01a54b660976189cab5d48a33b754c9be8b14ffec95fa928c"
+  },
+  "Coordinates19-1796539164805336600": {
+    "portable_sha256": "f894786b295167c530fb069e6e37839926976fe0fc76d8a8133e93874197787e",
+    "raw_bytes": 175,
+    "raw_sha256": "78b366d8dae67b405a8c231559fd969215cee20cd058af59c47505781db44f6a"
+  },
+  "FamilyRows19-1796539375944203800": {
+    "portable_sha256": "f6124340b853cfce75f3e7c533ac091683a33cc47eebd34ef1fac0c9f4fef4b5",
+    "raw_bytes": 3596,
+    "raw_sha256": "c53cedfd3df2d87e5356779d368177d47eaa127480669d9beb28e77533cb0f35"
+  },
+  "NormMass19-1796539793740943000": {
+    "portable_sha256": "c229cbb7dbcc3717265513a18722c3b589ba6b119d9aa174b95017bab06c17ab",
+    "raw_bytes": 470,
+    "raw_sha256": "9ba6b2cd6773b651897b44e96ac6bb77aac3eeb9f347e4afe2a83cdc1f14b129"
+  },
+  "OuterFamilies19-1796539486742241800": {
+    "portable_sha256": "a814b79df7b61bb3f48a5e6980035b114f2267c58a92a879d108f8653d1c1bef",
+    "raw_bytes": 372,
+    "raw_sha256": "1d5cede345c72aa833bd22461d2422a2b8a3aa5a6fa9c7733c515b35fe9a957e"
+  },
+  "ProductSupport19-1796539882657597300": {
+    "portable_sha256": "54473b55d6291b0b86efa7b6fd63eee5a4fc1658d622700a3f1af3c69c333d46",
+    "raw_bytes": 866,
+    "raw_sha256": "a755346b655a3251d35aae6ec01f21b0ced4d6941f5c336007c6277ec4038067"
+  },
+  "SecondGrid19-1796539533480964400": {
+    "portable_sha256": "a930358b3150a184c9a860c58d029c51b8520383b8c80b3844949ec7a116e3ae",
+    "raw_bytes": 343,
+    "raw_sha256": "7c9e8fb8b37dfe52a1930833148e83fd571de47fea02eb7ded9d340a112a534e"
+  },
+  "Sides19-1796539686728990400": {
+    "portable_sha256": "ea5be32ba0e2ea0e2c580c8eb358e460ab30ab1ab78104e3323adc2383568300",
+    "raw_bytes": 202,
+    "raw_sha256": "0f0fe75672248425b3b46780f2591671b85daf1733e0b181aa2cce567701977e"
+  },
+  "SignedRows19-1796538933556414900": {
+    "portable_sha256": "d6269389ef3bcd9029df2fec2bb1d80db1708ac65c63115281ca0126759253d2",
+    "raw_bytes": 1853,
+    "raw_sha256": "88f3193a4f56da37f24911a0fa476e6e5b96559665938e383dc67d2134b6b105"
+  },
+  "SlotGeometry19-1796539438815320200": {
+    "portable_sha256": "2edab047670b141f585c4bf2094532de1d2fd034ac461dba9aada594011e9fc3",
+    "raw_bytes": 1446,
+    "raw_sha256": "721c139ef317dbb22d34905f7de5f7fc6f21405631f31e02b7b1fe8d07fbc3f5"
+  },
+  "Spectrum19-1796539250136394600": {
+    "portable_sha256": "df340b240cc4c7154e906ea2c376d6b89b19d12852e9de6748bdc7550ea096b3",
+    "raw_bytes": 3721,
+    "raw_sha256": "89a308d6c6234bd9384c4dc17c7118b3f94a017bcfc4aed5c064d5ae1f266a6a"
+  },
+  "TwoSites19-1796540142635952300": {
+    "portable_sha256": "98aea4351fb5bfbeb1a66241525b778a02ed7207f0dcb7a8a1874f6527649a78",
+    "raw_bytes": 883,
+    "raw_sha256": "80e884fcf3763d294ba1f73dee73aa41ad0c567e2a3d98f4dde154d896a599b6"
+  },
+  "TwoSites19-1796540191150299900": {
+    "portable_sha256": "6df48b1a7654ee5ee3e69ba41b62df50598797ab7add8e5aa25b276306bc30b6",
+    "raw_bytes": 643,
+    "raw_sha256": "c36826e24d839756e72574bf8ba436380e8f77c405f2b18e1119c559de78eb3f"
+  }
+}

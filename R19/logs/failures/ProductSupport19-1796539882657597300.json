@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 16.328,
+  "key": "dcb54bc41d470a784a7d0ac764b453186896435700896b2523fc6cfa8fcf77b5",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36723138560,
+    21583761408
+  ],
+  "memory_before": [
+    68304142336,
+    36798844928,
+    21134282752
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36787933184,
+    22636724224
+  ],
+  "module": "ProductSupport19",
+  "output": "a755346b655a3251d35aae6ec01f21b0ced4d6941f5c336007c6277ec4038067",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 306561024,
+  "source": "3bb6fb1af283ff5488ddf15857b8c30baafbca2fc4f4b4e36512fb29f3e0c974"
+}

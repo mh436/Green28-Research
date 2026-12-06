@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 24.985,
+  "key": "03c5ce891054809c669e9c417ef52e2c9aee2dd373b191d7760b92029e46be09",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36910338048,
+    22088855552
+  ],
+  "memory_before": [
+    68304142336,
+    36975132672,
+    22792523776
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36908314624,
+    22110502912
+  ],
+  "module": "Spectrum19",
+  "output": "89a308d6c6234bd9384c4dc17c7118b3f94a017bcfc4aed5c064d5ae1f266a6a",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 281681920,
+  "source": "6c73fab5b66df5183eebd9263aed82317f33f7f0ee894b96493cf29eae2bb700"
+}

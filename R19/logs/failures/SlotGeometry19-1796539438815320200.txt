@@ -1,0 +1,41 @@
+<R19>\lean\SlotGeometry19.lean:17:24: error: type mismatch
+  Eq.symm same ▸ hi
+has type
+  i ∈ sites W.U (W.slot z) x : Prop
+but is expected to have type
+  x ∈ filter (Eq (W.slot z i)) ?m.1292 : Prop
+<R19>\lean\SlotGeometry19.lean:14:31: error: unsolved goals
+u w : ℝ
+W : Word u w
+z : ℤ
+x : ℝ
+eq : W.cnt z x = W.low.card
+ex : ∀ i ∈ W.high, W.slot z i ≠ x
+same : sites W.U (W.slot z) x = W.low
+i : ℕ
+hi : i ∈ W.low
+⊢ W.slot z i = x
+<R19>\lean\SlotGeometry19.lean:85:42: error: application type mismatch
+  le_trans (card_le_card sub) card_union_le
+argument
+  card_union_le
+has type
+  ∀ (s t : Finset ?m.16462), (s ∪ t).card ≤ s.card + t.card : Prop
+but is expected to have type
+  ((W.low.erase i).erase j ∪ H).card ≤ ?m.16296 : Prop
+<R19>\lean\SlotGeometry19.lean:75:28: error: unsolved goals
+u w : ℝ
+W : Word u w
+z : ℤ
+x : ℝ
+i j : ℕ
+hi : i ∈ W.low
+hj : j ∈ W.low
+ne : i ≠ j
+ei : W.slot z i ≠ x
+ej : W.slot z j ≠ x
+one : ∀ p ∈ W.high, ∀ q ∈ W.high, W.slot z p = x → W.slot z q = x → p = q
+H : Finset ℕ := sites W.high (W.slot z) x
+hc : H.card ≤ 1
+sub : sites W.U (W.slot z) x ⊆ (W.low.erase i).erase j ∪ H
+⊢ W.cnt z x < W.low.card

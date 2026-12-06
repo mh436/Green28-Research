@@ -1,0 +1,25 @@
+<R19>\lean\TwoSites19.lean:62:4: error: tactic 'assumption' failed
+u w : ℝ
+W : Word u w
+l h : ℤ
+lt : l < h
+bl : W.β l = w
+bh : W.β h = w
+only : ∀ (z : ℤ), W.β z = w → z = l ∨ z = h
+F : Family.Matches u w Family.golden
+live : W.Live l
+row : ↑(W.cnt l u) + (2 + -3) * ↑(W.cnt l w) = 1 - 2 + -3 * (-1 - -1)
+g : ℕ
+mg : g ∈ W.U
+eg : W.slot l g = w
+shift : ↑W.t + l - ↑g = h
+p : ℕ
+mp : p ∈ W.U
+low : p < W.t
+other : p ≠ g
+at_shift :
+  ∀ (j : ℤ),
+    W.β j = w → j + ↑p - ↑W.t ≠ l ∧ j + ↑p - ↑W.t ≠ h → W.β (j + ↑p - ↑W.t) = 1 - u ∧ W.cnt (j + ↑p - ↑W.t) (1 - u) = 0
+a : W.β (l + ↑p - ↑W.t) = 1 - u ∧ W.cnt (l + ↑p - ↑W.t) (1 - u) = 0
+b : W.β (h + ↑p - ↑W.t) = 1 - u ∧ W.cnt (h + ↑p - ↑W.t) (1 - u) = 0
+⊢ W.β (h + ↑p - ↑W.t) = 1 - u

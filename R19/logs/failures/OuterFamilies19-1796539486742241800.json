@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.579,
+  "key": "0f213eec1368bacb3114640457209d3cc88b88a628578b94ace36f96eaee7978",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36857839616,
+    21827629056
+  ],
+  "memory_before": [
+    68304142336,
+    36899991552,
+    22634803200
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36866179072,
+    21918736384
+  ],
+  "module": "OuterFamilies19",
+  "output": "1d5cede345c72aa833bd22461d2422a2b8a3aa5a6fa9c7733c515b35fe9a957e",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 242110464,
+  "source": "a739422576a09b9fba7a34c986b61951fac25065dd8fdbd85531d21e6604248b"
+}

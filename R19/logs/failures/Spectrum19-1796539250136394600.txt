@@ -1,0 +1,131 @@
+<R19>\lean\Spectrum19.lean:40:89: error: unexpected token '('; expected ']'
+<R19>\lean\Spectrum19.lean:40:59: error: typeclass instance problem is stuck, it is often due to metavariables
+  PosMulMono ?m.14461
+<R19>\lean\Spectrum19.lean:33:2: error: unsolved goals
+case intro.intro.inr.intro.intro
+u w : ℝ
+alpha : Alphabet u w
+T N a c : ℤ
+R : IntegerRows u w T N a c
+M : ℤ := 1 - T + N
+l : ℝ := ↑T - u
+norm : u * l = ↑N
+atone : (1 - u) * (1 - l) = ↑M
+nz : N ≠ 0
+r : Residual u w w
+kr : 1 ≤ r.k
+q1 : r.j + a * r.k = 1 + c * N
+q2 : r.i + (a + c) * r.k = 1 - a + c * (N - T)
+ni : 0 ≤ r.i
+nj : 0 ≤ r.j
+isneg : N < 0 → 0 < M
+cp : 2 ≤ c
+left✝ : a ≤ 0
+bp : 1 ≤ a + c
+pos : 0 < M
+pm : 0 < ↑M
+ll : l < 1
+⊢ N < 0 ∧ 0 < 1 - T + N
+<R19>\lean\Spectrum19.lean:111:18: error: unexpected identifier; expected ']'
+<R19>\lean\Spectrum19.lean:65:63: error: no goals to be solved
+<R19>\lean\Spectrum19.lean:65:21: error: unsolved goals
+u w : ℝ
+alpha : Alphabet u w
+K L s : ℤ
+kp : 1 ≤ K
+sl : 1 ≤ s
+su : s ≤ 2
+lp : 2 ≤ L
+order : s ≤ L
+quad : u ^ 2 + ↑K * u = 1
+coord : w = ↑s - ↑L * u
+i j k : ℤ
+ni : 0 ≤ i
+nj : 0 ≤ j
+kp' : 1 ≤ k
+ei : i = 1 - (K - 1) * L - s + (L - s) * k
+ej : j = 1 + L - s * k
+mass : u * w + ↑i * u + ↑j * (1 - u) + ↑k * w = 1
+up : 0 < u
+ub : u < 1
+wp : 0 < w
+k2 : 2 ≤ K
+Kge : 2 ≤ ↑K
+half : u < 1 / 2
+sr : ↑s ≤ 2
+step : ↑s * u < 1
+lk : ↑L < ↑s * ↑K + 1
+h : L < s * K + 1
+⊢ L ≤ s * K
+<R19>\lean\Spectrum19.lean:81:6: error: tactic 'simp' failed, nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+<R19>\lean\Spectrum19.lean:103:20: error: unsolved goals
+u w : ℝ
+alpha : Alphabet u w
+K L s : ℤ
+kp : 1 ≤ K
+sl : 1 ≤ s
+su : s ≤ 2
+lp : 2 ≤ L
+order : s ≤ L
+i j k : ℤ
+ni : 0 ≤ i
+nj : 0 ≤ j
+kp' : 1 ≤ k
+ei : i = 1 - (K - 1) * L - s + (L - s) * k
+ej : j = 1 + L - s * k
+mass : u * w + ↑i * u + ↑j * (1 - u) + ↑k * w = 1
+up : 0 < u
+ub : u < 1
+wp : 0 < w
+k2 : ¬2 ≤ K
+ko : K = 1
+quad : u ^ 2 + u = 1
+half : 1 / 2 < u
+upper : u < 2 / 3
+sg : s = 2
+ll : L ≤ 3
+h : ¬L = 3
+l2 : L = 2
+coord : w = 2 - 2 * u
+ir : 0 ≤ ↑i
+jr : 0 ≤ ↑j
+kr : 1 ≤ ↑k
+limit : (1 + u) * w ≤ 1
+⊢ False
+<R19>\lean\Spectrum19.lean:83:2: error: unsolved goals
+case neg
+u w : ℝ
+alpha : Alphabet u w
+K L s : ℤ
+kp : 1 ≤ K
+sl : 1 ≤ s
+su : s ≤ 2
+lp : 2 ≤ L
+order : s ≤ L
+coord : w = ↑s - ↑L * u
+i j k : ℤ
+ni : 0 ≤ i
+nj : 0 ≤ j
+kp' : 1 ≤ k
+ei : i = 1 - (K - 1) * L - s + (L - s) * k
+ej : j = 1 + L - s * k
+mass : u * w + ↑i * u + ↑j * (1 - u) + ↑k * w = 1
+up : 0 < u
+ub : u < 1
+wp : 0 < w
+k2 : ¬2 ≤ K
+ko : K = 1
+quad : u ^ 2 + u = 1
+half : 1 / 2 < u
+upper : u < 2 / 3
+sg : s = 2
+ll : L ≤ 3
+leq : L = 3
+⊢ ∃ f, Family.Matches u w f
+<R19>\lean\Spectrum19.lean:142:4: error: tactic 'simp' failed, nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information

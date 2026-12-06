@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.875,
+  "key": "1fdeabf1923738bca6d0300b1d443c06257b560e14e4c0f43f8e30af8fdad5d5",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37045059584,
+    21213167616
+  ],
+  "memory_before": [
+    68304142336,
+    37127213056,
+    22197735424
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36980314112,
+    21439180800
+  ],
+  "module": "CompleteRows19",
+  "output": "b452afc2fe95a7808ae1ac19d75fbff0d359fcd10f3bfe3440d44a4aa4472c98",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 252682240,
+  "source": "641681fbf4ef0f360f979cca9eaae42dd657d57def5d9d1222bd344b30ad2053"
+}

@@ -1,0 +1,10 @@
+<R19>\lean\OuterFamilies19.lean:44:50: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  ↑W.t + z - 0
+u w : ℝ
+W : Word u w
+n : ℤ
+F : Family.Matches u w Family.golden
+hit : W.β n = w
+bad : n < 2 * ↑W.t
+z : ℤ := n - ↑W.t
+⊢ W.β (↑W.t + z - ↑0) = w
