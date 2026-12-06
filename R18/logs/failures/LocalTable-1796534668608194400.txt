@@ -1,0 +1,23 @@
+<R18>\lean\LocalTable.lean:30:19: error: unknown constant 'List.bind_eq_flatMap'
+<R18>\lean\LocalTable.lean:30:40: error: unknown constant 'List.mem_flatMap'
+<R18>\lean\LocalTable.lean:31:8: error: invalid constructor ⟨...⟩, expected type must be an inductive type with only one constructor 
+  List.Mem { center := a, first := b, second := c, third := d, fourth := e } do
+    let a ← symbols
+    let b ← symbols
+    let c ← symbols
+    let d ← symbols
+    let e ← symbols
+    pure { center := a, first := b, second := c, third := d, fourth := e }
+Try this: ring_nf
+Try this: ring_nf
+Try this: ring_nf
+<R18>\lean\LocalTable.lean:77:80: error: unsolved goals
+case left
+u w : ℝ
+W : FourWord u w
+p : Params
+R : Realizes p u w
+irr : NoRat u
+s : Site
+⊢ W.t + (s.n - 1) * -W.t + s.m * (W.a - W.t) + s.i * (W.b - W.t) + s.j * (W.d - W.t) =
+    W.t + s.n * -W.t + s.m * (W.a - W.t) + s.i * (W.b - W.t) + s.j * (W.d - W.t) + W.t

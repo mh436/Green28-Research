@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 15.703,
+  "key": "f7fca9332e4019ad46791d4c276c15edef957ce8d8dfe8ddfd7a0321c8d8741d",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    34616066048,
+    24304869376
+  ],
+  "memory_before": [
+    68304142336,
+    34471948288,
+    24745857024
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    34471890944,
+    24745857024
+  ],
+  "module": "ThreeAlphabet",
+  "output": "9aca97a2c84d30255407ac84b1766d2b4b9e2aa19c27d6d6ef4bdae2b656ae31",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 234815488,
+  "source": "886a1de6599a8466fb0788b65e9bb2645a9d8b28527218ffecbbbc7ed540d16a"
+}

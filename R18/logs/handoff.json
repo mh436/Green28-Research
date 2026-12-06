@@ -1,0 +1,17 @@
+{
+  "public_parent": "6ef79842075830c5e7b9518ddf90409dc4ddcab5",
+  "mathematical_parent_of_public_fix": "3c89d351e707a936dcf54b890b4089961874c74b",
+  "public_r17_bundle_sha256": "c05f0809c1068bad1ba1de6110e68296dc43c751761a354c67c6882421bf6dcb",
+  "source_task_sha256": "a6cc3f78dac52c5bea84fc9a51f2ab1461e6bbfa1b21845d86fb11b3b4f780c3",
+  "review_inputs_sha256": {
+    "Green28-R17-independent-review.json": "a14df224d66f9727664ea24046da7713c064451395be4e86edcbe6be25f7f263",
+    "Green28-R18-three-values-check.py": "672e91112f9335d41a97ded6c31d8a2df0c9a8915efd95c3eb3ab11acb3d46e1",
+    "Green28-R18-three-values-evidence.json": "7ff92604c825dd84320f6a870d2cae50916c0813f588de9b310789224c9c3e34"
+  },
+  "public_fix_changed_paths": [
+    "R17/REPRODUCE.md",
+    "R17/SHA256SUMS",
+    "R17/scripts/check.py"
+  ],
+  "r18_status": "local research candidate for independent review"
+}

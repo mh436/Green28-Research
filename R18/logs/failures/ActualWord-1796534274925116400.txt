@@ -1,0 +1,65 @@
+<R18>\lean\ActualWord.lean:15:8: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  zcoeff ?P ↑?n
+case ofNat
+P : Poly
+p m : ℕ
+⊢ zcoeff (X ^ p * P) (Int.ofNat m) = zcoeff P (Int.ofNat m - ↑p)
+<R18>\lean\ActualWord.lean:19:38: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a ≥ 0
+where
+ a := Int.negSucc m
+<R18>\lean\ActualWord.lean:19:62: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 0
+  a - b ≥ 0
+where
+ a := Int.negSucc m
+ b := ↑p
+<R18>\lean\ActualWord.lean:73:81: error: unexpected identifier; expected '}'
+<R18>\lean\ActualWord.lean:51:31: error: unsolved goals
+A B : Poly
+t a b d : ℕ
+P : Single A B t
+w : ℝ
+ap : 0 < a
+at' : a < t
+tb : t < b
+bd : b < d
+layout : units A = {0, a, b, d}
+alpha : Alphabet (coeff A t) w
+all : ∀ x ∈ weightValues B, x = coeff A t ∨ x = 1 - coeff A t ∨ x = w
+u : ℝ := coeff A t
+code : ℤ → Letter := fun z => letterOf u w (zcoeff B z)
+den : ∀ (z : ℤ), Letter.value u w (code z) = zcoeff B z
+fixed : ∀ (z : ℤ) (s : Letter), zcoeff B z = Letter.value u w s → code z = s
+z : ℤ
+low : z < ↑t
+hz : ¬z < 0
+nat : ↑z.toNat = z
+zer : coeff B z.toNat = 0
+⊢ 0 = Letter.value u w Letter.zero
+<R18>\lean\ActualWord.lean:56:29: error: unsolved goals
+A B : Poly
+t a b d : ℕ
+P : Single A B t
+w : ℝ
+ap : 0 < a
+at' : a < t
+tb : t < b
+bd : b < d
+layout : units A = {0, a, b, d}
+alpha : Alphabet (coeff A t) w
+all : ∀ x ∈ weightValues B, x = coeff A t ∨ x = 1 - coeff A t ∨ x = w
+u : ℝ := coeff A t
+code : ℤ → Letter := fun z => letterOf u w (zcoeff B z)
+den : ∀ (z : ℤ), Letter.value u w (code z) = zcoeff B z
+fixed : ∀ (z : ℤ) (s : Letter), zcoeff B z = Letter.value u w s → code z = s
+z : ℤ
+low : z < ↑t
+hz : ¬z < 0
+nat : ↑z.toNat = z
+zer : ¬coeff B z.toNat = 0
+one : coeff B z.toNat = 1
+⊢ 1 = Letter.value u w Letter.one
+<R18>\lean\ActualWord.lean:73:10: error: fields missing: 'right', 'last', 'get', 'negative', 'before', 'atZero', 'atA', 'atT', 'atB', 'atD', 'atContact', 'binary'

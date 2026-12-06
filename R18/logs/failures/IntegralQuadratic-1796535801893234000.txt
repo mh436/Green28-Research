@@ -1,0 +1,1 @@
+<R18>\lean\IntegralQuadratic.lean:22:43: error: unknown constant 'Int.natAbs_natCast'

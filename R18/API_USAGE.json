@@ -1,0 +1,22 @@
+{
+  "round": "R18",
+  "research": {
+    "gateway_attempts": 1,
+    "purpose": "Independent study of singleton third-weight multiplicity using public R17 hypotheses",
+    "model": "gpt-6.2-astra",
+    "complete_responses": 0,
+    "returned_usage_estimate_usd": 0,
+    "timeout_reserve_usd": 0.313,
+    "status": "UND_ERR_CONNECT_TIMEOUT",
+    "actual_charge_status": "unconfirmed",
+    "retried": false
+  },
+  "review_handoff": {
+    "requests_reported": 4,
+    "responses_with_mathematical_text": 3,
+    "output_limit": 1,
+    "estimated_usd_reported": 0.456788,
+    "accounted_separately": true
+  },
+  "proof_dependency_on_external_responses": false
+}

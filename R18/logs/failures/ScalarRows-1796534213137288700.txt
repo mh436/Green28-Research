@@ -1,0 +1,90 @@
+<R18>\lean\ScalarRows.lean:18:3: error: unknown tactic
+<R18>\lean\ScalarRows.lean:14:87: error: unsolved goals
+i j k : ℕ
+h : i + j + k ≤ 4
+hi : i ≤ 4
+hj : j ≤ 4
+hk : k ≤ 4
+⊢ { i := i, j := j, k := k } ∈ shortCounts
+<R18>\lean\ScalarRows.lean:50:28: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c - d ≥ 1
+where
+ c := x✝
+ d := x✝¹
+<R18>\lean\ScalarRows.lean:50:28: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c - d ≥ 1
+where
+ c := y✝
+ d := y✝¹
+<R18>\lean\ScalarRows.lean:44:83: error: unsolved goals
+case intro.mk.mk.e_x
+u : ℝ
+irr : NoRat u
+x✝¹ y✝¹ x✝ y✝ : ℤ
+e : { x := x✝¹, y := y✝¹ }.val u = { x := x✝, y := y✝ }.val u
+ev :
+  ↑↑({ x := x✝¹, y := y✝¹ }.x - { x := x✝, y := y✝ }.x) + ↑↑({ x := x✝¹, y := y✝¹ }.y - { x := x✝, y := y✝ }.y) * u = 0
+a : ↑({ x := x✝¹, y := y✝¹ }.x - { x := x✝, y := y✝ }.x) = 0
+b : ↑({ x := x✝¹, y := y✝¹ }.y - { x := x✝, y := y✝ }.y) = 0
+ax : { x := x✝¹, y := y✝¹ }.x - { x := x✝, y := y✝ }.x = 0
+by' : { x := x✝¹, y := y✝¹ }.y - { x := x✝, y := y✝ }.y = 0
+⊢ x✝¹ = x✝
+
+case intro.mk.mk.e_y
+u : ℝ
+irr : NoRat u
+x✝¹ y✝¹ x✝ y✝ : ℤ
+e : { x := x✝¹, y := y✝¹ }.val u = { x := x✝, y := y✝ }.val u
+ev :
+  ↑↑({ x := x✝¹, y := y✝¹ }.x - { x := x✝, y := y✝ }.x) + ↑↑({ x := x✝¹, y := y✝¹ }.y - { x := x✝, y := y✝ }.y) * u = 0
+a : ↑({ x := x✝¹, y := y✝¹ }.x - { x := x✝, y := y✝ }.x) = 0
+b : ↑({ x := x✝¹, y := y✝¹ }.y - { x := x✝, y := y✝ }.y) = 0
+ax : { x := x✝¹, y := y✝¹ }.x - { x := x✝, y := y✝ }.x = 0
+by' : { x := x✝¹, y := y✝¹ }.y - { x := x✝, y := y✝ }.y = 0
+⊢ y✝¹ = y✝
+Try this: ring_nf
+<R18>\lean\ScalarRows.lean:72:43: error: unsolved goals
+case w
+p : Params
+u w : ℝ
+test : Realizes p u w
+⊢ ↑p.X + ↑p.Y * u = ↑p.D * w
+<R18>\lean\ScalarRows.lean:79:3: error: unknown tactic
+<R18>\lean\ScalarRows.lean:77:43: error: unsolved goals
+p : Params
+u w : ℝ
+test : Realizes p u w
+v : Lin
+⊢ -↑p.C * ↑v.y + (↑p.A * ↑v.x - ↑p.B * ↑v.y) * u = ↑p.A * u * (↑v.x + ↑v.y * u)
+<R18>\lean\ScalarRows.lean:91:3: error: unknown tactic
+<R18>\lean\ScalarRows.lean:86:89: error: unsolved goals
+p : Params
+u w : ℝ
+test : Realizes p u w
+irr : NoRat u
+s : Letter
+c : Counts
+e :
+  (u *
+            match s with
+            | Letter.zero => 0
+            | Letter.one => 1
+            | Letter.u => u
+            | Letter.v => 1 - u
+            | Letter.w => w) +
+          ↑c.i * u +
+        ↑c.j * (1 - u) +
+      ↑c.k * w =
+    1
+⊢ ↑((p.cross (p.sym s)).add
+            (Lin.scale p.A
+              (((Lin.scale (↑c.i) (p.sym Letter.u)).add (Lin.scale (↑c.j) (p.sym Letter.v))).add
+                (Lin.scale (↑c.k) (p.sym Letter.w))))).x +
+      ↑((p.cross (p.sym s)).add
+              (Lin.scale p.A
+                (((Lin.scale (↑c.i) (p.sym Letter.u)).add (Lin.scale (↑c.j) (p.sym Letter.v))).add
+                  (Lin.scale (↑c.k) (p.sym Letter.w))))).y *
+        u =
+    ↑p.A * ↑p.D

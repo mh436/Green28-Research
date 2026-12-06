@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 16.5,
+  "key": "6f4e6c21cbd088c164179361c37a424bb5362e6d22bfeeb744ab1bc4345659b3",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    39086268416,
+    24402333696
+  ],
+  "memory_before": [
+    68304142336,
+    38919143424,
+    24338862080
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38919024640,
+    24322674688
+  ],
+  "module": "Occurrences",
+  "output": "70038610cfc39e4b0b3d0709ae53371326b553dd0abeabef4b27f8419ecd51da",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 251244544,
+  "source": "6d0411a79262921aa2456032d81167e817cfe024ec80291b62cb3d9fe77f4968"
+}

@@ -1,0 +1,1056 @@
+<R18>\lean\ThirdPartner.lean:94:17: error: unexpected token ':='; expected term
+<R18>\lean\ThirdPartner.lean:66:31: error: mod_cast has type
+  ?m.20351 = 0 : Prop
+but is expected to have type
+  ↑j - c * N - 1 = 0 : Prop
+<R18>\lean\ThirdPartner.lean:66:71: error: application type mismatch
+  affine_unique alpha.irr const
+argument
+  const
+has type
+  ↑↑j - ↑c * ↑N - 1 + (↑↑a + ↑c * ↑T + ↑i - ↑j) * u = 0 : Prop
+but is expected to have type
+  ↑?m.20351 + ↑?m.20352 * u = 0 : Prop
+<R18>\lean\ThirdPartner.lean:94:12: error: function expected at
+  0
+term has type
+  ?m.32560
+<R18>\lean\ThirdPartner.lean:94:2: error: missing cases:
+_
+<R18>\lean\ThirdPartner.lean:58:45: error: unsolved goals
+u w : ℝ
+alpha : Alphabet u w
+T N a c : ℤ
+quad : u ^ 2 = ↑T * u - ↑N
+coord : w = ↑a + ↑c * u
+i j : ℕ
+row : u * w + ↑i * u + ↑j * (1 - u) = 1
+const : ↑↑j - ↑c * ↑N - 1 + (↑↑a + ↑c * ↑T + ↑i - ↑j) * u = 0
+e : ↑j - c * N - 1 = 0
+nj : N ≠ 0
+absN : 1 ≤ |N|
+slope : 2 ≤ |c|
+bound : 2 * |N| ≤ ↑j - 1
+j2 : 2 ≤ j
+jb : 2 * |↑N| ≤ ↑j - 1
+strict : ↑j * (1 - u) < 1
+vpos : 0 < 1 - u
+jreal : 2 ≤ ↑j
+half : 1 / 2 < u
+z : ℝ := ↑T - u
+norm : u * z = ↑N
+za : u * |z| = |↑N|
+zp : sorryAx (Sort ?u.32474) true
+⊢ False
+<R18>\lean\ThirdPartner.lean:117:0: error: invalid occurrence of universe level 'u_1' at 'Green28R18.third_weight_partner', it does not occur at the declaration type, nor it is explicit universe level provided by the user, occurring at expression
+  no_two_weight_residual.{u_1} alpha T N a c quad
+    (Eq.mp.{0}
+      (congrArg.{1, 1} (fun _a => Eq.{1} _a (HAdd.hAdd.{0, 0, 0} (↑a) (HMul.hMul.{0, 0, 0} (↑c) (coeff.{0} A t)))) wn)
+      coord)
+    i j
+    (Linarith.eq_of_not_lt_of_not_gt.{0}
+      (HAdd.hAdd.{0, 0, 0}
+        (HAdd.hAdd.{0, 0, 0} (HMul.hMul.{0, 0, 0} (coeff.{0} A t) w) (HMul.hMul.{0, 0, 0} (↑i) (coeff.{0} A t)))
+        (HMul.hMul.{0, 0, 0} (↑j) (HSub.hSub.{0, 0, 0} 1 (coeff.{0} A t))))
+      1
+      (Not.intro fun a =>
+        Linarith.lt_irrefl.{0}
+          (Eq.mp.{0}
+            (congrArg.{1, 1} (fun _a => LT.lt.{0} _a 0)
+              (Mathlib.Tactic.Ring.of_eq.{1}
+                (Mathlib.Tactic.Ring.add_congr.{0}
+                  (Mathlib.Tactic.Ring.sub_congr.{0}
+                    (Mathlib.Tactic.Ring.add_congr.{0}
+                      (Mathlib.Tactic.Ring.add_congr.{0}
+                        (Mathlib.Tactic.Ring.mul_congr.{0} (Mathlib.Tactic.Ring.atom_pf.{0} (coeff.{0} A t))
+                          (Mathlib.Tactic.Ring.atom_pf.{0} w)
+                          (Mathlib.Tactic.Ring.add_mul.{0}
+                            (Mathlib.Tactic.Ring.mul_add.{0}
+                              (Mathlib.Tactic.Ring.mul_pf_left.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                                (Mathlib.Tactic.Ring.mul_pf_right.{0} w (Nat.rawCast.{0} 1)
+                                  (Mathlib.Tactic.Ring.one_mul.{0} (Nat.rawCast.{0} 1))))
+                              (Mathlib.Tactic.Ring.mul_zero.{0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                  (Nat.rawCast.{0} 1)))
+                              (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                                (HAdd.hAdd.{0, 0, 0}
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                    (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} w (Nat.rawCast.{0} 1))
+                                      (Nat.rawCast.{0} 1)))
+                                  0)))
+                            (Mathlib.Tactic.Ring.zero_mul.{0}
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} w (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1))
+                                0))
+                            (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} w (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1)))
+                                0))))
+                        (Mathlib.Tactic.Ring.mul_congr.{0} (Mathlib.Tactic.Ring.atom_pf.{0} ↑i)
+                          (Mathlib.Tactic.Ring.atom_pf.{0} (coeff.{0} A t))
+                          (Mathlib.Tactic.Ring.add_mul.{0}
+                            (Mathlib.Tactic.Ring.mul_add.{0}
+                              (Mathlib.Tactic.Ring.mul_pf_right.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                                (Mathlib.Tactic.Ring.mul_pf_left.{0} (↑i) (Nat.rawCast.{0} 1)
+                                  (Mathlib.Tactic.Ring.one_mul.{0} (Nat.rawCast.{0} 1))))
+                              (Mathlib.Tactic.Ring.mul_zero.{0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1))
+                                  (Nat.rawCast.{0} 1)))
+                              (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                                (HAdd.hAdd.{0, 0, 0}
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                    (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1))
+                                      (Nat.rawCast.{0} 1)))
+                                  0)))
+                            (Mathlib.Tactic.Ring.zero_mul.{0}
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                  (Nat.rawCast.{0} 1))
+                                0))
+                            (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1))
+                                    (Nat.rawCast.{0} 1)))
+                                0))))
+                        (Mathlib.Tactic.Ring.add_pf_add_lt.{0}
+                          (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                            (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} w (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1)))
+                          (Mathlib.Tactic.Ring.add_pf_zero_add.{0}
+                            (HAdd.hAdd.{0, 0, 0}
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1))
+                                  (Nat.rawCast.{0} 1)))
+                              0))))
+                      (Mathlib.Tactic.Ring.mul_congr.{0} (Mathlib.Tactic.Ring.atom_pf.{0} ↑j)
+                        (Mathlib.Tactic.Ring.sub_congr.{0}
+                          (Mathlib.Tactic.Ring.cast_pos.{0}
+                            (Mathlib.Meta.NormNum.isNat_ofNat.{0} Real Nat.cast_one.{0}))
+                          (Mathlib.Tactic.Ring.atom_pf.{0} (coeff.{0} A t))
+                          (Mathlib.Tactic.Ring.sub_pf.{0}
+                            (Mathlib.Tactic.Ring.neg_add.{0}
+                              (Mathlib.Tactic.Ring.neg_mul.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                                (Mathlib.Tactic.Ring.neg_one_mul.{0}
+                                  (Mathlib.Meta.NormNum.IsInt.to_raw_eq.{0}
+                                    (Mathlib.Meta.NormNum.isInt_mul.{0} (Eq.refl.{1} HMul.hMul.{0, 0, 0})
+                                      (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                                      (Mathlib.Meta.NormNum.IsNat.to_isInt.{0}
+                                        (Mathlib.Meta.NormNum.IsNat.of_raw.{0} Real 1))
+                                      (Eq.refl.{1} (Int.negOfNat 1))))))
+                              Mathlib.Tactic.Ring.neg_zero.{0})
+                            (Mathlib.Tactic.Ring.add_pf_add_lt.{0} (Nat.rawCast.{0} 1)
+                              (Mathlib.Tactic.Ring.add_pf_zero_add.{0}
+                                (HAdd.hAdd.{0, 0, 0}
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                    (Int.rawCast.{0} (Int.negOfNat 1)))
+                                  0)))))
+                        (Mathlib.Tactic.Ring.add_mul.{0}
+                          (Mathlib.Tactic.Ring.mul_add.{0}
+                            (Mathlib.Tactic.Ring.mul_pf_left.{0} (↑j) (Nat.rawCast.{0} 1)
+                              (Mathlib.Tactic.Ring.one_mul.{0} (Nat.rawCast.{0} 1)))
+                            (Mathlib.Tactic.Ring.mul_add.{0}
+                              (Mathlib.Tactic.Ring.mul_pf_right.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                                (Mathlib.Tactic.Ring.mul_pf_left.{0} (↑j) (Nat.rawCast.{0} 1)
+                                  (Mathlib.Tactic.Ring.one_mul.{0} (Int.rawCast.{0} (Int.negOfNat 1)))))
+                              (Mathlib.Tactic.Ring.mul_zero.{0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                  (Nat.rawCast.{0} 1)))
+                              (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                                (HAdd.hAdd.{0, 0, 0}
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                    (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                      (Int.rawCast.{0} (Int.negOfNat 1))))
+                                  0)))
+                            (Mathlib.Tactic.Ring.add_pf_add_gt.{0}
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                  (Int.rawCast.{0} (Int.negOfNat 1))))
+                              (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                                (HAdd.hAdd.{0, 0, 0}
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                    (Nat.rawCast.{0} 1))
+                                  0))))
+                          (Mathlib.Tactic.Ring.zero_mul.{0}
+                            (HAdd.hAdd.{0, 0, 0} (Nat.rawCast.{0} 1)
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                  (Int.rawCast.{0} (Int.negOfNat 1)))
+                                0)))
+                          (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                            (HAdd.hAdd.{0, 0, 0}
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                  (Int.rawCast.{0} (Int.negOfNat 1))))
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1))
+                                0)))))
+                      (Mathlib.Tactic.Ring.add_pf_add_lt.{0}
+                        (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                          (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} w (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1)))
+                        (Mathlib.Tactic.Ring.add_pf_add_lt.{0}
+                          (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                            (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1)))
+                          (Mathlib.Tactic.Ring.add_pf_zero_add.{0}
+                            (HAdd.hAdd.{0, 0, 0}
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                  (Int.rawCast.{0} (Int.negOfNat 1))))
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1))
+                                0))))))
+                    (Mathlib.Tactic.Ring.cast_pos.{0} (Mathlib.Meta.NormNum.isNat_ofNat.{0} Real Nat.cast_one.{0}))
+                    (Mathlib.Tactic.Ring.sub_pf.{0}
+                      (Mathlib.Tactic.Ring.neg_add.{0}
+                        (Mathlib.Tactic.Ring.neg_one_mul.{0}
+                          (Mathlib.Meta.NormNum.IsInt.to_raw_eq.{0}
+                            (Mathlib.Meta.NormNum.isInt_mul.{0} (Eq.refl.{1} HMul.hMul.{0, 0, 0})
+                              (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                              (Mathlib.Meta.NormNum.IsNat.to_isInt.{0} (Mathlib.Meta.NormNum.IsNat.of_raw.{0} Real 1))
+                              (Eq.refl.{1} (Int.negOfNat 1)))))
+                        Mathlib.Tactic.Ring.neg_zero.{0})
+                      (Mathlib.Tactic.Ring.add_pf_add_gt.{0} (Int.rawCast.{0} (Int.negOfNat 1))
+                        (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                          (HAdd.hAdd.{0, 0, 0}
+                            (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} w (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1)))
+                            (HAdd.hAdd.{0, 0, 0}
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1))
+                                  (Nat.rawCast.{0} 1)))
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                    (Int.rawCast.{0} (Int.negOfNat 1))))
+                                (HAdd.hAdd.{0, 0, 0}
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                    (Nat.rawCast.{0} 1))
+                                  0))))))))
+                  (Mathlib.Tactic.Ring.neg_congr.{0}
+                    (Mathlib.Tactic.Ring.sub_congr.{0}
+                      (Mathlib.Tactic.Ring.add_congr.{0}
+                        (Mathlib.Tactic.Ring.add_congr.{0}
+                          (Mathlib.Tactic.Ring.add_congr.{0}
+                            (Mathlib.Tactic.Ring.mul_congr.{0} (Mathlib.Tactic.Ring.atom_pf.{0} ↑i)
+                              (Mathlib.Tactic.Ring.atom_pf.{0} (coeff.{0} A t))
+                              (Mathlib.Tactic.Ring.add_mul.{0}
+                                (Mathlib.Tactic.Ring.mul_add.{0}
+                                  (Mathlib.Tactic.Ring.mul_pf_right.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                                    (Mathlib.Tactic.Ring.mul_pf_left.{0} (↑i) (Nat.rawCast.{0} 1)
+                                      (Mathlib.Tactic.Ring.one_mul.{0} (Nat.rawCast.{0} 1))))
+                                  (Mathlib.Tactic.Ring.mul_zero.{0}
+                                    (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1))
+                                      (Nat.rawCast.{0} 1)))
+                                  (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                                    (HAdd.hAdd.{0, 0, 0}
+                                      (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                        (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1))
+                                          (Nat.rawCast.{0} 1)))
+                                      0)))
+                                (Mathlib.Tactic.Ring.zero_mul.{0}
+                                  (HAdd.hAdd.{0, 0, 0}
+                                    (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                      (Nat.rawCast.{0} 1))
+                                    0))
+                                (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                                  (HAdd.hAdd.{0, 0, 0}
+                                    (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                      (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1))
+                                        (Nat.rawCast.{0} 1)))
+                                    0))))
+                            (Mathlib.Tactic.Ring.mul_congr.{0} (Mathlib.Tactic.Ring.atom_pf.{0} ↑j)
+                              (Mathlib.Tactic.Ring.sub_congr.{0}
+                                (Mathlib.Tactic.Ring.cast_pos.{0}
+                                  (Mathlib.Meta.NormNum.isNat_ofNat.{0} Real Nat.cast_one.{0}))
+                                (Mathlib.Tactic.Ring.atom_pf.{0} (coeff.{0} A t))
+                                (Mathlib.Tactic.Ring.sub_pf.{0}
+                                  (Mathlib.Tactic.Ring.neg_add.{0}
+                                    (Mathlib.Tactic.Ring.neg_mul.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                                      (Mathlib.Tactic.Ring.neg_one_mul.{0}
+                                        (Mathlib.Meta.NormNum.IsInt.to_raw_eq.{0}
+                                          (Mathlib.Meta.NormNum.isInt_mul.{0} (Eq.refl.{1} HMul.hMul.{0, 0, 0})
+                                            (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                                            (Mathlib.Meta.NormNum.IsNat.to_isInt.{0}
+                                              (Mathlib.Meta.NormNum.IsNat.of_raw.{0} Real 1))
+                                            (Eq.refl.{1} (Int.negOfNat 1))))))
+                                    Mathlib.Tactic.Ring.neg_zero.{0})
+                                  (Mathlib.Tactic.Ring.add_pf_add_lt.{0} (Nat.rawCast.{0} 1)
+                                    (Mathlib.Tactic.Ring.add_pf_zero_add.{0}
+                                      (HAdd.hAdd.{0, 0, 0}
+                                        (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                          (Int.rawCast.{0} (Int.negOfNat 1)))
+                                        0)))))
+                              (Mathlib.Tactic.Ring.add_mul.{0}
+                                (Mathlib.Tactic.Ring.mul_add.{0}
+                                  (Mathlib.Tactic.Ring.mul_pf_left.{0} (↑j) (Nat.rawCast.{0} 1)
+                                    (Mathlib.Tactic.Ring.one_mul.{0} (Nat.rawCast.{0} 1)))
+                                  (Mathlib.Tactic.Ring.mul_add.{0}
+                                    (Mathlib.Tactic.Ring.mul_pf_right.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                                      (Mathlib.Tactic.Ring.mul_pf_left.{0} (↑j) (Nat.rawCast.{0} 1)
+                                        (Mathlib.Tactic.Ring.one_mul.{0} (Int.rawCast.{0} (Int.negOfNat 1)))))
+                                    (Mathlib.Tactic.Ring.mul_zero.{0}
+                                      (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                        (Nat.rawCast.{0} 1)))
+                                    (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                                      (HAdd.hAdd.{0, 0, 0}
+                                        (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                          (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                            (Int.rawCast.{0} (Int.negOfNat 1))))
+                                        0)))
+                                  (Mathlib.Tactic.Ring.add_pf_add_gt.{0}
+                                    (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                      (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                        (Int.rawCast.{0} (Int.negOfNat 1))))
+                                    (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                                      (HAdd.hAdd.{0, 0, 0}
+                                        (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                          (Nat.rawCast.{0} 1))
+                                        0))))
+                                (Mathlib.Tactic.Ring.zero_mul.{0}
+                                  (HAdd.hAdd.{0, 0, 0} (Nat.rawCast.{0} 1)
+                                    (HAdd.hAdd.{0, 0, 0}
+                                      (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                        (Int.rawCast.{0} (Int.negOfNat 1)))
+                                      0)))
+                                (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                                  (HAdd.hAdd.{0, 0, 0}
+                                    (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                      (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                        (Int.rawCast.{0} (Int.negOfNat 1))))
+                                    (HAdd.hAdd.{0, 0, 0}
+                                      (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                        (Nat.rawCast.{0} 1))
+                                      0)))))
+                            (Mathlib.Tactic.Ring.add_pf_add_lt.{0}
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1))
+                                  (Nat.rawCast.{0} 1)))
+                              (Mathlib.Tactic.Ring.add_pf_zero_add.{0}
+                                (HAdd.hAdd.{0, 0, 0}
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                    (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                      (Int.rawCast.{0} (Int.negOfNat 1))))
+                                  (HAdd.hAdd.{0, 0, 0}
+                                    (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                      (Nat.rawCast.{0} 1))
+                                    0)))))
+                          (Mathlib.Tactic.Ring.mul_congr.{0} (Mathlib.Tactic.Ring.atom_pf.{0} ↑k)
+                            (Mathlib.Tactic.Ring.cast_zero.{0}
+                              (Mathlib.Meta.NormNum.isNat_ofNat.{0} Real Nat.cast_zero.{0}))
+                            (Mathlib.Tactic.Ring.add_mul.{0}
+                              (Mathlib.Tactic.Ring.mul_zero.{0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑k) (Nat.rawCast.{0} 1))
+                                  (Nat.rawCast.{0} 1)))
+                              (Mathlib.Tactic.Ring.zero_mul.{0} 0) (Mathlib.Tactic.Ring.add_pf_zero_add.{0} 0)))
+                          (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                            (HAdd.hAdd.{0, 0, 0}
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1))
+                                  (Nat.rawCast.{0} 1)))
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                    (Int.rawCast.{0} (Int.negOfNat 1))))
+                                (HAdd.hAdd.{0, 0, 0}
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                    (Nat.rawCast.{0} 1))
+                                  0)))))
+                        (Mathlib.Tactic.Ring.mul_congr.{0} (Mathlib.Tactic.Ring.atom_pf.{0} (coeff.{0} A t))
+                          (Mathlib.Tactic.Ring.atom_pf.{0} w)
+                          (Mathlib.Tactic.Ring.add_mul.{0}
+                            (Mathlib.Tactic.Ring.mul_add.{0}
+                              (Mathlib.Tactic.Ring.mul_pf_left.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                                (Mathlib.Tactic.Ring.mul_pf_right.{0} w (Nat.rawCast.{0} 1)
+                                  (Mathlib.Tactic.Ring.one_mul.{0} (Nat.rawCast.{0} 1))))
+                              (Mathlib.Tactic.Ring.mul_zero.{0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                  (Nat.rawCast.{0} 1)))
+                              (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                                (HAdd.hAdd.{0, 0, 0}
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                    (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} w (Nat.rawCast.{0} 1))
+                                      (Nat.rawCast.{0} 1)))
+                                  0)))
+                            (Mathlib.Tactic.Ring.zero_mul.{0}
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} w (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1))
+                                0))
+                            (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} w (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1)))
+                                0))))
+                        (Mathlib.Tactic.Ring.add_pf_add_gt.{0}
+                          (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                            (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} w (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1)))
+                          (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                            (HAdd.hAdd.{0, 0, 0}
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1))
+                                  (Nat.rawCast.{0} 1)))
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                    (Int.rawCast.{0} (Int.negOfNat 1))))
+                                (HAdd.hAdd.{0, 0, 0}
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                    (Nat.rawCast.{0} 1))
+                                  0))))))
+                      (Mathlib.Tactic.Ring.cast_pos.{0} (Mathlib.Meta.NormNum.isNat_ofNat.{0} Real Nat.cast_one.{0}))
+                      (Mathlib.Tactic.Ring.sub_pf.{0}
+                        (Mathlib.Tactic.Ring.neg_add.{0}
+                          (Mathlib.Tactic.Ring.neg_one_mul.{0}
+                            (Mathlib.Meta.NormNum.IsInt.to_raw_eq.{0}
+                              (Mathlib.Meta.NormNum.isInt_mul.{0} (Eq.refl.{1} HMul.hMul.{0, 0, 0})
+                                (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                                (Mathlib.Meta.NormNum.IsNat.to_isInt.{0} (Mathlib.Meta.NormNum.IsNat.of_raw.{0} Real 1))
+                                (Eq.refl.{1} (Int.negOfNat 1)))))
+                          Mathlib.Tactic.Ring.neg_zero.{0})
+                        (Mathlib.Tactic.Ring.add_pf_add_gt.{0} (Int.rawCast.{0} (Int.negOfNat 1))
+                          (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                            (HAdd.hAdd.{0, 0, 0}
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} w (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1)))
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1))
+                                    (Nat.rawCast.{0} 1)))
+                                (HAdd.hAdd.{0, 0, 0}
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                    (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                      (Int.rawCast.{0} (Int.negOfNat 1))))
+                                  (HAdd.hAdd.{0, 0, 0}
+                                    (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                      (Nat.rawCast.{0} 1))
+                                    0))))))))
+                    (Mathlib.Tactic.Ring.neg_add.{0}
+                      (Mathlib.Tactic.Ring.neg_one_mul.{0}
+                        (Mathlib.Meta.NormNum.IsNat.to_raw_eq.{0}
+                          (Mathlib.Meta.NormNum.IsInt.to_isNat.{0}
+                            (Mathlib.Meta.NormNum.isInt_mul.{0} (Eq.refl.{1} HMul.hMul.{0, 0, 0})
+                              (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                              (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                              (Eq.refl.{1} (Int.ofNat 1))))))
+                      (Mathlib.Tactic.Ring.neg_add.{0}
+                        (Mathlib.Tactic.Ring.neg_mul.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                          (Mathlib.Tactic.Ring.neg_mul.{0} w (Nat.rawCast.{0} 1)
+                            (Mathlib.Tactic.Ring.neg_one_mul.{0}
+                              (Mathlib.Meta.NormNum.IsInt.to_raw_eq.{0}
+                                (Mathlib.Meta.NormNum.isInt_mul.{0} (Eq.refl.{1} HMul.hMul.{0, 0, 0})
+                                  (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                                  (Mathlib.Meta.NormNum.IsNat.to_isInt.{0}
+                                    (Mathlib.Meta.NormNum.IsNat.of_raw.{0} Real 1))
+                                  (Eq.refl.{1} (Int.negOfNat 1)))))))
+                        (Mathlib.Tactic.Ring.neg_add.{0}
+                          (Mathlib.Tactic.Ring.neg_mul.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                            (Mathlib.Tactic.Ring.neg_mul.{0} (↑i) (Nat.rawCast.{0} 1)
+                              (Mathlib.Tactic.Ring.neg_one_mul.{0}
+                                (Mathlib.Meta.NormNum.IsInt.to_raw_eq.{0}
+                                  (Mathlib.Meta.NormNum.isInt_mul.{0} (Eq.refl.{1} HMul.hMul.{0, 0, 0})
+                                    (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                                    (Mathlib.Meta.NormNum.IsNat.to_isInt.{0}
+                                      (Mathlib.Meta.NormNum.IsNat.of_raw.{0} Real 1))
+                                    (Eq.refl.{1} (Int.negOfNat 1)))))))
+                          (Mathlib.Tactic.Ring.neg_add.{0}
+                            (Mathlib.Tactic.Ring.neg_mul.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                              (Mathlib.Tactic.Ring.neg_mul.{0} (↑j) (Nat.rawCast.{0} 1)
+                                (Mathlib.Tactic.Ring.neg_one_mul.{0}
+                                  (Mathlib.Meta.NormNum.IsNat.to_raw_eq.{0}
+                                    (Mathlib.Meta.NormNum.IsInt.to_isNat.{0}
+                                      (Mathlib.Meta.NormNum.isInt_mul.{0} (Eq.refl.{1} HMul.hMul.{0, 0, 0})
+                                        (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                                        (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                                        (Eq.refl.{1} (Int.ofNat 1))))))))
+                            (Mathlib.Tactic.Ring.neg_add.{0}
+                              (Mathlib.Tactic.Ring.neg_mul.{0} (↑j) (Nat.rawCast.{0} 1)
+                                (Mathlib.Tactic.Ring.neg_one_mul.{0}
+                                  (Mathlib.Meta.NormNum.IsInt.to_raw_eq.{0}
+                                    (Mathlib.Meta.NormNum.isInt_mul.{0} (Eq.refl.{1} HMul.hMul.{0, 0, 0})
+                                      (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                                      (Mathlib.Meta.NormNum.IsNat.to_isInt.{0}
+                                        (Mathlib.Meta.NormNum.IsNat.of_raw.{0} Real 1))
+                                      (Eq.refl.{1} (Int.negOfNat 1))))))
+                              Mathlib.Tactic.Ring.neg_zero.{0}))))))
+                  (Mathlib.Tactic.Ring.add_pf_add_overlap_zero.{0}
+                    (Mathlib.Meta.NormNum.IsInt.to_isNat.{0}
+                      (Mathlib.Meta.NormNum.isInt_add.{0} (Eq.refl.{1} HAdd.hAdd.{0, 0, 0})
+                        (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                        (Mathlib.Meta.NormNum.IsNat.to_isInt.{0} (Mathlib.Meta.NormNum.IsNat.of_raw.{0} Real 1))
+                        (Eq.refl.{1} (Int.ofNat 0))))
+                    (Mathlib.Tactic.Ring.add_pf_add_overlap_zero.{0}
+                      (Mathlib.Tactic.Ring.add_overlap_pf_zero.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                        (Mathlib.Tactic.Ring.add_overlap_pf_zero.{0} w (Nat.rawCast.{0} 1)
+                          (Mathlib.Meta.NormNum.IsInt.to_isNat.{0}
+                            (Mathlib.Meta.NormNum.isInt_add.{0} (Eq.refl.{1} HAdd.hAdd.{0, 0, 0})
+                              (Mathlib.Meta.NormNum.IsNat.to_isInt.{0} (Mathlib.Meta.NormNum.IsNat.of_raw.{0} Real 1))
+                              (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                              (Eq.refl.{1} (Int.ofNat 0))))))
+                      (Mathlib.Tactic.Ring.add_pf_add_overlap_zero.{0}
+                        (Mathlib.Tactic.Ring.add_overlap_pf_zero.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                          (Mathlib.Tactic.Ring.add_overlap_pf_zero.{0} (↑i) (Nat.rawCast.{0} 1)
+                            (Mathlib.Meta.NormNum.IsInt.to_isNat.{0}
+                              (Mathlib.Meta.NormNum.isInt_add.{0} (Eq.refl.{1} HAdd.hAdd.{0, 0, 0})
+                                (Mathlib.Meta.NormNum.IsNat.to_isInt.{0} (Mathlib.Meta.NormNum.IsNat.of_raw.{0} Real 1))
+                                (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                                (Eq.refl.{1} (Int.ofNat 0))))))
+                        (Mathlib.Tactic.Ring.add_pf_add_overlap_zero.{0}
+                          (Mathlib.Tactic.Ring.add_overlap_pf_zero.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                            (Mathlib.Tactic.Ring.add_overlap_pf_zero.{0} (↑j) (Nat.rawCast.{0} 1)
+                              (Mathlib.Meta.NormNum.IsInt.to_isNat.{0}
+                                (Mathlib.Meta.NormNum.isInt_add.{0} (Eq.refl.{1} HAdd.hAdd.{0, 0, 0})
+                                  (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                                  (Mathlib.Meta.NormNum.IsNat.to_isInt.{0}
+                                    (Mathlib.Meta.NormNum.IsNat.of_raw.{0} Real 1))
+                                  (Eq.refl.{1} (Int.ofNat 0))))))
+                          (Mathlib.Tactic.Ring.add_pf_add_overlap_zero.{0}
+                            (Mathlib.Tactic.Ring.add_overlap_pf_zero.{0} (↑j) (Nat.rawCast.{0} 1)
+                              (Mathlib.Meta.NormNum.IsInt.to_isNat.{0}
+                                (Mathlib.Meta.NormNum.isInt_add.{0} (Eq.refl.{1} HAdd.hAdd.{0, 0, 0})
+                                  (Mathlib.Meta.NormNum.IsNat.to_isInt.{0}
+                                    (Mathlib.Meta.NormNum.IsNat.of_raw.{0} Real 1))
+                                  (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                                  (Eq.refl.{1} (Int.ofNat 0)))))
+                            (Mathlib.Tactic.Ring.add_pf_zero_add.{0} 0)))))))
+                (Mathlib.Tactic.Ring.cast_zero.{0} (Mathlib.Meta.NormNum.isNat_ofNat.{0} Real Nat.cast_zero.{0}))))
+            (Linarith.lt_of_lt_of_eq.{0} (sub_neg_of_lt.{0} a)
+              (Iff.mpr neg_eq_zero.{0}
+                (sub_eq_zero_of_eq.{0}
+                  (Eq.mp.{0}
+                    (congrArg.{1, 1}
+                      (fun _a =>
+                        Eq.{1}
+                          (HAdd.hAdd.{0, 0, 0}
+                            (HAdd.hAdd.{0, 0, 0}
+                              (HAdd.hAdd.{0, 0, 0} (HMul.hMul.{0, 0, 0} (↑i) (coeff.{0} A t))
+                                (HMul.hMul.{0, 0, 0} (↑j) (HSub.hSub.{0, 0, 0} 1 (coeff.{0} A t))))
+                              (HMul.hMul.{0, 0, 0} (↑k) 0))
+                            (HMul.hMul.{0, 0, 0} (coeff.{0} A t) _a))
+                          1)
+                      wn)
+                    (Eq.mp.{0}
+                      (congrArg.{1, 1}
+                        (fun _a =>
+                          Eq.{1} (HAdd.hAdd.{0, 0, 0} _a (HMul.hMul.{0, 0, 0} (coeff.{0} A t) (coeff.{0} B n))) 1)
+                        sum)
+                      row)))))))
+      (Not.intro fun a =>
+        Linarith.lt_irrefl.{0}
+          (Eq.mp.{0}
+            (congrArg.{1, 1} (fun _a => LT.lt.{0} _a 0)
+              (Mathlib.Tactic.Ring.of_eq.{1}
+                (Mathlib.Tactic.Ring.add_congr.{0}
+                  (Mathlib.Tactic.Ring.sub_congr.{0}
+                    (Mathlib.Tactic.Ring.cast_pos.{0} (Mathlib.Meta.NormNum.isNat_ofNat.{0} Real Nat.cast_one.{0}))
+                    (Mathlib.Tactic.Ring.add_congr.{0}
+                      (Mathlib.Tactic.Ring.add_congr.{0}
+                        (Mathlib.Tactic.Ring.mul_congr.{0} (Mathlib.Tactic.Ring.atom_pf.{0} (coeff.{0} A t))
+                          (Mathlib.Tactic.Ring.atom_pf.{0} w)
+                          (Mathlib.Tactic.Ring.add_mul.{0}
+                            (Mathlib.Tactic.Ring.mul_add.{0}
+                              (Mathlib.Tactic.Ring.mul_pf_left.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                                (Mathlib.Tactic.Ring.mul_pf_right.{0} w (Nat.rawCast.{0} 1)
+                                  (Mathlib.Tactic.Ring.one_mul.{0} (Nat.rawCast.{0} 1))))
+                              (Mathlib.Tactic.Ring.mul_zero.{0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                  (Nat.rawCast.{0} 1)))
+                              (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                                (HAdd.hAdd.{0, 0, 0}
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                    (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} w (Nat.rawCast.{0} 1))
+                                      (Nat.rawCast.{0} 1)))
+                                  0)))
+                            (Mathlib.Tactic.Ring.zero_mul.{0}
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} w (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1))
+                                0))
+                            (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} w (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1)))
+                                0))))
+                        (Mathlib.Tactic.Ring.mul_congr.{0} (Mathlib.Tactic.Ring.atom_pf.{0} ↑i)
+                          (Mathlib.Tactic.Ring.atom_pf.{0} (coeff.{0} A t))
+                          (Mathlib.Tactic.Ring.add_mul.{0}
+                            (Mathlib.Tactic.Ring.mul_add.{0}
+                              (Mathlib.Tactic.Ring.mul_pf_right.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                                (Mathlib.Tactic.Ring.mul_pf_left.{0} (↑i) (Nat.rawCast.{0} 1)
+                                  (Mathlib.Tactic.Ring.one_mul.{0} (Nat.rawCast.{0} 1))))
+                              (Mathlib.Tactic.Ring.mul_zero.{0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1))
+                                  (Nat.rawCast.{0} 1)))
+                              (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                                (HAdd.hAdd.{0, 0, 0}
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                    (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1))
+                                      (Nat.rawCast.{0} 1)))
+                                  0)))
+                            (Mathlib.Tactic.Ring.zero_mul.{0}
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                  (Nat.rawCast.{0} 1))
+                                0))
+                            (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1))
+                                    (Nat.rawCast.{0} 1)))
+                                0))))
+                        (Mathlib.Tactic.Ring.add_pf_add_lt.{0}
+                          (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                            (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} w (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1)))
+                          (Mathlib.Tactic.Ring.add_pf_zero_add.{0}
+                            (HAdd.hAdd.{0, 0, 0}
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1))
+                                  (Nat.rawCast.{0} 1)))
+                              0))))
+                      (Mathlib.Tactic.Ring.mul_congr.{0} (Mathlib.Tactic.Ring.atom_pf.{0} ↑j)
+                        (Mathlib.Tactic.Ring.sub_congr.{0}
+                          (Mathlib.Tactic.Ring.cast_pos.{0}
+                            (Mathlib.Meta.NormNum.isNat_ofNat.{0} Real Nat.cast_one.{0}))
+                          (Mathlib.Tactic.Ring.atom_pf.{0} (coeff.{0} A t))
+                          (Mathlib.Tactic.Ring.sub_pf.{0}
+                            (Mathlib.Tactic.Ring.neg_add.{0}
+                              (Mathlib.Tactic.Ring.neg_mul.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                                (Mathlib.Tactic.Ring.neg_one_mul.{0}
+                                  (Mathlib.Meta.NormNum.IsInt.to_raw_eq.{0}
+                                    (Mathlib.Meta.NormNum.isInt_mul.{0} (Eq.refl.{1} HMul.hMul.{0, 0, 0})
+                                      (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                                      (Mathlib.Meta.NormNum.IsNat.to_isInt.{0}
+                                        (Mathlib.Meta.NormNum.IsNat.of_raw.{0} Real 1))
+                                      (Eq.refl.{1} (Int.negOfNat 1))))))
+                              Mathlib.Tactic.Ring.neg_zero.{0})
+                            (Mathlib.Tactic.Ring.add_pf_add_lt.{0} (Nat.rawCast.{0} 1)
+                              (Mathlib.Tactic.Ring.add_pf_zero_add.{0}
+                                (HAdd.hAdd.{0, 0, 0}
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                    (Int.rawCast.{0} (Int.negOfNat 1)))
+                                  0)))))
+                        (Mathlib.Tactic.Ring.add_mul.{0}
+                          (Mathlib.Tactic.Ring.mul_add.{0}
+                            (Mathlib.Tactic.Ring.mul_pf_left.{0} (↑j) (Nat.rawCast.{0} 1)
+                              (Mathlib.Tactic.Ring.one_mul.{0} (Nat.rawCast.{0} 1)))
+                            (Mathlib.Tactic.Ring.mul_add.{0}
+                              (Mathlib.Tactic.Ring.mul_pf_right.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                                (Mathlib.Tactic.Ring.mul_pf_left.{0} (↑j) (Nat.rawCast.{0} 1)
+                                  (Mathlib.Tactic.Ring.one_mul.{0} (Int.rawCast.{0} (Int.negOfNat 1)))))
+                              (Mathlib.Tactic.Ring.mul_zero.{0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                  (Nat.rawCast.{0} 1)))
+                              (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                                (HAdd.hAdd.{0, 0, 0}
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                    (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                      (Int.rawCast.{0} (Int.negOfNat 1))))
+                                  0)))
+                            (Mathlib.Tactic.Ring.add_pf_add_gt.{0}
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                  (Int.rawCast.{0} (Int.negOfNat 1))))
+                              (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                                (HAdd.hAdd.{0, 0, 0}
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                    (Nat.rawCast.{0} 1))
+                                  0))))
+                          (Mathlib.Tactic.Ring.zero_mul.{0}
+                            (HAdd.hAdd.{0, 0, 0} (Nat.rawCast.{0} 1)
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                  (Int.rawCast.{0} (Int.negOfNat 1)))
+                                0)))
+                          (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                            (HAdd.hAdd.{0, 0, 0}
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                  (Int.rawCast.{0} (Int.negOfNat 1))))
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1))
+                                0)))))
+                      (Mathlib.Tactic.Ring.add_pf_add_lt.{0}
+                        (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                          (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} w (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1)))
+                        (Mathlib.Tactic.Ring.add_pf_add_lt.{0}
+                          (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                            (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1)))
+                          (Mathlib.Tactic.Ring.add_pf_zero_add.{0}
+                            (HAdd.hAdd.{0, 0, 0}
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                  (Int.rawCast.{0} (Int.negOfNat 1))))
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1))
+                                0))))))
+                    (Mathlib.Tactic.Ring.sub_pf.{0}
+                      (Mathlib.Tactic.Ring.neg_add.{0}
+                        (Mathlib.Tactic.Ring.neg_mul.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                          (Mathlib.Tactic.Ring.neg_mul.{0} w (Nat.rawCast.{0} 1)
+                            (Mathlib.Tactic.Ring.neg_one_mul.{0}
+                              (Mathlib.Meta.NormNum.IsInt.to_raw_eq.{0}
+                                (Mathlib.Meta.NormNum.isInt_mul.{0} (Eq.refl.{1} HMul.hMul.{0, 0, 0})
+                                  (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                                  (Mathlib.Meta.NormNum.IsNat.to_isInt.{0}
+                                    (Mathlib.Meta.NormNum.IsNat.of_raw.{0} Real 1))
+                                  (Eq.refl.{1} (Int.negOfNat 1)))))))
+                        (Mathlib.Tactic.Ring.neg_add.{0}
+                          (Mathlib.Tactic.Ring.neg_mul.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                            (Mathlib.Tactic.Ring.neg_mul.{0} (↑i) (Nat.rawCast.{0} 1)
+                              (Mathlib.Tactic.Ring.neg_one_mul.{0}
+                                (Mathlib.Meta.NormNum.IsInt.to_raw_eq.{0}
+                                  (Mathlib.Meta.NormNum.isInt_mul.{0} (Eq.refl.{1} HMul.hMul.{0, 0, 0})
+                                    (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                                    (Mathlib.Meta.NormNum.IsNat.to_isInt.{0}
+                                      (Mathlib.Meta.NormNum.IsNat.of_raw.{0} Real 1))
+                                    (Eq.refl.{1} (Int.negOfNat 1)))))))
+                          (Mathlib.Tactic.Ring.neg_add.{0}
+                            (Mathlib.Tactic.Ring.neg_mul.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                              (Mathlib.Tactic.Ring.neg_mul.{0} (↑j) (Nat.rawCast.{0} 1)
+                                (Mathlib.Tactic.Ring.neg_one_mul.{0}
+                                  (Mathlib.Meta.NormNum.IsNat.to_raw_eq.{0}
+                                    (Mathlib.Meta.NormNum.IsInt.to_isNat.{0}
+                                      (Mathlib.Meta.NormNum.isInt_mul.{0} (Eq.refl.{1} HMul.hMul.{0, 0, 0})
+                                        (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                                        (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                                        (Eq.refl.{1} (Int.ofNat 1))))))))
+                            (Mathlib.Tactic.Ring.neg_add.{0}
+                              (Mathlib.Tactic.Ring.neg_mul.{0} (↑j) (Nat.rawCast.{0} 1)
+                                (Mathlib.Tactic.Ring.neg_one_mul.{0}
+                                  (Mathlib.Meta.NormNum.IsInt.to_raw_eq.{0}
+                                    (Mathlib.Meta.NormNum.isInt_mul.{0} (Eq.refl.{1} HMul.hMul.{0, 0, 0})
+                                      (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                                      (Mathlib.Meta.NormNum.IsNat.to_isInt.{0}
+                                        (Mathlib.Meta.NormNum.IsNat.of_raw.{0} Real 1))
+                                      (Eq.refl.{1} (Int.negOfNat 1))))))
+                              Mathlib.Tactic.Ring.neg_zero.{0}))))
+                      (Mathlib.Tactic.Ring.add_pf_add_lt.{0} (Nat.rawCast.{0} 1)
+                        (Mathlib.Tactic.Ring.add_pf_zero_add.{0}
+                          (HAdd.hAdd.{0, 0, 0}
+                            (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} w (Nat.rawCast.{0} 1))
+                                (Int.rawCast.{0} (Int.negOfNat 1))))
+                            (HAdd.hAdd.{0, 0, 0}
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1))
+                                  (Int.rawCast.{0} (Int.negOfNat 1))))
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                    (Nat.rawCast.{0} 1)))
+                                (HAdd.hAdd.{0, 0, 0}
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                    (Int.rawCast.{0} (Int.negOfNat 1)))
+                                  0))))))))
+                  (Mathlib.Tactic.Ring.sub_congr.{0}
+                    (Mathlib.Tactic.Ring.add_congr.{0}
+                      (Mathlib.Tactic.Ring.add_congr.{0}
+                        (Mathlib.Tactic.Ring.add_congr.{0}
+                          (Mathlib.Tactic.Ring.mul_congr.{0} (Mathlib.Tactic.Ring.atom_pf.{0} ↑i)
+                            (Mathlib.Tactic.Ring.atom_pf.{0} (coeff.{0} A t))
+                            (Mathlib.Tactic.Ring.add_mul.{0}
+                              (Mathlib.Tactic.Ring.mul_add.{0}
+                                (Mathlib.Tactic.Ring.mul_pf_right.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                                  (Mathlib.Tactic.Ring.mul_pf_left.{0} (↑i) (Nat.rawCast.{0} 1)
+                                    (Mathlib.Tactic.Ring.one_mul.{0} (Nat.rawCast.{0} 1))))
+                                (Mathlib.Tactic.Ring.mul_zero.{0}
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1))
+                                    (Nat.rawCast.{0} 1)))
+                                (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                                  (HAdd.hAdd.{0, 0, 0}
+                                    (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                      (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1))
+                                        (Nat.rawCast.{0} 1)))
+                                    0)))
+                              (Mathlib.Tactic.Ring.zero_mul.{0}
+                                (HAdd.hAdd.{0, 0, 0}
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                    (Nat.rawCast.{0} 1))
+                                  0))
+                              (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                                (HAdd.hAdd.{0, 0, 0}
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                    (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1))
+                                      (Nat.rawCast.{0} 1)))
+                                  0))))
+                          (Mathlib.Tactic.Ring.mul_congr.{0} (Mathlib.Tactic.Ring.atom_pf.{0} ↑j)
+                            (Mathlib.Tactic.Ring.sub_congr.{0}
+                              (Mathlib.Tactic.Ring.cast_pos.{0}
+                                (Mathlib.Meta.NormNum.isNat_ofNat.{0} Real Nat.cast_one.{0}))
+                              (Mathlib.Tactic.Ring.atom_pf.{0} (coeff.{0} A t))
+                              (Mathlib.Tactic.Ring.sub_pf.{0}
+                                (Mathlib.Tactic.Ring.neg_add.{0}
+                                  (Mathlib.Tactic.Ring.neg_mul.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                                    (Mathlib.Tactic.Ring.neg_one_mul.{0}
+                                      (Mathlib.Meta.NormNum.IsInt.to_raw_eq.{0}
+                                        (Mathlib.Meta.NormNum.isInt_mul.{0} (Eq.refl.{1} HMul.hMul.{0, 0, 0})
+                                          (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                                          (Mathlib.Meta.NormNum.IsNat.to_isInt.{0}
+                                            (Mathlib.Meta.NormNum.IsNat.of_raw.{0} Real 1))
+                                          (Eq.refl.{1} (Int.negOfNat 1))))))
+                                  Mathlib.Tactic.Ring.neg_zero.{0})
+                                (Mathlib.Tactic.Ring.add_pf_add_lt.{0} (Nat.rawCast.{0} 1)
+                                  (Mathlib.Tactic.Ring.add_pf_zero_add.{0}
+                                    (HAdd.hAdd.{0, 0, 0}
+                                      (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                        (Int.rawCast.{0} (Int.negOfNat 1)))
+                                      0)))))
+                            (Mathlib.Tactic.Ring.add_mul.{0}
+                              (Mathlib.Tactic.Ring.mul_add.{0}
+                                (Mathlib.Tactic.Ring.mul_pf_left.{0} (↑j) (Nat.rawCast.{0} 1)
+                                  (Mathlib.Tactic.Ring.one_mul.{0} (Nat.rawCast.{0} 1)))
+                                (Mathlib.Tactic.Ring.mul_add.{0}
+                                  (Mathlib.Tactic.Ring.mul_pf_right.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                                    (Mathlib.Tactic.Ring.mul_pf_left.{0} (↑j) (Nat.rawCast.{0} 1)
+                                      (Mathlib.Tactic.Ring.one_mul.{0} (Int.rawCast.{0} (Int.negOfNat 1)))))
+                                  (Mathlib.Tactic.Ring.mul_zero.{0}
+                                    (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                      (Nat.rawCast.{0} 1)))
+                                  (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                                    (HAdd.hAdd.{0, 0, 0}
+                                      (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                        (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                          (Int.rawCast.{0} (Int.negOfNat 1))))
+                                      0)))
+                                (Mathlib.Tactic.Ring.add_pf_add_gt.{0}
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                    (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                      (Int.rawCast.{0} (Int.negOfNat 1))))
+                                  (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                                    (HAdd.hAdd.{0, 0, 0}
+                                      (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                        (Nat.rawCast.{0} 1))
+                                      0))))
+                              (Mathlib.Tactic.Ring.zero_mul.{0}
+                                (HAdd.hAdd.{0, 0, 0} (Nat.rawCast.{0} 1)
+                                  (HAdd.hAdd.{0, 0, 0}
+                                    (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                      (Int.rawCast.{0} (Int.negOfNat 1)))
+                                    0)))
+                              (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                                (HAdd.hAdd.{0, 0, 0}
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                    (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                      (Int.rawCast.{0} (Int.negOfNat 1))))
+                                  (HAdd.hAdd.{0, 0, 0}
+                                    (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                      (Nat.rawCast.{0} 1))
+                                    0)))))
+                          (Mathlib.Tactic.Ring.add_pf_add_lt.{0}
+                            (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1)))
+                            (Mathlib.Tactic.Ring.add_pf_zero_add.{0}
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                    (Int.rawCast.{0} (Int.negOfNat 1))))
+                                (HAdd.hAdd.{0, 0, 0}
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                    (Nat.rawCast.{0} 1))
+                                  0)))))
+                        (Mathlib.Tactic.Ring.mul_congr.{0} (Mathlib.Tactic.Ring.atom_pf.{0} ↑k)
+                          (Mathlib.Tactic.Ring.cast_zero.{0}
+                            (Mathlib.Meta.NormNum.isNat_ofNat.{0} Real Nat.cast_zero.{0}))
+                          (Mathlib.Tactic.Ring.add_mul.{0}
+                            (Mathlib.Tactic.Ring.mul_zero.{0}
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑k) (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1)))
+                            (Mathlib.Tactic.Ring.zero_mul.{0} 0) (Mathlib.Tactic.Ring.add_pf_zero_add.{0} 0)))
+                        (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                          (HAdd.hAdd.{0, 0, 0}
+                            (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1)))
+                            (HAdd.hAdd.{0, 0, 0}
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                  (Int.rawCast.{0} (Int.negOfNat 1))))
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1))
+                                0)))))
+                      (Mathlib.Tactic.Ring.mul_congr.{0} (Mathlib.Tactic.Ring.atom_pf.{0} (coeff.{0} A t))
+                        (Mathlib.Tactic.Ring.atom_pf.{0} w)
+                        (Mathlib.Tactic.Ring.add_mul.{0}
+                          (Mathlib.Tactic.Ring.mul_add.{0}
+                            (Mathlib.Tactic.Ring.mul_pf_left.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                              (Mathlib.Tactic.Ring.mul_pf_right.{0} w (Nat.rawCast.{0} 1)
+                                (Mathlib.Tactic.Ring.one_mul.{0} (Nat.rawCast.{0} 1))))
+                            (Mathlib.Tactic.Ring.mul_zero.{0}
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                (Nat.rawCast.{0} 1)))
+                            (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} w (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1)))
+                                0)))
+                          (Mathlib.Tactic.Ring.zero_mul.{0}
+                            (HAdd.hAdd.{0, 0, 0}
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} w (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1)) 0))
+                          (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                            (HAdd.hAdd.{0, 0, 0}
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} w (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1)))
+                              0))))
+                      (Mathlib.Tactic.Ring.add_pf_add_gt.{0}
+                        (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                          (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} w (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1)))
+                        (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                          (HAdd.hAdd.{0, 0, 0}
+                            (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1)))
+                            (HAdd.hAdd.{0, 0, 0}
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                  (Int.rawCast.{0} (Int.negOfNat 1))))
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1))
+                                0))))))
+                    (Mathlib.Tactic.Ring.cast_pos.{0} (Mathlib.Meta.NormNum.isNat_ofNat.{0} Real Nat.cast_one.{0}))
+                    (Mathlib.Tactic.Ring.sub_pf.{0}
+                      (Mathlib.Tactic.Ring.neg_add.{0}
+                        (Mathlib.Tactic.Ring.neg_one_mul.{0}
+                          (Mathlib.Meta.NormNum.IsInt.to_raw_eq.{0}
+                            (Mathlib.Meta.NormNum.isInt_mul.{0} (Eq.refl.{1} HMul.hMul.{0, 0, 0})
+                              (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                              (Mathlib.Meta.NormNum.IsNat.to_isInt.{0} (Mathlib.Meta.NormNum.IsNat.of_raw.{0} Real 1))
+                              (Eq.refl.{1} (Int.negOfNat 1)))))
+                        Mathlib.Tactic.Ring.neg_zero.{0})
+                      (Mathlib.Tactic.Ring.add_pf_add_gt.{0} (Int.rawCast.{0} (Int.negOfNat 1))
+                        (Mathlib.Tactic.Ring.add_pf_add_zero.{0}
+                          (HAdd.hAdd.{0, 0, 0}
+                            (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} w (Nat.rawCast.{0} 1)) (Nat.rawCast.{0} 1)))
+                            (HAdd.hAdd.{0, 0, 0}
+                              (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑i) (Nat.rawCast.{0} 1))
+                                  (Nat.rawCast.{0} 1)))
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (coeff.{0} A t) (Nat.rawCast.{0} 1))
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                    (Int.rawCast.{0} (Int.negOfNat 1))))
+                                (HAdd.hAdd.{0, 0, 0}
+                                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑j) (Nat.rawCast.{0} 1))
+                                    (Nat.rawCast.{0} 1))
+                                  0))))))))
+                  (Mathlib.Tactic.Ring.add_pf_add_overlap_zero.{0}
+                    (Mathlib.Meta.NormNum.IsInt.to_isNat.{0}
+                      (Mathlib.Meta.NormNum.isInt_add.{0} (Eq.refl.{1} HAdd.hAdd.{0, 0, 0})
+                        (Mathlib.Meta.NormNum.IsNat.to_isInt.{0} (Mathlib.Meta.NormNum.IsNat.of_raw.{0} Real 1))
+                        (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1)) (Eq.refl.{1} (Int.ofNat 0))))
+                    (Mathlib.Tactic.Ring.add_pf_add_overlap_zero.{0}
+                      (Mathlib.Tactic.Ring.add_overlap_pf_zero.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                        (Mathlib.Tactic.Ring.add_overlap_pf_zero.{0} w (Nat.rawCast.{0} 1)
+                          (Mathlib.Meta.NormNum.IsInt.to_isNat.{0}
+                            (Mathlib.Meta.NormNum.isInt_add.{0} (Eq.refl.{1} HAdd.hAdd.{0, 0, 0})
+                              (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                              (Mathlib.Meta.NormNum.IsNat.to_isInt.{0} (Mathlib.Meta.NormNum.IsNat.of_raw.{0} Real 1))
+                              (Eq.refl.{1} (Int.ofNat 0))))))
+                      (Mathlib.Tactic.Ring.add_pf_add_overlap_zero.{0}
+                        (Mathlib.Tactic.Ring.add_overlap_pf_zero.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                          (Mathlib.Tactic.Ring.add_overlap_pf_zero.{0} (↑i) (Nat.rawCast.{0} 1)
+                            (Mathlib.Meta.NormNum.IsInt.to_isNat.{0}
+                              (Mathlib.Meta.NormNum.isInt_add.{0} (Eq.refl.{1} HAdd.hAdd.{0, 0, 0})
+                                (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                                (Mathlib.Meta.NormNum.IsNat.to_isInt.{0} (Mathlib.Meta.NormNum.IsNat.of_raw.{0} Real 1))
+                                (Eq.refl.{1} (Int.ofNat 0))))))
+                        (Mathlib.Tactic.Ring.add_pf_add_overlap_zero.{0}
+                          (Mathlib.Tactic.Ring.add_overlap_pf_zero.{0} (coeff.{0} A t) (Nat.rawCast.{0} 1)
+                            (Mathlib.Tactic.Ring.add_overlap_pf_zero.{0} (↑j) (Nat.rawCast.{0} 1)
+                              (Mathlib.Meta.NormNum.IsInt.to_isNat.{0}
+                                (Mathlib.Meta.NormNum.isInt_add.{0} (Eq.refl.{1} HAdd.hAdd.{0, 0, 0})
+                                  (Mathlib.Meta.NormNum.IsNat.to_isInt.{0}
+                                    (Mathlib.Meta.NormNum.IsNat.of_raw.{0} Real 1))
+                                  (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                                  (Eq.refl.{1} (Int.ofNat 0))))))
+                          (Mathlib.Tactic.Ring.add_pf_add_overlap_zero.{0}
+                            (Mathlib.Tactic.Ring.add_overlap_pf_zero.{0} (↑j) (Nat.rawCast.{0} 1)
+                              (Mathlib.Meta.NormNum.IsInt.to_isNat.{0}
+                                (Mathlib.Meta.NormNum.isInt_add.{0} (Eq.refl.{1} HAdd.hAdd.{0, 0, 0})
+                                  (Mathlib.Meta.NormNum.IsInt.of_raw.{0} Real (Int.negOfNat 1))
+                                  (Mathlib.Meta.NormNum.IsNat.to_isInt.{0}
+                                    (Mathlib.Meta.NormNum.IsNat.of_raw.{0} Real 1))
+                                  (Eq.refl.{1} (Int.ofNat 0)))))
+                            (Mathlib.Tactic.Ring.add_pf_zero_add.{0} 0)))))))
+                (Mathlib.Tactic.Ring.cast_zero.{0} (Mathlib.Meta.NormNum.isNat_ofNat.{0} Real Nat.cast_zero.{0}))))
+            (Linarith.lt_of_lt_of_eq.{0} (sub_neg_of_lt.{0} a)
+              (sub_eq_zero_of_eq.{0}
+                (Eq.mp.{0}
+                  (congrArg.{1, 1}
+                    (fun _a =>
+                      Eq.{1}
+                        (HAdd.hAdd.{0, 0, 0}
+                          (HAdd.hAdd.{0, 0, 0}
+                            (HAdd.hAdd.{0, 0, 0} (HMul.hMul.{0, 0, 0} (↑i) (coeff.{0} A t))
+                              (HMul.hMul.{0, 0, 0} (↑j) (HSub.hSub.{0, 0, 0} 1 (coeff.{0} A t))))
+                            (HMul.hMul.{0, 0, 0} (↑k) 0))
+                          (HMul.hMul.{0, 0, 0} (coeff.{0} A t) _a))
+                        1)
+                    wn)
+                  (Eq.mp.{0}
+                    (congrArg.{1, 1}
+                      (fun _a =>
+                        Eq.{1} (HAdd.hAdd.{0, 0, 0} _a (HMul.hMul.{0, 0, 0} (coeff.{0} A t) (coeff.{0} B n))) 1)
+                      sum)
+                    row)))))))
+at declaration body
+  fun {A B : Poly} {t : ℕ} (P : Single A B t) (three : (weightValues B).card = 3) {n : ℕ} (frac : n ∈ fracs B)
+      (nu : coeff B n ≠ coeff A t) (nv : coeff B n ≠ 1 - coeff A t) =>
+    Exists.casesOn (alphabet_of_three P three)
+      fun (w : ℝ)
+        (h :
+          Alphabet (coeff A t) w ∧
+            w ∈ weightValues B ∧ ∀ x ∈ weightValues B, x = coeff A t ∨ x = 1 - coeff A t ∨ x = w) =>
+      And.casesOn h
+        fun (alpha : Alphabet (coeff A t) w)
+          (right : w ∈ weightValues B ∧ ∀ x ∈ weightValues B, x = coeff A t ∨ x = 1 - coeff A t ∨ x = w) =>
+        And.casesOn right
+          fun (wt : w ∈ weightValues B) (all : ∀ x ∈ weightValues B, x = coeff A t ∨ x = 1 - coeff A t ∨ x = w) =>
+          let_fun hit : coeff B n = 1 - coeff A t ∨ coeff B n = w :=
+            Or.resolve_left (all (coeff B n) (mem_image_of_mem (coeff B) frac)) nu;
+          let_fun wn : coeff B n = w := Or.resolve_left hit nv;
+          Exists.casesOn (three_value_quadratic P three)
+            fun (T : ℤ) (h : ∃ (N : ℤ), coeff A t ^ 2 = ↑T * coeff A t - ↑N) =>
+            Exists.casesOn h fun (N : ℤ) (quad : coeff A t ^ 2 = ↑T * coeff A t - ↑N) =>
+              Exists.casesOn (cofactor_integer_pairs P quad n)
+                fun (a : ℤ) (h : ∃ (c : ℤ), coeff B n = ↑a + ↑c * coeff A t) =>
+                Exists.casesOn h fun (c : ℤ) (coord : coeff B n = ↑a + ↑c * coeff A t) =>
+                  let S : Finset ℕ := fiber (units A) (fracs B) (t + n);
+                  Decidable.byContradiction
+                    fun (no : ¬∃ m ∈ fiber (units A) (fracs B) (t + n), m ≠ n ∧ coeff B m = coeff B n) =>
+                    let_fun only : ∀ j ∈ S, coeff B j = coeff A t ∨ coeff B j = 1 - coeff A t ∨ coeff B j = 0 :=
+                      fun (j : ℕ) (hj : j ∈ S) =>
+                      Or.casesOn (all (coeff B j) (mem_image_of_mem (coeff B) (mem_fiber.mp hj).left))
+                        (fun (h : coeff B j = coeff A t) => Or.inl h)
+                        fun (h : coeff B j = 1 - coeff A t ∨ coeff B j = w) =>
+                        Or.casesOn h (fun (h : coeff B j = 1 - coeff A t) => Or.inr (Or.inl h))
+                          fun (h : coeff B j = w) =>
+                          False.elim
+                            (no
+                              (Exists.intro j
+                                ⟨hj,
+                                  ⟨fun (same : j = n) =>
+                                    And.casesOn (mem_fiber.mp hj)
+                                      fun (left : j ∈ fracs B) (right : ∃ a ∈ units A, a + j = t + n) =>
+                                      Exists.casesOn right ⋯,
+                                    Eq.trans h (Eq.symm wn)⟩⟩));
+                    Exists.casesOn (three_counts S (coeff B) (coeff A t) (1 - coeff A t) 0 only)
+                      fun (i : ℕ)
+                        (h :
+                          ∃ (j : ℕ) (k : ℕ),
+                            i + j + k = S.card ∧ ∑ x ∈ S, coeff B x = ↑i * coeff A t + ↑j * (1 - coeff A t) + ↑k * 0) =>
+                      Exists.casesOn h
+                        fun (j : ℕ)
+                          (h :
+                            ∃ (k : ℕ),
+                              i + j + k = S.card ∧
+                                ∑ x ∈ S, coeff B x = ↑i * coeff A t + ↑j * (1 - coeff A t) + ↑k * 0) =>
+                        Exists.casesOn h
+                          fun (k : ℕ)
+                            (h :
+                              i + j + k = S.card ∧
+                                ∑ x ∈ S, coeff B x = ↑i * coeff A t + ↑j * (1 - coeff A t) + ↑k * 0) =>
+                          And.casesOn h
+                            fun (left : i + j + k = S.card)
+                              (sum : ∑ x ∈ S, coeff B x = ↑i * coeff A t + ↑j * (1 - coeff A t) + ↑k * 0) =>
+                            let_fun row :
+                              ∑ j ∈ fiber (units A) (fracs B) (t + n), coeff B j + coeff A t * coeff B n = 1 :=
+                              Single.equation P (mem_support_iff.mpr (mem_fracs.mp frac).left);
+                            id
+                              (fun (row : ∑ z ∈ S, coeff B z + coeff A t * coeff B n = 1) =>
+                                no_two_weight_residual alpha T N a c quad ⋯ i j ⋯)
+                              row

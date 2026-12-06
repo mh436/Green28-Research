@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 22.25,
+  "key": "de10a748459d464c59a58d4930c645517e9a21848082ae5deb9c006c07f1c8b9",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    34603347968,
+    25001189376
+  ],
+  "memory_before": [
+    68304142336,
+    34466889728,
+    24734679040
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    34466897920,
+    24734679040
+  ],
+  "module": "RationalStep",
+  "output": "a21803ad9814221b981ab0716b8c291c2bd514dd1fba9d6f6f2c254598198ee4",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 224178176,
+  "source": "1c9b6b6b73caa5d9a94e407bf9187c6d0d6d26b367c06c98a761ed8f59c878d2"
+}

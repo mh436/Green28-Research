@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 16.406,
+  "key": "c152d6a9039f9d5a6325b445fcc0fa101b536cc648302fdadafbe86f45e6e5f6",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    39969492992,
+    25019584512
+  ],
+  "memory_before": [
+    68304142336,
+    40007733248,
+    25081663488
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    40007884800,
+    25081663488
+  ],
+  "module": "ActualWord",
+  "output": "cda73b0c449323b230aa9fca13a5ba27f932742303389babe718b33e141675b5",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 242638848,
+  "source": "53ce4a24367368b41cd70649dc0ee0777fb09a1ea23b98547a71fc27f31b4427"
+}

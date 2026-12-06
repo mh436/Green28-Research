@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 16.938,
+  "key": "3a2a6f98423832ba80174257a640441651c4a2ee0c2ae692560093618e2ccf87",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    39498293248,
+    25138315264
+  ],
+  "memory_before": [
+    68304142336,
+    39476080640,
+    24932618240
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    39436615680,
+    24594542592
+  ],
+  "module": "ScalarRows",
+  "output": "5e6ee42b6923132f5e2b90b0b842f794883abfaa6c36fcd5f5ec69dad5df556b",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 260984832,
+  "source": "e892c18568b5668db2ae8ca63d3286e55b5e58552d2c7e93e2ae54b04122ba1d"
+}

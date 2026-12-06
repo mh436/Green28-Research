@@ -1,0 +1,12 @@
+<R18>\generated\Family0.lean:277:4: error: linarith failed to find a contradiction
+case h1.h
+u w : ℝ
+_alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+eq : u = 0 ∨ w = 0
+poly : 1 * u ^ 2 + -3 * u + 1 = 0
+a✝ : 1 * w * (u + 0) < (0 + 0 * u) * (u + 0)
+⊢ False
+failed

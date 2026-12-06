@@ -1,0 +1,2 @@
+<R18>\lean\ThirdPartner.lean:124:18: warning: unused variable `wt`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

@@ -1,0 +1,8 @@
+<R18>\generated\Family3.lean:10:7: warning: unused variable `weight`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R18>\generated\Family3.lean:163:7: warning: unused variable `weight`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R18>\generated\Family3.lean:261:7: warning: unused variable `weight`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R18>\generated\Family3.lean:353:7: warning: unused variable `weight`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

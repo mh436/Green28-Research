@@ -1,0 +1,54 @@
+<R18>\lean\RationalStep.lean:28:13: error: unknown identifier 'x'
+Try this: ring_nf
+<R18>\lean\RationalStep.lean:28:43: error: unsolved goals
+S : Finset ℝ
+ih : (∀ x ∈ S, ∃ q, x = ↑q) → ∃ D, 0 < D ∧ ∀ x ∈ S, ∃ k, x * ↑D = ↑k
+q : ℚ
+D : ℕ
+hD : 0 < D
+covers : ∀ x ∈ S, ∃ k, x * ↑D = ↑k
+hd : 0 < q.den
+d0 : ↑q.den ≠ 0
+y : ℝ
+hx : y ∉ S
+rational : ∀ x ∈ insert y S, ∃ q, x = ↑q
+eq : y = ↑q
+atx : y * ↑q.den = ↑q.num
+hy : y ∈ insert y S
+⊢ y * ↑D * ↑q.den = ↑D * ↑q.den * sorryAx ℝ true
+<R18>\lean\RationalStep.lean:29:24: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  y * ↑q.den
+S : Finset ℝ
+ih : (∀ x ∈ S, ∃ q, x = ↑q) → ∃ D, 0 < D ∧ ∀ x ∈ S, ∃ k, x * ↑D = ↑k
+q : ℚ
+D : ℕ
+hD : 0 < D
+covers : ∀ x ∈ S, ∃ k, x * ↑D = ↑k
+hd : 0 < q.den
+d0 : ↑q.den ≠ 0
+y : ℝ
+hx : y ∉ S
+rational : ∀ x ∈ insert y S, ∃ q, x = ↑q
+eq : y = ↑q
+atx : y * ↑q.den = ↑q.num
+hy : y ∈ insert y S
+⊢ sorryAx ℝ true * ↑q.den * ↑D = ↑q.num * ↑D
+<R18>\lean\RationalStep.lean:38:21: error: failed to synthesize
+  Algebra ℚ ℝ
+Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<R18>\lean\RationalStep.lean:39:61: error: application type mismatch
+  Exists.intro q (Eq.symm eq)
+argument
+  Eq.symm eq
+has type
+  ↑q = coeff A t : Prop
+but is expected to have type
+  f q = coeff A t : Prop
+<R18>\lean\RationalStep.lean:43:27: error: application type mismatch
+  Eq.trans (Eq.symm e) (Eq.symm hr)
+argument
+  Eq.symm hr
+has type
+  coeff B j = f r : Prop
+but is expected to have type
+  coeff B j = ↑r : Prop

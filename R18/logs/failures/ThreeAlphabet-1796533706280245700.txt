@@ -1,0 +1,23 @@
+<R18>\lean\ThreeAlphabet.lean:87:4: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  o ≥ 0
+  m ≥ 0
+  m - o ≤ -1
+  l ≥ 0
+  g ≥ 0
+  g + l - m ≥ 0
+  g + l - o ≥ 0
+  f ≥ 0
+  e ≥ 0
+  d ≥ 0
+  c ≥ 0
+  c + d - e ≤ 0
+where
+ c := ↑j
+ d := ↑k
+ e := ↑S.card
+ f := ↑((fun j => t + n - j) b)
+ g := ↑t
+ l := ↑n
+ m := ↑a
+ o := ↑b

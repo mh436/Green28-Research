@@ -1,0 +1,560 @@
+<R18>\generated\Family0.lean:7:2: error: type mismatch
+  this
+has type
+  u * w + 0 * u + 0 * (1 - u) + 0 * w = 1 : Prop
+but is expected to have type
+  { i := 0, j := 0, k := 0 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:7:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 0 * u + 0 * (1 - u) + 0 * w = 1
+is not definitionally equal to
+  { i := 0, j := 0, k := 0 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 0, j := 0, k := 0 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:18:2: error: type mismatch
+  this
+has type
+  u * w + 0 * u + 0 * (1 - u) + 1 * w = 1 : Prop
+but is expected to have type
+  { i := 0, j := 0, k := 1 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:18:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 0 * u + 0 * (1 - u) + 1 * w = 1
+is not definitionally equal to
+  { i := 0, j := 0, k := 1 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 0, j := 0, k := 1 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:29:2: error: type mismatch
+  this
+has type
+  u * w + 0 * u + 0 * (1 - u) + 2 * w = 1 : Prop
+but is expected to have type
+  { i := 0, j := 0, k := 2 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:29:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 0 * u + 0 * (1 - u) + 2 * w = 1
+is not definitionally equal to
+  { i := 0, j := 0, k := 2 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 0, j := 0, k := 2 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:40:2: error: type mismatch
+  this
+has type
+  u * w + 0 * u + 0 * (1 - u) + 3 * w = 1 : Prop
+but is expected to have type
+  { i := 0, j := 0, k := 3 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:40:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 0 * u + 0 * (1 - u) + 3 * w = 1
+is not definitionally equal to
+  { i := 0, j := 0, k := 3 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 0, j := 0, k := 3 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:51:2: error: type mismatch
+  this
+has type
+  u * w + 0 * u + 0 * (1 - u) + 4 * w = 1 : Prop
+but is expected to have type
+  { i := 0, j := 0, k := 4 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:51:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 0 * u + 0 * (1 - u) + 4 * w = 1
+is not definitionally equal to
+  { i := 0, j := 0, k := 4 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 0, j := 0, k := 4 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:62:2: error: type mismatch
+  this
+has type
+  u * w + 0 * u + 1 * (1 - u) + 0 * w = 1 : Prop
+but is expected to have type
+  { i := 0, j := 1, k := 0 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:62:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 0 * u + 1 * (1 - u) + 0 * w = 1
+is not definitionally equal to
+  { i := 0, j := 1, k := 0 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 0, j := 1, k := 0 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:73:2: error: type mismatch
+  this
+has type
+  u * w + 0 * u + 1 * (1 - u) + 1 * w = 1 : Prop
+but is expected to have type
+  { i := 0, j := 1, k := 1 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:73:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 0 * u + 1 * (1 - u) + 1 * w = 1
+is not definitionally equal to
+  { i := 0, j := 1, k := 1 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 0, j := 1, k := 1 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:84:2: error: type mismatch
+  this
+has type
+  u * w + 0 * u + 1 * (1 - u) + 2 * w = 1 : Prop
+but is expected to have type
+  { i := 0, j := 1, k := 2 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:84:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 0 * u + 1 * (1 - u) + 2 * w = 1
+is not definitionally equal to
+  { i := 0, j := 1, k := 2 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 0, j := 1, k := 2 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:95:2: error: type mismatch
+  this
+has type
+  u * w + 0 * u + 1 * (1 - u) + 3 * w = 1 : Prop
+but is expected to have type
+  { i := 0, j := 1, k := 3 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:95:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 0 * u + 1 * (1 - u) + 3 * w = 1
+is not definitionally equal to
+  { i := 0, j := 1, k := 3 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 0, j := 1, k := 3 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:106:2: error: type mismatch
+  this
+has type
+  u * w + 0 * u + 2 * (1 - u) + 0 * w = 1 : Prop
+but is expected to have type
+  { i := 0, j := 2, k := 0 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:106:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 0 * u + 2 * (1 - u) + 0 * w = 1
+is not definitionally equal to
+  { i := 0, j := 2, k := 0 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 0, j := 2, k := 0 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:117:2: error: type mismatch
+  this
+has type
+  u * w + 0 * u + 2 * (1 - u) + 1 * w = 1 : Prop
+but is expected to have type
+  { i := 0, j := 2, k := 1 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:117:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 0 * u + 2 * (1 - u) + 1 * w = 1
+is not definitionally equal to
+  { i := 0, j := 2, k := 1 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 0, j := 2, k := 1 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:128:2: error: type mismatch
+  this
+has type
+  u * w + 0 * u + 2 * (1 - u) + 2 * w = 1 : Prop
+but is expected to have type
+  { i := 0, j := 2, k := 2 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:128:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 0 * u + 2 * (1 - u) + 2 * w = 1
+is not definitionally equal to
+  { i := 0, j := 2, k := 2 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 0, j := 2, k := 2 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:139:2: error: type mismatch
+  this
+has type
+  u * w + 0 * u + 3 * (1 - u) + 0 * w = 1 : Prop
+but is expected to have type
+  { i := 0, j := 3, k := 0 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:139:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 0 * u + 3 * (1 - u) + 0 * w = 1
+is not definitionally equal to
+  { i := 0, j := 3, k := 0 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 0, j := 3, k := 0 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:150:2: error: type mismatch
+  this
+has type
+  u * w + 0 * u + 3 * (1 - u) + 1 * w = 1 : Prop
+but is expected to have type
+  { i := 0, j := 3, k := 1 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:150:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 0 * u + 3 * (1 - u) + 1 * w = 1
+is not definitionally equal to
+  { i := 0, j := 3, k := 1 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 0, j := 3, k := 1 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:161:2: error: type mismatch
+  this
+has type
+  u * w + 0 * u + 4 * (1 - u) + 0 * w = 1 : Prop
+but is expected to have type
+  { i := 0, j := 4, k := 0 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:161:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 0 * u + 4 * (1 - u) + 0 * w = 1
+is not definitionally equal to
+  { i := 0, j := 4, k := 0 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 0, j := 4, k := 0 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:172:2: error: type mismatch
+  this
+has type
+  u * w + 1 * u + 0 * (1 - u) + 0 * w = 1 : Prop
+but is expected to have type
+  { i := 1, j := 0, k := 0 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:172:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 1 * u + 0 * (1 - u) + 0 * w = 1
+is not definitionally equal to
+  { i := 1, j := 0, k := 0 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 1, j := 0, k := 0 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:183:2: error: type mismatch
+  this
+has type
+  u * w + 1 * u + 0 * (1 - u) + 1 * w = 1 : Prop
+but is expected to have type
+  { i := 1, j := 0, k := 1 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:183:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 1 * u + 0 * (1 - u) + 1 * w = 1
+is not definitionally equal to
+  { i := 1, j := 0, k := 1 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 1, j := 0, k := 1 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:194:2: error: type mismatch
+  this
+has type
+  u * w + 1 * u + 0 * (1 - u) + 2 * w = 1 : Prop
+but is expected to have type
+  { i := 1, j := 0, k := 2 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:194:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 1 * u + 0 * (1 - u) + 2 * w = 1
+is not definitionally equal to
+  { i := 1, j := 0, k := 2 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 1, j := 0, k := 2 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:205:2: error: type mismatch
+  this
+has type
+  u * w + 1 * u + 0 * (1 - u) + 3 * w = 1 : Prop
+but is expected to have type
+  { i := 1, j := 0, k := 3 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:205:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 1 * u + 0 * (1 - u) + 3 * w = 1
+is not definitionally equal to
+  { i := 1, j := 0, k := 3 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 1, j := 0, k := 3 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:216:2: error: type mismatch
+  this
+has type
+  u * w + 1 * u + 1 * (1 - u) + 0 * w = 1 : Prop
+but is expected to have type
+  { i := 1, j := 1, k := 0 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:216:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 1 * u + 1 * (1 - u) + 0 * w = 1
+is not definitionally equal to
+  { i := 1, j := 1, k := 0 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 1, j := 1, k := 0 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:227:2: error: type mismatch
+  this
+has type
+  u * w + 1 * u + 1 * (1 - u) + 1 * w = 1 : Prop
+but is expected to have type
+  { i := 1, j := 1, k := 1 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:227:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 1 * u + 1 * (1 - u) + 1 * w = 1
+is not definitionally equal to
+  { i := 1, j := 1, k := 1 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 1, j := 1, k := 1 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:238:2: error: type mismatch
+  this
+has type
+  u * w + 1 * u + 1 * (1 - u) + 2 * w = 1 : Prop
+but is expected to have type
+  { i := 1, j := 1, k := 2 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:238:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 1 * u + 1 * (1 - u) + 2 * w = 1
+is not definitionally equal to
+  { i := 1, j := 1, k := 2 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 1, j := 1, k := 2 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:249:2: error: type mismatch
+  this
+has type
+  u * w + 1 * u + 2 * (1 - u) + 0 * w = 1 : Prop
+but is expected to have type
+  { i := 1, j := 2, k := 0 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:249:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 1 * u + 2 * (1 - u) + 0 * w = 1
+is not definitionally equal to
+  { i := 1, j := 2, k := 0 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 1, j := 2, k := 0 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:260:2: error: type mismatch
+  this
+has type
+  u * w + 1 * u + 2 * (1 - u) + 1 * w = 1 : Prop
+but is expected to have type
+  { i := 1, j := 2, k := 1 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:260:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 1 * u + 2 * (1 - u) + 1 * w = 1
+is not definitionally equal to
+  { i := 1, j := 2, k := 1 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 1, j := 2, k := 1 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:271:2: error: type mismatch
+  this
+has type
+  u * w + 1 * u + 3 * (1 - u) + 0 * w = 1 : Prop
+but is expected to have type
+  { i := 1, j := 3, k := 0 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:271:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 1 * u + 3 * (1 - u) + 0 * w = 1
+is not definitionally equal to
+  { i := 1, j := 3, k := 0 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 1, j := 3, k := 0 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:282:2: error: type mismatch
+  this
+has type
+  u * w + 2 * u + 0 * (1 - u) + 0 * w = 1 : Prop
+but is expected to have type
+  { i := 2, j := 0, k := 0 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:282:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 2 * u + 0 * (1 - u) + 0 * w = 1
+is not definitionally equal to
+  { i := 2, j := 0, k := 0 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 2, j := 0, k := 0 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:293:2: error: type mismatch
+  this
+has type
+  u * w + 2 * u + 0 * (1 - u) + 1 * w = 1 : Prop
+but is expected to have type
+  { i := 2, j := 0, k := 1 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:293:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 2 * u + 0 * (1 - u) + 1 * w = 1
+is not definitionally equal to
+  { i := 2, j := 0, k := 1 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 2, j := 0, k := 1 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:304:2: error: type mismatch
+  this
+has type
+  u * w + 2 * u + 0 * (1 - u) + 2 * w = 1 : Prop
+but is expected to have type
+  { i := 2, j := 0, k := 2 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:304:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 2 * u + 0 * (1 - u) + 2 * w = 1
+is not definitionally equal to
+  { i := 2, j := 0, k := 2 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 2, j := 0, k := 2 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:315:2: error: type mismatch
+  this
+has type
+  u * w + 2 * u + 1 * (1 - u) + 0 * w = 1 : Prop
+but is expected to have type
+  { i := 2, j := 1, k := 0 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:315:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 2 * u + 1 * (1 - u) + 0 * w = 1
+is not definitionally equal to
+  { i := 2, j := 1, k := 0 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 2, j := 1, k := 0 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:326:2: error: type mismatch
+  this
+has type
+  u * w + 2 * u + 1 * (1 - u) + 1 * w = 1 : Prop
+but is expected to have type
+  { i := 2, j := 1, k := 1 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:326:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 2 * u + 1 * (1 - u) + 1 * w = 1
+is not definitionally equal to
+  { i := 2, j := 1, k := 1 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 2, j := 1, k := 1 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:337:2: error: type mismatch
+  this
+has type
+  u * w + 2 * u + 2 * (1 - u) + 0 * w = 1 : Prop
+but is expected to have type
+  { i := 2, j := 2, k := 0 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:337:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 2 * u + 2 * (1 - u) + 0 * w = 1
+is not definitionally equal to
+  { i := 2, j := 2, k := 0 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 2, j := 2, k := 0 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:348:2: error: type mismatch
+  this
+has type
+  u * w + 3 * u + 0 * (1 - u) + 0 * w = 1 : Prop
+but is expected to have type
+  { i := 3, j := 0, k := 0 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:348:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 3 * u + 0 * (1 - u) + 0 * w = 1
+is not definitionally equal to
+  { i := 3, j := 0, k := 0 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 3, j := 0, k := 0 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:359:2: error: type mismatch
+  this
+has type
+  u * w + 3 * u + 0 * (1 - u) + 1 * w = 1 : Prop
+but is expected to have type
+  { i := 3, j := 0, k := 1 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:359:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 3 * u + 0 * (1 - u) + 1 * w = 1
+is not definitionally equal to
+  { i := 3, j := 0, k := 1 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 3, j := 0, k := 1 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:370:2: error: type mismatch
+  this
+has type
+  u * w + 3 * u + 1 * (1 - u) + 0 * w = 1 : Prop
+but is expected to have type
+  { i := 3, j := 1, k := 0 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:370:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 3 * u + 1 * (1 - u) + 0 * w = 1
+is not definitionally equal to
+  { i := 3, j := 1, k := 0 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 3, j := 1, k := 0 }.eqn u w w → Candidate u w
+<R18>\generated\Family0.lean:381:2: error: type mismatch
+  this
+has type
+  u * w + 4 * u + 0 * (1 - u) + 0 * w = 1 : Prop
+but is expected to have type
+  { i := 4, j := 0, k := 0 }.eqn u w w : Prop
+<R18>\generated\Family0.lean:381:2: error: tactic 'changeLocalDecl' failed, given type
+  u * w + 4 * u + 0 * (1 - u) + 0 * w = 1
+is not definitionally equal to
+  { i := 4, j := 0, k := 0 }.eqn u w w
+u w : ℝ
+alpha : Alphabet u w
+_rows : Rows u w
+_wh : w ≠ 1 - u * (1 - u)
+sh : 1 - u * (1 - u) = 2 * u
+⊢ { i := 4, j := 0, k := 0 }.eqn u w w → Candidate u w

@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 23.14,
+  "key": "852d0ca85b5f4a60c5646cbdee40118c32fce4673296825ca67055b1cb04d8dc",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    39535071232,
+    25065029632
+  ],
+  "memory_before": [
+    68304142336,
+    39452188672,
+    25115590656
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    39452135424,
+    25115590656
+  ],
+  "module": "FourWord",
+  "output": "2289d570f213556bdb1660df7cf57c00444a9643a33d4ab0d1a13daaf4d565c4",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 261140480,
+  "source": "0b8735fb5afa0af5fa52da6b065547b728802d43950d9987c919935818d3ef06"
+}

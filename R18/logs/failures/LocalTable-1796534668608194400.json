@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 16.875,
+  "key": "c7af8cecd546c53a80a7af24a4ba8c24103b89bbc9804753f4acd127697823e6",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    40053755904,
+    24868958208
+  ],
+  "memory_before": [
+    68304142336,
+    39880187904,
+    25093316608
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    39880134656,
+    25093316608
+  ],
+  "module": "LocalTable",
+  "output": "7e3d689745d4ec83b646c3cb8aa4b51cf2522210ab89fb34c483d446327a3e46",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 235094016,
+  "source": "e13997512e59c1c66d2f76a912ab24f0599f2aeaf3eb0bab8020dc0d99795bb4"
+}

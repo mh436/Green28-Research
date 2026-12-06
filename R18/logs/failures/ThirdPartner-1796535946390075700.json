@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 21.735,
+  "key": "6bfcc0808798338efdefb67537377b81aa1947c8a4fb6bafabdc09c2d08f9ae5",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    39110799360,
+    24506839040
+  ],
+  "memory_before": [
+    68304142336,
+    38949376000,
+    24430178304
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38949322752,
+    24430178304
+  ],
+  "module": "ThirdPartner",
+  "output": "353c56283cbcd35baa7d8604b271c33a79db8a4251b358722e02faba6e15ac4a",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 277852160,
+  "source": "1c32bc67eb60923bac3c76a1a06b2237e89c79519b4614e416f7a50682b4f319"
+}

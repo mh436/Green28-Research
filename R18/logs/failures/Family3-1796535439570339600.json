@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 57.297,
+  "key": "3e44bb874874f42eafa093bd3b588f07cb2908015b89c7097eb251c245a51bd1",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    39156715520,
+    24514564096
+  ],
+  "memory_before": [
+    68304142336,
+    39180267520,
+    24601931776
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    39064580096,
+    23879401472
+  ],
+  "module": "Family3",
+  "output": "6b9513b13a5c84b3d3a6c117f6b4e837e3de48ac76af3c502c9cddf8789e1e4e",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 7827881984,
+  "source": "14ccd1182814086de0310734fd88317ce46f2687c81e141b1980ce5a77a4a09e"
+}

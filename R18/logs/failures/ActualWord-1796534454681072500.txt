@@ -1,0 +1,7 @@
+<R18>\lean\ActualWord.lean:85:12: error: invalid `▸` notation, expected result type of cast is 
+  IsBit (zcoeff (A * B) n)
+however, the equality 
+  Eq.symm (if_pos hn)
+of type 
+  coeff (A * B) n.toNat = if 0 ≤ n then coeff (A * B) n.toNat else 0
+does not contain the expected result type on either the left or the right hand side

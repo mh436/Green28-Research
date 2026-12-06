@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 18.39,
+  "key": "23653d06b77ed850711eb81b0c759d877ce1312a16a93366cfa469f25ad33191",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    39034744832,
+    24432685056
+  ],
+  "memory_before": [
+    68304142336,
+    38979567616,
+    24438448128
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38979330048,
+    24438222848
+  ],
+  "module": "IntegralQuadratic",
+  "output": "70b9e14210fb90e486f4ef6450c18c436e36411a42e4bb4cf6b27f044893d46b",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 233312256,
+  "source": "9a4b44e33fefffe254ec3f31caa387dc72d7e893915bb209306278adf7051d9f"
+}

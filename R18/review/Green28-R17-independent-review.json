@@ -1,0 +1,204 @@
+{
+  "candidate": "3c89d351e707a936dcf54b890b4089961874c74b",
+  "parent": "23e09ec84e5d408fcccb34a28262c1966d99e6f0",
+  "tree": "94413401649bef574556e9111c07ae8bfce12e4d",
+  "archive_sha256": {
+    "Green28-R17.bundle": "e0bfdd5c44811b36a7d27e3339078a042663816c7a98d2c90e4bf092f9536a30",
+    "Green28-R17-review.zip": "ad70a92cfc586891bd736d9cc46ea72f2bce46369a0b2d6285329938020e646b"
+  },
+  "archive_git_entries": 489,
+  "inner_manifest_count": 488,
+  "repacked_identically": true,
+  "historical_source_object_pairs": 270,
+  "new_project_source_object_success_records": 361,
+  "additional_pinned_mathlib_input": {
+    "canonical_lf_sha256": "dde22a0bf96dc447d92fbf9080e68669ccb35a6a9caafaa59d4a1f397545151b",
+    "compiler_input_eol": "CRLF",
+    "mathlib_path": "Mathlib/Algebra/Group/Fin/Basic.lean",
+    "module": "FinGroupR17",
+    "source_sha256": "7cb6ddcbb47031c3eade4710fd27501741eecb1fe4cf57adbc7d98233382d517"
+  },
+  "cache_keys_rederived": 362,
+  "previous_project_rebuilt": 0,
+  "reviewer_lean_processes_started": 0,
+  "public_types": 132,
+  "historical_queries": 12,
+  "axiom_counts": {
+    "propext, Classical.choice, Quot.sound": 129,
+    "propext, Quot.sound": 3
+  },
+  "principal_types": {
+    "Green28R17.fair_of_support_card_le_seventeen": "Green28R17.fair_of_support_card_le_seventeen (F : Green28.Poly) (bits : Green28.Binary F) (cap : (Polynomial.support F).card ≤ 17) : Green28.Fair F",
+    "Green28R17.seventeen_has_monomial_factor": "Green28R17.seventeen_has_monomial_factor {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (size : (Polynomial.support (A * B)).card = 17) : (∃ a, A = Polynomial.X ^ a) ∨ ∃ b, B = Polynomial.X ^ b",
+    "Green28R17.single_fraction_obstructions": "Green28R17.single_fraction_obstructions {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (one : (Green28R17.fracs A).card = 1) : 6 ≤ (Green28R17.fracs B).card ∧ 3 ≤ (Green28R17.weightValues B).card ∧ (Polynomial.support (A * B)).card < 2 * (Green28R17.units A).card * (Green28R17.fracs B).card",
+    "Green28R17.single_fraction_seven_of_four": "Green28R17.single_fraction_seven_of_four (exclude : ∀ (I : Finset ℕ) (w : ℕ → ℝ) (u : ℝ), I.card = 4 → ¬Green28R17.InteriorSystem I w u) {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (one : (Green28R17.fracs A).card = 1) : 7 ≤ (Green28R17.fracs B).card",
+    "Green28R17.four_quadratic_candidates": "Green28R17.four_quadratic_candidates {u v : ℝ} {b c : ℤ} (positive : 0 < u) (below : u < 1) (lo : -3 ≤ v) (hi : v ≤ 3) (trace : ↑b = u + v) (norm : ↑c = u * v) (nonzero : c ≠ 0) : b = -1 ∧ c = -1 ∨ b = -2 ∧ c = -1 ∨ b = -2 ∧ c = -2 ∨ b = 3 ∧ c = 1",
+    "Green28R17.diameter_bound": "Green28R17.diameter_bound (X Y : Finset ℕ) (D : ℕ) (x0 : 0 ∈ X) (y0 : 0 ∈ Y) (top : D ∈ X) (bx : ∀ a ∈ X, a ≤ D) (by' : ∀ b ∈ Y, b < D) (unique : ∀ a ∈ X, ∀ b ∈ Y, a + b = D → b = 0) : X.card + 2 * Y.card ≤ (X + Y).card + 2 ∧ (X.card + 2 * Y.card = (X + Y).card + 2 → Green28R17.overlap D (X + Y) = Y)"
+  },
+  "peak_success_bytes": 651407360,
+  "failed_logs": 23,
+  "peak_failed_bytes": 2914107392,
+  "highest_failed_module": "Case03x12K17Base0",
+  "failed_logs_mentioning_bad_alloc_or_out_of_memory": 0,
+  "failed_logs_mentioning_heartbeats": 2,
+  "job_limit_bytes": 12884901888,
+  "reserve_bytes": 17179869184,
+  "cap17_size_pairs": 25,
+  "RUP": {
+    "roots": 39900,
+    "steps": 161350
+  },
+  "case_sources_regenerated": 320,
+  "scalar_sources_regenerated": 9,
+  "checked_against_regenerated_archive": "489 entries; 361 R17 modules, 132 type/axiom pairs, 25 sizes, 161350 RUP steps; zero Lean processes started.",
+  "frontier": {
+    "factor_sizes": 30,
+    "python": "standard library",
+    "realizable_signed_tables": 2,
+    "solver_calls": 0,
+    "summary_matches": true,
+    "terminal_systems": 1995
+  },
+  "exact_weight_classes": [
+    {
+      "exponents": [
+        3,
+        8
+      ],
+      "classes": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "exponents": [
+        17,
+        14
+      ],
+      "classes": [
+        [
+          [
+            1,
+            7
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            5
+          ]
+        ]
+      ]
+    }
+  ],
+  "four_position_exclusion_external": {
+    "checked_with": "integer permutation determinants at 7 distinct points and exact polynomial identities",
+    "distinct_common_factor_lists": 23,
+    "distinct_polynomial_pairs": 2801,
+    "endpoint_subsets_per_matrix": 15,
+    "interior_columns": 4,
+    "labeled_systems": 36015,
+    "matrices": 2401,
+    "negative_control": "corrupted Bezout multiplier rejected",
+    "proof_level": "external exact computation"
+  },
+  "strict_two_corner_bound": "Paper proof using Lev's formulation of Kemperman's Theorem C with partially checked component lemmas; not a kernel premise for the 17-term theorem.",
+  "probabilistic_result": "The exactly-17 Lean polynomial theorem and R01's probability-generating-polynomial equivalence imply that one summand is constant.",
+  "release_decision": "Approved for release after correcting an optional clean-build preflight false positive. No Lean proof inputs changed.",
+  "release_correction": {
+    "public_tip": "6ef79842075830c5e7b9518ddf90409dc4ddcab5",
+    "public_tree": "599dbbc767d13caaa322788ab4b9e6f9d9fc709e",
+    "parent": "3c89d351e707a936dcf54b890b4089961874c74b",
+    "paths": [
+      "REPRODUCE.md",
+      "SHA256SUMS",
+      "scripts/check.py"
+    ],
+    "archive_sha256": {
+      "Green28-R17-review.zip": "a5599c5eb01e0dd0efcd65a8fdccb53e711bd1acf73fd8195cb81eaf9b68f830",
+      "Green28-R17.bundle": "c05f0809c1068bad1ba1de6110e68296dc43c751761a354c67c6882421bf6dcb"
+    },
+    "verified_entries": 489,
+    "old_clean_plan": {
+      "status": "blocked",
+      "module": "FinGroupR17",
+      "reason": "Previously failed unchanged input; correct FinGroupR17 before another compiler call",
+      "lean_started": 0
+    },
+    "corrected_clean_plan": {
+      "status": "ready",
+      "pending": 362,
+      "lean_started": 0
+    },
+    "synthetic_same_name_failure": {
+      "status": "blocked",
+      "module": "FinGroupR17",
+      "reason": "Previously failed unchanged input; correct FinGroupR17 before another compiler call",
+      "lean_started": 0
+    },
+    "reviewer_lean_processes": 0,
+    "optional_clean_build": "Stopped at scheduler preflight; successful R17 Lean proofs were reused, not recompiled.",
+    "archive_replay": "489 entries; 361 R17 modules, 132 type/axiom pairs, 25 sizes, 161350 RUP steps; zero Lean processes started."
+  },
+  "publication": {
+    "tag": "r17",
+    "commit": "6ef79842075830c5e7b9518ddf90409dc4ddcab5",
+    "url": "https://github.com/mh436/Green28-Research/releases/tag/r17",
+    "public_main_at_verification": "6ef79842075830c5e7b9518ddf90409dc4ddcab5",
+    "previous_release": "23e09ec84e5d408fcccb34a28262c1966d99e6f0",
+    "published_at": "2026-12-06T04:56:24Z",
+    "anonymous_verification": "All four public downloads matched the local release files byte for byte.",
+    "release_assets": [
+      {
+        "filename": "Green28-R17-review.zip",
+        "bytes": 46482344,
+        "sha256": "a5599c5eb01e0dd0efcd65a8fdccb53e711bd1acf73fd8195cb81eaf9b68f830",
+        "anonymous_download_matched": true
+      },
+      {
+        "filename": "Green28-R17-review.zip.sha256",
+        "bytes": 89,
+        "sha256": "06f59a47aa80551993cd4fb4ab7658ef19aabedcb14b323017971e6ef9f715f2",
+        "anonymous_download_matched": true
+      },
+      {
+        "filename": "Green28-R17.bundle",
+        "bytes": 46983812,
+        "sha256": "c05f0809c1068bad1ba1de6110e68296dc43c751761a354c67c6882421bf6dcb",
+        "anonymous_download_matched": true
+      },
+      {
+        "filename": "Green28-R17.bundle.sha256",
+        "bytes": 85,
+        "sha256": "b959e3bee705dfec7a3562c9b424580ef77ff5ee424e6c7997998396b29c91ff",
+        "anonymous_download_matched": true
+      }
+    ]
+  }
+}

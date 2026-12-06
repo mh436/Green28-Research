@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 26.375,
+  "key": "19bd1da5e18060e7331a1f940c481ceb265360325eb48c2f7298ceeceb6fdc91",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    39187537920,
+    24050126848
+  ],
+  "memory_before": [
+    68304142336,
+    39296323584,
+    24105897984
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    39069831168,
+    23321669632
+  ],
+  "module": "Contact0",
+  "output": "2afdefc3c2dc5434f9d5970e0257c9890ebd085a5f37c200e35ad9eed46a5397",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 1343123456,
+  "source": "26b8edf99c8bdc70be29f43d34a0081df160dc2e678f09dbc62596f9f29ca720"
+}

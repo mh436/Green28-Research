@@ -1,0 +1,101 @@
+<R18>\lean\IntegralQuadratic.lean:14:3: error: unknown tactic
+<R18>\lean\IntegralQuadratic.lean:8:61: error: unsolved goals
+r : ℚ
+l m k : ℤ
+n : ℤ := r.num
+d : ℕ := r.den
+root : (↑n / ↑d) ^ 3 + ↑l * (↑n / ↑d) ^ 2 + ↑m * (↑n / ↑d) + ↑k = 0
+eq : r = ↑n / ↑d
+nd : ↑d ≠ 0
+⊢ ∃ z, r = ↑z
+<R18>\lean\IntegralQuadratic.lean:79:5: error: unknown tactic
+<R18>\lean\IntegralQuadratic.lean:72:62: error: linarith failed to find a contradiction
+case h1.h
+A B : Poly
+t : ℕ
+P : Single A B t
+three : (weightValues B).card = 3
+w : ℝ
+alpha : Alphabet (coeff A t) w
+wt : w ∈ weightValues B
+all : ∀ x ∈ weightValues B, x = coeff A t ∨ x = 1 - coeff A t ∨ x = w
+u : ℝ := coeff A t
+i : ℕ
+fi : i ∈ fracs B
+eq : coeff B i = coeff A t
+ut : u ∈ weightValues B
+vt : 1 - u ∈ weightValues B
+a b c : ℤ
+cs : c ≤ 0
+d e f : ℤ
+fs : f ≤ 0
+z y x : ℤ
+left✝ : x ≤ 0
+first : u * u = ↑a + ↑b * u + ↑0 * w
+second : u * (1 - u) = ↑d + ↑e * u + ↑f * w
+last : u * w = ↑z + ↑y * u + ↑x * w
+zero : c + f = 0
+clear : c = 0
+a✝ : u ^ 2 < ↑b * coeff A t - -↑a
+⊢ False
+failed
+<R18>\lean\IntegralQuadratic.lean:76:34: error: unsolved goals
+A B : Poly
+t : ℕ
+P : Single A B t
+three : (weightValues B).card = 3
+w : ℝ
+alpha : Alphabet (coeff A t) w
+wt : w ∈ weightValues B
+all : ∀ x ∈ weightValues B, x = coeff A t ∨ x = 1 - coeff A t ∨ x = w
+u : ℝ := coeff A t
+i : ℕ
+fi : i ∈ fracs B
+eq : coeff B i = coeff A t
+ut : u ∈ weightValues B
+vt : 1 - u ∈ weightValues B
+a b c : ℤ
+cs : c ≤ 0
+d e f : ℤ
+fs : f ≤ 0
+z y x : ℤ
+left✝ : x ≤ 0
+first : u * u = ↑a + ↑b * u + ↑c * w
+second : u * (1 - u) = ↑d + ↑e * u + ↑f * w
+last : u * w = ↑z + ↑y * u + ↑x * w
+zero : ¬c + f = 0
+den : ↑c + ↑f ≠ 0
+I : ℚ := (-↑a - ↑d) / (↑c + ↑f)
+J : ℚ := (1 - ↑b - ↑e) / (↑c + ↑f)
+⊢ w = (-↑a - ↑d) / (↑c + ↑f) + (1 - ↑b - ↑e) / (↑c + ↑f) * u
+<R18>\lean\IntegralQuadratic.lean:58:53: error: unsolved goals
+case neg
+A B : Poly
+t : ℕ
+P : Single A B t
+three : (weightValues B).card = 3
+w : ℝ
+alpha : Alphabet (coeff A t) w
+wt : w ∈ weightValues B
+all : ∀ x ∈ weightValues B, x = coeff A t ∨ x = 1 - coeff A t ∨ x = w
+u : ℝ := coeff A t
+i : ℕ
+fi : i ∈ fracs B
+eq : coeff B i = coeff A t
+ut : u ∈ weightValues B
+vt : 1 - u ∈ weightValues B
+a b c : ℤ
+cs : c ≤ 0
+d e f : ℤ
+fs : f ≤ 0
+z y x : ℤ
+left✝ : x ≤ 0
+first : u * u = ↑a + ↑b * u + ↑c * w
+second : u * (1 - u) = ↑d + ↑e * u + ↑f * w
+last : u * w = ↑z + ↑y * u + ↑x * w
+zero : ¬c + f = 0
+den : ↑c + ↑f ≠ 0
+I : ℚ := (-↑a - ↑d) / (↑c + ↑f)
+J : ℚ := (1 - ↑b - ↑e) / (↑c + ↑f)
+coord : w = ↑I + ↑J * u
+⊢ ∃ T N, coeff A t ^ 2 = ↑T * coeff A t - ↑N

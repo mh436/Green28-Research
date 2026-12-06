@@ -1,0 +1,2660 @@
+<R18>\lean\FourWord.lean:85:6: error: linarith failed to find a contradiction
+case inl.inl.inl.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+wh : w ≠ 1 - u * (1 - u)
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+eqb : W.get (W.t + W.t - W.b) = Letter.zero
+eqd : W.get (W.t + W.t - W.d) = Letter.zero
+q :
+  ((u * v +
+            match x with
+            | Letter.zero => 0
+            | Letter.one => 1
+            | Letter.u => u
+            | Letter.v => 1 - u
+            | Letter.w => w) +
+          match y with
+          | Letter.zero => 0
+          | Letter.one => 1
+          | Letter.u => u
+          | Letter.v => 1 - u
+          | Letter.w => w) +
+        0 +
+      0 =
+    0
+a✝ : Letter.value u w x + Letter.value u w y < 1 - u * v
+⊢ False
+failed
+<R18>\lean\FourWord.lean:85:6: error: linarith failed to find a contradiction
+case inl.inl.inr.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+wh : w ≠ 1 - u * (1 - u)
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+eqb : W.get (W.t + W.t - W.b) = Letter.zero
+eqd : W.get (W.t + W.t - W.d) = Letter.zero
+q :
+  ((u * v +
+            match x with
+            | Letter.zero => 0
+            | Letter.one => 1
+            | Letter.u => u
+            | Letter.v => 1 - u
+            | Letter.w => w) +
+          match y with
+          | Letter.zero => 0
+          | Letter.one => 1
+          | Letter.u => u
+          | Letter.v => 1 - u
+          | Letter.w => w) +
+        0 +
+      0 =
+    1
+a✝ : Letter.value u w x + Letter.value u w y < 1 - u * v
+⊢ False
+failed
+<R18>\lean\FourWord.lean:85:6: error: linarith failed to find a contradiction
+case inl.inr.inl.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+wh : w ≠ 1 - u * (1 - u)
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+eqb : W.get (W.t + W.t - W.b) = Letter.zero
+eqd : W.get (W.t + W.t - W.d) = Letter.one
+q :
+  ((u * v +
+            match x with
+            | Letter.zero => 0
+            | Letter.one => 1
+            | Letter.u => u
+            | Letter.v => 1 - u
+            | Letter.w => w) +
+          match y with
+          | Letter.zero => 0
+          | Letter.one => 1
+          | Letter.u => u
+          | Letter.v => 1 - u
+          | Letter.w => w) +
+        0 +
+      1 =
+    0
+a✝ : Letter.value u w x + Letter.value u w y < 1 - u * v
+⊢ False
+failed
+<R18>\lean\FourWord.lean:85:6: error: linarith failed to find a contradiction
+case inl.inr.inr.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+wh : w ≠ 1 - u * (1 - u)
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+eqb : W.get (W.t + W.t - W.b) = Letter.zero
+eqd : W.get (W.t + W.t - W.d) = Letter.one
+q :
+  ((u * v +
+            match x with
+            | Letter.zero => 0
+            | Letter.one => 1
+            | Letter.u => u
+            | Letter.v => 1 - u
+            | Letter.w => w) +
+          match y with
+          | Letter.zero => 0
+          | Letter.one => 1
+          | Letter.u => u
+          | Letter.v => 1 - u
+          | Letter.w => w) +
+        0 +
+      1 =
+    1
+a✝ : Letter.value u w x + Letter.value u w y < 1 - u * v
+⊢ False
+failed
+<R18>\lean\FourWord.lean:85:6: error: linarith failed to find a contradiction
+case inr.inl.inl.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+wh : w ≠ 1 - u * (1 - u)
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+eqb : W.get (W.t + W.t - W.b) = Letter.one
+eqd : W.get (W.t + W.t - W.d) = Letter.zero
+q :
+  ((u * v +
+            match x with
+            | Letter.zero => 0
+            | Letter.one => 1
+            | Letter.u => u
+            | Letter.v => 1 - u
+            | Letter.w => w) +
+          match y with
+          | Letter.zero => 0
+          | Letter.one => 1
+          | Letter.u => u
+          | Letter.v => 1 - u
+          | Letter.w => w) +
+        1 +
+      0 =
+    0
+a✝ : Letter.value u w x + Letter.value u w y < 1 - u * v
+⊢ False
+failed
+<R18>\lean\FourWord.lean:85:6: error: linarith failed to find a contradiction
+case inr.inl.inr.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+wh : w ≠ 1 - u * (1 - u)
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+eqb : W.get (W.t + W.t - W.b) = Letter.one
+eqd : W.get (W.t + W.t - W.d) = Letter.zero
+q :
+  ((u * v +
+            match x with
+            | Letter.zero => 0
+            | Letter.one => 1
+            | Letter.u => u
+            | Letter.v => 1 - u
+            | Letter.w => w) +
+          match y with
+          | Letter.zero => 0
+          | Letter.one => 1
+          | Letter.u => u
+          | Letter.v => 1 - u
+          | Letter.w => w) +
+        1 +
+      0 =
+    1
+a✝ : Letter.value u w x + Letter.value u w y < 1 - u * v
+⊢ False
+failed
+<R18>\lean\FourWord.lean:85:6: error: linarith failed to find a contradiction
+case inr.inr.inl.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+wh : w ≠ 1 - u * (1 - u)
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+eqb : W.get (W.t + W.t - W.b) = Letter.one
+eqd : W.get (W.t + W.t - W.d) = Letter.one
+q :
+  ((u * v +
+            match x with
+            | Letter.zero => 0
+            | Letter.one => 1
+            | Letter.u => u
+            | Letter.v => 1 - u
+            | Letter.w => w) +
+          match y with
+          | Letter.zero => 0
+          | Letter.one => 1
+          | Letter.u => u
+          | Letter.v => 1 - u
+          | Letter.w => w) +
+        1 +
+      1 =
+    0
+a✝ : Letter.value u w x + Letter.value u w y < 1 - u * v
+⊢ False
+failed
+<R18>\lean\FourWord.lean:85:6: error: linarith failed to find a contradiction
+case inr.inr.inr.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+wh : w ≠ 1 - u * (1 - u)
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+eqb : W.get (W.t + W.t - W.b) = Letter.one
+eqd : W.get (W.t + W.t - W.d) = Letter.one
+q :
+  ((u * v +
+            match x with
+            | Letter.zero => 0
+            | Letter.one => 1
+            | Letter.u => u
+            | Letter.v => 1 - u
+            | Letter.w => w) +
+          match y with
+          | Letter.zero => 0
+          | Letter.one => 1
+          | Letter.u => u
+          | Letter.v => 1 - u
+          | Letter.w => w) +
+        1 +
+      1 =
+    1
+a✝ : Letter.value u w x + Letter.value u w y < 1 - u * v
+⊢ False
+failed
+<R18>\lean\FourWord.lean:80:40: error: unsolved goals
+case inl.inl.inl
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+wh : w ≠ 1 - u * (1 - u)
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+eqb : W.get (W.t + W.t - W.b) = Letter.zero
+eqd : W.get (W.t + W.t - W.d) = Letter.zero
+q :
+  ((u * v +
+            match x with
+            | Letter.zero => 0
+            | Letter.one => 1
+            | Letter.u => u
+            | Letter.v => 1 - u
+            | Letter.w => w) +
+          match y with
+          | Letter.zero => 0
+          | Letter.one => 1
+          | Letter.u => u
+          | Letter.v => 1 - u
+          | Letter.w => w) +
+        0 +
+      0 =
+    0
+⊢ Letter.value u w x + Letter.value u w y = 1 - u * v
+
+case inl.inl.inr
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+wh : w ≠ 1 - u * (1 - u)
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+eqb : W.get (W.t + W.t - W.b) = Letter.zero
+eqd : W.get (W.t + W.t - W.d) = Letter.zero
+q :
+  ((u * v +
+            match x with
+            | Letter.zero => 0
+            | Letter.one => 1
+            | Letter.u => u
+            | Letter.v => 1 - u
+            | Letter.w => w) +
+          match y with
+          | Letter.zero => 0
+          | Letter.one => 1
+          | Letter.u => u
+          | Letter.v => 1 - u
+          | Letter.w => w) +
+        0 +
+      0 =
+    1
+⊢ Letter.value u w x + Letter.value u w y = 1 - u * v
+
+case inl.inr.inl
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+wh : w ≠ 1 - u * (1 - u)
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+eqb : W.get (W.t + W.t - W.b) = Letter.zero
+eqd : W.get (W.t + W.t - W.d) = Letter.one
+q :
+  ((u * v +
+            match x with
+            | Letter.zero => 0
+            | Letter.one => 1
+            | Letter.u => u
+            | Letter.v => 1 - u
+            | Letter.w => w) +
+          match y with
+          | Letter.zero => 0
+          | Letter.one => 1
+          | Letter.u => u
+          | Letter.v => 1 - u
+          | Letter.w => w) +
+        0 +
+      1 =
+    0
+⊢ Letter.value u w x + Letter.value u w y = 1 - u * v
+
+case inl.inr.inr
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+wh : w ≠ 1 - u * (1 - u)
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+eqb : W.get (W.t + W.t - W.b) = Letter.zero
+eqd : W.get (W.t + W.t - W.d) = Letter.one
+q :
+  ((u * v +
+            match x with
+            | Letter.zero => 0
+            | Letter.one => 1
+            | Letter.u => u
+            | Letter.v => 1 - u
+            | Letter.w => w) +
+          match y with
+          | Letter.zero => 0
+          | Letter.one => 1
+          | Letter.u => u
+          | Letter.v => 1 - u
+          | Letter.w => w) +
+        0 +
+      1 =
+    1
+⊢ Letter.value u w x + Letter.value u w y = 1 - u * v
+
+case inr.inl.inl
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+wh : w ≠ 1 - u * (1 - u)
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+eqb : W.get (W.t + W.t - W.b) = Letter.one
+eqd : W.get (W.t + W.t - W.d) = Letter.zero
+q :
+  ((u * v +
+            match x with
+            | Letter.zero => 0
+            | Letter.one => 1
+            | Letter.u => u
+            | Letter.v => 1 - u
+            | Letter.w => w) +
+          match y with
+          | Letter.zero => 0
+          | Letter.one => 1
+          | Letter.u => u
+          | Letter.v => 1 - u
+          | Letter.w => w) +
+        1 +
+      0 =
+    0
+⊢ Letter.value u w x + Letter.value u w y = 1 - u * v
+
+case inr.inl.inr
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+wh : w ≠ 1 - u * (1 - u)
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+eqb : W.get (W.t + W.t - W.b) = Letter.one
+eqd : W.get (W.t + W.t - W.d) = Letter.zero
+q :
+  ((u * v +
+            match x with
+            | Letter.zero => 0
+            | Letter.one => 1
+            | Letter.u => u
+            | Letter.v => 1 - u
+            | Letter.w => w) +
+          match y with
+          | Letter.zero => 0
+          | Letter.one => 1
+          | Letter.u => u
+          | Letter.v => 1 - u
+          | Letter.w => w) +
+        1 +
+      0 =
+    1
+⊢ Letter.value u w x + Letter.value u w y = 1 - u * v
+
+case inr.inr.inl
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+wh : w ≠ 1 - u * (1 - u)
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+eqb : W.get (W.t + W.t - W.b) = Letter.one
+eqd : W.get (W.t + W.t - W.d) = Letter.one
+q :
+  ((u * v +
+            match x with
+            | Letter.zero => 0
+            | Letter.one => 1
+            | Letter.u => u
+            | Letter.v => 1 - u
+            | Letter.w => w) +
+          match y with
+          | Letter.zero => 0
+          | Letter.one => 1
+          | Letter.u => u
+          | Letter.v => 1 - u
+          | Letter.w => w) +
+        1 +
+      1 =
+    0
+⊢ Letter.value u w x + Letter.value u w y = 1 - u * v
+
+case inr.inr.inr
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+wh : w ≠ 1 - u * (1 - u)
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+eqb : W.get (W.t + W.t - W.b) = Letter.one
+eqd : W.get (W.t + W.t - W.d) = Letter.one
+q :
+  ((u * v +
+            match x with
+            | Letter.zero => 0
+            | Letter.one => 1
+            | Letter.u => u
+            | Letter.v => 1 - u
+            | Letter.w => w) +
+          match y with
+          | Letter.zero => 0
+          | Letter.one => 1
+          | Letter.u => u
+          | Letter.v => 1 - u
+          | Letter.w => w) +
+        1 +
+      1 =
+    1
+⊢ Letter.value u w x + Letter.value u w y = 1 - u * v
+<R18>\lean\FourWord.lean:98:41: error: linarith failed to find a contradiction
+case zero.zero.h.h.h.h.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+a✝ : h < 1 - u + w
+⊢ False
+failed
+<R18>\lean\FourWord.lean:98:41: error: linarith failed to find a contradiction
+case zero.one.h.h.h.h.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+a✝ : h < 1 - u + w
+⊢ False
+failed
+<R18>\lean\FourWord.lean:98:41: error: linarith failed to find a contradiction
+case zero.u.h.h.h.h.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+a✝ : h < 1 - u + w
+⊢ False
+failed
+<R18>\lean\FourWord.lean:98:41: error: linarith failed to find a contradiction
+case zero.v.h.h.h.h.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+a✝ : h < 1 - u + w
+⊢ False
+failed
+<R18>\lean\FourWord.lean:98:41: error: linarith failed to find a contradiction
+case zero.w.h.h.h.h.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+a✝ : h < 1 - u + w
+⊢ False
+failed
+<R18>\lean\FourWord.lean:98:41: error: linarith failed to find a contradiction
+case one.zero.h.h.h.h.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+a✝ : h < 1 - u + w
+⊢ False
+failed
+<R18>\lean\FourWord.lean:98:41: error: linarith failed to find a contradiction
+case one.one.h.h.h.h.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+a✝ : h < 1 - u + w
+⊢ False
+failed
+<R18>\lean\FourWord.lean:98:41: error: linarith failed to find a contradiction
+case one.u.h.h.h.h.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+a✝ : h < 1 - u + w
+⊢ False
+failed
+<R18>\lean\FourWord.lean:98:41: error: linarith failed to find a contradiction
+case one.v.h.h.h.h.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+a✝ : h < 1 - u + w
+⊢ False
+failed
+<R18>\lean\FourWord.lean:98:41: error: linarith failed to find a contradiction
+case one.w.h.h.h.h.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+a✝ : h < 1 - u + w
+⊢ False
+failed
+<R18>\lean\FourWord.lean:98:41: error: linarith failed to find a contradiction
+case u.zero.h.h.h.h.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+a✝ : h < 1 - u + w
+⊢ False
+failed
+<R18>\lean\FourWord.lean:98:41: error: linarith failed to find a contradiction
+case u.one.h.h.h.h.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+a✝ : h < 1 - u + w
+⊢ False
+failed
+<R18>\lean\FourWord.lean:98:41: error: linarith failed to find a contradiction
+case u.u.h.h.h.h.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+a✝ : h < 1 - u + w
+⊢ False
+failed
+<R18>\lean\FourWord.lean:98:41: error: linarith failed to find a contradiction
+case u.v.h.h.h.h.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+a✝ : h < 1 - u + w
+⊢ False
+failed
+<R18>\lean\FourWord.lean:98:41: error: linarith failed to find a contradiction
+case u.w.h.h.h.h.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+a✝ : h < 1 - u + w
+⊢ False
+failed
+<R18>\lean\FourWord.lean:98:41: error: linarith failed to find a contradiction
+case v.zero.h.h.h.h.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+a✝ : h < 1 - u + w
+⊢ False
+failed
+<R18>\lean\FourWord.lean:98:41: error: linarith failed to find a contradiction
+case v.one.h.h.h.h.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+a✝ : h < 1 - u + w
+⊢ False
+failed
+<R18>\lean\FourWord.lean:98:41: error: linarith failed to find a contradiction
+case v.u.h.h.h.h.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+a✝ : h < 1 - u + w
+⊢ False
+failed
+<R18>\lean\FourWord.lean:98:41: error: linarith failed to find a contradiction
+case v.v.h.h.h.h.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+a✝ : h < 1 - u + w
+⊢ False
+failed
+<R18>\lean\FourWord.lean:98:41: error: linarith failed to find a contradiction
+case v.w.h.h.h.h.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+a✝ : h < 1 - u + w
+⊢ False
+failed
+<R18>\lean\FourWord.lean:98:41: error: linarith failed to find a contradiction
+case w.zero.h.h.h.h.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+a✝ : h < 1 - u + w
+⊢ False
+failed
+<R18>\lean\FourWord.lean:98:41: error: linarith failed to find a contradiction
+case w.one.h.h.h.h.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+a✝ : h < 1 - u + w
+⊢ False
+failed
+<R18>\lean\FourWord.lean:98:41: error: linarith failed to find a contradiction
+case w.u.h.h.h.h.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+a✝ : h < 1 - u + w
+⊢ False
+failed
+<R18>\lean\FourWord.lean:98:41: error: linarith failed to find a contradiction
+case w.v.h.h.h.h.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+a✝ : h < 1 - u + w
+⊢ False
+failed
+<R18>\lean\FourWord.lean:98:41: error: linarith failed to find a contradiction
+case w.w.h.h.h.h.h1.h
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+a✝ : h < 1 - u + w
+⊢ False
+failed
+<R18>\lean\FourWord.lean:68:17: error: unsolved goals
+case zero.zero
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+⊢ h = 2 * u ∨ h = 2 * v ∨ h = 2 * w ∨ h = u + w ∨ h = v + w
+
+case zero.one
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+⊢ h = 2 * u ∨ h = 2 * v ∨ h = 2 * w ∨ h = u + w ∨ h = v + w
+
+case zero.u
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+⊢ h = 2 * u ∨ h = 2 * v ∨ h = 2 * w ∨ h = u + w ∨ h = v + w
+
+case zero.v
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+⊢ h = 2 * u ∨ h = 2 * v ∨ h = 2 * w ∨ h = u + w ∨ h = v + w
+
+case zero.w
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+⊢ h = 2 * u ∨ h = 2 * v ∨ h = 2 * w ∨ h = u + w ∨ h = v + w
+
+case one.zero
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+⊢ h = 2 * u ∨ h = 2 * v ∨ h = 2 * w ∨ h = u + w ∨ h = v + w
+
+case one.one
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+⊢ h = 2 * u ∨ h = 2 * v ∨ h = 2 * w ∨ h = u + w ∨ h = v + w
+
+case one.u
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+⊢ h = 2 * u ∨ h = 2 * v ∨ h = 2 * w ∨ h = u + w ∨ h = v + w
+
+case one.v
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+⊢ h = 2 * u ∨ h = 2 * v ∨ h = 2 * w ∨ h = u + w ∨ h = v + w
+
+case one.w
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+⊢ h = 2 * u ∨ h = 2 * v ∨ h = 2 * w ∨ h = u + w ∨ h = v + w
+
+case u.zero
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+⊢ h = 2 * u ∨ h = 2 * v ∨ h = 2 * w ∨ h = u + w ∨ h = v + w
+
+case u.one
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+⊢ h = 2 * u ∨ h = 2 * v ∨ h = 2 * w ∨ h = u + w ∨ h = v + w
+
+case u.u
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+⊢ h = 2 * u ∨ h = 2 * v ∨ h = 2 * w ∨ h = u + w ∨ h = v + w
+
+case u.v
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+⊢ h = 2 * u ∨ h = 2 * v ∨ h = 2 * w ∨ h = u + w ∨ h = v + w
+
+case u.w
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+⊢ h = 2 * u ∨ h = 2 * v ∨ h = 2 * w ∨ h = u + w ∨ h = v + w
+
+case v.zero
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+⊢ h = 2 * u ∨ h = 2 * v ∨ h = 2 * w ∨ h = u + w ∨ h = v + w
+
+case v.one
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+⊢ h = 2 * u ∨ h = 2 * v ∨ h = 2 * w ∨ h = u + w ∨ h = v + w
+
+case v.u
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+⊢ h = 2 * u ∨ h = 2 * v ∨ h = 2 * w ∨ h = u + w ∨ h = v + w
+
+case v.v
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+⊢ h = 2 * u ∨ h = 2 * v ∨ h = 2 * w ∨ h = u + w ∨ h = v + w
+
+case v.w
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+⊢ h = 2 * u ∨ h = 2 * v ∨ h = 2 * w ∨ h = u + w ∨ h = v + w
+
+case w.zero
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+⊢ h = 2 * u ∨ h = 2 * v ∨ h = 2 * w ∨ h = u + w ∨ h = v + w
+
+case w.one
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+⊢ h = 2 * u ∨ h = 2 * v ∨ h = 2 * w ∨ h = u + w ∨ h = v + w
+
+case w.u
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+⊢ h = 2 * u ∨ h = 2 * v ∨ h = 2 * w ∨ h = u + w ∨ h = v + w
+
+case w.v
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+⊢ h = 2 * u ∨ h = 2 * v ∨ h = 2 * w ∨ h = u + w ∨ h = v + w
+
+case w.w
+u w : ℝ
+A : Alphabet u w
+W : FourWord u w
+tv :
+  IsBit
+    (u * Letter.value u w Letter.v + Letter.value u w (W.get (W.t + W.t)) + Letter.value u w (W.get (W.t + W.t - W.a)) +
+        Letter.value u w (W.get (W.t + W.t - W.b)) +
+      Letter.value u w (W.get (W.t + W.t - W.d)))
+x : Letter := W.get (W.t + W.t)
+y : Letter := W.get (W.t + W.t - W.a)
+v : ℝ := 1 - u
+h : ℝ := 1 - u * v
+vp : 0 < v
+uv : 0 < u * v
+xx : 0 ≤ Letter.value u w x
+yy : 0 ≤ Letter.value u w y
+zb : W.get (W.t + W.t - W.b) = Letter.zero ∨ W.get (W.t + W.t - W.b) = Letter.one
+zd : W.get (W.t + W.t - W.d) = Letter.zero ∨ W.get (W.t + W.t - W.d) = Letter.one
+e :
+  ((match x with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) +
+      match y with
+      | Letter.zero => 0
+      | Letter.one => 1
+      | Letter.u => u
+      | Letter.v => 1 - u
+      | Letter.w => w) =
+    h
+hu : u < h
+hv : v < h
+hb : h < 1
+hh : 0 < h
+sum : u + v = 1
+wh : w ≠ h
+⊢ h = 2 * u ∨ h = 2 * v ∨ h = 2 * w ∨ h = u + w ∨ h = v + w
