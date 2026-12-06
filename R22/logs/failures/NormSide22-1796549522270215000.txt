@@ -1,0 +1,32 @@
+<R22>\lean\NormSide22.lean:26:45: error: tactic 'assumption' failed
+A B : Poly
+r k : ℕ
+S : Single A B r
+deg : (minpoly ℤ (coeff A r)).natDegree = k + 4
+D : ℤ[X]
+e : intMask (support (A * B)) = maskNorm (minpoly ℤ (coeff A r)) (unitMask A) r * D
+d0 : D.coeff 0 = 1
+left✝¹ : bitZ (intMask (support (A * B)))
+g : bitZ (maskNorm (minpoly ℤ (coeff A r)) (reverse (unitMask A)) (natDegree A - r) * D)
+pm : Monic (unitMask A)
+left✝ : natDegree (unitMask A) = natDegree A
+p0 : coeff (unitMask A) 0 = 1
+right✝ : A = asReal (unitMask A) + C (coeff A r) * X ^ r
+⊢ intMask (support (A * B)) = mix (minpoly ℤ (coeff A r)) (unitMask A) (-X ^ r) (k + 4) * D
+<R22>\lean\NormSide22.lean:26:45: error: tactic 'assumption' failed
+A B : Poly
+r k : ℕ
+S : Single A B r
+deg : (minpoly ℤ (coeff A r)).natDegree = k + 4
+D : ℤ[X]
+e : intMask (support (A * B)) = maskNorm (minpoly ℤ (coeff A r)) (unitMask A) r * D
+d0 : D.coeff 0 = 1
+left✝¹ : bitZ (intMask (support (A * B)))
+g : bitZ (maskNorm (minpoly ℤ (coeff A r)) (reverse (unitMask A)) (natDegree A - r) * D)
+pm : Monic (unitMask A)
+left✝ : natDegree (unitMask A) = natDegree A
+p0 : coeff (unitMask A) 0 = 1
+right✝ : A = asReal (unitMask A) + C (coeff A r) * X ^ r
+⊢ bitZ (mix (minpoly ℤ (coeff A r)) (reverse (unitMask A)) (-X ^ (natDegree A - r)) (k + 4) * D)
+<R22>\lean\NormSide22.lean:72:7: warning: unused variable `pos`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

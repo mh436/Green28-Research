@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 21.079,
+  "key": "e33c14c1eb386d0953236303602e897fd70616e9b6b5748c95ca94e74a7b515d",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37303754752,
+    18120613888
+  ],
+  "memory_before": [
+    68304142336,
+    37310443520,
+    19080294400
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    37310390272,
+    19080294400
+  ],
+  "module": "DeepCoefficient22",
+  "output": "72dd94a56ca99f3bd9ee33458953da4f80dcd426a719560a4dfab69e0a7ae2d6",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 263892992,
+  "source": "54c8fa00d15f06f846425c91a9da30c408926b17c728f5a6057942c6ae3a4e6c"
+}

@@ -1,0 +1,13 @@
+{
+  "available_against_project_cap_usd": "15.365568",
+  "billing_status": "Review-side estimates from returned usage. No platform balance or actual billed charge verified in this research run.",
+  "budget_usd": 80,
+  "project_reservations_usd": "1.43",
+  "project_usage_estimated_usd": "63.204432",
+  "research_side_new_paid_calls": 0,
+  "research_side_new_paid_usd": "0.000000",
+  "review_side_complete_answers": 2,
+  "review_side_partial_answers": 1,
+  "review_side_returned_answers": 3,
+  "review_side_returned_usage_estimate_usd": "11.765848"
+}

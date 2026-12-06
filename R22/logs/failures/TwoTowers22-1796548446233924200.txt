@@ -1,0 +1,22 @@
+<R22>\lean\TwoTowers22.lean:18:13: warning: unused variable `jp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+Try this: ring_nf
+<R22>\lean\TwoTowers22.lean:33:14: error: unsolved goals
+case h.e'_3
+A B : Poly
+t a : ℕ
+S : Single A B t
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+aa : a ∈ (units A).erase 0
+k : ℕ
+ih : Rep (coeff A t) k (-(↑k * (-1) ^ k)) (coeff B (k * t + a))
+j : ℕ := (k + 1) * t + a
+past : ∀ p ∈ ((units A).erase 0).erase a, Rep (coeff A t) (k + 1) 0 (slot B p j)
+mid : slot B t j = coeff B (k * t + a)
+alpha : slot B a j = coeff B ((k + 1) * t)
+sum : ∑ x ∈ ((units A).erase 0).erase a, slot B x j + slot B a j = ∑ x ∈ (units A).erase 0, slot B x j
+all : Rep (coeff A t) (k + 1) (0 + (-1) ^ (k + 1)) (∑ x ∈ (units A).erase 0, slot B x j)
+total : Rep (coeff A t) k.succ (0 - -(↑k * (-1) ^ k) - (0 + (-1) ^ (k + 1))) (coeff B j)
+⊢ (↑k).succ * (-1) ^ k = ↑k * (-1) ^ k + (-1) ^ k

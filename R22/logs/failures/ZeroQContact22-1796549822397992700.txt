@@ -1,0 +1,37 @@
+<R22>\lean\ZeroQContact22.lean:26:59: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≥ 0
+  c ≥ 1
+  c - 4*e ≥ 0
+  b ≥ 0
+  b - c ≥ 1
+where
+ b := ↑t
+ c := ↑a
+ e := ↑?m.4640
+<R22>\lean\ZeroQContact22.lean:27:6: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  (word m P D k t).coeff a
+A B : Poly
+t s k a : ℕ
+m P D : ℤ[X]
+H : Side A B t s k m P D
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+at' : a < t
+tr : m.coeff (k + 3) = -1
+sec : m.coeff (k + 2) = 0
+S : Single A B t
+M : ℤ[X] := firstPart P D k
+N : ℤ[X] := P ^ (k + 2) * D
+J : ℤ[X] := thirdPart P D k
+oa : coeff A a = 1
+pa : P.coeff a = 1
+f1 : (word m P D k t).coeff a = 1
+gap : ∀ j < a, P.coeff j = coeff 1 j
+d : ∀ (n : ℕ), (P ^ n * D).coeff a - D.coeff a = ↑n
+z :
+  (word m P D k (sorryAx ℕ true)).coeff a =
+    (P ^ (k + 4) * D).coeff a + shifted (firstPart P D k) (sorryAx ℕ true) a +
+      -m.coeff (k + 1) * shifted (thirdPart P D k) (3 * sorryAx ℕ true) a
+⊢ (firstPart P D k).coeff a = 0 ∧ (firstPart P D k).coeff (t + a) = 1 ∧ (thirdPart P D k).coeff a = -2

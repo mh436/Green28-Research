@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 21.593,
+  "key": "69b61cdf638e91846f31921869e0405ad65cddd2fee0316d8d41da0a50d8ead6",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37287374848,
+    18991140864
+  ],
+  "memory_before": [
+    68304142336,
+    37253914624,
+    18551418880
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    37253873664,
+    18551418880
+  ],
+  "module": "TraceOneRows22",
+  "output": "0eba9583d4b2da5f28e6ce019035a41e7779b729503c42005e7700cd1e408b03",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 263622656,
+  "source": "bcc75b399824addbbe2ab093c77c2577d8fe051adee7d77e8b809f39fd439e70"
+}

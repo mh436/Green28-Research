@@ -1,0 +1,32 @@
+<R22>\lean\TraceOneRows22.lean:14:63: error: no goals to be solved
+<R22>\lean\TraceOneRows22.lean:14:18: error: unsolved goals
+b u : ℝ
+m e : ℤ
+lo : 0 ≤ b
+hi : b ≤ 1
+pos : 0 < u
+small : u < 1
+signed : -1 ≤ e ∧ e ≤ 1
+h : e = -1
+eq : b = ↑m + (1 - u) * -1
+bot : 0 < ↑m
+top : ↑m < 2
+b' : 0 < m
+⊢ m = 1
+<R22>\lean\TraceOneRows22.lean:25:64: error: no goals to be solved
+<R22>\lean\TraceOneRows22.lean:25:18: error: unsolved goals
+b u : ℝ
+m e : ℤ
+lo : 0 ≤ b
+hi : b ≤ 1
+pos : 0 < u
+small : u < 1
+signed : -1 ≤ e ∧ e ≤ 1
+h : e = 1
+eq : b = ↑m + (1 - u) * 1
+bot : -1 < ↑m
+top : ↑m < 1
+b' : -1 < m
+⊢ m = 0
+<R22>\lean\TraceOneRows22.lean:56:7: warning: unused variable `tr'`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

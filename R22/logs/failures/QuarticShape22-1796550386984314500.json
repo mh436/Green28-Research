@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 22.032,
+  "key": "e7e29979bdee253b8aea344d38ecb78a9b3d076f479d2a26e411a5de27ed8300",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37010010112,
+    18937847808
+  ],
+  "memory_before": [
+    68304142336,
+    36696236032,
+    18443255808
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36696211456,
+    18443255808
+  ],
+  "module": "QuarticShape22",
+  "output": "a3ae581dc652b61c4f10583f8ebdc8db35dc1be51d8fcb9a05938667841088cc",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 271249408,
+  "source": "10b83abb75a3d57722bddd1413bd081dc757151b65fe8ff70fcd34447030c1cf"
+}

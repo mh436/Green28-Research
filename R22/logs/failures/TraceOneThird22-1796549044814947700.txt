@@ -1,0 +1,16 @@
+<R22>\lean\TraceOneThird22.lean:22:56: error: expected ';' or line break
+<R22>\lean\TraceOneThird22.lean:92:15: error: unknown identifier 'short_trace_one_third'
+<R22>\lean\TraceOneThird22.lean:85:59: error: unsolved goals
+A B : Poly
+t a : ℕ
+S : Single A B t
+short : t < natDegree A - t
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+deg : (minpoly ℤ (coeff A t)).natDegree = 4
+near : t < 2 * a
+hi : IsIntegral ℤ (coeff A t)
+nz : (minpoly ℤ (coeff A t)).coeff 0 ≠ 0
+tr : (minpoly ℤ (coeff A t)).coeff 3 = -1
+⊢ False

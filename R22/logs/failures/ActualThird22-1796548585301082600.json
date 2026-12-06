@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 20.297,
+  "key": "397019d1b9655d38b570291b90dee03f40d71ce9dcf5d7f36e079a946af380c3",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37227159552,
+    18583412736
+  ],
+  "memory_before": [
+    68304142336,
+    37142781952,
+    18738397184
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    37142773760,
+    18738397184
+  ],
+  "module": "ActualThird22",
+  "output": "6a5a6698f508c2e463c1d46710ec5c25f22404f1d786a1a5696e3c40af6e6f54",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 245096448,
+  "source": "46adfafd60f427d14eb971ba83188f460c16bb4dac1b98c23daf616b82c8a32a"
+}

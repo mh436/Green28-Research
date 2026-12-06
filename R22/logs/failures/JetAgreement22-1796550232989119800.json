@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 18.657,
+  "key": "867afe277ba0ff9b1686ac98ae382b8387ab51cd394101816904377671cd852e",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37076639744,
+    19157581824
+  ],
+  "memory_before": [
+    68304142336,
+    36972285952,
+    19118080000
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36972204032,
+    19118080000
+  ],
+  "module": "JetAgreement22",
+  "output": "4baf301901ddfb796acd9983e1405f6639744992b150768e09d1470244122c7b",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 265121792,
+  "source": "5c98ff83f6e3fc6f179638a34e8489f34a3687747bdf2ea6742c075d92c2692d"
+}

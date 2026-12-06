@@ -1,0 +1,14 @@
+<R22>\lean\ZeroQResults22.lean:114:20: error: invalid `▸` notation, expected result type of cast is 
+  0 < u
+however, the equality 
+  cu
+of type 
+  coeff U j = coeff A t
+does not contain the expected result type on either the left or the right hand side
+<R22>\lean\ZeroQResults22.lean:115:22: error: invalid `▸` notation, expected result type of cast is 
+  u < 1
+however, the equality 
+  cu
+of type 
+  coeff U j = coeff A t
+does not contain the expected result type on either the left or the right hand side

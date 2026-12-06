@@ -1,0 +1,88 @@
+{
+  "scope": "Finite exact controls only. The arbitrary degree, seven-value and quartic statements are supplied as written deductions.",
+  "tower": {
+    "tower_pairs": 4992,
+    "alpha_at_least_t": 3648,
+    "nonzero_formal_base": 2520,
+    "example_of_base_correction": {
+      "t": 1,
+      "a": 2,
+      "k": 1,
+      "formal_at_a": [
+        0,
+        0,
+        1
+      ],
+      "raw": [
+        -1,
+        1,
+        0,
+        -1
+      ],
+      "reduced": [
+        -1,
+        1
+      ]
+    }
+  },
+  "prefix": {
+    "counts": {
+      "two_alpha_below_t": 1024,
+      "two_alpha_equals_t": 218,
+      "t_below_two_alpha": 432
+    },
+    "observed_values": [
+      3,
+      6,
+      7
+    ],
+    "controls": {
+      "7": {
+        "a": 1,
+        "t": 2,
+        "units_prefix": [
+          0,
+          1
+        ],
+        "E": [
+          1,
+          0,
+          0
+        ],
+        "T": 0,
+        "D_at_2a": 7
+      },
+      "6": {
+        "a": 1,
+        "t": 2,
+        "units_prefix": [
+          0,
+          1
+        ],
+        "E": [
+          1,
+          0,
+          0
+        ],
+        "T": 1,
+        "D_at_2a": 6
+      },
+      "3": {
+        "a": 1,
+        "t": 3,
+        "units_prefix": [
+          0,
+          1,
+          2
+        ],
+        "E": [
+          1,
+          0,
+          0
+        ],
+        "T": 0,
+        "D_at_2a": 3
+      }
+    }
+  }
+}

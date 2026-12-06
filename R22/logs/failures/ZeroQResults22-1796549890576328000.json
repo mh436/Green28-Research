@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 20.875,
+  "key": "d27d13c175d2ed450115bc8fc5ba770858eed3017044f3664ce050c52c6d4666",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37034053632,
+    18930339840
+  ],
+  "memory_before": [
+    68304142336,
+    36873175040,
+    18864279552
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36873117696,
+    18864279552
+  ],
+  "module": "ZeroQResults22",
+  "output": "06a7b88444b542d01d020ca56480f27c3e5d188096f1e42467780b808633a72c",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 265895936,
+  "source": "91ab79603e9e9a28c35d20c5670a98e226e0c51b1477b5834aa8122045cbc4a1"
+}

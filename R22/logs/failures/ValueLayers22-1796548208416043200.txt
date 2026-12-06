@@ -1,0 +1,8 @@
+<R22>\lean\ValueLayers22.lean:14:15: error: unsolved goals
+u : ℝ
+k : ℕ
+hk : 0 < k
+z : ℤ
+⊢ (↑z).coeff k = 0
+<R22>\lean\ValueLayers22.lean:89:14: error: failed to rewrite using equation theorems for 'Green28R22.slot'.
+<R22>\lean\ValueLayers22.lean:90:14: error: failed to rewrite using equation theorems for 'Green28R22.slot'.

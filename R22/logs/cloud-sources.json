@@ -1,0 +1,47 @@
+{
+  "local_byte_checks": [
+    {
+      "answer": {
+        "bytes": 9853,
+        "name": "r22_api_thirdrow_answer.txt",
+        "sha256": "bcbf0ec1258a26304a7885aacd8b13a693126059bfe4aa75a4194d88dd006746"
+      },
+      "prompt": {
+        "bytes": 1596,
+        "name": "r22_api_thirdrow_prompt.txt",
+        "sha256": "4a468b8848fc8bfe3c63f67d6a9b33ecaf30ecc4d797cab15abbaad2be2c4bec"
+      },
+      "returned_status": "completed",
+      "topic": "thirdrow"
+    },
+    {
+      "answer": {
+        "bytes": 9721,
+        "name": "r22_api_quarticfield_answer.txt",
+        "sha256": "3c0a824614e9c93808136bfcb124a126a22b1e1f7e3e2280736e850b6ca94e42"
+      },
+      "prompt": {
+        "bytes": 1689,
+        "name": "r22_api_quarticfield_prompt.txt",
+        "sha256": "dbd2026538294e7a25b81d8fc06b4af5a060b1e3dea9738655a9df620db6e027"
+      },
+      "returned_status": "incomplete",
+      "topic": "quarticfield"
+    },
+    {
+      "answer": {
+        "bytes": 4125,
+        "name": "r22_api_fiveweights_answer.txt",
+        "sha256": "090db01eb20fa138e5efcf4c066474516fc10b5346103baa76bcfaeb64ae42c5"
+      },
+      "prompt": {
+        "bytes": 1698,
+        "name": "r22_api_fiveweights_prompt.txt",
+        "sha256": "c2cebd0a2d25bfadb85e0887a78939a787c609706e72fb2fdcebe6c0271ff23f"
+      },
+      "returned_status": "completed",
+      "topic": "fiveweights"
+    }
+  ],
+  "scope": "Read the original three prompts and three answers and compared every length and SHA-256 to the review-side receipt. The mathematical deductions are recorded with their proof status."
+}

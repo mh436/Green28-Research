@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 23.969,
+  "key": "84a847b7b05f5e87a7ca824cda62db31e4d0059c6da6bcde03101fff10611744",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36387885056,
+    17241964544
+  ],
+  "memory_before": [
+    68304142336,
+    36835516416,
+    18310348800
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36835463168,
+    18310348800
+  ],
+  "module": "SevenCount22",
+  "output": "83d17da172e523c5bd947bbdf19f7dd0e098d5e1414a371c4b507637cb115140",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 272011264,
+  "source": "0ed427590ba0999d38d66891c0dec8a8cac4397c7528907a07ef2340b9ddafc6"
+}

@@ -1,0 +1,51 @@
+<R22>\lean\ThirdPrefix22.lean:21:54: error: unsolved goals
+m P D : ℤ[X]
+k t j : ℕ
+mon : m.coeff (k + 4) = 1
+lo : j < 4 * t
+⊢ ((((P ^ (k + 4) * D).coeff j + -if t ≤ j then m.coeff (k + 3) * (P ^ (k + 3) * D).coeff (j - t) else 0) +
+        if 2 * t ≤ j then m.coeff (k + 2) * (P ^ (k + 2) * D).coeff (j - 2 * t) else 0) +
+      -if 3 * t ≤ j then m.coeff (k + 1) * (P ^ (k + 1) * D).coeff (j - 3 * t) else 0) =
+    (((P ^ (k + 4) * D).coeff j + if t ≤ j then -(m.coeff (k + 3) * (P ^ (k + 3) * D).coeff (j - t)) else 0) +
+        if 2 * t ≤ j then m.coeff (k + 2) * (P ^ (k + 2) * D).coeff (j - 2 * t) else 0) +
+      if 3 * t ≤ j then -(m.coeff (k + 1) * (P ^ (k + 1) * D).coeff (j - 3 * t)) else 0
+<R22>\lean\ThirdPrefix22.lean:51:2: error: type mismatch
+  h✝
+has type
+  coeff B (3 * t) =
+    ↑((P ^ (k + 3) * D).coeff (3 * t)) +
+          ((-↑(m.coeff (k + 3)) - C u) * (X ^ t * asReal (P ^ (k + 2) * D))).coeff (3 * t) +
+        ((↑(m.coeff (k + 2)) - C u * (-↑(m.coeff (k + 3)) - C u)) * (X ^ (2 * t) * asReal (P ^ (k + 1) * D))).coeff
+          (3 * t) +
+      ((-↑(m.coeff (k + 1)) - C u * (↑(m.coeff (k + 2)) - C u * (-↑(m.coeff (k + 3)) - C u))) *
+            (X ^ (3 * t) * asReal (P ^ k * D))).coeff
+        (3 * t) : Prop
+but is expected to have type
+  coeff B (3 * t) =
+    ↑((P ^ (k + 3) * D).coeff (3 * t)) + (-↑(m.coeff (k + 3)) - u) * ↑((P ^ (k + 2) * D).coeff (2 * t)) +
+        (↑(m.coeff (k + 2)) - u * (-↑(m.coeff (k + 3)) - u)) * ↑((P ^ (k + 1) * D).coeff t) +
+      (-↑(m.coeff (k + 1)) - u * (↑(m.coeff (k + 2)) - u * (-↑(m.coeff (k + 3)) - u))) : Prop
+<R22>\lean\ThirdPrefix22.lean:59:64: error: unsolved goals
+A B : Poly
+t : ℕ
+S : Single A B t
+a b c : ℤ
+e : coeff A t ^ 3 = ↑a * coeff A t ^ 2 + ↑b * coeff A t + ↑c
+u : ℝ := coeff A t
+f : ℤ[X] := X ^ 3 - C a * X ^ 2 - C b * X - C c
+i : ℕ
+hi : 3 < i
+⊢ (↑c).coeff i = 0
+<R22>\lean\ThirdPrefix22.lean:62:17: error: unsolved goals
+A B : Poly
+t : ℕ
+S : Single A B t
+a b c : ℤ
+e : coeff A t ^ 3 = ↑a * coeff A t ^ 2 + ↑b * coeff A t + ↑c
+u : ℝ := coeff A t
+f : ℤ[X] := X ^ 3 - C a * X ^ 2 - C b * X - C c
+cap : f.natDegree ≤ 3
+z : f = 0
+h : 1 - (↑b).coeff 2 - (↑c).coeff 3 = 0
+⊢ False
+<R22>\lean\ThirdPrefix22.lean:84:36: error: couldn't rearrange comparison ([anonymous], [])

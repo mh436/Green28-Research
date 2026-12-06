@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 25.125,
+  "key": "6ae90be309d27cb8deffabd7d99906c1c1517eed3be494b705df581370a1d760",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37179764736,
+    18788810752
+  ],
+  "memory_before": [
+    68304142336,
+    37074653184,
+    18764947456
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    37074628608,
+    18764947456
+  ],
+  "module": "QuarticRoot22",
+  "output": "15e2c7471c469e13c3d29dc18181bafdc6b618c56f20eb08daba2caadc8a8455",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 264130560,
+  "source": "73d59a0a18901891d379f8638be300f88d38285182de18634e9bcc95c542903f"
+}

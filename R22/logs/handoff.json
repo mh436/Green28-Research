@@ -1,0 +1,19 @@
+{
+  "public_parent": "00afda5ffa3eac73d74620a509e61b565616b416",
+  "public_r21_bundle_sha256": "fdb361761189680712b9e7946819c54d635602acc0985bcffa3f3dde5761af6d",
+  "review_inputs_sha256": {
+    "Green28-R21-independent-review.json": "ca62392c9fd9e6bf61a0a2372121a66e53278df962383cdeec4338741b6e1c1c",
+    "Green28-R22-API-receipt.json": "de641d5b15dac7f73f7c0ea0ff44c75c25f97ca9b1c4a65ede2c0bc8b6d8ea03",
+    "Green28-R22-cloud-handoff.txt": "67b61b5cd81434bc60360db8d277a1f1047d5bb35c4f054cae435d57baba0b9b",
+    "Green28-R22-long-first-unit.txt": "9bfee0f4b8fabe70c58ab0e5195e0d51c9c7f6c10e4a7bfb87548075f9275d54",
+    "Green28-R22-seven-values.txt": "7c40e35dee2002916af7570ad11f02624fa29727b6c455ac7565f6472091fa41",
+    "Green28-R22-spectrum-controls.json": "63e442462bacae2b6dcc9f5a5ee55c241122ddfe1344f47c24bb3d99f1b81104",
+    "Green28-R22-spectrum-controls.py": "edf20060d71116de608bd81161cba63f5e35b73d3bdf66230424bc4b66f1b8d0",
+    "Green28-R22-spectrum.txt": "65417084a67c0bea1280cbcade5462a5321771779b07be5d55450848d7c574b3",
+    "Green28-R22-subfields.txt": "c376b5cf7e1da9825eaa2dbdbe892ffef25338679e823dd1c9d7b12d56f6ffeb",
+    "Green28-R22-task.txt": "0cf6dff6ab50d57be5155052cc19a53b250ea73187124dd9554353271ea82232",
+    "Green28-R22-third-prefix-controls.json": "e5b76d43427437c3449bbf96730e4e5b35ea2705228ac1cf9c965d5a6b90d7cc",
+    "Green28-R22-third-prefix-controls.py": "c046560d6aab562e243f37632107a33b1ad3aa33c61e4c03da261098548d4f98",
+    "Green28-R22-trace-one-zero.txt": "ddc7611975e7424d05f598d44cde1b3b6e26bf35640fca971862479d498b0d51"
+  }
+}

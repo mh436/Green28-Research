@@ -1,0 +1,39 @@
+<R22>\lean\JetAgreement22.lean:33:60: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 0
+  c - 4*d ≥ 0
+  b ≥ 1
+  3*b - c ≥ 1
+  a ≥ 0
+  a - 2*b ≥ 0
+where
+ a := ↑s
+ b := ↑t
+ c := ↑j
+ d := ↑?m.3423
+<R22>\lean\JetAgreement22.lean:36:10: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  shifted (P * D) (3 * t) j
+case h
+A B : Poly
+t s : ℕ
+m P D : ℤ[X]
+H : Side A B t s 0 m P D
+sep : 2 * t ≤ s
+tr : m.coeff 3 = -1
+sec : m.coeff 2 = 1
+I : ℤ[X] := residual m P D t s
+U : ℤ[X] := jet P D t
+pt : 0 < t
+masks : bitZ P
+j : ℕ
+ih : ∀ m < j, m < 3 * t → P.coeff m = P.reverse.coeff m ∧ 0 ≤ shifted U t m ∧ 0 ≤ I.coeff m
+lt : j < 3 * t
+prev : ∀ i < j, P.coeff i = P.reverse.coeff i
+signed : ∀ (l : ℕ), t + l < j → 0 ≤ U.coeff l
+row :
+  (residual m P D (sorryAx ℕ true) s).coeff j =
+    shifted (jet P D (sorryAx ℕ true)) (sorryAx ℕ true) j + (-m.coeff 1 - 1) * shifted (P * D) (3 * sorryAx ℕ true) j -
+      ((P.reverse ^ 4 * D).coeff j - (P ^ 4 * D).coeff j)
+gap : (P ^ 4 * D).coeff j - (P.reverse ^ 4 * D).coeff j = ↑4 * (P.coeff j - P.reverse.coeff j)
+⊢ P.coeff j = P.reverse.coeff j ∧ 0 ≤ shifted U t j ∧ 0 ≤ I.coeff j

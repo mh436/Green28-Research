@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 23.328,
+  "key": "e86bd44893e7df33b148c14b4f3de5c6211a9b9cb3ad627d58d656cd2676e762",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37308710912,
+    19045036032
+  ],
+  "memory_before": [
+    68304142336,
+    37309440000,
+    18722910208
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    37309386752,
+    18722910208
+  ],
+  "module": "ThirdPrefix22",
+  "output": "fc7c155fca0b451e143512123f4687b6fcb31651a490d92a4fa17c21284deb7a",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 264728576,
+  "source": "7511750c3584c56abd17f8d028efbd725cdb5dbb274e6f68274673cf5957ed63"
+}

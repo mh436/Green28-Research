@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 20.282,
+  "key": "49a0502fc5b3a27bae2895a8c936582ec3428f9d6280d56121b87fcb6107300f",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37094330368,
+    18601160704
+  ],
+  "memory_before": [
+    68304142336,
+    37081444352,
+    18695692288
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    37081460736,
+    18695692288
+  ],
+  "module": "TwoTowers22",
+  "output": "542573d7f58d43e22de23144e1dbb27faccb3082d41d894b802b6956c9f44bed",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 245710848,
+  "source": "472d4b0b39a8063a0f7b5fd241c344202a5882c9d5e2ee0b4b6e272f9b369bd2"
+}

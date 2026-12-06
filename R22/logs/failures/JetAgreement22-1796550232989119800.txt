@@ -1,0 +1,22 @@
+<R22>\lean\JetAgreement22.lean:38:8: error: linarith failed to find a contradiction
+case h1.h
+A B : Poly
+t s : ℕ
+m P D : ℤ[X]
+H : Side A B t s 0 m P D
+sep : 2 * t ≤ s
+tr : m.coeff 3 = -1
+sec : m.coeff 2 = 1
+I : ℤ[X] := residual m P D t s
+U : ℤ[X] := jet P D t
+masks : bitZ P
+j : ℕ
+ih : ∀ m < j, m < 3 * t → P.coeff m = P.reverse.coeff m ∧ 0 ≤ shifted U t m ∧ 0 ≤ I.coeff m
+lt : j < 3 * t
+prev : ∀ i < j, P.coeff i = P.reverse.coeff i
+signed : ∀ (l : ℕ), t + l < j → 0 ≤ U.coeff l
+gap : (P ^ 4 * D).coeff j - (P.reverse ^ 4 * D).coeff j = ↑4 * (P.coeff j - P.reverse.coeff j)
+row : I.coeff j = shifted U t j - ((P.reverse ^ 4 * D).coeff j - (P ^ 4 * D).coeff j)
+a✝ : I.coeff j < shifted U t j - 4 * (P.reverse.coeff j - P.coeff j)
+⊢ False
+failed

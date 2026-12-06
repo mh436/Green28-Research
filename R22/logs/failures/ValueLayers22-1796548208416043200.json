@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 20.703,
+  "key": "311b2abc0c144835c0385620f23782007204debfbd94d1f8e025db5d8155d2df",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37271523328,
+    18738765824
+  ],
+  "memory_before": [
+    68304142336,
+    37109108736,
+    18580344832
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    37109125120,
+    18580344832
+  ],
+  "module": "ValueLayers22",
+  "output": "010453189e1e31ebb9e2ccd650e456d864cf3938e37a36af804bb8fe324b5cf8",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 254906368,
+  "source": "eb09b5dbc69d03cd48bc4fcefb8ec92c11b070e7983ea82385878fa07a9beb67"
+}

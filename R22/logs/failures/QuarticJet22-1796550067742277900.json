@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 20.657,
+  "key": "8f20c0c0977edc0359637fe78907f29cb3817d518d63aa237cc5382008c4d2fc",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36980695040,
+    18977193984
+  ],
+  "memory_before": [
+    68304142336,
+    36891402240,
+    19007623168
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36891344896,
+    19007623168
+  ],
+  "module": "QuarticJet22",
+  "output": "ab53a446aeb3ab5d28fed65f0df6de7d2f32f3955b095cc2423f43496cb82873",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 254775296,
+  "source": "ed79a6fd15ad5679d598e2d1d612dc8c9d761a0041a759dc0a744fe55d04c2c3"
+}

@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 21.0,
+  "key": "1a4b8ca8e26dbb63d81e4692f3bd2b598e5bf7697041a4fff14eb718ecd76f8e",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36976693248,
+    17820758016
+  ],
+  "memory_before": [
+    68304142336,
+    37028216832,
+    18722521088
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    37028167680,
+    18722521088
+  ],
+  "module": "ZeroThird22",
+  "output": "8fd1d35bd8bb3eeb3fe84010aa2131e6ed059f868f4d099ce97a6a427ccb413e",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 281903104,
+  "source": "d00e14f9bce81e7957b060d319cb4f6b2271a36acf4fad8401e3c57e719cd53a"
+}

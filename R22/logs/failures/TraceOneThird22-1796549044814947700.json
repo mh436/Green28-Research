@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.672,
+  "key": "8c97f2afd5ca86c861c9f3d880fb3af1b8f4a3ef2d053720ad72ee2bdb429056",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37459140608,
+    19195351040
+  ],
+  "memory_before": [
+    68304142336,
+    37476270080,
+    19211567104
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    37476212736,
+    19211567104
+  ],
+  "module": "TraceOneThird22",
+  "output": "67ab9d04681e9e28e359b31bc359221dcf5248b1c4026b251f15a054dff0f434",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 245391360,
+  "source": "bbc2a12bdf63584ae69719f3332fdfad0630c8f14bcc62489b7e96e2fb35f7fd"
+}

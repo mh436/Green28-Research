@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 20.812,
+  "key": "17a8fc4141d0da9627bccd99c738225d87777d25ce9a7d7ffaf144953adf19f5",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37351600128,
+    18991648768
+  ],
+  "memory_before": [
+    68304142336,
+    37192114176,
+    18656026624
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    37194579968,
+    18659356672
+  ],
+  "module": "QuarticCofactor22",
+  "output": "0df94a4c855778e69befd141d24a99c9228d35bfe6c2dbee0883fd86e14f03cd",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 264859648,
+  "source": "e2119078fce967b9a1db6476711fc5f6329148214a25d08b38a8ea61a9ba758f"
+}

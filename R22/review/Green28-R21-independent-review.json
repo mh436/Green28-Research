@@ -1,0 +1,119 @@
+{
+  "parent": "20882fc57ed24b17501abbff562ccb7eae50a59a",
+  "candidate": "00afda5ffa3eac73d74620a509e61b565616b416",
+  "tree": "08aa1d2d2c182af7bdd1d0d44506a625e4dd00c7",
+  "archive_sha256": {
+    "Green28-R21-review.zip": "04b40df63790cc361a332531696d1dc0b14fa0211945e8e0e6e2ca6232b033a0",
+    "Green28-R21.bundle": "fdb361761189680712b9e7946819c54d635602acc0985bcffa3f3dde5761af6d"
+  },
+  "archive_git_files": 104,
+  "manifest_entries": 103,
+  "reviewer_lean_processes": 0,
+  "zip_regenerated_identically": true,
+  "restored_archive_check": "104 entries; 19 new modules, 81 type/axiom pairs, exact cubic, prefix, and residual-row controls matched; zero Lean processes started.",
+  "source_task_and_inputs_verified": true,
+  "previous_api_prompt_and_answer_hashes_checked": 8,
+  "exact_control_groups": [
+    "cubic_coordinate_products",
+    "cubic_rows",
+    "first_positive_mask",
+    "homogeneous_reversals",
+    "review_controls"
+  ],
+  "exact_control_summary": {
+    "five-values-controls": {
+      "earlier_mask_difference": 16866,
+      "end": 522
+    },
+    "trinomial18-controls": 12
+  },
+  "verified_repository_objects": 1957,
+  "independent_kernel_record_review": {
+    "parent": "20882fc57ed24b17501abbff562ccb7eae50a59a",
+    "candidate": "00afda5ffa3eac73d74620a509e61b565616b416",
+    "historical_sources_and_objects_checked": 321,
+    "historical_object_bytes": 919154176,
+    "new_sources_objects_and_build_keys_checked": 19,
+    "closure": 340,
+    "compiler_sha256": "6c452451091de622ead57bcb9e8677dcd20170716c58bee54092d268ee8bc945",
+    "guard_sha256": "6b7eb86a017bd74538bdb5968ca3c4986586ab05a27ac2aa62ea9e7fc30c576e",
+    "pinned_packages": {
+      "Cli": "2cf1030dc2ae6b3632c84a09350b675ef3e347d0",
+      "LeanSearchClient": "2ba60fa2c384a94735454db11a2d523612eaabff",
+      "Qq": "2c8ae451ce9ffc83554322b14437159c1a9703f9",
+      "aesop": "28fa80508edc97d96ed6342c9a771a67189e0baa",
+      "batteries": "4756e0fc48acce0cc808df0ad149de5973240df6",
+      "importGraph": "e285a7ade149c551c17a4b24f127e1ef782e4bb1",
+      "mathlib": "809c3fb3b5c8f5d7dace56e200b426187516535a",
+      "proofwidgets": "eb08eee94098fe530ccd6d8751a86fe405473d4c"
+    },
+    "new_object_bytes": 6027832,
+    "axioms": {
+      "propext, Classical.choice, Quot.sound": 79,
+      "propext, Quot.sound": 2
+    },
+    "new_declarations": 63,
+    "historical_declarations": 18,
+    "direct_mathlib_source_object_pairs": 10,
+    "mathlib_working_source_line_endings": "All ten working files match the recorded byte hashes; compared with Git they have Windows CRLF in place of LF.",
+    "types": {
+      "Green28R21.five_fractional_values": "Green28R21.five_fractional_values {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (one : (Green28R17.fracs A).card = 1) : 5 ≤ (Green28R17.weightValues B).card",
+      "Green28R21.five_fractional_values_right": "Green28R21.five_fractional_values_right {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (one : (Green28R17.fracs B).card = 1) : 5 ≤ (Green28R17.weightValues A).card",
+      "Green28R21.single_fraction_degree": "Green28R21.single_fraction_degree {A B : Green28.Poly} {t : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (sole : Green28R17.fracs A = {t}) : 4 ≤ (minpoly ℚ (Polynomial.coeff A t)).natDegree ∧ (minpoly ℚ (Polynomial.coeff A t)).natDegree < (Green28R17.weightValues B).card",
+      "Green28R21.single_fraction_trace_coefficients": "Green28R21.single_fraction_trace_coefficients {A B : Green28.Poly} {t : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (sole : Green28R17.fracs A = {t}) : let m := minpoly ℤ (Polynomial.coeff A t); (-m.coeff (m.natDegree - 1) = 0 ∨ -m.coeff (m.natDegree - 1) = 1) ∧ (m.coeff (m.natDegree - 2) = 0 ∨ m.coeff (m.natDegree - 2) = 1)",
+      "Green28R21.single_fraction_field_invariants": "Green28R21.single_fraction_field_invariants {A B : Green28.Poly} {t : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (sole : Green28R17.fracs A = {t}) : let u := Polynomial.coeff A t; let K := ℚ⟮u⟯; 4 ≤ FiniteDimensional.finrank ℚ ↥K ∧ FiniteDimensional.finrank ℚ ↥K < (Green28R17.weightValues B).card ∧ ((Algebra.trace ℚ ↥K) (IntermediateField.AdjoinSimple.gen ℚ u) = 0 ∨ (Algebra.trace ℚ ↥K) (IntermediateField.AdjoinSimple.gen ℚ u) = 1)",
+      "Green28R21.binary_factors_of_totally_real": "Green28R21.binary_factors_of_totally_real.{u_1} {K : Type u_1} [Field K] [NumberField K] (ι : K →+* ℝ) (real : ∀ (σ : K →+* ℂ), NumberField.ComplexEmbedding.IsReal σ) {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (inside : ∀ (i : ℕ), ∃ x, ι x = Polynomial.coeff A i) : Green28.Binary A ∧ Green28.Binary B",
+      "Green28R21.single_fraction_lt_half": "Green28R21.single_fraction_lt_half {A B : Green28.Poly} {t : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (sole : Green28R17.fracs A = {t}) : let m := minpoly ℤ (Polynomial.coeff A t); m.coeff (m.natDegree - 1) = 0 → m.coeff (m.natDegree - 2) = 1 → Polynomial.coeff A t < 1 / 2"
+    },
+    "historical_failures_matched": 21,
+    "research_peak_commit_bytes": 316223488,
+    "reviewer_lean_processes": 0
+  },
+  "public_payload_check": {
+    "zip_sha256": "04b40df63790cc361a332531696d1dc0b14fa0211945e8e0e6e2ca6232b033a0",
+    "payload_files": 104,
+    "patterns": [
+      "personal_home_or_cloudsync_path",
+      "provider_api_or_vcs_secret",
+      "private_key",
+      "bearer_token_or_webhook",
+      "request_account_or_session_identifier",
+      "uuid",
+      "personal_email_like"
+    ],
+    "findings_no_match_text": []
+  },
+  "publication": {
+    "url": "https://github.com/mh436/Green28-Research/releases/tag/r21",
+    "published_at": "2026-12-06T09:01:34Z",
+    "public_refs_at_check": {
+      "refs/heads/main": "00afda5ffa3eac73d74620a509e61b565616b416",
+      "refs/tags/r20": "20882fc57ed24b17501abbff562ccb7eae50a59a",
+      "refs/tags/r21": "00afda5ffa3eac73d74620a509e61b565616b416"
+    },
+    "anonymous_asset_downloads_matched": [
+      {
+        "name": "Green28-R21-review.zip",
+        "bytes": 163700,
+        "sha256": "04b40df63790cc361a332531696d1dc0b14fa0211945e8e0e6e2ca6232b033a0"
+      },
+      {
+        "name": "Green28-R21-review.zip.sha256",
+        "bytes": 89,
+        "sha256": "0052308b27d981af31a08f9ec4f76cd31c537b254307c1609f7162a71940a479"
+      },
+      {
+        "name": "Green28-R21.bundle",
+        "bytes": 150726,
+        "sha256": "fdb361761189680712b9e7946819c54d635602acc0985bcffa3f3dde5761af6d"
+      },
+      {
+        "name": "Green28-R21.bundle.sha256",
+        "bytes": 85,
+        "sha256": "5124349be33bbeb23cb05d9c0e946dc2f252411feb58801aceccd4c935bd3db3"
+      }
+    ],
+    "original_candidate_published": true
+  },
+  "scope_assessment": "The original-factor theorems prove 4 <= [Q(u):Q] < the count of distinct strict fractional cofactor values, bit-valued T,Q, the strict one-half corollary, and binary factors for any common totally real field. General Green-28 and arbitrary 18 occupied terms remain open in this work. No priority assertion. Ten direct Mathlib imports had working-tree CRLF matching the recorded byte hashes and Git LF matching after EOL conversion. No clean online toolchain installation was performed."
+}

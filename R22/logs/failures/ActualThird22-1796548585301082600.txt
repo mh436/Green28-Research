@@ -1,0 +1,28 @@
+<R22>\lean\ActualThird22.lean:46:16: error: unknown identifier 'unit_pair_unique'
+<R22>\lean\ActualThird22.lean:50:33: error: unsolved goals
+A B : Poly
+k t : ℕ
+S : Single A B t
+orient : t < natDegree A - t
+deg : (minpoly ℤ (coeff A t)).natDegree = k + 4
+m : ℤ[X] := minpoly ℤ (coeff A t)
+P : ZPoly := unitMask A
+F : ZPoly := intMask (support (A * B))
+pm : Monic (unitMask A)
+dp : natDegree (unitMask A) = natDegree A
+p0 : coeff (unitMask A) 0 = 1
+right✝ : A = asReal (unitMask A) + C (coeff A t) * X ^ t
+D : ℤ[X]
+e : intMask (support (A * B)) = maskNorm (minpoly ℤ (coeff A t)) (unitMask A) t * D
+d0 : D.coeff 0 = 1
+fb : bitZ (intMask (support (A * B)))
+gb : bitZ (maskNorm (minpoly ℤ (coeff A t)) (reverse (unitMask A)) (natDegree A - t) * D)
+eq : F = mix m P (-X ^ t) (k + 4) * D
+top : m.coeff (k + 4) = 1
+tpos : 0 < t
+two : coeff B (2 * t) ≠ 0
+three : coeff B (3 * t) ≠ 0
+fp : coeff P (3 * t) = 0
+rp : (reverse P).coeff (3 * t) = 0
+val : coeff (A * B) (t + 2 * t) = 1
+⊢ (if 1 ≠ 0 then 1 else 0) = 1

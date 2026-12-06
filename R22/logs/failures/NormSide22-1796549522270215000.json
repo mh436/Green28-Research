@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 20.485,
+  "key": "ae11913032e29b4aaa40256361ac8dd58172c6ecbd8788d2fef3ec0b4a90c474",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37138915328,
+    18871042048
+  ],
+  "memory_before": [
+    68304142336,
+    37034123264,
+    18823589888
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    37032681472,
+    18825961472
+  ],
+  "module": "NormSide22",
+  "output": "306f7ca7d355c18f765f273a417410c190252ec52255e5fa4bef64e1ae993693",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 254234624,
+  "source": "b6b6c923d8b80f6da96f79962df49457bca537a79efb8d6c3520a98439ae87c6"
+}

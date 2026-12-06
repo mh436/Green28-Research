@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 20.532,
+  "key": "ece2bc486b0c89971b678a9d45844cb1d47c0a624303a024d89a932421344eb9",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37089800192,
+    18894905344
+  ],
+  "memory_before": [
+    68304142336,
+    37040443392,
+    18880098304
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    37040390144,
+    18880098304
+  ],
+  "module": "ZeroQGeometry22",
+  "output": "82e180d349dfed0b9b8e40c8916af4d3a7d73351de536ed16d8ac1e8d4d4aef8",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 281346048,
+  "source": "18e13e00188073fe3e7056893d23a6118a0996d9ef990f67da6d120ba1141470"
+}

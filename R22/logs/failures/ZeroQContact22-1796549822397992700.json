@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 20.266,
+  "key": "9f678332fce557a4727c15697f338b7e3d3627e6ee19efc6404c6c66623dce25",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37017169920,
+    18885140480
+  ],
+  "memory_before": [
+    68304142336,
+    36919959552,
+    18892079104
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36860944384,
+    18891632640
+  ],
+  "module": "ZeroQContact22",
+  "output": "5f15ad88430d4f6ac19e80110a8138fe3c1cbb02ee29c0f0cbeaec92947b00ae",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 273928192,
+  "source": "c2012937fbef0522a4fb0a502703e028d42cf8a23a9ada25d14874b44667be21"
+}

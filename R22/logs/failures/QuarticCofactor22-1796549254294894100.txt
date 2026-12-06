@@ -1,0 +1,20 @@
+<R22>\lean\QuarticCofactor22.lean:12:2: error: unsolved goals
+case refine_1
+u : ℝ
+T Q C' x y z w : ℤ
+f : ℤ[X] := C (x + T * y + Q * z + C' * w) + C (-y - T * z - Q * w) * X + C (z + T * w) * X ^ 2 + C (-w) * X ^ 3
+n : ℕ
+hn : 3 < n
+⊢ ((↑x).coeff n + (↑T).coeff n * y + (↑Q).coeff n * z + (↑C').coeff n * w + ((-↑y - ↑T * ↑z - ↑Q * ↑w) * X).coeff n +
+        ((↑z + ↑T * ↑w) * X ^ 2).coeff n +
+      -if n = 3 then w else 0) =
+    0
+<R22>\lean\QuarticCofactor22.lean:15:2: error: unsolved goals
+case refine_2
+u : ℝ
+T Q C' x y z w : ℤ
+f : ℤ[X] := C (x + T * y + Q * z + C' * w) + C (-y - T * z - Q * w) * X + C (z + T * w) * X ^ 2 + C (-w) * X ^ 3
+⊢ (↑x).coeff 3 + (↑T).coeff 3 * y + (↑Q).coeff 3 * z + (↑C').coeff 3 * w +
+        (-(↑y).coeff 2 - (↑T).coeff 2 * z - (↑Q).coeff 2 * w) +
+      ((↑z + ↑T * ↑w) * X ^ 2).coeff 3 =
+    0

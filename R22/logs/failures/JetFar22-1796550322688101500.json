@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.203,
+  "key": "aeb7b1801557793b745c08e0235a63391e3ef978ffc447b0f0531328494b50e9",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37079621632,
+    19142512640
+  ],
+  "memory_before": [
+    68304142336,
+    36917485568,
+    19126706176
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36917403648,
+    19126706176
+  ],
+  "module": "JetFar22",
+  "output": "391349743a248670d394224d50dcfa78150e41c997659511416e62382daafb44",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 272924672,
+  "source": "d48fe928cf92e89946d48817cef99d3b158bdaa32693db9d8d73668eb9ac795a"
+}

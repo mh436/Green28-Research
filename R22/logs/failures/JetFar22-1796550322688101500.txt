@@ -1,0 +1,22 @@
+<R22>\lean\JetFar22.lean:23:2: error: linarith failed to find a contradiction
+case h1.h
+A B : Poly
+t s a : ℕ
+m P D : ℤ[X]
+H : Side A B t s 0 m P D
+at' : a < t
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+tr : m.coeff 3 = -1
+sec : m.coeff 2 = 1
+S : Single A B t
+oa : coeff A a = 1
+f1 : (word m P D 0 t).coeff a = 1
+gap : ∀ i < a, P.coeff i = coeff 1 i
+pa : P.coeff a = 1
+d : ∀ (n : ℕ), (P ^ n * D).coeff a - D.coeff a = ↑n
+base : 1 = (P ^ 4 * D).coeff a
+a✝ : (P ^ 2 * D).coeff a < -1
+⊢ False
+failed

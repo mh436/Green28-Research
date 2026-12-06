@@ -1,0 +1,17 @@
+<R22>\lean\QuarticJet22.lean:22:2: error: dsimp made no progress
+<R22>\lean\QuarticJet22.lean:29:2: error: dsimp made no progress
+<R22>\lean\QuarticJet22.lean:42:2: error: dsimp made no progress
+<R22>\lean\QuarticJet22.lean:58:88: error: unsolved goals
+A B : Poly
+t s : ℕ
+m P D : ℤ[X]
+H : Side A B t s 0 m P D
+tr : m.coeff 3 = -1
+i : ℕ
+it : i < 2 * t
+zero : coeff B i = 0
+m0 : (P ^ 3 * D).coeff i = 0
+eq : 0 = (1 - coeff A t) * ↑(shifted (P ^ 2 * D) t i)
+v : ↑(shifted (P ^ 2 * D) t i) = 0
+n0 : shifted (P ^ 2 * D) t i = 0
+⊢ (if t ≤ i then (P ^ 2 * D).coeff (i - t) else 0) + 0 = 0

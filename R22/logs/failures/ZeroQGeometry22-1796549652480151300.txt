@@ -1,0 +1,4 @@
+<R22>\lean\ZeroQGeometry22.lean:52:7: warning: unused variable `ts`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R22>\lean\ZeroQGeometry22.lean:78:10: warning: unused variable `J`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

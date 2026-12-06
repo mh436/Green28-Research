@@ -1,0 +1,1 @@
+<R22>\lean\QuarticRoot22.lean:64:23: error: unknown identifier 'pow_lt_one₀'

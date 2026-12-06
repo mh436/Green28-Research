@@ -1,0 +1,38 @@
+<R22>\lean\QuarticShape22.lean:46:51: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 5
+  -2 ≤ a ≤ 0
+where
+ a := (minpoly ℤ u).coeff 1
+ b := ↑m.natDegree
+<R22>\lean\QuarticShape22.lean:112:7: error: unexpected token 'prefix'; expected ':=', '|' or term
+<R22>\lean\QuarticShape22.lean:112:2: error: missing cases:
+<R22>\lean\QuarticShape22.lean:86:69: error: unsolved goals
+case intro.intro
+A B : Poly
+t a : ℕ
+S : Single A B t
+short : t < natDegree A - t
+au : a ∈ units A
+ap : a ≠ 0
+least : ∀ i ∈ units A, i ≠ 0 → a ≤ i
+deg : (minpoly ℤ (coeff A t)).natDegree = 4
+P : ZPoly := unitMask A
+m : ℤ[X] := minpoly ℤ (coeff A t)
+s : ℕ := natDegree A - t
+deep : 2 * a ≤ t
+at' : a < t
+hi : IsIntegral ℤ (coeff A t)
+tr : -(minpoly ℤ (coeff A t)).coeff 3 = 1
+sec : (minpoly ℤ (coeff A t)).coeff 2 = 1
+tr' : m.coeff 3 = -1
+D : ℤ[X]
+H : Side A B t s 0 m P D
+td : t < natDegree A
+d : t + s = natDegree A
+strict : s < 2 * t + a
+dp : natDegree P = natDegree A
+⊢ unitMask A = reverse (unitMask A)
+<R22>\lean\QuarticShape22.lean:112:13: error: unexpected token ':='; expected ':'
+<R22>\lean\QuarticShape22.lean:115:16: error: unexpected identifier; expected ':'
+<R22>\lean\QuarticShape22.lean:118:18: error: unexpected token '_'; expected ':'

@@ -1,0 +1,2 @@
+<R22>\lean\TraceOneThird22.lean:31:7: warning: unused variable `ts`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
