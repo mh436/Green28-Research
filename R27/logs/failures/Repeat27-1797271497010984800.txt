@@ -1,0 +1,26 @@
+<R27>\lean\Repeat27.lean:29:24: error: application type mismatch
+  Subset.antisymm (image_mono ?m.1008)
+argument
+  image_mono ?m.1008
+has type
+  Monotone (image ?m.1008) : Prop
+but is expected to have type
+  image (coeff B) ((fracs B).erase t) ⊆ weightValues B : Prop
+<R27>\lean\Repeat27.lean:84:48: error: unknown identifier 'reverse_degree_eq'
+<R27>\lean\Repeat27.lean:91:6: error: unknown identifier 'reverse_degree_eq'
+<R27>\lean\Repeat27.lean:91:6: error: tactic 'rewrite' failed, equality or iff proof expected
+  ?m.9198
+case intro.intro.intro.intro
+A B : Poly
+t : ℕ
+S : Single A B t
+two : (units A).card = 2
+en : 0 < t ∧ t < natDegree A
+ends : units A = {0, natDegree A}
+w : coeff B (2 * t) = 1 - coeff A t * (1 - coeff A t)
+u : coeff B (natDegree A + t) = coeff A t
+small : coeff A t < 1 / 2
+rw' : (reverse B).coeff (2 * (natDegree A - t)) = 1 - coeff A t * (1 - coeff A t)
+ru : (reverse B).coeff ((reverse A).natDegree + (natDegree A - t)) = coeff A t
+right✝ : (reverse A).coeff (natDegree A - t) < 1 / 2
+⊢ (weightValues B).card + 2 ≤ (fracs B).card

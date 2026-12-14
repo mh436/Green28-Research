@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 17.343,
+  "key": "80e136f6d23bb5ea684e3e1759ca57e41533857b4d9a57ad6817974abe94001c",
+  "limit_bytes": 2601938944,
+  "memory_after": [
+    68304142336,
+    28509917184,
+    9967529984
+  ],
+  "memory_before": [
+    68304142336,
+    29987045376,
+    11191873536
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    29987061760,
+    11191873536
+  ],
+  "module": "CellMass27",
+  "output": "c9ec65f6efd819e5003e2e3898194393c7f1c384d65e7ac8aa526e31c3be028c",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 229494784,
+  "source": "fc3b9adcd1d1203e0d05815c86d158a66e0a0e89a74e10fa872bd7deb6c8be19"
+}

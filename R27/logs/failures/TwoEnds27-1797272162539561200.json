@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 12.266,
+  "key": "4708fffb5973da07e4ad36425f389921ed53207903a2748c5d0bccd6846f7468",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    42603790336,
+    39344738304
+  ],
+  "memory_before": [
+    68304142336,
+    42543919104,
+    39295766528
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    42499952640,
+    39489552384
+  ],
+  "module": "TwoEnds27",
+  "output": "d56ce911d70fcf39986b4407252b0cf5e9f9f3408983c859d563de724d7776d8",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 265375744,
+  "source": "fb73910e237ecb1af3734d73d12737c2c391b1b0df9cfe08b2f486136ba3a25f"
+}

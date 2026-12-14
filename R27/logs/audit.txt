@@ -1,0 +1,296 @@
+def Green28R27.TailSize : ℕ → ℕ → Prop :=
+fun r c => r = 5 ∧ 6 ≤ c ∧ c ≤ 10 ∨ r = 6 ∧ 6 ≤ c ∧ c ≤ 8
+def Green28R27.TailClosed : Prop :=
+∀ {r c s : ℕ}, Green28R27.TailSize r c → Green28R16.Grid r c s → s ≤ 18 → False
+Green28R16.reduce_normalized (K : ℕ)
+  (closed :
+    ∀ (U V : Green28.Poly),
+      Green28R06.Normalized U V → (Polynomial.support (U * V)).card ≤ K → ¬Green28.Binary U → ¬Green28.Binary V → False)
+  (F : Green28.Poly) (bits : Green28.Binary F) (cap : (Polynomial.support F).card ≤ K) : Green28.Fair F
+'Green28R16.reduce_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R16.gridOf (A B : Green28.Poly) (c : Green28R06.Normalized A B) (na : ¬Green28.Binary A)
+  (nb : ¬Green28.Binary B) :
+  Green28R16.Grid (Polynomial.support A).card (Polynomial.support B).card (Polynomial.support (A * B)).card
+'Green28R16.gridOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R16.Grid.three_extra {r c s : ℕ} (G : Green28R16.Grid r c s) : r + c + 2 ≤ s
+'Green28R16.Grid.three_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R16.three_by_three {s : ℕ} (G : Green28R16.Grid 3 3 s) : False
+'Green28R16.three_by_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R16.fair_of_support_card_le_sixteen (F : Green28.Poly) (bits : Green28.Binary F)
+  (cap : (Polynomial.support F).card ≤ 16) : Green28.Fair F
+'Green28R16.fair_of_support_card_le_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R17.unique_zero_card.{u_1} {G : Type u_1} [AddCommGroup G] [DecidableEq G] (A B : Finset G) (a0 : 0 ∈ A)
+  (b0 : 0 ∈ B) (unique : ∀ a ∈ A, ∀ b ∈ B, a + b = 0 → b = 0) : A.card + B.card ≤ (A + B).card + 1
+'Green28R17.unique_zero_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R17.Single.first_weight {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) :
+  t ∈ Green28R17.fracs B ∧ Polynomial.coeff B t = 1 - Polynomial.coeff A t ∧ ∀ j ∈ Green28R17.fracs B, t ≤ j
+'Green28R17.Single.first_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R17.Single.last_weight {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) :
+  ∃ y ∈ Green28R17.fracs B, Polynomial.coeff B y = 1 - Polynomial.coeff A t ∧ ∀ j ∈ Green28R17.fracs B, j ≤ y
+'Green28R17.Single.last_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R17.Single.least_unit_contact {A B : Green28.Poly} {t : ℕ} (H : Green28R17.Single A B t) {a : ℕ}
+  (ha : a ∈ Green28R17.units A) (ap : a ≠ 0) (least : ∀ i ∈ Green28R17.units A, i ≠ 0 → a ≤ i) :
+  Polynomial.coeff B a = 0 ∧ Polynomial.coeff B (a + t) = Polynomial.coeff A t
+'Green28R17.Single.least_unit_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R22.near_double {A B : Green28.Poly} {t a : ℕ} (S : Green28R17.Single A B t) (au : a ∈ Green28R17.units A)
+  (ap : a ≠ 0) (least : ∀ i ∈ Green28R17.units A, i ≠ 0 → a ≤ i) (near : t < 2 * a) :
+  Polynomial.coeff B (2 * t) = 1 - Polynomial.coeff A t * (1 - Polynomial.coeff A t) ∧ Polynomial.coeff A t < 1 / 2
+'Green28R22.near_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R26.normalized_ten {A B : Green28.Poly} {t : ℕ} (S : Green28R17.Single A B t) :
+  10 ≤ (Green28R17.weightValues B).card
+'Green28R26.normalized_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R16.Case04x07K18.closed {s : ℕ} (G : Green28R16.Grid 4 7 s) (cap : s ≤ 18) : False
+'Green28R16.Case04x07K18.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R16.Case04x08K18.closed {s : ℕ} (G : Green28R16.Grid 4 8 s) (cap : s ≤ 18) : False
+'Green28R16.Case04x08K18.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R16.Case04x09K18.closed {s : ℕ} (G : Green28R16.Grid 4 9 s) (cap : s ≤ 18) : Green28R27.Mass G → False
+'Green28R16.Case04x09K18.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R16.Case04x10K18.closed {s : ℕ} (G : Green28R16.Grid 4 10 s) (cap : s ≤ 18) : False
+'Green28R16.Case04x10K18.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R16.Case04x11K18.closed {s : ℕ} (G : Green28R16.Grid 4 11 s) (cap : s ≤ 18) : False
+'Green28R16.Case04x11K18.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R16.Case04x12K18.closed {s : ℕ} (G : Green28R16.Grid 4 12 s) (cap : s ≤ 18) : False
+'Green28R16.Case04x12K18.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.ExactPair {r c s : ℕ} (G : Green28R16.Grid r c s) (i j k l : ℕ) : Prop
+'Green28R27.ExactPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.Mass {r c s : ℕ} (G : Green28R16.Grid r c s) : Prop
+'Green28R27.Mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.below_three {A B : Green28.Poly} (H : Green28R06.Normalized A B) {x y u v z w : ℕ} (xu : x ≠ u) (xz : x ≠ z)
+  (uz : u ≠ z) (uv : u + v = x + y) (zw : z + w = x + y) (pos : 0 < Polynomial.coeff A z * Polynomial.coeff B w) :
+  Polynomial.coeff A x * Polynomial.coeff B y + Polynomial.coeff A u * Polynomial.coeff B v < 1
+'Green28R27.below_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.grid_mass {A B : Green28.Poly} (H : Green28R06.Normalized A B) (na : ¬Green28.Binary A)
+  (nb : ¬Green28.Binary B) : Green28R27.Mass (Green28R16.gridOf A B H na nb)
+'Green28R27.grid_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.parallel_cancel {x u y z : ℝ} (hu : 0 < u) (h : x + u * y = 1) (k : x + u * z = 1) : y = z
+'Green28R27.parallel_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.unitsums (A B : Green28.Poly) : Finset ℕ
+'Green28R27.unitsums' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.counted (A B : Green28.Poly) (t : ℕ) : Finset ℕ
+'Green28R27.counted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.counted_size {A B : Green28.Poly} {t : ℕ} (S : Green28R17.Single A B t) :
+  Green28R27.counted A B t ⊆ Polynomial.support (A * B) ∧
+    (Green28R27.counted A B t).card =
+      (Green28R17.units A).card * (Green28R17.units B).card + (Polynomial.support B).card
+'Green28R27.counted_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.extra_unit_entry {A B : Green28.Poly} {t : ℕ} (S : Green28R17.Single A B t) {a : ℕ}
+  (au : a ∈ Green28R17.units A) (nz : a ≠ 0) : a + t ∈ Polynomial.support (A * B) ∧ a + t ∉ Green28R27.counted A B t
+'Green28R27.extra_unit_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.opposite_entry {A B : Green28.Poly} {t : ℕ} (S : Green28R17.Single A B t) :
+  ∃ z ∈ Polynomial.support (A * B), z ∉ Green28R27.counted A B t ∧ Polynomial.coeff B z = 1 - Polynomial.coeff A t
+'Green28R27.opposite_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.two_term_deficit {P : Green28.Poly} (cap : ∀ (i : ℕ), Polynomial.coeff P i ≤ 1)
+  (many : 2 ≤ (Green28R17.fracs P).card) {t i : ℕ} (ht : t ∈ Green28R17.fracs P) (hi : i ∈ Green28R17.fracs P)
+  (low : ∀ k ∈ Green28R17.fracs P, t ≤ k) (high : ∀ k ∈ Green28R17.fracs P, k ≤ i) :
+  Polynomial.eval 1 P + 2 ≤ ↑(Polynomial.support P).card + Polynomial.coeff P t + Polynomial.coeff P i
+'Green28R27.two_term_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.combined_deficit {A B : Green28.Poly} (H : Green28R06.Normalized A B) (a : 2 ≤ (Green28R17.fracs A).card)
+  (b : 2 ≤ (Green28R17.fracs B).card) :
+  Polynomial.eval 1 A + Polynomial.eval 1 B + 2 ≤ ↑(Polynomial.support A).card + ↑(Polynomial.support B).card
+'Green28R27.combined_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.eleven_inputs {A B : Green28.Poly} (H : Green28R06.Normalized A B) (a : 2 ≤ (Green28R17.fracs A).card)
+  (b : 2 ≤ (Green28R17.fracs B).card) : 11 ≤ (Polynomial.support A).card + (Polynomial.support B).card
+'Green28R27.eleven_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.Fold.overlap (D : ℕ) (S : Finset ℕ) : Finset ℕ
+'Green28R27.Fold.overlap' depends on axioms: [propext, Quot.sound]
+Green28R27.Fold.folded_overlap (X Y : Finset ℕ) (D : ℕ) (x0 : 0 ∈ X) (y0 : 0 ∈ Y) (top : D ∈ X) (bx : ∀ a ∈ X, a ≤ D)
+  (by' : ∀ b ∈ Y, b < D) (unique : ∀ a ∈ X, ∀ b ∈ Y, a + b = D → b = 0) :
+  X.card + Y.card + (Green28R27.Fold.overlap D (X + Y)).card ≤ (X + Y).card + 2 ∧ Y ⊆ Green28R27.Fold.overlap D (X + Y)
+'Green28R27.Fold.folded_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.Fold.diameter_bound (X Y : Finset ℕ) (D : ℕ) (x0 : 0 ∈ X) (y0 : 0 ∈ Y) (top : D ∈ X) (bx : ∀ a ∈ X, a ≤ D)
+  (by' : ∀ b ∈ Y, b < D) (unique : ∀ a ∈ X, ∀ b ∈ Y, a + b = D → b = 0) :
+  X.card + 2 * Y.card ≤ (X + Y).card + 2 ∧
+    (X.card + 2 * Y.card = (X + Y).card + 2 → Green28R27.Fold.overlap D (X + Y) = Y)
+'Green28R27.Fold.diameter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.Fold.normalized_diameter {A B : Green28.Poly} (H : Green28R06.Normalized A B)
+  (lt : Polynomial.natDegree B < Polynomial.natDegree A) :
+  (Polynomial.support A).card + 2 * (Polynomial.support B).card ≤ (Polynomial.support (A * B)).card + 2
+'Green28R27.Fold.normalized_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.mass_3_11_3137 {s : ℕ} (G : Green28R16.Grid 3 11 s) (H : Green28R27.Mass G)
+  (v0 : G.x 0 + G.y 1 = G.x 1 + G.y 0) (v1 : G.x 0 + G.y 3 = G.x 2 + G.y 1) (v2 : ¬G.x 0 + G.y 3 = G.x 1 + G.y 0)
+  (v3 : ¬G.x 0 + G.y 3 = G.x 1 + G.y 1) (v4 : ¬G.x 0 + G.y 3 = G.x 1 + G.y 2) (v5 : G.x 0 + G.y 9 = G.x 2 + G.y 6)
+  (v6 : ¬G.x 1 + G.y 7 = G.x 2 + G.y 6) (v7 : ¬G.x 1 + G.y 8 = G.x 2 + G.y 6) (v8 : ¬G.x 1 + G.y 9 = G.x 2 + G.y 6)
+  (v9 : ¬G.x 1 + G.y 10 = G.x 2 + G.y 6) (v10 : G.x 1 + G.y 10 = G.x 2 + G.y 9) (v11 : G.x 0 + G.y 8 = G.x 1 + G.y 6)
+  (v12 : ¬G.x 0 + G.y 8 = G.x 2 + G.y 0) (v13 : ¬G.x 0 + G.y 8 = G.x 2 + G.y 1) (v14 : ¬G.x 0 + G.y 8 = G.x 2 + G.y 2)
+  (v15 : ¬G.x 0 + G.y 8 = G.x 2 + G.y 3) (v16 : ¬G.x 0 + G.y 8 = G.x 2 + G.y 4) (v17 : ¬G.x 0 + G.y 8 = G.x 2 + G.y 5)
+  (v18 : ¬G.x 0 + G.y 8 = G.x 2 + G.y 6) (v19 : ¬G.x 0 + G.y 8 = G.x 2 + G.y 7) (v20 : G.x 1 + G.y 9 = G.x 2 + G.y 8)
+  (v21 : ¬G.x 0 + G.y 9 = G.x 2 + G.y 8) (v22 : ¬G.x 0 + G.y 10 = G.x 2 + G.y 8) (v23 : G.x 0 + G.y 2 = G.x 1 + G.y 1)
+  (v24 : ¬G.x 0 + G.y 2 = G.x 2 + G.y 0) (v25 : ¬G.x 0 + G.y 2 = G.x 2 + G.y 1) (v26 : G.x 1 + G.y 3 = G.x 2 + G.y 2)
+  (v27 : G.x 0 + G.y 5 = G.x 2 + G.y 2) : False
+'Green28R27.mass_3_11_3137' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.mass_3_11_3138 {s : ℕ} (G : Green28R16.Grid 3 11 s) (H : Green28R27.Mass G)
+  (v0 : G.x 1 + G.y 10 = G.x 2 + G.y 9) (v1 : G.x 0 + G.y 9 = G.x 2 + G.y 7) (v2 : ¬G.x 1 + G.y 8 = G.x 2 + G.y 7)
+  (v3 : ¬G.x 1 + G.y 9 = G.x 2 + G.y 7) (v4 : ¬G.x 1 + G.y 10 = G.x 2 + G.y 7) (v5 : G.x 0 + G.y 4 = G.x 2 + G.y 1)
+  (v6 : ¬G.x 0 + G.y 4 = G.x 1 + G.y 0) (v7 : ¬G.x 0 + G.y 4 = G.x 1 + G.y 1) (v8 : ¬G.x 0 + G.y 4 = G.x 1 + G.y 2)
+  (v9 : ¬G.x 0 + G.y 4 = G.x 1 + G.y 3) (v10 : G.x 0 + G.y 1 = G.x 1 + G.y 0) (v11 : G.x 1 + G.y 4 = G.x 2 + G.y 2)
+  (v12 : ¬G.x 0 + G.y 3 = G.x 2 + G.y 2) (v13 : ¬G.x 0 + G.y 4 = G.x 2 + G.y 2) (v14 : ¬G.x 0 + G.y 5 = G.x 2 + G.y 2)
+  (v15 : ¬G.x 0 + G.y 6 = G.x 2 + G.y 2) (v16 : ¬G.x 0 + G.y 7 = G.x 2 + G.y 2) (v17 : ¬G.x 0 + G.y 8 = G.x 2 + G.y 2)
+  (v18 : ¬G.x 0 + G.y 9 = G.x 2 + G.y 2) (v19 : ¬G.x 0 + G.y 10 = G.x 2 + G.y 2) (v20 : G.x 0 + G.y 2 = G.x 1 + G.y 1)
+  (v21 : ¬G.x 0 + G.y 2 = G.x 2 + G.y 0) (v22 : ¬G.x 0 + G.y 2 = G.x 2 + G.y 1) (v23 : G.x 1 + G.y 9 = G.x 2 + G.y 8)
+  (v24 : ¬G.x 0 + G.y 9 = G.x 2 + G.y 8) (v25 : ¬G.x 0 + G.y 10 = G.x 2 + G.y 8) (v26 : G.x 0 + G.y 8 = G.x 1 + G.y 7)
+  (v27 : G.x 0 + G.y 8 = G.x 2 + G.y 5) : False
+'Green28R27.mass_3_11_3138' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.mass_4_8_5220 {s : ℕ} (G : Green28R16.Grid 4 8 s) (v0 : G.a 3 = 1) (v1 : G.b 7 = 1) (v2 : ¬G.a 2 = 1)
+  (v3 : ¬G.b 6 = 1) (v4 : G.x 1 + G.y 7 = G.x 3 + G.y 5) (v5 : G.x 1 + G.y 6 = G.x 2 + G.y 5)
+  (v6 : ¬G.x 1 + G.y 7 = G.x 2 + G.y 0) (v7 : ¬G.x 1 + G.y 7 = G.x 2 + G.y 1) (v8 : ¬G.x 1 + G.y 7 = G.x 2 + G.y 2)
+  (v9 : ¬G.x 1 + G.y 7 = G.x 2 + G.y 3) (v10 : ¬G.x 1 + G.y 7 = G.x 2 + G.y 4) (v11 : ¬G.x 1 + G.y 7 = G.x 2 + G.y 5)
+  (v12 : ¬G.x 1 + G.y 7 = G.x 2 + G.y 6) (_v13 : ¬G.x 1 + G.y 7 = G.x 3 + G.y 0) (_v14 : ¬G.x 1 + G.y 7 = G.x 3 + G.y 1)
+  (_v15 : ¬G.x 1 + G.y 7 = G.x 3 + G.y 2) (_v16 : ¬G.x 1 + G.y 7 = G.x 3 + G.y 3)
+  (_v17 : ¬G.x 1 + G.y 7 = G.x 3 + G.y 4) (_v18 : ¬G.x 1 + G.y 7 = G.x 3 + G.y 6) (v19 : ¬G.x 0 + G.y 7 = G.x 1 + G.y 6)
+  (_v20 : ¬G.x 1 + G.y 6 = G.x 2 + G.y 0) (_v21 : ¬G.x 1 + G.y 6 = G.x 2 + G.y 1)
+  (_v22 : ¬G.x 1 + G.y 6 = G.x 2 + G.y 2) (_v23 : ¬G.x 1 + G.y 6 = G.x 2 + G.y 3)
+  (_v24 : ¬G.x 1 + G.y 6 = G.x 2 + G.y 4) (v25 : ¬G.x 1 + G.y 6 = G.x 3 + G.y 0) (v26 : ¬G.x 1 + G.y 6 = G.x 3 + G.y 1)
+  (v27 : ¬G.x 1 + G.y 6 = G.x 3 + G.y 2) (v28 : ¬G.x 1 + G.y 6 = G.x 3 + G.y 3) (v29 : ¬G.x 1 + G.y 6 = G.x 3 + G.y 4)
+  (v30 : ¬G.x 1 + G.y 6 = G.x 3 + G.y 5) : False
+'Green28R27.mass_4_8_5220' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.mass_4_8_5244 {s : ℕ} (G : Green28R16.Grid 4 8 s) (v0 : G.a 0 = 1) (v1 : G.b 0 = 1) (v2 : ¬G.a 2 = 1)
+  (v3 : ¬G.b 2 = 1) (v4 : G.x 0 + G.y 1 = G.x 1 + G.y 0) (v5 : G.x 1 + G.y 2 = G.x 2 + G.y 1)
+  (_v6 : ¬G.x 0 + G.y 2 = G.x 1 + G.y 0) (_v7 : ¬G.x 0 + G.y 3 = G.x 1 + G.y 0) (_v8 : ¬G.x 0 + G.y 4 = G.x 1 + G.y 0)
+  (_v9 : ¬G.x 0 + G.y 5 = G.x 1 + G.y 0) (_v10 : ¬G.x 0 + G.y 6 = G.x 1 + G.y 0) (_v11 : ¬G.x 0 + G.y 7 = G.x 1 + G.y 0)
+  (v12 : ¬G.x 0 + G.y 3 = G.x 1 + G.y 2) (v13 : ¬G.x 0 + G.y 4 = G.x 1 + G.y 2) (v14 : ¬G.x 0 + G.y 5 = G.x 1 + G.y 2)
+  (v15 : ¬G.x 0 + G.y 6 = G.x 1 + G.y 2) (v16 : ¬G.x 0 + G.y 7 = G.x 1 + G.y 2) (_v17 : ¬G.x 1 + G.y 2 = G.x 2 + G.y 0)
+  (v18 : ¬G.x 1 + G.y 2 = G.x 3 + G.y 0) (v19 : ¬G.x 1 + G.y 2 = G.x 3 + G.y 1) : False
+'Green28R27.mass_4_8_5244' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.mass_4_8_5443 {s : ℕ} (G : Green28R16.Grid 4 8 s) (v0 : G.a 3 = 1) (v1 : G.b 7 = 1) (v2 : ¬G.a 1 = 1)
+  (v3 : ¬G.b 4 = 1) (v4 : G.x 2 + G.y 7 = G.x 3 + G.y 6) (v5 : G.x 1 + G.y 6 = G.x 2 + G.y 4)
+  (_v6 : ¬G.x 2 + G.y 7 = G.x 3 + G.y 0) (_v7 : ¬G.x 2 + G.y 7 = G.x 3 + G.y 1) (_v8 : ¬G.x 2 + G.y 7 = G.x 3 + G.y 2)
+  (_v9 : ¬G.x 2 + G.y 7 = G.x 3 + G.y 3) (_v10 : ¬G.x 2 + G.y 7 = G.x 3 + G.y 4) (_v11 : ¬G.x 2 + G.y 7 = G.x 3 + G.y 5)
+  (v12 : ¬G.x 0 + G.y 5 = G.x 2 + G.y 4) (v13 : ¬G.x 0 + G.y 6 = G.x 2 + G.y 4) (v14 : ¬G.x 0 + G.y 7 = G.x 2 + G.y 4)
+  (_v15 : ¬G.x 1 + G.y 5 = G.x 2 + G.y 4) (_v16 : ¬G.x 1 + G.y 7 = G.x 2 + G.y 4) (v17 : ¬G.x 2 + G.y 4 = G.x 3 + G.y 0)
+  (v18 : ¬G.x 2 + G.y 4 = G.x 3 + G.y 1) (v19 : ¬G.x 2 + G.y 4 = G.x 3 + G.y 2) (v20 : ¬G.x 2 + G.y 4 = G.x 3 + G.y 3) :
+  False
+'Green28R27.mass_4_8_5443' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.mass_4_8_5554 {s : ℕ} (G : Green28R16.Grid 4 8 s) (v0 : G.a 0 = 1) (v1 : G.b 0 = 1) (v2 : ¬G.a 2 = 1)
+  (v3 : ¬G.b 3 = 1) (v4 : G.x 0 + G.y 1 = G.x 1 + G.y 0) (v5 : G.x 1 + G.y 3 = G.x 2 + G.y 1)
+  (_v6 : ¬G.x 0 + G.y 2 = G.x 1 + G.y 0) (_v7 : ¬G.x 0 + G.y 3 = G.x 1 + G.y 0) (_v8 : ¬G.x 0 + G.y 4 = G.x 1 + G.y 0)
+  (_v9 : ¬G.x 0 + G.y 5 = G.x 1 + G.y 0) (_v10 : ¬G.x 0 + G.y 6 = G.x 1 + G.y 0) (_v11 : ¬G.x 0 + G.y 7 = G.x 1 + G.y 0)
+  (v12 : ¬G.x 0 + G.y 4 = G.x 1 + G.y 3) (v13 : ¬G.x 0 + G.y 5 = G.x 1 + G.y 3) (v14 : ¬G.x 0 + G.y 6 = G.x 1 + G.y 3)
+  (v15 : ¬G.x 0 + G.y 7 = G.x 1 + G.y 3) (_v16 : ¬G.x 1 + G.y 3 = G.x 2 + G.y 0) (_v17 : ¬G.x 1 + G.y 3 = G.x 2 + G.y 2)
+  (v18 : ¬G.x 1 + G.y 3 = G.x 3 + G.y 0) (v19 : ¬G.x 1 + G.y 3 = G.x 3 + G.y 1) (v20 : ¬G.x 1 + G.y 3 = G.x 3 + G.y 2) :
+  False
+'Green28R27.mass_4_8_5554' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.mass_4_9_5081 {s : ℕ} (G : Green28R16.Grid 4 9 s) (H : Green28R27.Mass G)
+  (v0 : G.x 0 + G.y 5 = G.x 2 + G.y 3) (v1 : ¬G.x 0 + G.y 5 = G.x 1 + G.y 0) (v2 : ¬G.x 0 + G.y 5 = G.x 1 + G.y 1)
+  (v3 : ¬G.x 0 + G.y 5 = G.x 1 + G.y 2) (v4 : ¬G.x 0 + G.y 5 = G.x 1 + G.y 3) (v5 : ¬G.x 0 + G.y 5 = G.x 1 + G.y 4)
+  (v6 : ¬G.x 0 + G.y 5 = G.x 3 + G.y 0) (v7 : ¬G.x 0 + G.y 5 = G.x 3 + G.y 1) (v8 : ¬G.x 0 + G.y 5 = G.x 3 + G.y 2)
+  (v9 : ¬G.x 0 + G.y 5 = G.x 3 + G.y 3) (v10 : ¬G.x 0 + G.y 5 = G.x 3 + G.y 4) (v11 : G.x 2 + G.y 7 = G.x 3 + G.y 5)
+  (v12 : ¬G.x 0 + G.y 6 = G.x 3 + G.y 5) (v13 : ¬G.x 0 + G.y 7 = G.x 3 + G.y 5) (v14 : ¬G.x 0 + G.y 8 = G.x 3 + G.y 5)
+  (v15 : ¬G.x 1 + G.y 6 = G.x 3 + G.y 5) (v16 : ¬G.x 1 + G.y 7 = G.x 3 + G.y 5) (v17 : ¬G.x 1 + G.y 8 = G.x 3 + G.y 5)
+  (v18 : G.x 2 + G.y 8 = G.x 3 + G.y 7) (v19 : G.x 0 + G.y 3 = G.x 2 + G.y 0) (v20 : G.x 1 + G.y 2 = G.x 2 + G.y 0) :
+  False
+'Green28R27.mass_4_9_5081' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.mass_4_9_5082 {s : ℕ} (G : Green28R16.Grid 4 9 s) (H : Green28R27.Mass G)
+  (v0 : G.x 1 + G.y 5 = G.x 3 + G.y 3) (v1 : ¬G.x 0 + G.y 4 = G.x 3 + G.y 3) (v2 : ¬G.x 0 + G.y 5 = G.x 3 + G.y 3)
+  (v3 : ¬G.x 0 + G.y 6 = G.x 3 + G.y 3) (v4 : ¬G.x 0 + G.y 7 = G.x 3 + G.y 3) (v5 : ¬G.x 0 + G.y 8 = G.x 3 + G.y 3)
+  (v6 : ¬G.x 2 + G.y 4 = G.x 3 + G.y 3) (v7 : ¬G.x 2 + G.y 5 = G.x 3 + G.y 3) (v8 : ¬G.x 2 + G.y 6 = G.x 3 + G.y 3)
+  (v9 : ¬G.x 2 + G.y 7 = G.x 3 + G.y 3) (v10 : ¬G.x 2 + G.y 8 = G.x 3 + G.y 3) (v11 : G.x 0 + G.y 3 = G.x 1 + G.y 1)
+  (v12 : ¬G.x 0 + G.y 3 = G.x 2 + G.y 0) (v13 : ¬G.x 0 + G.y 3 = G.x 2 + G.y 1) (v14 : ¬G.x 0 + G.y 3 = G.x 2 + G.y 2)
+  (v15 : ¬G.x 0 + G.y 3 = G.x 3 + G.y 0) (v16 : ¬G.x 0 + G.y 3 = G.x 3 + G.y 1) (v17 : ¬G.x 0 + G.y 3 = G.x 3 + G.y 2)
+  (v18 : G.x 0 + G.y 1 = G.x 1 + G.y 0) (v19 : G.x 1 + G.y 8 = G.x 3 + G.y 5) (v20 : G.x 1 + G.y 8 = G.x 2 + G.y 6) :
+  False
+'Green28R27.mass_4_9_5082' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.mass_5_6_5499 {s : ℕ} (G : Green28R16.Grid 5 6 s) (v0 : G.a 4 = 1) (v1 : G.b 5 = 1) (v2 : ¬G.a 3 = 1)
+  (v3 : ¬G.b 4 = 1) (v4 : G.x 1 + G.y 5 = G.x 4 + G.y 2) (v5 : G.x 1 + G.y 4 = G.x 3 + G.y 2)
+  (v6 : ¬G.x 1 + G.y 5 = G.x 2 + G.y 0) (v7 : ¬G.x 1 + G.y 5 = G.x 2 + G.y 1) (v8 : ¬G.x 1 + G.y 5 = G.x 2 + G.y 2)
+  (v9 : ¬G.x 1 + G.y 5 = G.x 2 + G.y 3) (v10 : ¬G.x 1 + G.y 5 = G.x 2 + G.y 4) (v11 : ¬G.x 1 + G.y 5 = G.x 3 + G.y 0)
+  (v12 : ¬G.x 1 + G.y 5 = G.x 3 + G.y 1) (v13 : ¬G.x 1 + G.y 5 = G.x 3 + G.y 2) (v14 : ¬G.x 1 + G.y 5 = G.x 3 + G.y 3)
+  (v15 : ¬G.x 1 + G.y 5 = G.x 3 + G.y 4) (_v16 : ¬G.x 1 + G.y 5 = G.x 4 + G.y 0) (_v17 : ¬G.x 1 + G.y 5 = G.x 4 + G.y 1)
+  (_v18 : ¬G.x 1 + G.y 5 = G.x 4 + G.y 3) (_v19 : ¬G.x 1 + G.y 5 = G.x 4 + G.y 4) (v20 : ¬G.x 0 + G.y 5 = G.x 1 + G.y 4)
+  (v21 : ¬G.x 1 + G.y 4 = G.x 2 + G.y 0) (v22 : ¬G.x 1 + G.y 4 = G.x 2 + G.y 1) (v23 : ¬G.x 1 + G.y 4 = G.x 2 + G.y 2)
+  (v24 : ¬G.x 1 + G.y 4 = G.x 2 + G.y 3) (_v25 : ¬G.x 1 + G.y 4 = G.x 3 + G.y 0) (_v26 : ¬G.x 1 + G.y 4 = G.x 3 + G.y 1)
+  (_v27 : ¬G.x 1 + G.y 4 = G.x 3 + G.y 3) (v28 : ¬G.x 1 + G.y 4 = G.x 4 + G.y 0) (v29 : ¬G.x 1 + G.y 4 = G.x 4 + G.y 1)
+  (v30 : ¬G.x 1 + G.y 4 = G.x 4 + G.y 2) (v31 : ¬G.x 1 + G.y 4 = G.x 4 + G.y 3) : False
+'Green28R27.mass_5_6_5499' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.mass_5_6_5634 {s : ℕ} (G : Green28R16.Grid 5 6 s) (v0 : G.a 0 = 1) (v1 : G.b 0 = 1) (v2 : ¬G.a 2 = 1)
+  (v3 : ¬G.b 2 = 1) (v4 : G.x 0 + G.y 1 = G.x 1 + G.y 0) (v5 : G.x 1 + G.y 2 = G.x 2 + G.y 1)
+  (_v6 : ¬G.x 0 + G.y 2 = G.x 1 + G.y 0) (_v7 : ¬G.x 0 + G.y 3 = G.x 1 + G.y 0) (_v8 : ¬G.x 0 + G.y 4 = G.x 1 + G.y 0)
+  (_v9 : ¬G.x 0 + G.y 5 = G.x 1 + G.y 0) (v10 : ¬G.x 0 + G.y 3 = G.x 1 + G.y 2) (v11 : ¬G.x 0 + G.y 4 = G.x 1 + G.y 2)
+  (v12 : ¬G.x 0 + G.y 5 = G.x 1 + G.y 2) (_v13 : ¬G.x 1 + G.y 2 = G.x 2 + G.y 0) (v14 : ¬G.x 1 + G.y 2 = G.x 3 + G.y 0)
+  (v15 : ¬G.x 1 + G.y 2 = G.x 3 + G.y 1) (v16 : ¬G.x 1 + G.y 2 = G.x 4 + G.y 0) (v17 : ¬G.x 1 + G.y 2 = G.x 4 + G.y 1) :
+  False
+'Green28R27.mass_5_6_5634' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.mass_5_7_7588 {s : ℕ} (G : Green28R16.Grid 5 7 s) (v0 : G.a 0 = 1) (v1 : G.b 0 = 1) (v2 : ¬G.a 2 = 1)
+  (v3 : ¬G.b 2 = 1) (v4 : G.x 0 + G.y 1 = G.x 1 + G.y 0) (v5 : G.x 1 + G.y 2 = G.x 2 + G.y 1)
+  (_v6 : ¬G.x 0 + G.y 2 = G.x 1 + G.y 0) (_v7 : ¬G.x 0 + G.y 3 = G.x 1 + G.y 0) (_v8 : ¬G.x 0 + G.y 4 = G.x 1 + G.y 0)
+  (_v9 : ¬G.x 0 + G.y 5 = G.x 1 + G.y 0) (_v10 : ¬G.x 0 + G.y 6 = G.x 1 + G.y 0) (v11 : ¬G.x 0 + G.y 3 = G.x 1 + G.y 2)
+  (v12 : ¬G.x 0 + G.y 4 = G.x 1 + G.y 2) (v13 : ¬G.x 0 + G.y 5 = G.x 1 + G.y 2) (v14 : ¬G.x 0 + G.y 6 = G.x 1 + G.y 2)
+  (_v15 : ¬G.x 1 + G.y 2 = G.x 2 + G.y 0) (v16 : ¬G.x 1 + G.y 2 = G.x 3 + G.y 0) (v17 : ¬G.x 1 + G.y 2 = G.x 3 + G.y 1)
+  (v18 : ¬G.x 1 + G.y 2 = G.x 4 + G.y 0) (v19 : ¬G.x 1 + G.y 2 = G.x 4 + G.y 1) : False
+'Green28R27.mass_5_7_7588' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.TailSize (r c : ℕ) : Prop
+'Green28R27.TailSize' does not depend on any axioms
+Green28R27.ordered_tail {A B : Green28.Poly} (H : Green28R06.Normalized A B)
+  (size : (Polynomial.support (A * B)).card ≤ 18) (na : ¬Green28.Binary A) (nb : ¬Green28.Binary B)
+  (order : (Polynomial.support A).card ≤ (Polynomial.support B).card) :
+  Green28R27.TailSize (Polynomial.support A).card (Polynomial.support B).card
+'Green28R27.ordered_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.TailClosed : Prop
+'Green28R27.TailClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.fair_of_eight_sectors (tail : Green28R27.TailClosed) (F : Green28.Poly) (bits : Green28.Binary F)
+  (size : (Polynomial.support F).card ≤ 18) : Green28.Fair F
+'Green28R27.fair_of_eight_sectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.split_card (P : Green28.Poly) :
+  (Polynomial.support P).card = (Green28R17.units P).card + (Green28R17.fracs P).card
+'Green28R27.split_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.spare_position {A B : Green28.Poly} {t : ℕ} (S : Green28R17.Single A B t) :
+  Finset.image (Polynomial.coeff B) ((Green28R17.fracs B).erase t) = Green28R17.weightValues B
+'Green28R27.spare_position' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.extra_position {A B : Green28.Poly} {t : ℕ} (S : Green28R17.Single A B t) :
+  (Green28R17.weightValues B).card + 1 ≤ (Green28R17.fracs B).card
+'Green28R27.extra_position' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.two_positions {A B : Green28.Poly} {t : ℕ} (S : Green28R17.Single A B t)
+  (least : ∀ i ∈ Green28R17.units A, i ≠ 0 → Polynomial.natDegree A ≤ i) :
+  Polynomial.coeff B (2 * t) = 1 - Polynomial.coeff A t * (1 - Polynomial.coeff A t) ∧
+    Polynomial.coeff B (Polynomial.natDegree A + t) = Polynomial.coeff A t ∧ Polynomial.coeff A t < 1 / 2
+'Green28R27.two_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.trinomial_repeats {A B : Green28.Poly} {t : ℕ} (S : Green28R17.Single A B t)
+  (two : (Green28R17.units A).card = 2) : (Green28R17.weightValues B).card + 2 ≤ (Green28R17.fracs B).card
+'Green28R27.trinomial_repeats' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.normalized_single_bound {A B : Green28.Poly} {t : ℕ} (S : Green28R17.Single A B t) :
+  (Green28R17.weightValues B).card + 9 ≤ (Polynomial.support (A * B)).card
+'Green28R27.normalized_single_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.single_support_bound {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (one : (Green28R17.fracs A).card = 1) :
+  max 19 ((Green28R17.weightValues B).card + 9) ≤ (Polynomial.support (A * B)).card
+'Green28R27.single_support_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.multi_fraction {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (size : (Polynomial.support (A * B)).card ≤ 18) (bad : ¬Green28.Binary A) : 2 ≤ (Green28R17.fracs A).card
+'Green28R27.multi_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.four_rows {c s : ℕ} (G : Green28R16.Grid 4 c s) (M : Green28R27.Mass G) (low : 7 ≤ c) (cap : s ≤ 18) : False
+'Green28R27.four_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.normalized_five_rows {A B : Green28.Poly} (H : Green28R06.Normalized A B)
+  (size : (Polynomial.support (A * B)).card ≤ 18) (na : ¬Green28.Binary A) (nb : ¬Green28.Binary B) :
+  5 ≤ (Polynomial.support A).card
+'Green28R27.normalized_five_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.binary_pair_of_four {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (size : (Polynomial.support (A * B)).card ≤ 18)
+  (small : (Polynomial.support A).card ≤ 4 ∨ (Polynomial.support B).card ≤ 4) : Green28.Binary A ∧ Green28.Binary B
+'Green28R27.binary_pair_of_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.extra_contacts {A B : Green28.Poly} {t : ℕ} (S : Green28R17.Single A B t) :
+  ((Green28R17.units A).card * (Green28R17.units B).card + (Polynomial.support B).card +
+      if (Green28R17.units A).card = 2 then 2 else 1) ≤
+    (Polynomial.support (A * B)).card
+'Green28R27.extra_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.normalized_twenty {A B : Green28.Poly} {t : ℕ} (S : Green28R17.Single A B t) :
+  max 20 ((Green28R17.weightValues B).card + 10) ≤ (Polynomial.support (A * B)).card
+'Green28R27.normalized_twenty' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.single_at_least_twenty {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (one : (Green28R17.fracs A).card = 1) :
+  max 20 ((Green28R17.weightValues B).card + 10) ≤ (Polynomial.support (A * B)).card
+'Green28R27.single_at_least_twenty' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.first_deficit {A B : Green28.Poly} (H : Green28R06.Normalized A B) (ne : (Green28R17.fracs A).Nonempty) :
+  ∃ t ∈ Green28R17.fracs A,
+    t ∈ Green28R17.fracs B ∧
+      Polynomial.coeff A t + Polynomial.coeff B t = 1 ∧
+        (∀ i ∈ Green28R17.fracs A, t ≤ i) ∧ ∀ i ∈ Green28R17.fracs B, t ≤ i
+'Green28R27.first_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.last_deficit {A B : Green28.Poly} (H : Green28R06.Normalized A B) (ne : (Green28R17.fracs A).Nonempty) :
+  ∃ i ∈ Green28R17.fracs A,
+    ∃ j ∈ Green28R17.fracs B,
+      Polynomial.coeff A i + Polynomial.coeff B j = 1 ∧
+        (∀ k ∈ Green28R17.fracs A, k ≤ i) ∧ ∀ k ∈ Green28R17.fracs B, k ≤ j
+'Green28R27.last_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]

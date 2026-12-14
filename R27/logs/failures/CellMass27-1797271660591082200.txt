@@ -1,0 +1,2 @@
+<R27>\lean\CellMass27.lean:37:78: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`

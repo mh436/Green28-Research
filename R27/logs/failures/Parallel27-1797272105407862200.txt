@@ -1,0 +1,104 @@
+<R27>\lean\Parallel27.lean:183:5: warning: unused variable `v13`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:184:5: warning: unused variable `v14`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:185:5: warning: unused variable `v15`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:186:5: warning: unused variable `v16`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:187:5: warning: unused variable `v17`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:188:5: warning: unused variable `v18`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:190:5: warning: unused variable `v20`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:191:5: warning: unused variable `v21`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:192:5: warning: unused variable `v22`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:193:5: warning: unused variable `v23`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:194:5: warning: unused variable `v24`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:222:5: warning: unused variable `v6`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:223:5: warning: unused variable `v7`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:224:5: warning: unused variable `v8`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:225:5: warning: unused variable `v9`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:226:5: warning: unused variable `v10`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:227:5: warning: unused variable `v11`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:233:5: warning: unused variable `v17`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:257:5: warning: unused variable `v6`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:258:5: warning: unused variable `v7`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:259:5: warning: unused variable `v8`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:260:5: warning: unused variable `v9`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:261:5: warning: unused variable `v10`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:262:5: warning: unused variable `v11`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:266:5: warning: unused variable `v15`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:267:5: warning: unused variable `v16`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:293:5: warning: unused variable `v6`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:294:5: warning: unused variable `v7`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:295:5: warning: unused variable `v8`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:296:5: warning: unused variable `v9`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:297:5: warning: unused variable `v10`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:298:5: warning: unused variable `v11`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:303:5: warning: unused variable `v16`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:304:5: warning: unused variable `v17`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:441:5: warning: unused variable `v16`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:442:5: warning: unused variable `v17`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:443:5: warning: unused variable `v18`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:444:5: warning: unused variable `v19`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:450:5: warning: unused variable `v25`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:451:5: warning: unused variable `v26`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:452:5: warning: unused variable `v27`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:480:5: warning: unused variable `v6`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:481:5: warning: unused variable `v7`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:482:5: warning: unused variable `v8`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:483:5: warning: unused variable `v9`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:487:5: warning: unused variable `v13`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:515:5: warning: unused variable `v6`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:516:5: warning: unused variable `v7`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:517:5: warning: unused variable `v8`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:518:5: warning: unused variable `v9`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:519:5: warning: unused variable `v10`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R27>\lean\Parallel27.lean:524:5: warning: unused variable `v15`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 12.063,
+  "key": "b97e072701b43e3a6de70befbeb31d83ab4c00fb2c5d83488d6dc2b885bf4131",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    42587770880,
+    39396864000
+  ],
+  "memory_before": [
+    68304142336,
+    42598522880,
+    39555280896
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    42598469632,
+    39555280896
+  ],
+  "module": "Parallel27",
+  "output": "1a24a6d011de831f6068afae956c1585936feec2c354679067bc24688edb8e0b",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 265375744,
+  "source": "53c607d21a603240817e8cebac58ab451f0a9403f06ebe76e1e2d9d444335858"
+}

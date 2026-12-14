@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 89.172,
+  "key": "f60258aa70488f2c5f2065d1327d51ba6c6826935eaa0c195a0fc08bb5b57003",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    42316070912,
+    39049838592
+  ],
+  "memory_before": [
+    68304142336,
+    39987970048,
+    31211704320
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    41559425024,
+    32282443776
+  ],
+  "module": "AuditR27",
+  "output": "00d35f11e919fce4129b9638b92faa9fa385ba8fc73d06bfa71116a35a73a87e",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 292040704,
+  "source": "9787c1f5a091ca6f3f2af299de304e611519b5bf0e957b8deeba9b92a399b59e"
+}

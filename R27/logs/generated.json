@@ -1,0 +1,72 @@
+{
+  "Case04x07K18": {
+    "bytes": 4566344,
+    "sector": "04-07",
+    "source": "4b10ab71b2b4a0eab201d31389e4c8d14e962a38310c1738f83cbc28cbcd31cc"
+  },
+  "Case04x07K18Set0": {
+    "bytes": 973147,
+    "sector": "04-07",
+    "source": "be636b55148e2f89d5a23efcfbf9227cffc2ef8191c5711a0fcc0d8025ba5885"
+  },
+  "Case04x08K18": {
+    "bytes": 6226395,
+    "sector": "04-08",
+    "source": "ca8ac3432a7eedc5198cf5eedc98d5f401f1fe6f5e5ce45ce737c5fa3ec4b4fc"
+  },
+  "Case04x08K18Set0": {
+    "bytes": 1477795,
+    "sector": "04-08",
+    "source": "a15cbb045bed45bf85b6dac6eb65d76cc6e10089fad1a2132c316f554b144f3a"
+  },
+  "Case04x08K18Set1": {
+    "bytes": 6479549,
+    "sector": "04-08",
+    "source": "f74a106f3ed407934664d2e36541c5db6189eab5f6a3d9341df1c48070536226"
+  },
+  "Case04x08K18Set2": {
+    "bytes": 7865657,
+    "sector": "04-08",
+    "source": "a26b4114cd96b855104e8144ac06dfff2b35b4b9a59487cc2ad0053ec483be46"
+  },
+  "Case04x08K18Set3": {
+    "bytes": 8546397,
+    "sector": "04-08",
+    "source": "7bad02c8ef28a8c2cc6a14166b1ec76a06ce18dcd146018ecc7dcd10e05cb660"
+  },
+  "Case04x09K18": {
+    "bytes": 8628058,
+    "sector": "04-09",
+    "source": "6b55fe5f796bc4a6e0b455f1e0634d5f4d75d13680e16157e23dd559ffd8b9b4"
+  },
+  "Case04x09K18Set0": {
+    "bytes": 1379261,
+    "sector": "04-09",
+    "source": "b5c64433a5cb803cad97d7d549c255b2135f99a9048946edc106a74b750c4437"
+  },
+  "Case04x09K18Set1": {
+    "bytes": 7774140,
+    "sector": "04-09",
+    "source": "db726667aa4492caf2e5b1832ee07a13598d10f2f567826a0b6dd4b87a581899"
+  },
+  "Case04x10K18": {
+    "bytes": 2513740,
+    "sector": "04-10",
+    "source": "ffcfd1660eca17709ada48fd622e8e24ba3a34d694242d47acddf9d7b8cd85aa"
+  },
+  "Case04x10K18Set0": {
+    "bytes": 821754,
+    "sector": "04-10",
+    "source": "4182187db741f4349c70b726e8f0871bd26b7db67089c19e1b325fcd504000d8"
+  },
+  "Case04x11K18": {
+    "bytes": 1110978,
+    "sector": "04-11",
+    "source": "d245ce873689dbb7b758e157d40df0344ab63df4ab464cbad8ab8a4e8ae9d374"
+  },
+  "Case04x12K18": {
+    "bytes": 235611,
+    "sector": "04-12",
+    "source": "f0a77361cee22f3736264ac3ade25a857bbf71f18a8217e4a654b0d121ae7216"
+  }
+}

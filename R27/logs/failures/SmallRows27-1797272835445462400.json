@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 12.25,
+  "key": "a870f4d76584a9d3b96ceb7fd76f78f6d01123345a0fdaa5f62e1a510ecb2913",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    42294841344,
+    39173554176
+  ],
+  "memory_before": [
+    68304142336,
+    42725789696,
+    39660404736
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    42569244672,
+    39438966784
+  ],
+  "module": "SmallRows27",
+  "output": "6c2846f1b132c997635c8b2f13aedf5567b4f9fecca2bd81fc6bad37fdd229e1",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 1467322368,
+  "source": "a427ad6575a685c968a8fa481a617f2d21ac1ea82ad2bacf564f5886d38a8e98"
+}

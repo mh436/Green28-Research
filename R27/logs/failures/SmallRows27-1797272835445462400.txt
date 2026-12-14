@@ -1,0 +1,8 @@
+<R27>\lean\SmallRows27.lean:28:49: error: tactic 'assumption' failed
+A B : Poly
+H : Normalized A B
+size : (support (A * B)).card ≤ 18
+na : ¬Binary A
+nb : ¬Binary B
+a : 2 ≤ (fracs A).card
+⊢ Binary (A * B)

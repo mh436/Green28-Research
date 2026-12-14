@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 25.578,
+  "key": "9dd764bf9628ae01e301c110e1c5695d3665ef993d0b330417240880962cd17f",
+  "limit_bytes": 6120136704,
+  "memory_after": [
+    68304142336,
+    35213586432,
+    16509186048
+  ],
+  "memory_before": [
+    68304142336,
+    34612252672,
+    14710071296
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    34612228096,
+    14710071296
+  ],
+  "module": "Repeat27",
+  "output": "922211db2cd0f104560d1fd25a53462eca6fd99b3113569b22378ab3830527a7",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 263507968,
+  "source": "9d160fd2763a763eef9f1ffe0371d529186ba9167894037c5bb8c6f987ea272b"
+}

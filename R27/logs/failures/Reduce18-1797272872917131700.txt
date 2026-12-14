@@ -1,0 +1,1 @@
+<R27>\lean\Reduce18.lean:1:0: error: import FinGroupR17 failed, environment already contains 'Fin.addCommGroup' from Mathlib.Algebra.Group.Fin.Basic

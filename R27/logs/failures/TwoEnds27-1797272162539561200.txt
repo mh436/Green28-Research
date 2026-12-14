@@ -1,0 +1,14 @@
+<R27>\lean\TwoEnds27.lean:22:4: error: type mismatch
+  h✝
+has type
+  coeff (A * B) (0 + t) ≠ 0 : Prop
+but is expected to have type
+  ¬coeff (A * B) t = 0 : Prop
+<R27>\lean\TwoEnds27.lean:70:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 0
+  a ≥ 0
+  a - b ≤ -1
+where
+ a := ↑i
+ b := ↑j
