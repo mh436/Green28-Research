@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.265,
+  "key": "a02a3564234547a5d4e79a225424835f73d9b77281886fdb8decd6b0ee2e2a27",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36593487872,
+    24101355520
+  ],
+  "memory_before": [
+    68304142336,
+    36451209216,
+    24200265728
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36451135488,
+    24200265728
+  ],
+  "module": "Offset35",
+  "output": "cad78207b56848a3241c73348d15a814e8df226333538b51d4121ce7d98436f7",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 318726144,
+  "source": "2d5c61b97a199013adbaadb05fe53a59bb640a86bb3b17ddc36fb2aa7c7e5dea"
+}

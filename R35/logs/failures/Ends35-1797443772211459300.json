@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 23.547,
+  "key": "0269ef43b7a2c3be3ffc484348a65be22cf3eaf00b6598c1236c3a90c560a210",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36215635968,
+    23702061056
+  ],
+  "memory_before": [
+    68304142336,
+    36265431040,
+    23962140672
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36265406464,
+    23962140672
+  ],
+  "module": "Ends35",
+  "output": "0a67b751d5d4b6757801ca9e28b9dbdcc0c991fcae9b52a40e468237cf52155e",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 299851776,
+  "source": "db75affc7c34f2863293237294676ac99c587dafd02a8f12a677da79a6f33dc5"
+}

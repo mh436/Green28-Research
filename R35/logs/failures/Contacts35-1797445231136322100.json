@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 21.422,
+  "key": "2fffca37b99d473a5be31510d0a29f37c47a28097746eed8f2683c5c851bb413",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36734853120,
+    24201789440
+  ],
+  "memory_before": [
+    68304142336,
+    36674932736,
+    24103620608
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36625670144,
+    24085270528
+  ],
+  "module": "Contacts35",
+  "output": "fc0e9fdfd7734e3d36d162bf15d4e345541726a41595fed1cfed52018f25415e",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 327073792,
+  "source": "56a729a15406f36dbef9c86bfcf620cb11b0463b50b1176cd1cf6eb5601eefe7"
+}

@@ -1,0 +1,57 @@
+<R35>\lean\Extra35.lean:11:32: error: application type mismatch
+  filter (fun k => b + k * δ ≠ 0 ∧ b + k * δ ≠ 1) (levels h)
+argument
+  levels h
+has type
+  Finset ℕ : Type
+but is expected to have type
+  Finset ℝ : Type
+<R35>\lean\Extra35.lean:15:35: error: application type mismatch
+  levels h \ usable h b δ
+argument
+  usable h b δ
+has type
+  Finset ℝ : Type
+but is expected to have type
+  Finset ℕ : Type
+<R35>\lean\Extra35.lean:28:27: error: application type mismatch
+  levels h \ usable h b δ
+argument
+  usable h b δ
+has type
+  Finset ℝ : Type
+but is expected to have type
+  Finset ℕ : Type
+<R35>\lean\Extra35.lean:33:61: error: application type mismatch
+  usable h b δ ⊆ levels h
+argument
+  levels h
+has type
+  Finset ℕ : Type
+but is expected to have type
+  Finset ℝ : Type
+<R35>\lean\Extra35.lean:34:6: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  (levels ?h).card
+δ b : ℝ
+h : ℕ
+bit : b = 0 ∨ b = 1
+ne : δ ≠ 0
+only : ∀ k ∈ levels h \ sorryAx (Finset ℕ) true, b + ↑k * δ = 1 - b
+small : (levels h \ sorryAx (Finset ℕ) true).card ≤ 1
+e : (sorryAx (Finset ℝ) true \ usable h b δ).card + (usable h b δ).card = (sorryAx (Finset ℝ) true).card
+⊢ h ≤ (usable h b δ).card + 1
+<R35>\lean\Extra35.lean:43:4: error: tactic 'apply' failed, failed to unify
+  h + ?J.card ≤ (strictValues B).card
+with
+  h + (usable h (coeff B j) δ).card ≤ (strictValues B).card
+A B U V : Poly
+p t h j : ℕ
+δ : ℝ
+φ : Form
+H : Normalized A B
+L : Ends A U V p t
+degree : finrank ℚ ↥(coeffField A) = h + 1
+top : Top (coeff A p) h φ
+o : Offset U V p j δ
+cnt : h ≤ (usable h (coeff B j) δ).card + 1
+⊢ h + (usable h (coeff B j) δ).card ≤ (strictValues B).card

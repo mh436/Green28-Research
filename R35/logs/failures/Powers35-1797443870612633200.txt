@@ -1,0 +1,67 @@
+<R35>\lean\Powers35.lean:33:12: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  i.succ
+case refine_1.intro.intro.inl
+A B U V : Poly
+p h : ℕ
+H : Normalized A B
+L : Line A U V p
+lt : h < finrank ℚ ↥(coeffField A)
+a : ℝ := coeff A p
+W : Space := powers a h
+dep : coeff A p ^ h ∈ powers (coeff A p) h
+one : 1 ∈ W
+y : ℝ
+hy : y ∈ W
+i : ℕ
+hi : i ∈ range h
+hz : a ^ i ∈ ↑(image (fun i => a ^ i) (range h))
+ih : i < h
+e : i.succ = h
+⊢ a ^ (i + 1) ∈ W
+<R35>\lean\Powers35.lean:35:10: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  ?a * 0
+case refine_2
+A B U V : Poly
+p h : ℕ
+H : Normalized A B
+L : Line A U V p
+lt : h < finrank ℚ ↥(coeffField A)
+a : ℝ := coeff A p
+W : Space := powers a h
+dep : coeff A p ^ h ∈ powers (coeff A p) h
+one : 1 ∈ W
+y : ℝ
+hy : y ∈ W
+⊢ (fun z => a * z ∈ W) 0
+<R35>\lean\Powers35.lean:46:10: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  0 * ?a
+case refine_2
+A B U V : Poly
+p h : ℕ
+H : Normalized A B
+L : Line A U V p
+lt : h < finrank ℚ ↥(coeffField A)
+a : ℝ := coeff A p
+W : Space := powers a h
+dep : coeff A p ^ h ∈ powers (coeff A p) h
+one : 1 ∈ W
+step : ∀ y ∈ W, a * y ∈ W
+x : ℝ
+hx : x ∈ coeffSpan A
+y : ℝ
+hy : y ∈ W
+⊢ (fun z => z * y ∈ W) 0
+<R35>\lean\Powers35.lean:90:14: error: failed to synthesize
+  FiniteDimensional ℚ ↥(asSpace (coeffField A))
+Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<R35>\lean\Powers35.lean:92:8: error: failed to synthesize
+  FiniteDimensional ℚ ↥(asSpace (coeffField A))
+Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<R35>\lean\Powers35.lean:101:33: error: application type mismatch
+  IntermediateField.mul_mem (coeffField A) (IntermediateField.pow_mem (coeffField A) (coeff_in_field A p) ?m.37441)
+argument
+  IntermediateField.pow_mem (coeffField A) (coeff_in_field A p) ?m.37441
+has type
+  coeff A p ^ ?m.37441 ∈ coeffField A : Prop
+but is expected to have type
+  coeff A p ^ h ∈ coeffField A : Prop

@@ -1,0 +1,37 @@
+<R35>\lean\IntegerGap35.lean:16:9: warning: unused variable `hb`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R35>\lean\IntegerGap35.lean:22:9: warning: unused variable `kk`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R35>\lean\IntegerGap35.lean:83:29: error: unexpected token '^'; expected term
+<R35>\lean\IntegerGap35.lean:83:16: error: function expected at
+  ↑k
+term has type
+  ℤ
+<R35>\lean\IntegerGap35.lean:83:4: error: missing cases:
+_
+<R35>\lean\IntegerGap35.lean:81:24: error: unsolved goals
+k l : ℕ
+v : ℚ
+pl : 0 < l
+pk : 0 < k
+hit : ↑v ^ k = ↑k / ↑l
+r : ℤ
+hr : 1 ≤ r
+g : ↑k = r * v.num ^ k
+right✝ : ↑l = r * ↑v.den ^ k
+large : 1 < |v.num|
+less : sorryAx (Sort ?u.30006) true
+⊢ False
+<R35>\lean\IntegerGap35.lean:79:19: error: unsolved goals
+case intro.intro.intro
+k l : ℕ
+v : ℚ
+pl : 0 < l
+pk : 0 < k
+hit : ↑v ^ k = ↑k / ↑l
+r : ℤ
+hr : 1 ≤ r
+g : ↑k = r * v.num ^ k
+right✝ : ↑l = r * ↑v.den ^ k
+m : |v.num| ≤ 1
+⊢ |↑v| ≤ 1

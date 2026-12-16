@@ -1,0 +1,75 @@
+{
+  "checked_R32": [
+    {
+      "module": "Affine32",
+      "object": "15967355468cf866135edb608df841fab4301aaf112e5e7b2534e2a5919f74ff",
+      "sha": "8928fa6ffd6f300affffce97a3e5684504b1f7b249ed5fd1ddc2da46caff56d2"
+    },
+    {
+      "module": "AuditR32",
+      "object": "fd8a262ef4c5db55942ec3673109fb4632811cb20b94105f29d6d0c29b2f02d0",
+      "sha": "2907d1c10a3f312650c459df320a86985c47f187e964d05f460f07e668c452e7"
+    },
+    {
+      "module": "Boundary32",
+      "object": "0cdb8d6b59499d40dfd8a3998ae7465eb655f928eb046f42a4260d5ad3b45088",
+      "sha": "62a3d6f763252046e31306b658560040ccaee7b098b641bff703b3428fd962d8"
+    },
+    {
+      "module": "Chain32",
+      "object": "8855586dfd83abd6d5177b24389daf6dfb737d9718ead3e30ac566ad9bf12942",
+      "sha": "cb0d2b055e5ed5c29ef1e3da03543d4dde41a8c2f3ef689b5ab04fdf02020b14"
+    },
+    {
+      "module": "LastThree32",
+      "object": "632170129f84f25bf33fd856c7ed630a55c794e3efe43882e1e42d6b32c49f04",
+      "sha": "605b139cba18129d3f50aa661ce9b8c5793244c2be9e4c723b1d7040e17e3acd"
+    },
+    {
+      "module": "Line32",
+      "object": "1fed6cfbc6fe121970a6ae6d7703dc9d33ef54db75c6709d55ea403c033fb40f",
+      "sha": "60e12b901d4dead66bafa90efb95a5cfa05726a1427a71e7fb4a6e37d9638eb6"
+    },
+    {
+      "module": "Pairs32",
+      "object": "6251f328b41170974031248ba744aba5e286c2a8033a18cb5e0067e0091f902d",
+      "sha": "3de823f6e8778f28ea81d5de5badcae06dad6abd76e5e1db76b15e039f31814f"
+    },
+    {
+      "module": "Projection32",
+      "object": "56e9abf4649c1952364421eddbe1f537cd08c77d9c8d12e959e8488ebf06613e",
+      "sha": "081e19a4bba3592f33c3cac9de3ea9e140d573e858c0e6928a0a991594d164b4"
+    },
+    {
+      "module": "Rigidity32",
+      "object": "417cb24ece3f777e072637b83a76b4e7be7f5c10341cd5dacda9c9603c791516",
+      "sha": "855d581aaf32afccc3bd5545dd36f96e4057f34574431f23b5adffc2f3bc1d9d"
+    },
+    {
+      "module": "Rows32",
+      "object": "1a4ed2396852946c5eead10b19a6716a43d757c0243b015ff01609605fb03801",
+      "sha": "3102a80aea86374a23db0e9272a6a4ff80fe66fd62eab2522d6d863469bf4625"
+    },
+    {
+      "module": "SmallField32",
+      "object": "1d5b6afddd327b557064583964ad2e068a69cd143a4c254748a0ab60f2a890b1",
+      "sha": "c4ae37819582a8a36d0dfa866a7b51e0abf852536415c2bebcbe8be90f88a642"
+    },
+    {
+      "module": "Square32",
+      "object": "aabd1ce154ebc605b2e308514eff5881f49d726db8c8100b240ba9e77915f7ae",
+      "sha": "42d0f77044143b44e18c6d7461ef10f7353fcde0ff0e7708822058fadbd8afe3"
+    },
+    {
+      "module": "Terminal32",
+      "object": "775988ef78302b5f6de79618adf47aa419db501a6ab0cce77ba0808970788aee",
+      "sha": "63799690e74a2cf1f20f9573f7eeb7d8f887e5672ce2d03375f59f12f86c955c"
+    }
+  ],
+  "handoff": {
+    "ends-and-columns.md": "d54767a1e4b8eebcfff0963f83ab9cf599ab553930a092f2294489e1bf6f380b",
+    "positions-coordinate.md": "d3e8b284ed296d10a393b3109930bc245f87d9e18fb562196aeefa656749cff0"
+  },
+  "parent": "889192c6b29604d85442a7200ea2fb1c3c22f341",
+  "source_log": "8a8511ddcaff7fe7686c5de245205de0ec414164fe9bd0fb86f3163b185728eb"
+}

@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 18.703,
+  "key": "7e5e0750d64408459398760faa7d1f5ce99c17a586d6166e0007ca2b4552d951",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36588515328,
+    24209006592
+  ],
+  "memory_before": [
+    68304142336,
+    36567773184,
+    24172244992
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36359458816,
+    23995293696
+  ],
+  "module": "Extra35",
+  "output": "2b0330c90f328b6bb93ff5d7ec04a4e278b1c113cc17789fad4b6f2462d538bc",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 326541312,
+  "source": "13691f5377a87f82972d01415dc763c38cd0cb276d0fa0bef1bab2acc47e969f"
+}

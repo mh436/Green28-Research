@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 18.969,
+  "key": "f313849dbefcd06bba98bb77627c13a5703058cb80c9c77bef7da00f626ddfeb",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36488753152,
+    23915565056
+  ],
+  "memory_before": [
+    68304142336,
+    36345081856,
+    23976955904
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36345012224,
+    23976955904
+  ],
+  "module": "Pure35",
+  "output": "3b6acfb41c47670013d843b9f6091a074d7fb187de48244dab8dfa1c336ea3e8",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 308523008,
+  "source": "602ba8446737854d668dda2ed96632b8f064a7c3d8e0a2f2e7406a645075592b"
+}

@@ -1,0 +1,9 @@
+<R35>\lean\Slope35.lean:24:11: error: unknown constant 'f'
+<R35>\lean\Slope35.lean:32:25: error: unknown constant 'f'
+<R35>\lean\Slope35.lean:59:20: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a ≤ -1
+  a - b ≥ 1
+where
+ a := z
+ b := Int.negSucc 0

@@ -1,0 +1,22 @@
+<R35>\lean\Pure35.lean:37:53: error: unsolved goals
+case intro.refine_3
+A B U V : Poly
+p t h k : ℕ
+φ : Form
+H : Normalized A B
+L : Ends A U V p t
+top : Top (coeff A p) h φ
+le : k ≤ h
+r : Ray (track B (coeff A p) h φ k) p t (natDegree B) (leadingCoeff V) k
+W : ℝ[X]
+e : track B (coeff A p) h φ k = X ^ (k * p) * W
+co : ∀ (i : ℕ), W.coeff i = coeff (track B (coeff A p) h φ k) (i + k * p)
+i : ℕ
+⊢ (-1) ^ k * ↑(φ (coeff A p ^ (h - k) * coeff B (i + k * p))) =
+    (-1) ^ k * ↑(φ (coeff A p ^ (h - k) * coeff B (i + k * p)))
+<R35>\lean\Pure35.lean:84:2: error: target
+  k
+has type
+  ℕ : Type
+but is expected to have type
+  ?m ≤ ?m.31219 : Prop

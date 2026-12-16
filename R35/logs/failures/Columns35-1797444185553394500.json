@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.047,
+  "key": "6a55a8161069f88b75d91ef3d73f47583ed3d4bef2539a91dc818af8ebfe8009",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36434628608,
+    23926259712
+  ],
+  "memory_before": [
+    68304142336,
+    36340944896,
+    23910215680
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36340879360,
+    23910215680
+  ],
+  "module": "Columns35",
+  "output": "6ddb9dba2cac9a52b471701960978faecb2147d3c77dc4db587c1c4df8cff36a",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 299913216,
+  "source": "233122b3c11cfad8d4143eb27a1d3369a2d01cf6a09131728d328e4c11c86fd2"
+}

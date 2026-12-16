@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 22.188,
+  "key": "c05e4b52179ae256aee50c7ee7cb34939d86ee19cb4e53cda33c73754924818e",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36730130432,
+    24204079104
+  ],
+  "memory_before": [
+    68304142336,
+    36581642240,
+    24107413504
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36581572608,
+    24107413504
+  ],
+  "module": "IntegerGap35",
+  "output": "d50068788bf7dd3006ce868e1cf454f82096531eece308e58b2bc366a9867127",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 327753728,
+  "source": "dd85f54e4c5d4aeb55b100062368b4cdcedc83687f90ebb1071b557265e9fd14"
+}

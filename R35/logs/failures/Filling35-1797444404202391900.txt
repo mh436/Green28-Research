@@ -1,0 +1,22 @@
+<R35>\lean\Filling35.lean:21:11: error: unknown constant 'W'
+<R35>\lean\Filling35.lean:34:6: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  ?f.reverse.coeff ?n
+g P A B U V : Poly
+p t : ℕ
+H : Normalized A B
+L : Ends A U V p t
+vg : V = X ^ p * g
+split : U = g * P
+one : coeff P 0 = 1
+rat : ∀ (i : ℕ), ∃ q, coeff P i = ↑q
+i : ℕ
+ne : i ≠ p
+W : Poly := P + C (coeff A p) * X ^ p
+fact : A = W * g
+g0 : coeff g 0 = 1
+w0 : coeff W 0 = 1
+b : Binary (reverse W * reverse (g * B))
+gb : coeff (g * B) 0 = 1
+e : IsIntegral ℤ ((reflect (natDegree W) W).coeff ((revAt (natDegree W)) i))
+⊢ ∃ z, coeff P i = ↑z
+<R35>\lean\Filling35.lean:58:4: error: couldn't rearrange comparison ([anonymous], [])

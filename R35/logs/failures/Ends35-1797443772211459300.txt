@@ -1,0 +1,40 @@
+<R35>\lean\Ends35.lean:37:47: error: unexpected token 'extends'; expected command
+<R35>\lean\Ends35.lean:71:8: error: invalid constructor ⟨...⟩, insufficient number of arguments, constructs 'Green28R35.Ends.mk' does not have explicit fields, but #7 provided
+<R35>\lean\Ends35.lean:79:53: error: invalid field 'tail', the environment does not contain 'Green28R35.Ends.tail'
+  L
+has type
+  Ends A U V p t
+<R35>\lean\Ends35.lean:81:53: error: invalid field 'flag', the environment does not contain 'Green28R35.Ends.flag'
+  L
+has type
+  Ends A U V p t
+<R35>\lean\Ends35.lean:81:53: error: tactic 'rewrite' failed, equality or iff proof expected
+  ?m.9162
+A B U V : Poly
+p t : ℕ
+L : Ends A U V p t
+H : Normalized A B
+d : natDegree A - t = natDegree V
+i : ℕ
+⊢ ¬coeff A i = 0 ∧ coeff A i ≠ 1 ↔ coeff V i ≠ 0
+<R35>\lean\Ends35.lean:83:15: error: invalid field 'tail', the environment does not contain 'Green28R35.Ends.tail'
+  L
+has type
+  Ends A U V p t
+<R35>\lean\Ends35.lean:78:84: error: unsolved goals
+A B U V : Poly
+p t : ℕ
+L : Ends A U V p t
+H : Normalized A B
+d : natDegree A - t = natDegree V
+mem : ∀ (i : ℕ), i ∈ strictPositions A ↔ coeff V i ≠ 0
+⊢ Boundary A p t
+<R35>\lean\Ends35.lean:94:53: error: invalid field 'tail', the environment does not contain 'Green28R35.Ends.tail'
+  L
+has type
+  Ends A U V p t
+<R35>\lean\Ends35.lean:95:26: error: invalid field 'split', the environment does not contain 'Green28R35.Ends.split'
+  L
+has type
+  Ends A U V p t
+<R35>\lean\Ends35.lean:95:9: error: rcases tactic failed: x✝ : ?m.9532 is not an inductive datatype

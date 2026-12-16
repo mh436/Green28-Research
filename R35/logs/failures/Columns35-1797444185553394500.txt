@@ -1,0 +1,18 @@
+<R35>\lean\Columns35.lean:81:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  e ≥ 0
+  d ≥ 0
+  c ≥ 0
+  c - e ≥ 0
+  b ≥ 0
+  b - d ≥ 0
+  a ≥ 0
+  a - b - c ≥ 1
+where
+ a := ↑(natDegree B)
+ b := ↑h * ↑p
+ c := ↑h * ↑t
+ d := ↑i * ↑p
+ e := ↑j * ↑t
+ f := ↑((fun i => natDegree B - i * t) j)

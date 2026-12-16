@@ -1,0 +1,578 @@
+@[reducible] def Green28.Poly : Type :=
+Polynomial ℝ
+def Green28.Nonneg : Green28.Poly → Prop :=
+fun F => ∀ (n : ℕ), 0 ≤ Polynomial.coeff F n
+def Green28.Binary : Green28.Poly → Prop :=
+fun F => ∀ (n : ℕ), Polynomial.coeff F n = 0 ∨ Polynomial.coeff F n = 1
+structure Green28R06.Normalized : Green28.Poly → Green28.Poly → Prop
+number of parameters: 2
+constructor:
+Green28R06.Normalized.mk : ∀ {A B : Green28.Poly},
+  Polynomial.Monic A →
+    Polynomial.Monic B →
+      Green28.Nonneg A →
+        Green28.Nonneg B →
+          Green28.Binary (A * B) → Polynomial.coeff A 0 = 1 → Polynomial.coeff B 0 = 1 → Green28R06.Normalized A B
+fields:
+ma : Polynomial.Monic A
+mb : Polynomial.Monic B
+ha : Green28.Nonneg A
+hb : Green28.Nonneg B
+bits : Green28.Binary (A * B)
+a0 : Polynomial.coeff A 0 = 1
+b0 : Polynomial.coeff B 0 = 1
+def Green28R29.strictPositions : Green28.Poly → Finset ℕ :=
+fun P => Finset.filter (fun i => 0 < Polynomial.coeff P i ∧ Polynomial.coeff P i < 1) (Polynomial.support P)
+def Green28R29.strictValues : Green28.Poly → Finset ℝ :=
+fun P => Finset.image (Polynomial.coeff P) (Green28R29.strictPositions P)
+def Green28R30.coeffSpan : Green28.Poly → Green28R30.Space :=
+fun P => Submodule.span ℚ (Set.range (Polynomial.coeff P))
+def Green28R30.coeffField : Green28.Poly → IntermediateField ℚ ℝ :=
+fun P => IntermediateField.adjoin ℚ (Set.range (Polynomial.coeff P))
+structure Green28R32.Line : Green28.Poly → Green28.Poly → Green28.Poly → ℕ → Prop
+number of parameters: 4
+constructor:
+Green28R32.Line.mk : ∀ {A U V : Green28.Poly} {p : ℕ},
+  0 < p →
+    Polynomial.coeff U 0 = 1 →
+      Green28R32.Below V p →
+        Polynomial.coeff V p = 1 →
+          (∀ (i : ℕ),
+              Polynomial.coeff A i = 0 ∨ Polynomial.coeff A i = 1 →
+                Polynomial.coeff V i = 0 ∧ Polynomial.coeff U i = Polynomial.coeff A i) →
+            (∀ (i : ℕ),
+                ∃ x y,
+                  Polynomial.coeff U i = ↑x ∧
+                    Polynomial.coeff V i = ↑y ∧ Polynomial.coeff A i = x • 1 + y • Polynomial.coeff A p) →
+              Green28R32.Line A U V p
+fields:
+pos : 0 < p
+u0 : Polynomial.coeff U 0 = 1
+early : Green28R32.Below V p
+vp : Polynomial.coeff V p = 1
+unit : ∀ (i : ℕ),
+  Polynomial.coeff A i = 0 ∨ Polynomial.coeff A i = 1 →
+    Polynomial.coeff V i = 0 ∧ Polynomial.coeff U i = Polynomial.coeff A i
+split : ∀ (i : ℕ),
+  ∃ x y, Polynomial.coeff U i = ↑x ∧ Polynomial.coeff V i = ↑y ∧ Polynomial.coeff A i = x • 1 + y • Polynomial.coeff A p
+def Green28R32.Below : Green28.Poly → ℕ → Prop :=
+fun P n => ∀ i < n, Polynomial.coeff P i = 0
+structure Green28R35.Ends : Green28.Poly → Green28.Poly → Green28.Poly → ℕ → ℕ → Prop
+number of parameters: 5
+constructor:
+Green28R35.Ends.mk : ∀ {A U V : Green28.Poly} {p t : ℕ},
+  Green28R32.Line A U V p →
+    Polynomial.Monic U →
+      Polynomial.natDegree U = Polynomial.natDegree A →
+        Polynomial.natDegree V + t = Polynomial.natDegree A →
+          0 < t →
+            V ≠ 0 →
+              (∀ (i : ℕ), Polynomial.coeff V i = 0 ↔ Polynomial.coeff A i = 0 ∨ Polynomial.coeff A i = 1) →
+                Green28R35.Ends A U V p t
+fields:
+toLine : Green28R32.Line A U V p
+mon : Polynomial.Monic U
+deg : Polynomial.natDegree U = Polynomial.natDegree A
+tail : Polynomial.natDegree V + t = Polynomial.natDegree A
+later : 0 < t
+nz : V ≠ 0
+flag : ∀ (i : ℕ), Polynomial.coeff V i = 0 ↔ Polynomial.coeff A i = 0 ∨ Polynomial.coeff A i = 1
+def Green28R35.Boundary : Green28.Poly → ℕ → ℕ → Prop :=
+fun P p t =>
+  0 < p ∧
+    0 < t ∧
+      t ≤ Polynomial.natDegree P ∧
+        p ∈ Green28R29.strictPositions P ∧
+          Polynomial.natDegree P - t ∈ Green28R29.strictPositions P ∧
+            ∀ i ∈ Green28R29.strictPositions P, p ≤ i ∧ i ≤ Polynomial.natDegree P - t
+def Green28R35.powers : ℝ → ℕ → Green28R30.Space :=
+fun a d => Submodule.span ℚ ↑(Finset.image (fun i => a ^ i) (Finset.range d))
+structure Green28R35.Top : ℝ → ℕ → (ℝ →ₗ[ℚ] ℚ) → Prop
+number of parameters: 3
+constructor:
+Green28R35.Top.mk : ∀ {a : ℝ} {h : ℕ} {φ : ℝ →ₗ[ℚ] ℚ}, φ (a ^ h) = 1 → (∀ i < h, φ (a ^ i) = 0) → Green28R35.Top a h φ
+fields:
+last : φ (a ^ h) = 1
+pre : ∀ i < h, φ (a ^ i) = 0
+@[reducible] def Green28R35.Form : Type :=
+ℝ →ₗ[ℚ] ℚ
+def Green28R35.label : ℝ → ℕ → Green28R35.Form → ℕ → ℝ → ℝ :=
+fun a h φ k x => ↑(φ (a ^ (h - k) * x))
+def Green28R35.track : Green28.Poly → ℝ → ℕ → Green28R35.Form → ℕ → Green28.Poly :=
+fun B a h φ k => Green28R32.remap B (Green28R35.label a h φ k) ⋯
+def Green28R35.Z : ℕ → Green28.Poly :=
+fun p => -Polynomial.X ^ p
+structure Green28R35.Ray : Green28.Poly → ℕ → ℕ → ℕ → ℝ → ℕ → Prop
+number of parameters: 6
+constructor:
+Green28R35.Ray.mk : ∀ {P : Green28.Poly} {p t E : ℕ} {v : ℝ} {k : ℕ},
+  Green28R32.Below P (k * p) →
+    Polynomial.coeff P (k * p) = (-1) ^ k →
+      Polynomial.natDegree P + k * t = E → Polynomial.leadingCoeff P = (-v) ^ k → Green28R35.Ray P p t E v k
+fields:
+low : Green28R32.Below P (k * p)
+start : Polynomial.coeff P (k * p) = (-1) ^ k
+endEq : Polynomial.natDegree P + k * t = E
+high : Polynomial.leadingCoeff P = (-v) ^ k
+structure Green28R35.Tag : ℝ → ℕ → Green28R35.Form → ℕ → ℝ → ℝ → Prop
+number of parameters: 6
+constructor:
+Green28R35.Tag.mk : ∀ {a : ℝ} {h : ℕ} {φ : Green28R35.Form} {k : ℕ} {x c : ℝ},
+  0 < k →
+    k ≤ h →
+      Green28R35.label a h φ k x = c →
+        c ≠ 0 → (∀ (j : ℕ), k < j → j ≤ h → Green28R35.label a h φ j x = 0) → Green28R35.Tag a h φ k x c
+fields:
+pos : 0 < k
+small : k ≤ h
+read : Green28R35.label a h φ k x = c
+nonzero : c ≠ 0
+blank : ∀ (j : ℕ), k < j → j ≤ h → Green28R35.label a h φ j x = 0
+def Green28R35.levels : ℕ → Finset ℕ :=
+fun h => Finset.Icc 1 h
+def Green28R35.gain : ℕ → ℝ → Finset ℕ :=
+fun h v => Finset.filter (fun k => v ^ k ≠ 1) (Green28R35.levels h)
+structure Green28R35.Offset : Green28.Poly → Green28.Poly → ℕ → ℕ → ℝ → Prop
+number of parameters: 5
+constructor:
+Green28R35.Offset.mk : ∀ {U V : Green28.Poly} {p j : ℕ} {δ : ℝ},
+  0 < j →
+    j < p →
+      (∀ i < j, Polynomial.coeff V (p + i) = Polynomial.coeff U i) →
+        Polynomial.coeff V (p + j) - Polynomial.coeff U j = δ → δ ≠ 0 → Green28R35.Offset U V p j δ
+fields:
+pos : 0 < j
+small : j < p
+same : ∀ i < j, Polynomial.coeff V (p + i) = Polynomial.coeff U i
+first : Polynomial.coeff V (p + j) - Polynomial.coeff U j = δ
+changed : δ ≠ 0
+def Green28R35.usable : ℕ → ℝ → ℝ → Finset ℕ :=
+fun h b δ => Finset.filter (fun k => b + ↑k * δ ≠ 0 ∧ b + ↑k * δ ≠ 1) (Green28R35.levels h)
+def Green28R35.useful : ℕ → ℝ → ℝ → ℝ → Finset ℕ :=
+fun h b δ v => Finset.filter (fun k => b + ↑k * δ ≠ v ^ k) (Green28R35.usable h b δ)
+Green28R17.split_lowest {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A)
+  (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) :
+  ∃ a b U V, Polynomial.X ^ a * U = A ∧ Polynomial.X ^ b * V = B ∧ Green28R06.Normalized U V
+'Green28R17.split_lowest' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R21.factor_integral {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (bits : Green28.Binary (A * B)) (i : ℕ) : IsIntegral ℤ (Polynomial.coeff A i)
+'Green28R21.factor_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.strict_eq {A B : Green28.Poly} (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B)
+  (bits : Green28.Binary (A * B)) : Green28R29.strictPositions A = Green28R17.fracs A
+'Green28R29.strict_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.common_field {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (bits : Green28.Binary (A * B)) : Green28R30.coeffField A = Green28R30.coeffField B
+'Green28R30.common_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.field_le_stable {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (bits : Green28.Binary (A * B)) {W : Green28R30.Space} (unit : 1 ∈ W) (st : Green28R30.coeffSpan A * W ≤ W) :
+  Green28R30.asSpace (Green28R30.coeffField A) ≤ W
+'Green28R30.field_le_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.power_eq_field {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (bits : Green28.Binary (A * B)) (m : ℕ) (budget : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan A) ≤ m + 1) :
+  Green28R30.coeffSpan B ^ m = Green28R30.asSpace (Green28R30.coeffField A)
+'Green28R30.power_eq_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R32.affine_line {A : Green28.Poly} (ma : Polynomial.Monic A) (a0 : Polynomial.coeff A 0 = 1)
+  (dim : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan A) = 2) : ∃ U V p, Green28R32.Line A U V p
+'Green28R32.affine_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R32.coordinate {W : Green28R30.Space} {x : ℝ} (out : x ∉ W) : ∃ φ, φ x = 1 ∧ ∀ y ∈ W, φ y = 0
+'Green28R32.coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R32.degree_three {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A)
+  (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (dim : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan A) = 2) :
+  3 ≤ FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A)
+'Green28R32.degree_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R32.degree_le_values {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (dim : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan A) = 2) :
+  FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) ≤ (Green28R29.strictValues B).card
+'Green28R32.degree_le_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R32.span_shift (A : Green28.Poly) (m : ℕ) : Green28R30.coeffSpan (Polynomial.X ^ m * A) = Green28R30.coeffSpan A
+'Green28R32.span_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R32.right_rank {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (bits : Green28.Binary (A * B)) (dim : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan A) = 2) :
+  FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) = FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan B)
+'Green28R32.right_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.rationalIntegral {x : ℝ} (hi : IsIntegral ℤ x) (rat : ∃ q, x = ↑q) : ∃ z, x = ↑z
+'Green28R35.rationalIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.integerBit {x : ℝ} (hi : IsIntegral ℤ x) (rat : ∃ q, x = ↑q) (lo : 0 ≤ x) (up : x ≤ 1) : x = 0 ∨ x = 1
+'Green28R35.integerBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.lineRead {A U V : Green28.Poly} {p : ℕ} (L : Green28R32.Line A U V p) (i : ℕ) :
+  Polynomial.coeff A i = Polynomial.coeff U i + Polynomial.coeff V i * Polynomial.coeff A p
+'Green28R35.lineRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.unitIff {A B U V : Green28.Poly} {p : ℕ} (H : Green28R06.Normalized A B) (L : Green28R32.Line A U V p)
+  (i : ℕ) : Polynomial.coeff V i = 0 ↔ Polynomial.coeff A i = 0 ∨ Polynomial.coeff A i = 1
+'Green28R35.unitIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.getEnds {A B U V : Green28.Poly} {p : ℕ} (H : Green28R06.Normalized A B) (L : Green28R32.Line A U V p) :
+  Green28R35.Ends A U V p (Polynomial.natDegree A - Polynomial.natDegree V)
+'Green28R35.getEnds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.Ends.boundary {A B U V : Green28.Poly} {p t : ℕ} (L : Green28R35.Ends A U V p t)
+  (H : Green28R06.Normalized A B) : Green28R35.Boundary A p t
+'Green28R35.Ends.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.Ends.slope {A U V : Green28.Poly} {p t : ℕ} (L : Green28R35.Ends A U V p t) :
+  ∃ c v,
+    Polynomial.leadingCoeff V = ↑v ∧
+      v ≠ 0 ∧ Polynomial.coeff A (Polynomial.natDegree A - t) = ↑c + ↑v * Polynomial.coeff A p
+'Green28R35.Ends.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.inPowers {a : ℝ} {i d : ℕ} (hi : i < d) : a ^ i ∈ Green28R35.powers a d
+'Green28R35.inPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.nextPower {A B U V : Green28.Poly} {p h : ℕ} (H : Green28R06.Normalized A B) (L : Green28R32.Line A U V p)
+  (lt : h < FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A)) :
+  Polynomial.coeff A p ^ h ∉ Green28R35.powers (Polynomial.coeff A p) h
+'Green28R35.nextPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.makeTop {A B U V : Green28.Poly} {p h : ℕ} (H : Green28R06.Normalized A B) (L : Green28R32.Line A U V p)
+  (dim : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) = h + 1) :
+  ∃ φ, Green28R35.Top (Polynomial.coeff A p) h φ
+'Green28R35.makeTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.powersFull {A B U V : Green28.Poly} {p h : ℕ} (H : Green28R06.Normalized A B) (L : Green28R32.Line A U V p)
+  (dim : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) = h + 1) :
+  Green28R35.powers (Polynomial.coeff A p) (h + 1) = Green28R30.asSpace (Green28R30.coeffField A)
+'Green28R35.powersFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.detect {A B U V : Green28.Poly} {p h : ℕ} (H : Green28R06.Normalized A B) (L : Green28R32.Line A U V p)
+  (dim : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) = h + 1) {φ : ℝ →ₗ[ℚ] ℚ}
+  (top : Green28R35.Top (Polynomial.coeff A p) h φ) {x : ℝ} (mem : x ∈ Green28R30.coeffField A)
+  (all : ∀ i ≤ h, φ (Polynomial.coeff A p ^ i * x) = 0) : x = 0
+'Green28R35.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.readTrack (B : Green28.Poly) (a : ℝ) (h : ℕ) (φ : Green28R35.Form) (k j : ℕ) :
+  Polynomial.coeff (Green28R35.track B a h φ k) j = Green28R35.label a h φ k (Polynomial.coeff B j)
+'Green28R35.readTrack' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.labelZero (a : ℝ) (h : ℕ) (φ : Green28R35.Form) (k : ℕ) : Green28R35.label a h φ k 0 = 0
+'Green28R35.labelZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.labelUnit {h : ℕ} {a : ℝ} {φ : Green28R35.Form} (top : Green28R35.Top a h φ) {k : ℕ} (pos : 0 < k)
+  (le : k ≤ h) : Green28R35.label a h φ k 1 = 0
+'Green28R35.labelUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.startUnit {h : ℕ} {a : ℝ} {φ : Green28R35.Form} (top : Green28R35.Top a h φ) : Green28R35.label a h φ 0 1 = 1
+'Green28R35.startUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.project {A B U V : Green28.Poly} {p h : ℕ} {φ : Green28R35.Form} (H : Green28R06.Normalized A B)
+  (L : Green28R32.Line A U V p) (top : Green28R35.Top (Polynomial.coeff A p) h φ) {k : ℕ} (hk : k < h) :
+  U * Green28R35.track B (Polynomial.coeff A p) h φ (k + 1) = -(V * Green28R35.track B (Polynomial.coeff A p) h φ k)
+'Green28R35.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.projected_origin {A B : Green28.Poly} {h : ℕ} {a : ℝ} {φ : Green28R35.Form} (H : Green28R06.Normalized A B)
+  (top : Green28R35.Top a h φ) :
+  let Z := Green28R35.track B a h φ 0;
+  Polynomial.coeff Z 0 = 1 ∧ Polynomial.natDegree Z = Polynomial.natDegree B ∧ Polynomial.leadingCoeff Z = 1
+'Green28R35.projected_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.Ray.nz {P : Green28.Poly} {p t E k : ℕ} {v : ℝ} (r : Green28R35.Ray P p t E v k) : P ≠ 0
+'Green28R35.Ray.nz' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.Ray.length {P : Green28.Poly} {p t E k : ℕ} {v : ℝ} (r : Green28R35.Ray P p t E v k) : k * (p + t) ≤ E
+'Green28R35.Ray.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.Ray.next {P A U V : Green28.Poly} {p t E k : ℕ} (r : Green28R35.Ray P p t E (Polynomial.leadingCoeff V) k)
+  (L : Green28R35.Ends A U V p t) {N : Green28.Poly} (relation : U * N = -(V * P)) :
+  Green28R35.Ray N p t E (Polynomial.leadingCoeff V) (k + 1)
+'Green28R35.Ray.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.rays {A B U V : Green28.Poly} {p t h k : ℕ} {φ : Green28R35.Form} (H : Green28R06.Normalized A B)
+  (L : Green28R35.Ends A U V p t) (top : Green28R35.Top (Polynomial.coeff A p) h φ) (hk : k ≤ h) :
+  Green28R35.Ray (Green28R35.track B (Polynomial.coeff A p) h φ k) p t (Polynomial.natDegree B)
+    (Polynomial.leadingCoeff V) k
+'Green28R35.rays' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.weakDegree {A B U V : Green28.Poly} {p t h : ℕ} {φ : Green28R35.Form} (H : Green28R06.Normalized A B)
+  (L : Green28R35.Ends A U V p t) (top : Green28R35.Top (Polynomial.coeff A p) h φ) :
+  h * (p + t) ≤ Polynomial.natDegree B
+'Green28R35.weakDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.Tag.equal {h k j : ℕ} {a x y c d : ℝ} {φ : Green28R35.Form} (u : Green28R35.Tag a h φ k x c)
+  (w : Green28R35.Tag a h φ j y d) (e : x = y) : k = j ∧ c = d
+'Green28R35.Tag.equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.Tag.member {A B : Green28.Poly} {h k : ℕ} {a c : ℝ} {φ : Green28R35.Form} (H : Green28R06.Normalized A B)
+  (top : Green28R35.Top a h φ) {i : ℕ} (u : Green28R35.Tag a h φ k (Polynomial.coeff B i) c) :
+  i ∈ Green28R29.strictPositions B
+'Green28R35.Tag.member' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.Tag.value {A B : Green28.Poly} {h k : ℕ} {a c : ℝ} {φ : Green28R35.Form} (H : Green28R06.Normalized A B)
+  (top : Green28R35.Top a h φ) {i : ℕ} (u : Green28R35.Tag a h φ k (Polynomial.coeff B i) c) :
+  Polynomial.coeff B i ∈ Green28R29.strictValues B
+'Green28R35.Tag.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.leftTag {A B U V : Green28.Poly} {p t h k : ℕ} {φ : Green28R35.Form} (H : Green28R06.Normalized A B)
+  (L : Green28R35.Ends A U V p t) (top : Green28R35.Top (Polynomial.coeff A p) h φ) (pos : 0 < k) (hk : k ≤ h) :
+  Green28R35.Tag (Polynomial.coeff A p) h φ k (Polynomial.coeff B (k * p)) ((-1) ^ k)
+'Green28R35.leftTag' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.rightTag {A B U V : Green28.Poly} {p t h k : ℕ} {φ : Green28R35.Form} (H : Green28R06.Normalized A B)
+  (L : Green28R35.Ends A U V p t) (top : Green28R35.Top (Polynomial.coeff A p) h φ) (pos : 0 < k) (hk : k ≤ h) :
+  Green28R35.Tag (Polynomial.coeff A p) h φ k (Polynomial.coeff B (Polynomial.natDegree B - k * t))
+    ((-Polynomial.leadingCoeff V) ^ k)
+'Green28R35.rightTag' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.levels_card (h : ℕ) : (Green28R35.levels h).card = h
+'Green28R35.levels_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.twoLists {α : Type} [DecidableEq α] {S : Finset α} (f g : ℕ → α) (I J : Finset ℕ) (left : ∀ i ∈ I, f i ∈ S)
+  (right : ∀ i ∈ J, g i ∈ S) (fi : ∀ i ∈ I, ∀ j ∈ I, f i = f j → i = j) (gi : ∀ i ∈ J, ∀ j ∈ J, g i = g j → i = j)
+  (dis : ∀ i ∈ I, ∀ j ∈ J, f i ≠ g j) : I.card + J.card ≤ S.card
+'Green28R35.twoLists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.moreValues {A B : Green28.Poly} {h : ℕ} {a : ℝ} {φ : Green28R35.Form} (H : Green28R06.Normalized A B)
+  (top : Green28R35.Top a h φ) (f g : ℕ → ℕ) (c : ℕ → ℝ) (J : Finset ℕ)
+  (ltag : ∀ i ∈ Green28R35.levels h, Green28R35.Tag a h φ i (Polynomial.coeff B (f i)) ((-1) ^ i))
+  (rtag : ∀ i ∈ J, Green28R35.Tag a h φ i (Polynomial.coeff B (g i)) (c i)) (diff : ∀ i ∈ J, (-1) ^ i ≠ c i) :
+  h + J.card ≤ (Green28R29.strictValues B).card
+'Green28R35.moreValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.columnCount {A B U V : Green28.Poly} {p t h : ℕ} {φ : Green28R35.Form} (H : Green28R06.Normalized A B)
+  (L : Green28R35.Ends A U V p t) (top : Green28R35.Top (Polynomial.coeff A p) h φ) :
+  h + (Green28R35.gain h (Polynomial.leadingCoeff V)).card ≤ (Green28R29.strictValues B).card
+'Green28R35.columnCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.positionCount {A B U V : Green28.Poly} {p t h : ℕ} {φ : Green28R35.Form} (H : Green28R06.Normalized A B)
+  (L : Green28R35.Ends A U V p t) (top : Green28R35.Top (Polynomial.coeff A p) h φ)
+  (sep : h * (p + t) < Polynomial.natDegree B) : 2 * h ≤ (Green28R29.strictPositions B).card
+'Green28R35.positionCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.unitPower {k : ℕ} {v : ℝ} (hk : 0 < k) (e : v ^ k = 1) : v = 1 ∨ v = -1
+'Green28R35.unitPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.gainHalf {v : ℝ} (h : ℕ) (ne : v ≠ 1) : (h + 1) / 2 ≤ (Green28R35.gain h v).card
+'Green28R35.gainHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.gainAll {v : ℝ} (h : ℕ) (ne : v ≠ 1) (neg : v ≠ -1) : (Green28R35.gain h v).card = h
+'Green28R35.gainAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.slopeTests {A B U V : Green28.Poly} {p t : ℕ} (H : Green28R06.Normalized A B)
+  (L : Green28R35.Ends A U V p t) :
+  (Polynomial.leadingCoeff V = 1 → Polynomial.coeff A p = Polynomial.coeff A (Polynomial.natDegree A - t)) ∧
+    (Polynomial.leadingCoeff V = -1 → Polynomial.coeff A p + Polynomial.coeff A (Polynomial.natDegree A - t) = 1)
+'Green28R35.slopeTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.endValues {A B U V : Green28.Poly} {p t h : ℕ} {φ : Green28R35.Form} (H : Green28R06.Normalized A B)
+  (L : Green28R35.Ends A U V p t) (top : Green28R35.Top (Polynomial.coeff A p) h φ)
+  (diff : Polynomial.coeff A p ≠ Polynomial.coeff A (Polynomial.natDegree A - t)) :
+  h + (h + 1) / 2 ≤ (Green28R29.strictValues B).card ∧
+    (Polynomial.coeff A p + Polynomial.coeff A (Polynomial.natDegree A - t) ≠ 1 →
+      2 * h ≤ (Green28R29.strictValues B).card)
+'Green28R35.endValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.labelRat (a : ℝ) (h : ℕ) (φ : Green28R35.Form) (k : ℕ) (q : ℚ) :
+  Green28R35.label a h φ k ↑q = ↑q * Green28R35.label a h φ k 1
+'Green28R35.labelRat' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.bitAt {A B U V : Green28.Poly} {p h : ℕ} {φ : Green28R35.Form} (H : Green28R06.Normalized A B)
+  (L : Green28R32.Line A U V p) (dim : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) = h + 1)
+  (top : Green28R35.Top (Polynomial.coeff A p) h φ) {j : ℕ}
+  (vanish : ∀ (k : ℕ), 0 < k → k ≤ h → Polynomial.coeff (Green28R35.track B (Polynomial.coeff A p) h φ k) j = 0) :
+  Polynomial.coeff B j = Polynomial.coeff (Green28R35.track B (Polynomial.coeff A p) h φ 0) j ∧
+    (Polynomial.coeff B j = 0 ∨ Polynomial.coeff B j = 1)
+'Green28R35.bitAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.earlyBit {A B U V : Green28.Poly} {p t h : ℕ} {φ : Green28R35.Form} (H : Green28R06.Normalized A B)
+  (L : Green28R35.Ends A U V p t) (dim : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) = h + 1)
+  (top : Green28R35.Top (Polynomial.coeff A p) h φ) {j : ℕ} (lt : j < p) :
+  Polynomial.coeff B j = Polynomial.coeff (Green28R35.track B (Polynomial.coeff A p) h φ 0) j ∧
+    (Polynomial.coeff B j = 0 ∨ Polynomial.coeff B j = 1)
+'Green28R35.earlyBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.powZ (p k : ℕ) : Green28R35.Z p ^ k = Polynomial.C ((-1) ^ k) * Polynomial.X ^ (k * p)
+'Green28R35.powZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.signSq (k : ℕ) : (-1) ^ k * (-1) ^ k = 1
+'Green28R35.signSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.pureLast {A B U V : Green28.Poly} {p t h : ℕ} {φ : Green28R35.Form} (H : Green28R06.Normalized A B)
+  (L : Green28R35.Ends A U V p t) (top : Green28R35.Top (Polynomial.coeff A p) h φ)
+  (eq : h * (p + t) = Polynomial.natDegree B) : Green28R35.track B (Polynomial.coeff A p) h φ h = Green28R35.Z p ^ h
+'Green28R35.pureLast' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.stripZ {A B U V : Green28.Poly} {p t h k : ℕ} {φ : Green28R35.Form} (H : Green28R06.Normalized A B)
+  (L : Green28R35.Ends A U V p t) (top : Green28R35.Top (Polynomial.coeff A p) h φ) (le : k ≤ h) :
+  ∃ P,
+    Green28R35.track B (Polynomial.coeff A p) h φ k = Green28R35.Z p ^ k * P ∧
+      Polynomial.coeff P 0 = 1 ∧ ∀ (i : ℕ), ∃ q, Polynomial.coeff P i = ↑q
+'Green28R35.stripZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.tightDivision {A B U V : Green28.Poly} {p t h : ℕ} {φ : Green28R35.Form} (H : Green28R06.Normalized A B)
+  (L : Green28R35.Ends A U V p t) (top : Green28R35.Top (Polynomial.coeff A p) h φ)
+  (eq : h * (p + t) = Polynomial.natDegree B) (pos : 0 < h) :
+  ∃ g P,
+    V = Polynomial.X ^ p * g ∧
+      U = g * P ∧
+        g ≠ 0 ∧ Polynomial.coeff P 0 = 1 ∧ (∀ (i : ℕ), ∃ q, Polynomial.coeff P i = ↑q) ∧ Polynomial.natDegree P = p + t
+'Green28R35.tightDivision' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.purePowers {P A B U V : Green28.Poly} {p t h k : ℕ} {φ : Green28R35.Form} (H : Green28R06.Normalized A B)
+  (L : Green28R35.Ends A U V p t) (top : Green28R35.Top (Polynomial.coeff A p) h φ)
+  (eq : h * (p + t) = Polynomial.natDegree B) {g : Green28.Poly} (vg : V = Polynomial.X ^ p * g) (split : U = g * P)
+  (ng : g ≠ 0) (le : k ≤ h) : Green28R35.track B (Polynomial.coeff A p) h φ k = Green28R35.Z p ^ k * P ^ (h - k)
+'Green28R35.purePowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.integralPart {g P A B U V : Green28.Poly} {p t : ℕ} (H : Green28R06.Normalized A B)
+  (L : Green28R35.Ends A U V p t) (vg : V = Polynomial.X ^ p * g) (split : U = g * P) (one : Polynomial.coeff P 0 = 1)
+  (rat : ∀ (i : ℕ), ∃ q, Polynomial.coeff P i = ↑q) {i : ℕ} (ne : i ≠ p) : ∃ z, Polynomial.coeff P i = ↑z
+'Green28R35.integralPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.firstPowerCoeff {P : Green28.Poly} {j : ℕ} (one : Polynomial.coeff P 0 = 1) (j0 : 0 < j)
+  (gap : ∀ (i : ℕ), 0 < i → i < j → Polynomial.coeff P i = 0) (h : ℕ) :
+  Polynomial.coeff (P ^ h) j = ↑h * Polynomial.coeff P j
+'Green28R35.firstPowerCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.forced_zero {P : Green28.Poly} {h m : ℕ} (hm : 2 ≤ h) (int : ∃ z, Polynomial.coeff P m = ↑z)
+  (eq : Polynomial.coeff (P ^ h) m = ↑h * Polynomial.coeff P m)
+  (bit : Polynomial.coeff (P ^ h) m = 0 ∨ Polynomial.coeff (P ^ h) m = 1) : Polynomial.coeff P m = 0
+'Green28R35.forced_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.powerGap {P : Green28.Poly} {h m : ℕ} (hm : 2 ≤ h) (one : Polynomial.coeff P 0 = 1)
+  (int : ∃ z, Polynomial.coeff P m = ↑z) (m0 : 0 < m) (gap : ∀ (i : ℕ), 0 < i → i < m → Polynomial.coeff P i = 0)
+  (bit : Polynomial.coeff (P ^ h) m = 0 ∨ Polynomial.coeff (P ^ h) m = 1) : Polynomial.coeff P m = 0
+'Green28R35.powerGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.strictOriented {A B U V : Green28.Poly} {p t h : ℕ} {φ : Green28R35.Form} (H : Green28R06.Normalized A B)
+  (L : Green28R35.Ends A U V p t) (dim : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) = h + 1)
+  (top : Green28R35.Top (Polynomial.coeff A p) h φ) (hm : 2 ≤ h) (orient : t < p) : h * (p + t) < Polynomial.natDegree B
+'Green28R35.strictOriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.reverseNorm {A B : Green28.Poly} (H : Green28R06.Normalized A B) :
+  Green28R06.Normalized (Polynomial.reverse A) (Polynomial.reverse B)
+'Green28R35.reverseNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.revDegree (P : Green28.Poly) (p0 : Polynomial.coeff P 0 = 1) :
+  (Polynomial.reverse P).natDegree = Polynomial.natDegree P
+'Green28R35.revDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.revSpan (P : Green28.Poly) : Green28R30.coeffSpan (Polynomial.reverse P) = Green28R30.coeffSpan P
+'Green28R35.revSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.Boundary.unique {A : Green28.Poly} {p t p' t' : ℕ} (e : Green28R35.Boundary A p t)
+  (g : Green28R35.Boundary A p' t') : p = p' ∧ t = t'
+'Green28R35.Boundary.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.revBoundary {A B : Green28.Poly} {p t : ℕ} (H : Green28R06.Normalized A B) (e : Green28R35.Boundary A p t) :
+  Green28R35.Boundary (Polynomial.reverse A) t p
+'Green28R35.revBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.differentEnds {A B U V : Green28.Poly} {p t h : ℕ} {φ : Green28R35.Form} (H : Green28R06.Normalized A B)
+  (L : Green28R35.Ends A U V p t) (top : Green28R35.Top (Polynomial.coeff A p) h φ) (hh : 0 < h) : p ≠ t
+'Green28R35.differentEnds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.strictDegree {A B U V : Green28.Poly} {p t h : ℕ} {φ : Green28R35.Form} (H : Green28R06.Normalized A B)
+  (L : Green28R35.Ends A U V p t) (dim : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan A) = 2)
+  (degree : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) = h + 1)
+  (top : Green28R35.Top (Polynomial.coeff A p) h φ) : h * (p + t) < Polynomial.natDegree B
+'Green28R35.strictDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.slopeUnique {A B U V : Green28.Poly} {p t : ℕ} (H : Green28R06.Normalized A B)
+  (L : Green28R35.Ends A U V p t) {c v : ℚ}
+  (e : Polynomial.coeff A (Polynomial.natDegree A - t) = ↑c + ↑v * Polynomial.coeff A p) :
+  Polynomial.leadingCoeff V = ↑v
+'Green28R35.slopeUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.signs {A B U V : Green28.Poly} {p t : ℕ} (H : Green28R06.Normalized A B) (L : Green28R35.Ends A U V p t) :
+  (Polynomial.leadingCoeff V = 1 ↔ Polynomial.coeff A p = Polynomial.coeff A (Polynomial.natDegree A - t)) ∧
+    (Polynomial.leadingCoeff V = -1 ↔ Polynomial.coeff A p + Polynomial.coeff A (Polynomial.natDegree A - t) = 1)
+'Green28R35.signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.shiftedStrict {A B F G : Green28.Poly} {j : ℕ} (ma : Polynomial.Monic A) (ha : Green28.Nonneg A)
+  (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (H : Green28R06.Normalized F G)
+  (right : Polynomial.X ^ j * G = B) :
+  Green28R29.strictPositions B = Finset.image (fun x => j + x) (Green28R29.strictPositions G) ∧
+    Green28R29.strictValues B = Green28R29.strictValues G
+'Green28R35.shiftedStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.shiftedBoundary {A B F G : Green28.Poly} {p t i : ℕ} (mb : Polynomial.Monic B) (ha : Green28.Nonneg A)
+  (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (H : Green28R06.Normalized F G)
+  (left : Polynomial.X ^ i * F = A) (b : Green28R35.Boundary F p t) :
+  Green28R35.Boundary A (i + p) t ∧
+    Polynomial.coeff A (i + p) = Polynomial.coeff F p ∧
+      Polynomial.coeff A (Polynomial.natDegree A - t) = Polynomial.coeff F (Polynomial.natDegree F - t)
+'Green28R35.shiftedBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.shiftedRank {A B F G : Green28.Poly} {i j : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (bits : Green28.Binary (A * B)) (H : Green28R06.Normalized F G) (left : Polynomial.X ^ i * F = A)
+  (right : Polynomial.X ^ j * G = B) (dim : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan A) = 2) :
+  FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan F) = 2 ∧
+    FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField F) = FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A)
+'Green28R35.shiftedRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.offsetStep {A B U V : Green28.Poly} {p t h k j : ℕ} {δ : ℝ} {φ : Green28R35.Form}
+  (H : Green28R06.Normalized A B) (L : Green28R35.Ends A U V p t) (top : Green28R35.Top (Polynomial.coeff A p) h φ)
+  (o : Green28R35.Offset U V p j δ) (hk : k < h) :
+  Polynomial.coeff (Green28R35.track B (Polynomial.coeff A p) h φ (k + 1)) ((k + 1) * p + j) +
+      Polynomial.coeff (Green28R35.track B (Polynomial.coeff A p) h φ k) (k * p + j) =
+    -(δ * (-1) ^ k)
+'Green28R35.offsetStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.offsetRead {A B U V : Green28.Poly} {p t h k j : ℕ} {δ : ℝ} {φ : Green28R35.Form}
+  (H : Green28R06.Normalized A B) (L : Green28R35.Ends A U V p t)
+  (degree : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) = h + 1)
+  (top : Green28R35.Top (Polynomial.coeff A p) h φ) (o : Green28R35.Offset U V p j δ) (hk : k ≤ h) :
+  Polynomial.coeff (Green28R35.track B (Polynomial.coeff A p) h φ k) (k * p + j) =
+    (-1) ^ k * (Polynomial.coeff B j + ↑k * δ)
+'Green28R35.offsetRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.offsetTag {A B U V : Green28.Poly} {p t h k j : ℕ} {δ : ℝ} {φ : Green28R35.Form}
+  (H : Green28R06.Normalized A B) (L : Green28R35.Ends A U V p t)
+  (degree : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) = h + 1)
+  (top : Green28R35.Top (Polynomial.coeff A p) h φ) (o : Green28R35.Offset U V p j δ) (kp : 0 < k) (hk : k ≤ h)
+  (nz : Polynomial.coeff B j + ↑k * δ ≠ 0) :
+  Green28R35.Tag (Polynomial.coeff A p) h φ k (Polynomial.coeff B (k * p + j))
+    ((-1) ^ k * (Polynomial.coeff B j + ↑k * δ))
+'Green28R35.offsetTag' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.usableSize {δ b : ℝ} (h : ℕ) (bit : b = 0 ∨ b = 1) (ne : δ ≠ 0) : h ≤ (Green28R35.usable h b δ).card + 1
+'Green28R35.usableSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.extraColumn {A B U V : Green28.Poly} {p t h j : ℕ} {δ : ℝ} {φ : Green28R35.Form}
+  (H : Green28R06.Normalized A B) (L : Green28R35.Ends A U V p t)
+  (degree : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) = h + 1)
+  (top : Green28R35.Top (Polynomial.coeff A p) h φ) (o : Green28R35.Offset U V p j δ) :
+  2 * h - 1 ≤ (Green28R29.strictValues B).card
+'Green28R35.extraColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.normalizedCoordinates {A B : Green28.Poly} {h : ℕ} (H : Green28R06.Normalized A B)
+  (dim : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan A) = 2)
+  (degree : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) = h + 1) :
+  ∃ U V p t φ,
+    Green28R35.Ends A U V p t ∧
+      Green28R35.Boundary A p t ∧
+        Green28R35.Top (Polynomial.coeff A p) h φ ∧
+          p ≠ t ∧
+            h * (p + t) < Polynomial.natDegree B ∧
+              (∀ k < h,
+                  U * Green28R35.track B (Polynomial.coeff A p) h φ (k + 1) =
+                    -(V * Green28R35.track B (Polynomial.coeff A p) h φ k)) ∧
+                (∀ k ≤ h,
+                    Green28R35.Ray (Green28R35.track B (Polynomial.coeff A p) h φ k) p t (Polynomial.natDegree B)
+                      (Polynomial.leadingCoeff V) k) ∧
+                  2 * h ≤ (Green28R29.strictPositions B).card ∧
+                    h + (Green28R35.gain h (Polynomial.leadingCoeff V)).card ≤ (Green28R29.strictValues B).card ∧
+                      ∀ (j : ℕ) (δ : ℝ), Green28R35.Offset U V p j δ → 2 * h - 1 ≤ (Green28R29.strictValues B).card
+'Green28R35.normalizedCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.realCoordinates {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (dim : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan A) = 2) :
+  let h := FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) - 1;
+  ∃ i j F G U V p t φ,
+    Polynomial.X ^ i * F = A ∧
+      Polynomial.X ^ j * G = B ∧
+        Green28R06.Normalized F G ∧
+          FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan F) = 2 ∧
+            FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField F) = h + 1 ∧
+              Green28R35.Ends F U V p t ∧
+                Green28R35.Boundary A (i + p) t ∧
+                  Polynomial.coeff A (i + p) = Polynomial.coeff F p ∧
+                    Polynomial.coeff A (Polynomial.natDegree A - t) = Polynomial.coeff F (Polynomial.natDegree F - t) ∧
+                      Green28R35.Top (Polynomial.coeff F p) h φ ∧
+                        p ≠ t ∧
+                          h * (p + t) < Polynomial.natDegree G ∧
+                            2 * h ≤ (Green28R29.strictPositions B).card ∧
+                              Green28R29.strictValues B = Green28R29.strictValues G ∧
+                                h + (Green28R35.gain h (Polynomial.leadingCoeff V)).card ≤
+                                    (Green28R29.strictValues B).card ∧
+                                  ∀ (l : ℕ) (δ : ℝ),
+                                    Green28R35.Offset U V p l δ → 2 * h - 1 ≤ (Green28R29.strictValues B).card
+'Green28R35.realCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.realPositions {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (dim : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan A) = 2) :
+  2 * (FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) - 1) ≤ (Green28R29.strictPositions B).card
+'Green28R35.realPositions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.realSpectrum {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A)
+  (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (dim : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan A) = 2) {r t : ℕ} (ends : Green28R35.Boundary A r t) :
+  let h := FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) - 1;
+  let x := Polynomial.coeff A r;
+  let y := Polynomial.coeff A (Polynomial.natDegree A - t);
+  let q := (Green28R29.strictValues B).card;
+  (∃ c v, v ≠ 0 ∧ y = ↑c + ↑v * x) ∧
+    (∀ (c v : ℚ), y = ↑c + ↑v * x → (v = 1 ↔ x = y) ∧ (v = -1 ↔ x + y = 1) ∧ h + (Green28R35.gain h ↑v).card ≤ q) ∧
+      h + 1 ≤ q ∧ (x ≠ y → h + (h + 1) / 2 ≤ q ∧ (x + y ≠ 1 → 2 * h ≤ q))
+'Green28R35.realSpectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.noThreePositive {i j k : ℕ} {b δ v : ℝ} (pos : 0 < v) (ne : v ≠ 1) (ij : i < j) (jk : j < k)
+  (x : v ^ i = b + ↑i * δ) (y : v ^ j = b + ↑j * δ) (z : v ^ k = b + ↑k * δ) : False
+'Green28R35.noThreePositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.noThreeHits {i j k : ℕ} {b δ v : ℝ} (pos : 0 < |v|) (ne : |v| ≠ 1) (bit : b = 0 ∨ b = 1) (pi : 0 < i)
+  (ij : i < j) (jk : j < k) (x : v ^ i = b + ↑i * δ) (y : v ^ j = b + ↑j * δ) (z : v ^ k = b + ↑k * δ) : False
+'Green28R35.noThreeHits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.integerGap {k : ℕ} {a b : ℤ} (pa : 1 ≤ a) (lt : a < b) (hk : 2 ≤ k) : a ^ k + ↑k < b ^ k
+'Green28R35.integerGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.ratioDecompose {k l : ℕ} {v : ℚ} {z : ℤ} (pl : 0 < l) (eq : ↑v ^ k = ↑z / ↑l) :
+  ∃ c, 1 ≤ c ∧ z = c * v.num ^ k ∧ ↑l = c * ↑v.den ^ k
+'Green28R35.ratioDecompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.oneHit {k l : ℕ} {v : ℚ} (pos : 0 < |↑v|) (ne : |↑v| ≠ 1) (pl : 0 < l) (pk : 2 ≤ k)
+  (hit : ↑v ^ k = (↑l - ↑k) / ↑l) : False
+'Green28R35.oneHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.zeroHit {k l : ℕ} {v : ℚ} (pl : 0 < l) (pk : 0 < k) (hit : ↑v ^ k = ↑k / ↑l) : |↑v| ≤ 1
+'Green28R35.zeroHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.atMostTwo {S : Finset ℕ} (rule : ∀ i ∈ S, ∀ j ∈ S, ∀ k ∈ S, i < j → j < k → False) : S.card ≤ 2
+'Green28R35.atMostTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.contactAfterBit {i j l : ℕ} {v : ℚ} {δ b : ℝ} (pos : 0 < |↑v|) (ne : |↑v| ≠ 1) (pi : 0 < i) (lt : i < j)
+  (pl : 0 < l) (bit : b = 0 ∨ b = 1) (exception : b + ↑l * δ = 1 - b) (x : ↑v ^ i = b + ↑i * δ)
+  (y : ↑v ^ j = b + ↑j * δ) : False
+'Green28R35.contactAfterBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.usefulSize {v : ℚ} {δ b : ℝ} (h : ℕ) (pos : 0 < |↑v|) (ne : |↑v| ≠ 1) (bit : b = 0 ∨ b = 1) (nz : δ ≠ 0) :
+  h ≤ (Green28R35.useful h b δ ↑v).card + 2
+'Green28R35.usefulSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.threeColumns {A B U V : Green28.Poly} {p t h j : ℕ} {δ : ℝ} {φ : Green28R35.Form}
+  (H : Green28R06.Normalized A B) (L : Green28R35.Ends A U V p t)
+  (degree : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) = h + 1)
+  (top : Green28R35.Top (Polynomial.coeff A p) h φ) (o : Green28R35.Offset U V p j δ)
+  (diff : Polynomial.coeff A p ≠ Polynomial.coeff A (Polynomial.natDegree A - t))
+  (nc : Polynomial.coeff A p + Polynomial.coeff A (Polynomial.natDegree A - t) ≠ 1) :
+  3 * h - 2 ≤ (Green28R29.strictValues B).card
+'Green28R35.threeColumns' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.findOffset {A U V : Green28.Poly} {p t l : ℕ} (L : Green28R35.Ends A U V p t) (small : l < p)
+  (bad : ¬∃ c, Polynomial.coeff A (p + l) - Polynomial.coeff A l * Polynomial.coeff A p = ↑c) :
+  ∃ j δ, Green28R35.Offset U V p j δ
+'Green28R35.findOffset' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R35.realOffset {A B : Green28.Poly} {i l : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (dim : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan A) = 2) {r t : ℕ} (ends : Green28R35.Boundary A r t)
+  (base : Polynomial.coeff A i ≠ 0) (before : ∀ m < i, Polynomial.coeff A m = 0) (small : i + l < r)
+  (bad : ¬∃ c, Polynomial.coeff A (r + l) - Polynomial.coeff A (i + l) * Polynomial.coeff A r = ↑c) :
+  let h := FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) - 1;
+  let q := (Green28R29.strictValues B).card;
+  2 * h - 1 ≤ q ∧
+    (Polynomial.coeff A r ≠ Polynomial.coeff A (Polynomial.natDegree A - t) →
+      Polynomial.coeff A r + Polynomial.coeff A (Polynomial.natDegree A - t) ≠ 1 → 3 * h - 2 ≤ q)
+'Green28R35.realOffset' depends on axioms: [propext, Classical.choice, Quot.sound]

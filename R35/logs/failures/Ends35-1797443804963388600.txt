@@ -1,0 +1,20 @@
+<R35>\lean\Ends35.lean:101:19: error: application type mismatch
+  lineRead L
+argument
+  L
+has type
+  Ends A U V p t : Prop
+but is expected to have type
+  Line ?m.12256 ?m.12257 ?m.12258 ?m.12259 : Prop
+<R35>\lean\Ends35.lean:101:36: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  coeff V (natDegree V)
+case intro.intro.intro.intro.refine_2
+A U V : Poly
+p t : ℕ
+L : Ends A U V p t
+d : natDegree A - t = natDegree V
+x y : ℚ
+hx : coeff U (natDegree V) = ↑x
+hy : coeff V (natDegree V) = ↑y
+right✝ : coeff A (natDegree V) = x • 1 + y • coeff A p
+⊢ ↑x + ↑x * coeff A ?m.12259 = ↑x + ↑y * coeff A p

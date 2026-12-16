@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.281,
+  "key": "13b8c6550ff60d0c725a15eae7738ad4391aeb3cc2213b4a527313d6c977a326",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36438130688,
+    23951519744
+  ],
+  "memory_before": [
+    68304142336,
+    36431622144,
+    23936065536
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36357488640,
+    23999000576
+  ],
+  "module": "Slope35",
+  "output": "857d5c07c2892b8dca906956aa6e8462176040803a91faf00a17c335177e2554",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 324657152,
+  "source": "441f035e2a98777ee5ca7cb5a755c12efbbce909a0fa27c66e87f68d0b06fe7d"
+}

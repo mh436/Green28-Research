@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.14,
+  "key": "5a040626ee048c86dcd5b041fec2c90b535c1e6c88ae397482aac42bdab386d8",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36503236608,
+    24051576832
+  ],
+  "memory_before": [
+    68304142336,
+    36361736192,
+    24035414016
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36361666560,
+    24035414016
+  ],
+  "module": "Filling35",
+  "output": "516a976e46e2979df7331b201ab1b06d4cdd28fe44927a5c7e9a9f3067331b58",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 310198272,
+  "source": "f8f53033741e40046284513fceaeb8876cfc7dc3e5d493e9973c3227695db7a0"
+}

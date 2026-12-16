@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.968,
+  "key": "122cc8509178f04f4f1ae986da6936481514377e63299761ff75298675fc49a9",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36187410432,
+    23826132992
+  ],
+  "memory_before": [
+    68304142336,
+    36188278784,
+    23835459584
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36040634368,
+    23806070784
+  ],
+  "module": "Powers35",
+  "output": "6f5d742d0810f73add94ed4c411de00e22a6fc306a649a3e8d64593ac9cb12a9",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 319107072,
+  "source": "dac10abc7441f4711cad198ef20f69cc68d47dc46a33b5e051c270c02a84955e"
+}

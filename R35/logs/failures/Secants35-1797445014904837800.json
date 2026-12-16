@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.063,
+  "key": "80f79ccfb08577db10822a3bac98cea88dbceb305f9660a81b602af18ea430aa",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36584620032,
+    24037724160
+  ],
+  "memory_before": [
+    68304142336,
+    36472369152,
+    24068255744
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36472299520,
+    24068255744
+  ],
+  "module": "Secants35",
+  "output": "d0b89ef143ec335dca9c91bd8ee32f03b428b8c53f7e64e968e577e7d46c55b3",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 308875264,
+  "source": "cf948b8de3f62d8c880db964efba275a403aec8becb85db8cb30ec7177df2567"
+}

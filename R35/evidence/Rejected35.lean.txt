@@ -1,0 +1,7 @@
+import Columns35
+
+open Green28R35
+
+-- Deliberately false: the complementary end slope repeats at every even layer.
+example : 2 ∈ gain 2 (-1) := by
+  norm_num [gain,levels]

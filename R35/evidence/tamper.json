@@ -1,0 +1,58 @@
+[
+  [
+    "parent",
+    "R34 binding"
+  ],
+  [
+    "parallel",
+    "guard record"
+  ],
+  [
+    "history",
+    "guard record"
+  ],
+  [
+    "slot",
+    "invalid build AuditR35"
+  ],
+  [
+    "memory",
+    "invalid build AuditR35"
+  ],
+  [
+    "inherited digest",
+    "source and object index"
+  ],
+  [
+    "strictness",
+    "input key Separation35"
+  ],
+  [
+    "values as positions",
+    "input key Visible35"
+  ],
+  [
+    "complementary control",
+    "bad negative control"
+  ],
+  [
+    "third column",
+    "input key Triple35"
+  ],
+  [
+    "type output",
+    "type record"
+  ],
+  [
+    "axiom output",
+    "type record"
+  ],
+  [
+    "initial proof",
+    "input record"
+  ],
+  [
+    "exact controls",
+    "controls differ"
+  ]
+]
