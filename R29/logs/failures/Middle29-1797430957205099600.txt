@@ -1,0 +1,22 @@
+<R29>\lean\Middle29.lean:25:11: error: unknown identifier 'insert_comm'
+<R29>\lean\Middle29.lean:25:11: error: tactic 'rewrite' failed, equality or iff proof expected
+  ?m.3211
+A B : Poly
+p : ℕ
+S : Single A B p
+three : (units A).card = 3
+en : 0 < p ∧ p < natDegree A
+u0 : 0 ∈ units A
+ud : natDegree A ∈ units A
+d : natDegree A ∈ (units A).erase 0
+c : ((units A).erase 0).card + 1 = (units A).card
+k : (((units A).erase 0).erase (natDegree A)).card + 1 = ((units A).erase 0).card
+w : ℕ
+hw : ((units A).erase 0).erase (natDegree A) = {w}
+ne : w ≠ natDegree A
+w0 : w ∈ (units A).erase 0
+nz : w ≠ 0
+wu : w ∈ units A
+le : w ≤ natDegree A
+e : {natDegree A, w} = (units A).erase 0
+⊢ (units A).erase 0 = {w, natDegree A}

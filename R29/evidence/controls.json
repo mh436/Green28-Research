@@ -1,0 +1,58 @@
+{
+  "middle": {
+    "center": 110,
+    "copy": 3432,
+    "hole": 3432
+  },
+  "mirrors": {
+    "inconsistent_labels": 1433,
+    "one_lost_3": 155,
+    "one_lost_4": 75,
+    "retained_3": 9930,
+    "retained_4": 4332,
+    "tested": 15695
+  },
+  "negative_controls": {
+    "above_half_beta2": "-3/25",
+    "actual_D4d_conflict_at": 26,
+    "corrected_center_fresh_count": 3,
+    "half_beta2": "0",
+    "matching_only_D4d_loses_alpha4": true,
+    "uncorrected_center_fresh_count": 2
+  },
+  "orders": 1521,
+  "prefixes": {
+    "counts": {
+      "alpha_entries": 95529,
+      "alpha_layer_1": 12249,
+      "alpha_layer_2": 24399,
+      "alpha_layer_3": 55407,
+      "alpha_layer_4": 2787,
+      "alpha_layer_5": 534,
+      "alpha_layer_6": 105,
+      "alpha_layer_7": 48,
+      "alpha_with_earlier_units": 94758,
+      "beta_entries": 153819,
+      "families": 198,
+      "full_local_prefixes": 63834
+    },
+    "with_internal_unit": {
+      "b": [
+        "1",
+        "0",
+        "0",
+        "4/5",
+        "0",
+        "0",
+        "21/25",
+        "1/5",
+        "1",
+        "104/125"
+      ],
+      "d": 4,
+      "k": 3,
+      "p": 3,
+      "u": "1/5"
+    }
+  }
+}

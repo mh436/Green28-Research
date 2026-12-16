@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 21.703,
+  "key": "3e5fa81e5c478e917c69c0bdf4fbe3d4e5dc1bb112dad1adff4ff1162dab7706",
+  "limit_bytes": 5981470720,
+  "memory_after": [
+    68304142336,
+    37095088128,
+    14566920192
+  ],
+  "memory_before": [
+    68304142336,
+    37020741632,
+    14571405312
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    37020733440,
+    14572400640
+  ],
+  "module": "Middle29",
+  "output": "58b67d0bc2f61dbfd5894e2e3e58302aaa14efd8ef97ab5669aac2a87e5bcc17",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 281853952,
+  "source": "80080eac015b827673146e1c5f54501be8992b22333e7a92c6836933f4cf8c96"
+}

@@ -1,0 +1,257 @@
+@[reducible] def Green28.Poly : Type :=
+Polynomial ℝ
+def Green28.Binary : Green28.Poly → Prop :=
+fun F => ∀ (n : ℕ), Polynomial.coeff F n = 0 ∨ Polynomial.coeff F n = 1
+def Green28.Nonneg : Green28.Poly → Prop :=
+fun F => ∀ (n : ℕ), 0 ≤ Polynomial.coeff F n
+def Green28R17.fracs : Green28.Poly → Finset ℕ :=
+fun P => Finset.filter (fun i => Polynomial.coeff P i ≠ 1) (Polynomial.support P)
+def Green28R17.weightValues : Green28.Poly → Finset ℝ :=
+fun B => Finset.image (Polynomial.coeff B) (Green28R17.fracs B)
+def Green28R29.strictPositions : Green28.Poly → Finset ℕ :=
+fun P => Finset.filter (fun i => 0 < Polynomial.coeff P i ∧ Polynomial.coeff P i < 1) (Polynomial.support P)
+def Green28R29.strictValues : Green28.Poly → Finset ℝ :=
+fun P => Finset.image (Polynomial.coeff P) (Green28R29.strictPositions P)
+def Green28R29.alpha : ℝ → ℕ → ℝ :=
+fun u x =>
+  Nat.brecOn x fun x f =>
+    (match (motive := (x : ℕ) → Nat.below x → ℝ) x with
+      | 0 => fun x => 1
+      | k.succ => fun x => 1 - u * x.1)
+      f
+def Green28R29.beta : ℝ → ℕ → ℝ :=
+fun u x =>
+  Nat.brecOn x fun x f =>
+    (match (motive := (x : ℕ) → Nat.below x → ℝ) x with
+      | 0 => fun x => 0
+      | k.succ => fun x => 1 - Green28R29.alpha u (k + 1) - u * x.1)
+      f
+def Green28R29.SideCount : Green28.Poly → Green28.Poly → ℕ → ℕ → Prop :=
+fun A B p n =>
+  ∃ Z W,
+    (∀ z ∈ Z, 2 * z < Polynomial.natDegree B ∧ Green28R29.Fresh A B p z) ∧
+      (∀ i ∈ W,
+          2 * i < Polynomial.natDegree B ∧
+            (Polynomial.coeff B i = Polynomial.coeff A p ∨ Polynomial.coeff B i = 1 - Polynomial.coeff A p)) ∧
+        n ≤ Z.card + W.card
+Green28R21.normalized_masks {A B : Green28.Poly} {t : ℕ} (S : Green28R17.Single A B t) :
+  let m := minpoly ℤ (Polynomial.coeff A t);
+  let P := Green28R21.unitMask A;
+  let F := Green28R17.intMask (Polynomial.support (A * B));
+  ∃ D,
+    F = Green28R21.maskNorm m P t * D ∧
+      D.coeff 0 = 1 ∧
+        Green28R21.bitZ F ∧
+          Green28R21.bitZ (Green28R21.maskNorm m (Polynomial.reverse P) (Polynomial.natDegree A - t) * D)
+'Green28R21.normalized_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R21.mix_top (m P : Polynomial ℤ) {d t : ℕ} (pm : P.Monic) (dp : P.natDegree = d) (td : t < d) (n : ℕ)
+  (top : m.coeff n = 1) :
+  (Green28R21.mix m P (-Polynomial.X ^ t) n).Monic ∧ (Green28R21.mix m P (-Polynomial.X ^ t) n).natDegree = n * d
+'Green28R21.mix_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R22.normalized_quartic_geometry {A B : Green28.Poly} {t : ℕ} (S : Green28R17.Single A B t)
+  (deg : (minpoly ℤ (Polynomial.coeff A t)).natDegree = 4) :
+  Green28R22.ShortQuarticGeometry A t ∨
+    Green28R22.ShortQuarticGeometry (Polynomial.reverse A) (Polynomial.natDegree A - t)
+'Green28R22.normalized_quartic_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R22.near_double {A B : Green28.Poly} {t a : ℕ} (S : Green28R17.Single A B t) (au : a ∈ Green28R17.units A)
+  (ap : a ≠ 0) (least : ∀ i ∈ Green28R17.units A, i ≠ 0 → a ≤ i) (near : t < 2 * a) :
+  Polynomial.coeff B (2 * t) = 1 - Polynomial.coeff A t * (1 - Polynomial.coeff A t) ∧ Polynomial.coeff A t < 1 / 2
+'Green28R22.near_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R26.single_fraction_ten {A B : Green28.Poly} {t : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (sole : Green28R17.fracs A = {t}) :
+  max 10 (3 * (minpoly ℚ (Polynomial.coeff A t)).natDegree - 5) ≤ (Green28R17.weightValues B).card
+'Green28R26.single_fraction_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.counted_size {A B : Green28.Poly} {t : ℕ} (S : Green28R17.Single A B t) :
+  Green28R27.counted A B t ⊆ Polynomial.support (A * B) ∧
+    (Green28R27.counted A B t).card =
+      (Green28R17.units A).card * (Green28R17.units B).card + (Polynomial.support B).card
+'Green28R27.counted_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.two_positions {A B : Green28.Poly} {t : ℕ} (S : Green28R17.Single A B t)
+  (least : ∀ i ∈ Green28R17.units A, i ≠ 0 → Polynomial.natDegree A ≤ i) :
+  Polynomial.coeff B (2 * t) = 1 - Polynomial.coeff A t * (1 - Polynomial.coeff A t) ∧
+    Polynomial.coeff B (Polynomial.natDegree A + t) = Polynomial.coeff A t ∧ Polynomial.coeff A t < 1 / 2
+'Green28R27.two_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.unit_reverse (P : Green28.Poly) :
+  Green28R17.units (Polynomial.reverse P) = Finset.map (Polynomial.revAt (Polynomial.natDegree P)) (Green28R17.units P)
+'Green28R29.unit_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.unit_back {P : Green28.Poly} {i : ℕ} (hi : i ∈ Green28R17.units P) :
+  Polynomial.natDegree P - i ∈ Green28R17.units (Polynomial.reverse P)
+'Green28R29.unit_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.norm_degree {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p) :
+  (minpoly ℤ (Polynomial.coeff A p)).natDegree * Polynomial.natDegree A ≤
+    Polynomial.natDegree A + Polynomial.natDegree B
+'Green28R29.norm_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.quartic_many {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p)
+  (shape : Green28R22.ShortQuarticGeometry A p) : 4 ≤ (Green28R17.units A).card
+'Green28R29.quartic_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.length_bounds {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p) :
+  3 * Polynomial.natDegree A ≤ Polynomial.natDegree B ∧
+    ((Green28R17.units A).card ≤ 3 → 4 * Polynomial.natDegree A ≤ Polynomial.natDegree B)
+'Green28R29.length_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.off_unit {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p) {a j : ℕ} (au : a ∈ Green28R17.units A)
+  (jf : j ∈ Green28R17.fracs B) : a + j ∈ Polynomial.support (A * B) ∧ a + j ∉ Green28R27.unitsums A B
+'Green28R29.off_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.fresh_unit {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p) {i : ℕ} (hi : i ∈ Green28R17.units A)
+  (pos : 0 < i) : Green28R29.Fresh A B p i
+'Green28R29.fresh_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.fresh_back {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p) {z : ℕ}
+  (hz : z ≤ Polynomial.natDegree B)
+  (e : Green28R29.Fresh (Polynomial.reverse A) (Polynomial.reverse B) (Polynomial.natDegree A - p) z) :
+  Green28R29.Fresh A B p (Polynomial.natDegree B - z)
+'Green28R29.fresh_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.fresh_count {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p) (Z : Finset ℕ)
+  (valid : ∀ z ∈ Z, Green28R29.Fresh A B p z) :
+  (Green28R17.units A).card * (Green28R17.units B).card + (Polynomial.support B).card + Z.card ≤
+    (Polynomial.support (A * B)).card
+'Green28R29.fresh_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.repeats (B : Green28.Poly) (W : Finset ℕ) (sub : W ⊆ Green28R17.fracs B) :
+  (Green28R17.weightValues B).card + W.card ≤ (Green28R17.fracs B).card + (Finset.image (Polynomial.coeff B) W).card
+'Green28R29.repeats' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.two_B {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p) : 2 ≤ (Green28R17.units B).card
+'Green28R29.two_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.join_halves {D : ℕ} {L R : Finset ℕ} {P : ℕ → Prop} (lo : ∀ i ∈ L, 2 * i < D ∧ P i)
+  (hi : ∀ i ∈ R, 2 * i < D ∧ P (D - i)) : ∃ M, M.card = L.card + R.card ∧ ∀ i ∈ M, P i
+'Green28R29.join_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.joint_bound {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p) {n : ℕ}
+  (low : Green28R29.SideCount A B p n)
+  (high : Green28R29.SideCount (Polynomial.reverse A) (Polynomial.reverse B) (Polynomial.natDegree A - p) n) :
+  (Green28R17.weightValues B).card + ((Green28R17.units A).card + 1) * (Green28R17.units B).card + 2 * n ≤
+    (Polynomial.support (A * B)).card + 2
+'Green28R29.joint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.plain_side {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p) :
+  Green28R29.SideCount A B p (Green28R17.units A).card
+'Green28R29.plain_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.four_units {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p)
+  (many : 4 ≤ (Green28R17.units A).card) : (Green28R17.weightValues B).card + 16 ≤ (Polynomial.support (A * B)).card
+'Green28R29.four_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.middle_form {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p)
+  (three : (Green28R17.units A).card = 3) :
+  ∃ w,
+    0 < w ∧
+      w < Polynomial.natDegree A ∧
+        (Green28R17.units A).erase 0 = {w, Polynomial.natDegree A} ∧
+          w ∈ Green28R17.units A ∧ ∀ i ∈ Green28R17.units A, i ≠ 0 → w ≤ i
+'Green28R29.middle_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.middle_row {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p) {w : ℕ} (wp : 0 < w)
+  (wd : w < Polynomial.natDegree A) (form : (Green28R17.units A).erase 0 = {w, Polynomial.natDegree A}) :
+  Polynomial.coeff B (p + Polynomial.natDegree A) + Polynomial.coeff B (p + (Polynomial.natDegree A - w)) =
+    Polynomial.coeff A p
+'Green28R29.middle_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.middle_bonus {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p) {w : ℕ} (wp : 0 < w)
+  (wd : w < Polynomial.natDegree A) (form : (Green28R17.units A).erase 0 = {w, Polynomial.natDegree A})
+  (wu : w ∈ Green28R17.units A) (least : ∀ i ∈ Green28R17.units A, i ≠ 0 → w ≤ i) :
+  Polynomial.coeff B (p + Polynomial.natDegree A) = Polynomial.coeff A p ∨
+    ∃ z, z ≠ w ∧ z ≠ Polynomial.natDegree A ∧ z < 2 * Polynomial.natDegree A ∧ Green28R29.Fresh A B p z
+'Green28R29.middle_bonus' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.middle_side {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p)
+  (three : (Green28R17.units A).card = 3) : Green28R29.SideCount A B p 5
+'Green28R29.middle_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.three_units {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p)
+  (three : (Green28R17.units A).card = 3) : (Green28R17.weightValues B).card + 16 ≤ (Polynomial.support (A * B)).card
+'Green28R29.three_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.ternary_units {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p)
+  (two : (Green28R17.units A).card = 2) : (Green28R17.units A).erase 0 = {Polynomial.natDegree A}
+'Green28R29.ternary_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.ternary_row {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p) (two : (Green28R17.units A).card = 2)
+  (j : ℕ) :
+  Polynomial.coeff B j =
+    Polynomial.coeff (A * B) j - Polynomial.coeff A p * Green28R22.slot B p j -
+      Green28R22.slot B (Polynomial.natDegree A) j
+'Green28R29.ternary_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.clear_step {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p) (two : (Green28R17.units A).card = 2)
+  {j : ℕ} (early : j < 2 * Polynomial.natDegree A) (clear : Green28R22.slot B (Polynomial.natDegree A) j = 0)
+  (pos : 0 < Polynomial.coeff B j) : Green28R22.slot B (Polynomial.natDegree A) (p + j) = 0
+'Green28R29.clear_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.two_columns {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p) (two : (Green28R17.units A).card = 2)
+  (k : ℕ) (early : (k - 1) * p < 2 * Polynomial.natDegree A) :
+  Green28R22.slot B (Polynomial.natDegree A) (k * p) = 0 ∧
+    0 < Polynomial.coeff B (k * p) ∧
+      Polynomial.coeff B (k * p) = Green28R29.alpha (Polynomial.coeff A p) k ∧
+        Polynomial.coeff B (Polynomial.natDegree A + k * p) = Green28R29.beta (Polynomial.coeff A p) k ∧
+          (0 < k → k * p ∈ Green28R17.fracs B)
+'Green28R29.two_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.starts {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p) (two : (Green28R17.units A).card = 2)
+  (k : ℕ) (early : (k - 1) * p < 2 * Polynomial.natDegree A) :
+  2 * (Green28R17.units B).card + (Green28R17.fracs B).card + k ≤ (Polynomial.support (A * B)).card
+'Green28R29.starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.avoid_multiple {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p)
+  (two : (Green28R17.units A).card = 2) (k : ℕ) (early : (k - 1) * p < 2 * Polynomial.natDegree A) :
+  k * p ≠ Polynomial.natDegree A
+'Green28R29.avoid_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.ternary_small {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p)
+  (two : (Green28R17.units A).card = 2) : Polynomial.coeff A p < 1 / 2
+'Green28R29.ternary_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.Credit.zero (B : Green28.Poly) : Green28R29.Credit B 0 0
+'Green28R29.Credit.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.Credit.next {B : Green28.Poly} {k : ℕ} {v u : ℝ} (h : Green28R29.Credit B k v) (lt : v < u)
+  (dup : Green28R29.Twice B u) : Green28R29.Credit B (k + 1) u
+'Green28R29.Credit.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.Credit.count {B : Green28.Poly} {k : ℕ} {v : ℝ} (h : Green28R29.Credit B k v) :
+  (Green28R17.weightValues B).card + k ≤ (Green28R17.fracs B).card
+'Green28R29.Credit.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.paired {B : Green28.Poly} {v : ℝ} {i j : ℕ} (x : Polynomial.coeff B i = v)
+  (y : (Polynomial.reverse B).coeff j = v) (lo : 0 < v) (hi : v < 1) (ne : i + j ≠ Polynomial.natDegree B) :
+  Green28R29.Twice B v
+'Green28R29.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.label_order {u : ℝ} (pos : 0 < u) (half : u < 1 / 2) : Green28R29.LabelOrder u
+'Green28R29.label_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.paired_row {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p) (two : (Green28R17.units A).card = 2)
+  (k : ℕ) (fw : (k - 1) * p < 2 * Polynomial.natDegree A)
+  (bw : (k - 1) * (Polynomial.natDegree A - p) < 2 * Polynomial.natDegree A)
+  (bot : 0 < Green28R29.beta (Polynomial.coeff A p) k)
+  (mid : Green28R29.beta (Polynomial.coeff A p) k < Green28R29.alpha (Polynomial.coeff A p) k)
+  (top : Green28R29.alpha (Polynomial.coeff A p) k < 1) :
+  Polynomial.natDegree B ≠ (k + 1) * Polynomial.natDegree A ∧
+    (Polynomial.natDegree B ≠ k * Polynomial.natDegree A →
+        Green28R29.Twice B (Green28R29.alpha (Polynomial.coeff A p) k)) ∧
+      (Polynomial.natDegree B ≠ (k + 2) * Polynomial.natDegree A →
+        Green28R29.Twice B (Green28R29.beta (Polynomial.coeff A p) k))
+'Green28R29.paired_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.low_repeats {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p)
+  (two : (Green28R17.units A).card = 2) : (Green28R17.weightValues B).card + 5 ≤ (Green28R17.fracs B).card
+'Green28R29.low_repeats' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.high_repeats {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p) (two : (Green28R17.units A).card = 2)
+  (short : 2 * p < Polynomial.natDegree A) (far : Polynomial.natDegree A < 3 * p) :
+  (Green28R17.weightValues B).card + 7 ≤ (Green28R17.fracs B).card
+'Green28R29.high_repeats' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.oriented_two {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p) (two : (Green28R17.units A).card = 2)
+  (short : 2 * p ≤ Polynomial.natDegree A) :
+  (Green28R17.weightValues B).card + 2 * (Green28R17.units B).card + 12 ≤ (Polynomial.support (A * B)).card
+'Green28R29.oriented_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.two_units_bound {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p)
+  (two : (Green28R17.units A).card = 2) :
+  (Green28R17.weightValues B).card + 2 * (Green28R17.units B).card + 12 ≤ (Polynomial.support (A * B)).card
+'Green28R29.two_units_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.normalized_plus_sixteen {A B : Green28.Poly} {p : ℕ} (S : Green28R17.Single A B p) :
+  (Green28R17.weightValues B).card + 16 ≤ (Polynomial.support (A * B)).card
+'Green28R29.normalized_plus_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.single_plus_sixteen {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (one : (Green28R17.fracs A).card = 1) :
+  (Green28R17.weightValues B).card + 16 ≤ (Polynomial.support (A * B)).card ∧ 26 ≤ (Green28R17.weightValues B).card + 16
+'Green28R29.single_plus_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.single_degree_bound {A B : Green28.Poly} {p : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (sole : Green28R17.fracs A = {p}) :
+  (Green28R17.weightValues B).card + 16 ≤ (Polynomial.support (A * B)).card ∧
+    max 26 (3 * (minpoly ℚ (Polynomial.coeff A p)).natDegree + 11) ≤ (Green28R17.weightValues B).card + 16
+'Green28R29.single_degree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.strict_eq {A B : Green28.Poly} (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B)
+  (bits : Green28.Binary (A * B)) : Green28R29.strictPositions A = Green28R17.fracs A
+'Green28R29.strict_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.strict_support_bound {A B : Green28.Poly} {p : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (sole : Green28R29.strictPositions A = {p}) :
+  (Green28R29.strictValues B).card + 16 ≤ (Polynomial.support (A * B)).card ∧
+    max 26 (3 * (minpoly ℚ (Polynomial.coeff A p)).natDegree + 11) ≤ (Green28R29.strictValues B).card + 16
+'Green28R29.strict_support_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.strict_support_bound_right {A B : Green28.Poly} {p : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (sole : Green28R29.strictPositions B = {p}) :
+  (Green28R29.strictValues A).card + 16 ≤ (Polynomial.support (A * B)).card ∧
+    max 26 (3 * (minpoly ℚ (Polynomial.coeff B p)).natDegree + 11) ≤ (Green28R29.strictValues A).card + 16
+'Green28R29.strict_support_bound_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.no_single_through_25 {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (size : (Polynomial.support (A * B)).card ≤ 25) :
+  (Green28R29.strictPositions A).card ≠ 1 ∧ (Green28R29.strictPositions B).card ≠ 1
+'Green28R29.no_single_through_25' depends on axioms: [propext, Classical.choice, Quot.sound]
