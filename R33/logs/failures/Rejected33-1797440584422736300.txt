@@ -1,0 +1,9 @@
+<R33>\.build\negative\Rejected33.lean:6:0: error: application type mismatch
+  Green28R33.SumProof.addEq (G.x 0) (G.y 8) (G.x 1) (G.y 5) ((G.x 2).add ((G.y 4).add 0)) ((G.x 0).add ((G.y 8).add 0))
+    lit✝¹
+argument has type
+  p94 G
+but function has type
+  G.x 0 + G.y 8 = G.x 1 + G.y 5 →
+    (G.x 2).add ((G.y 4).add 0) = (G.x 0).add ((G.y 8).add 0) →
+      G.x 0 + (G.y 8 + (G.x 2).add ((G.y 4).add 0)) = G.x 1 + (G.y 5 + (G.x 0).add ((G.y 8).add 0))

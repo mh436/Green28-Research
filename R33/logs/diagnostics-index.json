@@ -1,0 +1,17 @@
+{
+  "Integer33-1797438876477979000": {
+    "portable_sha256": "05fc614ef0224f57b0f647bb7839d94f2620361fe3b24aac4c7bf60c2d1c755e",
+    "raw_bytes": 1025,
+    "raw_sha256": "6edffd124100292066d97627f20aa401fecbe9b6e461ba19121a3fb1a22f3c9c"
+  },
+  "Packed33-1797438385487110000": {
+    "portable_sha256": "ef4f2036b6147f2ce7f52c64e4c086efd0c5103f823a07be7a6ee80060b4858a",
+    "raw_bytes": 284,
+    "raw_sha256": "518c10ad9db259cfa3f796e88440d48dd25ee3678581c1a49bcbde4cd10fc837"
+  },
+  "Rejected33-1797440584422736300": {
+    "portable_sha256": "0302eb307c658753934f3f946facc9d3285e2cd6b03b2eda4f76643e99c91fb2",
+    "raw_bytes": 520,
+    "raw_sha256": "1c0c0ee40291de0006a744113c504b829c32f7830cc00d335aadac44e337234e"
+  }
+}

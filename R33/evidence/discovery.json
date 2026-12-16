@@ -1,0 +1,118 @@
+{
+  "cadical_executable_sha256": "3ad59fa9ba5ab44f0235410e6fcc90b9322121811662e79773624197a2205c83",
+  "pysat": "1.9.dev25",
+  "python": "3.12.14",
+  "raw_times_origin": "Reported seconds transcribed from the single search batch. Includes initial Python replay and writing each gzip, excludes Lean. Search not needed to check the proof.",
+  "sequential": [
+    {
+      "cap_independent_seeds_from_sha256": null,
+      "reported_seconds": 0.687,
+      "sector": "04-13",
+      "sha256": "f3327df8e2f894c2f280d08e183ac1cc09da97f8491d2ef9477e94f29aafd290"
+    },
+    {
+      "cap_independent_seeds_from_sha256": "f73f6ee2da489fbc071e7662ccdd801d105a0e6723ee5ca82129a14a6bd67eb9",
+      "reported_seconds": 2.75,
+      "sector": "04-12",
+      "sha256": "4838e652347cf87932df3cf273785b723c1e93c45d43e32ba89bc74ec310db75"
+    },
+    {
+      "cap_independent_seeds_from_sha256": null,
+      "reported_seconds": 8.36,
+      "sector": "05-11",
+      "sha256": "f4d3402c1ed6f2d679409551723c36e1d0905eaf7abc3955c3ed8dc7ca885055"
+    },
+    {
+      "cap_independent_seeds_from_sha256": null,
+      "reported_seconds": 27.109,
+      "sector": "06-09",
+      "sha256": "ab9195f16f4b0ea3e290ae4f67e042b0d785c7f943f72c55aa627c99127af8c1"
+    },
+    {
+      "cap_independent_seeds_from_sha256": null,
+      "reported_seconds": 40.266,
+      "sector": "07-07",
+      "sha256": "0520939ad5075c22fd520b1da0b8bf1d399ee5b3627bc0bb8a7f2b464d9c238e"
+    },
+    {
+      "cap_independent_seeds_from_sha256": "12025ad6f2dd6e7287ac65cb2abe2a2d8b67026be40528091a8a23cc772442d2",
+      "reported_seconds": 5.984,
+      "sector": "04-11",
+      "sha256": "7202dfbaccdbc75378e3e887c71f3218a92cf1975d9a9a5d1e0bc065e35ac2c0"
+    },
+    {
+      "cap_independent_seeds_from_sha256": "f27311a4ff4e0dbfed0f63661b78ebc867cf97b715787bc865928b50730f2289",
+      "reported_seconds": 6.203,
+      "sector": "04-10",
+      "sha256": "ae5ae9bcf62741557be9aeecba9cfc9f969e7930dd9b027cb6eda53e1f39dc95"
+    },
+    {
+      "cap_independent_seeds_from_sha256": "fa0128c4ad8af84303f7ea3dc2e0eccdfffb01d8eb9af4e293cdbf6f5e9fbeee",
+      "reported_seconds": 6.672,
+      "sector": "04-09",
+      "sha256": "27db6d7177ae75b6f7a7c651fd8fd2a1c3d9a82dd553c9b70229be4ca07f6612"
+    },
+    {
+      "cap_independent_seeds_from_sha256": "debd4ef75735c2785c48d4814defd659547771dc1eb46c69d33f45362560d86c",
+      "reported_seconds": 2.843,
+      "sector": "04-08",
+      "sha256": "501329648067838ae6eb8c520b53794273e3988c4b23164559287383d1b33b72"
+    },
+    {
+      "cap_independent_seeds_from_sha256": "93263cf6590663d8ed5e97b2b94d1f3d5043fe92549594b072d21de8c2c6ac47",
+      "reported_seconds": 0.578,
+      "sector": "04-07",
+      "sha256": "070963c8a4851a7eb6e1378a492e19368a2762414c59b5303df12df103849c72"
+    },
+    {
+      "cap_independent_seeds_from_sha256": "62072b1d181ab1b67b1ead3d9cc85580c5335aca02db3c2074d0c01b7d7504e7",
+      "reported_seconds": 15.75,
+      "sector": "05-10",
+      "sha256": "fbf72fe1d2a221e79ff713daa0a45aaed6cb5401cb2c0a04eb560fc62d4fa0b8"
+    },
+    {
+      "cap_independent_seeds_from_sha256": "82c5a122cc999938f14f32576ccc43279c3be3dcb65d84c64229e6282d9b6dda",
+      "reported_seconds": 16.031,
+      "sector": "05-09",
+      "sha256": "5584c4415926d8c5310d6b1a744182ee0d98435c19c335c4297d800537d655ee"
+    },
+    {
+      "cap_independent_seeds_from_sha256": "9771741b45822e17867b9cdbbfaff4a965672e790761de1ea687353108cff126",
+      "reported_seconds": 15.875,
+      "sector": "06-08",
+      "sha256": "1db1d6b088bd92d628a6b99888adfcbe6ae087164a02858bc7b2e8e00c8d3a42"
+    },
+    {
+      "cap_independent_seeds_from_sha256": "70d93b7f6006a3d7ad95757c76a0e01f93028b47e51f3c3a4f59100a806870bf",
+      "reported_seconds": 15.359,
+      "sector": "05-08",
+      "sha256": "7b73f24908f6a1c730731726a1adb1ee9b8739af3c21440971b4ab1324a6e49d"
+    },
+    {
+      "cap_independent_seeds_from_sha256": "58386d2c16dade8d55e230e57521cbcbebcf7d6bddb3647f42ee6d7ca8591204",
+      "reported_seconds": 18.14,
+      "sector": "06-07",
+      "sha256": "abec6a8f24813bad4dbf0e4c00b1a24ab9a8755e753ffcff05c925dbf1c67ea4"
+    },
+    {
+      "cap_independent_seeds_from_sha256": "63e5360016c1a58f74d17a9421043aeeef817fcfe2d68f28b2fc9ca6b87a0762",
+      "reported_seconds": 9.797,
+      "sector": "05-07",
+      "sha256": "22e1bb6e561bdf394132dba16e126cac322cffca0c7cef1edbd18eb944fae0a7"
+    },
+    {
+      "cap_independent_seeds_from_sha256": "71e626b421a289aa053ec0f5241235171bfeff992072bb70c595802bfa7a98ce",
+      "reported_seconds": 13.422,
+      "sector": "06-06",
+      "sha256": "67b8392b52dbf1801cf25e6fac244d55a1eaea1ccbbf0885cefe2c1d2263c882"
+    },
+    {
+      "cap_independent_seeds_from_sha256": "e7d03fc14f99bf8c157ecd5435f0e07aeb87f93bf92d34d944f490593e3cb1a7",
+      "reported_seconds": 1.765,
+      "sector": "05-06",
+      "sha256": "0ab01532ea8f8bb86e8c856d2cbe586d520511e8af303a0c31e10e35fce01e82"
+    }
+  ],
+  "totals_seconds": 207.591,
+  "z3_solver": "5.4.2.0"
+}

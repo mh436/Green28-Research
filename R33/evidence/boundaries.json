@@ -1,0 +1,78 @@
+{
+  "examples": {
+    "above20": {
+      "degree": 66,
+      "left": 2,
+      "max_mass": 1,
+      "right": 10,
+      "support": 20,
+      "valuation": 0
+    },
+    "below18": {
+      "degree": 59,
+      "left": 2,
+      "max_mass": 1,
+      "right": 9,
+      "support": 18,
+      "valuation": 0
+    },
+    "not_binary": {
+      "degree": 54,
+      "left": 2,
+      "max_mass": 2,
+      "right": 18,
+      "support": 19,
+      "valuation": 0
+    },
+    "shift19": {
+      "degree": 32400000000000000000000000000000000000000000000000000000000000000000000000000010074,
+      "left": 1,
+      "max_mass": 1,
+      "right": 19,
+      "support": 19,
+      "valuation": 30
+    }
+  },
+  "syntactic_counts": {
+    "19": {
+      "equality": 5915,
+      "marks": 247,
+      "pairs": 18,
+      "removed": 1682,
+      "threshold": 2890,
+      "total": 9052
+    },
+    "20": {
+      "equality": 8384,
+      "marks": 313,
+      "pairs": 22,
+      "removed": 2202,
+      "threshold": 4178,
+      "total": 12875
+    },
+    "21": {
+      "equality": 11099,
+      "marks": 361,
+      "pairs": 24,
+      "removed": 2622,
+      "threshold": 5264,
+      "total": 16724
+    },
+    "22": {
+      "equality": 15448,
+      "marks": 451,
+      "pairs": 29,
+      "removed": 3380,
+      "threshold": 7398,
+      "total": 23297
+    },
+    "23": {
+      "equality": 20647,
+      "marks": 546,
+      "pairs": 34,
+      "removed": 4208,
+      "threshold": 9962,
+      "total": 31155
+    }
+  }
+}

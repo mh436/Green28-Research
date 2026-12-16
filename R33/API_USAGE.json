@@ -1,0 +1,12 @@
+{
+  "round": "R33",
+  "research_side_new_paid_calls": 0,
+  "research_side_new_paid_usd": 0,
+  "scope": "Research Work only. No paid Responses requests. The review team administers its own ledger.",
+  "local_work": [
+    "Codex research and drafting",
+    "Python integer checks and solver-assisted certificate discovery",
+    "Guarded Lean 4.12.0 verification"
+  ],
+  "public_actions": []
+}

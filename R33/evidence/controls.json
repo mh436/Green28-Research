@@ -1,0 +1,627 @@
+{
+  "damaged_rejected": {
+    "bad_unit_mask": 16,
+    "duplicate_literal": 18,
+    "integer_weight": 18,
+    "removed_conflict": 18,
+    "unknown_hint": 18,
+    "weakened_antecedent": 18
+  },
+  "multiplicity_l1": {
+    "10": 162,
+    "11": 68,
+    "12": 23,
+    "13": 20,
+    "14": 10,
+    "15": 7,
+    "16": 2,
+    "17": 2,
+    "18": 1,
+    "19": 2,
+    "20": 1,
+    "26": 1,
+    "3": 5973,
+    "36": 1,
+    "4": 8564,
+    "5": 4983,
+    "6": 2362,
+    "7": 1076,
+    "8": 525,
+    "9": 247
+  },
+  "parent": "08bfd23b71c01549706d46e2b18de21951db9d5d",
+  "scale": 100000000000000000000000000000000000000000000000000000000000000000000000000000031,
+  "sectors": [
+    {
+      "R31": [],
+      "c": 7,
+      "hints": 232822,
+      "lin": 556,
+      "origins": {
+        "advance": 256,
+        "eqge": 1113,
+        "first": 8,
+        "frac": 1,
+        "last": 9,
+        "lin": 556,
+        "mateA": 14,
+        "mateB": 20,
+        "nest": 118,
+        "same": 401,
+        "unit": 4,
+        "unitneq": 195
+      },
+      "r": 4,
+      "roots": 2695,
+      "steps": 8917
+    },
+    {
+      "R31": [
+        {
+          "blocked_by": [
+            [
+              3853,
+              "weight"
+            ]
+          ],
+          "index": 0,
+          "pattern": 0
+        },
+        {
+          "blocked_by": [
+            [
+              3873,
+              "weight"
+            ]
+          ],
+          "index": 1,
+          "pattern": 0
+        }
+      ],
+      "c": 8,
+      "hints": 790207,
+      "lin": 1209,
+      "origins": {
+        "advance": 263,
+        "eqge": 1295,
+        "first": 9,
+        "frac": 1,
+        "last": 8,
+        "lin": 1209,
+        "mateA": 16,
+        "mateB": 24,
+        "nest": 124,
+        "same": 482,
+        "unit": 4,
+        "unitneq": 267,
+        "weight": 4
+      },
+      "r": 4,
+      "roots": 3706,
+      "steps": 18920
+    },
+    {
+      "R31": [
+        {
+          "blocked_by": [
+            [
+              5194,
+              "weight"
+            ]
+          ],
+          "index": 2,
+          "pattern": 0
+        },
+        {
+          "blocked_by": [
+            [
+              4964,
+              "weight"
+            ]
+          ],
+          "index": 3,
+          "pattern": 0
+        },
+        {
+          "blocked_by": [
+            [
+              4323,
+              "square"
+            ]
+          ],
+          "index": 4,
+          "pattern": 5
+        },
+        {
+          "blocked_by": [
+            [
+              4324,
+              "square"
+            ]
+          ],
+          "index": 5,
+          "pattern": 5
+        }
+      ],
+      "c": 9,
+      "hints": 852633,
+      "lin": 1628,
+      "origins": {
+        "advance": 250,
+        "eqge": 1323,
+        "first": 6,
+        "frac": 1,
+        "last": 6,
+        "lin": 1628,
+        "mateA": 18,
+        "mateB": 28,
+        "nest": 106,
+        "parallel": 2,
+        "same": 493,
+        "square": 2,
+        "unit": 4,
+        "unitneq": 290,
+        "weight": 2
+      },
+      "r": 4,
+      "roots": 4159,
+      "steps": 18374
+    },
+    {
+      "R31": [
+        {
+          "blocked_by": [
+            [
+              3906,
+              "square"
+            ]
+          ],
+          "index": 6,
+          "pattern": 5
+        },
+        {
+          "blocked_by": [
+            [
+              3907,
+              "square"
+            ]
+          ],
+          "index": 7,
+          "pattern": 5
+        }
+      ],
+      "c": 10,
+      "hints": 255310,
+      "lin": 970,
+      "origins": {
+        "advance": 221,
+        "capdist": 11,
+        "eqge": 1055,
+        "first": 6,
+        "frac": 1,
+        "last": 4,
+        "lin": 970,
+        "mateA": 20,
+        "mateB": 31,
+        "nest": 80,
+        "same": 422,
+        "square": 2,
+        "unit": 4,
+        "unitneq": 223
+      },
+      "r": 4,
+      "roots": 3050,
+      "steps": 7029
+    },
+    {
+      "R31": [],
+      "c": 11,
+      "hints": 74585,
+      "lin": 614,
+      "origins": {
+        "advance": 188,
+        "capdist": 43,
+        "eqge": 716,
+        "first": 5,
+        "frac": 1,
+        "last": 3,
+        "lin": 614,
+        "mateA": 20,
+        "mateB": 31,
+        "nest": 48,
+        "same": 352,
+        "unit": 4,
+        "unitneq": 161
+      },
+      "r": 4,
+      "roots": 2186,
+      "steps": 2493
+    },
+    {
+      "R31": [],
+      "c": 12,
+      "hints": 5610,
+      "lin": 118,
+      "origins": {
+        "advance": 133,
+        "capdist": 52,
+        "eqge": 102,
+        "first": 3,
+        "lin": 118,
+        "mateA": 8,
+        "mateB": 7,
+        "nest": 2,
+        "same": 164,
+        "unit": 4,
+        "unitneq": 54
+      },
+      "r": 4,
+      "roots": 647,
+      "steps": 333
+    },
+    {
+      "R31": [],
+      "c": 13,
+      "hints": 225,
+      "lin": 8,
+      "origins": {
+        "advance": 48,
+        "first": 1,
+        "lin": 8,
+        "same": 26,
+        "unit": 4,
+        "unitneq": 8
+      },
+      "r": 4,
+      "roots": 95,
+      "steps": 31
+    },
+    {
+      "R31": [],
+      "c": 6,
+      "hints": 555870,
+      "lin": 1124,
+      "origins": {
+        "advance": 287,
+        "eqge": 1352,
+        "first": 10,
+        "frac": 2,
+        "last": 10,
+        "lin": 1124,
+        "mateA": 18,
+        "mateB": 20,
+        "nest": 135,
+        "same": 525,
+        "unit": 4,
+        "unitneq": 257,
+        "weight": 2
+      },
+      "r": 5,
+      "roots": 3746,
+      "steps": 15859
+    },
+    {
+      "R31": [
+        {
+          "blocked_by": [
+            [
+              5729,
+              "weight"
+            ]
+          ],
+          "index": 8,
+          "pattern": 0
+        },
+        {
+          "blocked_by": [
+            [
+              6745,
+              "weight"
+            ]
+          ],
+          "index": 9,
+          "pattern": 0
+        }
+      ],
+      "c": 7,
+      "hints": 2186718,
+      "lin": 2696,
+      "origins": {
+        "advance": 298,
+        "eqge": 1693,
+        "first": 11,
+        "frac": 1,
+        "last": 9,
+        "lin": 2696,
+        "mateA": 21,
+        "mateB": 25,
+        "nest": 145,
+        "same": 659,
+        "unit": 4,
+        "unitneq": 340,
+        "weight": 2
+      },
+      "r": 5,
+      "roots": 5904,
+      "steps": 42867
+    },
+    {
+      "R31": [
+        {
+          "blocked_by": [
+            [
+              7491,
+              "weight"
+            ]
+          ],
+          "index": 10,
+          "pattern": 0
+        },
+        {
+          "blocked_by": [
+            [
+              7491,
+              "weight"
+            ]
+          ],
+          "index": 11,
+          "pattern": 0
+        }
+      ],
+      "c": 8,
+      "hints": 1367784,
+      "lin": 2555,
+      "origins": {
+        "advance": 292,
+        "eqge": 1794,
+        "first": 9,
+        "frac": 1,
+        "last": 7,
+        "lin": 2555,
+        "mateA": 24,
+        "mateB": 30,
+        "nest": 125,
+        "same": 718,
+        "unit": 4,
+        "unitneq": 331,
+        "weight": 1
+      },
+      "r": 5,
+      "roots": 5891,
+      "steps": 30833
+    },
+    {
+      "R31": [],
+      "c": 9,
+      "hints": 456828,
+      "lin": 1824,
+      "origins": {
+        "advance": 266,
+        "capdist": 4,
+        "eqge": 1455,
+        "first": 5,
+        "last": 5,
+        "lin": 1824,
+        "mateA": 25,
+        "mateB": 35,
+        "nest": 95,
+        "same": 654,
+        "unit": 4,
+        "unitneq": 273
+      },
+      "r": 5,
+      "roots": 4645,
+      "steps": 12055
+    },
+    {
+      "R31": [],
+      "c": 10,
+      "hints": 67354,
+      "lin": 803,
+      "origins": {
+        "advance": 221,
+        "capdist": 35,
+        "eqge": 647,
+        "first": 4,
+        "frac": 1,
+        "last": 4,
+        "lin": 803,
+        "mateA": 16,
+        "mateB": 19,
+        "nest": 34,
+        "same": 457,
+        "unit": 4,
+        "unitneq": 141
+      },
+      "r": 5,
+      "roots": 2386,
+      "steps": 2163
+    },
+    {
+      "R31": [],
+      "c": 11,
+      "hints": 11550,
+      "lin": 194,
+      "origins": {
+        "advance": 163,
+        "capdist": 50,
+        "eqge": 149,
+        "first": 2,
+        "last": 1,
+        "lin": 194,
+        "mateA": 8,
+        "mateB": 7,
+        "nest": 5,
+        "same": 232,
+        "unit": 4,
+        "unitneq": 71
+      },
+      "r": 5,
+      "roots": 886,
+      "steps": 577
+    },
+    {
+      "R31": [],
+      "c": 6,
+      "hints": 1985962,
+      "lin": 3193,
+      "origins": {
+        "advance": 311,
+        "eqge": 1819,
+        "first": 13,
+        "frac": 2,
+        "last": 13,
+        "lin": 3193,
+        "mateA": 24,
+        "mateB": 24,
+        "nest": 144,
+        "same": 726,
+        "unit": 4,
+        "unitneq": 360
+      },
+      "r": 6,
+      "roots": 6633,
+      "steps": 41173
+    },
+    {
+      "R31": [
+        {
+          "blocked_by": [
+            [
+              8176,
+              "weight"
+            ]
+          ],
+          "index": 12,
+          "pattern": 0
+        },
+        {
+          "blocked_by": [
+            [
+              7998,
+              "weight"
+            ]
+          ],
+          "index": 13,
+          "pattern": 0
+        },
+        {
+          "blocked_by": [
+            [
+              8523,
+              "weight"
+            ]
+          ],
+          "index": 14,
+          "pattern": 0
+        },
+        {
+          "blocked_by": [
+            [
+              7575,
+              "weight"
+            ]
+          ],
+          "index": 15,
+          "pattern": 0
+        }
+      ],
+      "c": 7,
+      "hints": 1399532,
+      "lin": 2710,
+      "origins": {
+        "advance": 312,
+        "eqge": 1947,
+        "first": 8,
+        "frac": 1,
+        "last": 6,
+        "lin": 2710,
+        "mateA": 28,
+        "mateB": 30,
+        "nest": 120,
+        "same": 812,
+        "unit": 4,
+        "unitneq": 351,
+        "weight": 4
+      },
+      "r": 6,
+      "roots": 6333,
+      "steps": 32741
+    },
+    {
+      "R31": [],
+      "c": 8,
+      "hints": 401678,
+      "lin": 1661,
+      "origins": {
+        "advance": 292,
+        "eqge": 1666,
+        "first": 10,
+        "frac": 1,
+        "last": 5,
+        "lin": 1661,
+        "mateA": 26,
+        "mateB": 30,
+        "nest": 100,
+        "same": 802,
+        "unit": 4,
+        "unitneq": 306
+      },
+      "r": 6,
+      "roots": 4903,
+      "steps": 10918
+    },
+    {
+      "R31": [],
+      "c": 9,
+      "hints": 65651,
+      "lin": 775,
+      "origins": {
+        "advance": 248,
+        "capdist": 16,
+        "eqge": 495,
+        "first": 3,
+        "last": 1,
+        "lin": 775,
+        "mateA": 9,
+        "mateB": 12,
+        "nest": 30,
+        "same": 500,
+        "unit": 4,
+        "unitneq": 142
+      },
+      "r": 6,
+      "roots": 2235,
+      "steps": 1951
+    },
+    {
+      "R31": [],
+      "c": 7,
+      "hints": 200907,
+      "lin": 1392,
+      "origins": {
+        "advance": 292,
+        "eqge": 1277,
+        "first": 3,
+        "last": 4,
+        "lin": 1392,
+        "mateA": 23,
+        "mateB": 22,
+        "nest": 70,
+        "same": 731,
+        "unit": 4,
+        "unitneq": 250
+      },
+      "r": 7,
+      "roots": 4068,
+      "steps": 5829
+    }
+  ],
+  "source": "335960b6c495fb4271bb7e1964851baacd28a28fa7eabc57b73eca1e68a48a04",
+  "totals": {
+    "hints": 10911226,
+    "lin": 24030,
+    "roots": 64168,
+    "steps": 253063
+  }
+}

@@ -1,0 +1,8 @@
+<R33>\lean\Packed33.lean:55:22: error: application type mismatch
+  @rankOf_strict (slot_mem G a)
+argument
+  slot_mem G a
+has type
+  G.rank (G.x i + G.y j) ∈ slots G : Prop
+but is expected to have type
+  Finset ℕ : Type

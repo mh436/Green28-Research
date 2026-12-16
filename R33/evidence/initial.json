@@ -1,0 +1,176 @@
+{
+  "classes": {
+    "0": 12,
+    "5": 4
+  },
+  "files": {
+    "R31-crosschecked.json": "1b2397ec310adf53271e57ca63784a1d4e28ca38f014f82454cc9661cde4d1fa",
+    "R31-patterns.json": "ee362c7600cc36b27a49b863cc06b23fed5454191462135599ab7e3d0624380f",
+    "full19.json": "7fd5e6706a2567dde33a4506ea6a9026154a88e4fe71bc6f6c85d05093a3474e",
+    "occupied-support.md": "59943f7a44b4569b57cc613bc522fa7176596e26706a1d0585e8d861366eb45f"
+  },
+  "gap": "CoverAt 19 needs exhaustive unbounded axis ranks and complete tag occurrences in Lean. R31 supplies the reduction and obstructions 00 and 05, with external coverage.",
+  "pairs": [
+    {
+      "c": 7,
+      "r": 4,
+      "table_pattern": []
+    },
+    {
+      "c": 8,
+      "r": 4,
+      "table_pattern": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "c": 9,
+      "r": 4,
+      "table_pattern": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ]
+    },
+    {
+      "c": 10,
+      "r": 4,
+      "table_pattern": [
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          5
+        ]
+      ]
+    },
+    {
+      "c": 11,
+      "r": 4,
+      "table_pattern": []
+    },
+    {
+      "c": 12,
+      "r": 4,
+      "table_pattern": []
+    },
+    {
+      "c": 13,
+      "r": 4,
+      "table_pattern": []
+    },
+    {
+      "c": 6,
+      "r": 5,
+      "table_pattern": []
+    },
+    {
+      "c": 7,
+      "r": 5,
+      "table_pattern": [
+        [
+          8,
+          0
+        ],
+        [
+          9,
+          0
+        ]
+      ]
+    },
+    {
+      "c": 8,
+      "r": 5,
+      "table_pattern": [
+        [
+          10,
+          0
+        ],
+        [
+          11,
+          0
+        ]
+      ]
+    },
+    {
+      "c": 9,
+      "r": 5,
+      "table_pattern": []
+    },
+    {
+      "c": 10,
+      "r": 5,
+      "table_pattern": []
+    },
+    {
+      "c": 11,
+      "r": 5,
+      "table_pattern": []
+    },
+    {
+      "c": 6,
+      "r": 6,
+      "table_pattern": []
+    },
+    {
+      "c": 7,
+      "r": 6,
+      "table_pattern": [
+        [
+          12,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          14,
+          0
+        ],
+        [
+          15,
+          0
+        ]
+      ]
+    },
+    {
+      "c": 8,
+      "r": 6,
+      "table_pattern": []
+    },
+    {
+      "c": 9,
+      "r": 6,
+      "table_pattern": []
+    },
+    {
+      "c": 7,
+      "r": 7,
+      "table_pattern": []
+    }
+  ],
+  "parent": "08bfd23b71c01549706d46e2b18de21951db9d5d"
+}

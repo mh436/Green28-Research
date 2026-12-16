@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 16.797,
+  "key": "5f1afdab6c800f29e354626b0b26e637a8c1567d7b4023df9356218cee90af28",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    38654889984,
+    20727246848
+  ],
+  "memory_before": [
+    68304142336,
+    38729113600,
+    21644365824
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38729043968,
+    21644365824
+  ],
+  "module": "Integer33",
+  "output": "6edffd124100292066d97627f20aa401fecbe9b6e461ba19121a3fb1a22f3c9c",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 219529216,
+  "source": "2ff83f6917b4f7f44c49a6db4be5f2e2d23032b925c412093b5424829f308f0b"
+}

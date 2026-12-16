@@ -1,0 +1,154 @@
+{
+  "table": [
+    {
+      "hints": 232822,
+      "lin": 556,
+      "name": "04-07-k19.json.gz",
+      "roots": 2695,
+      "sha256": "070963c8a4851a7eb6e1378a492e19368a2762414c59b5303df12df103849c72",
+      "steps": 8917
+    },
+    {
+      "hints": 790207,
+      "lin": 1209,
+      "name": "04-08-k19.json.gz",
+      "roots": 3706,
+      "sha256": "501329648067838ae6eb8c520b53794273e3988c4b23164559287383d1b33b72",
+      "steps": 18920
+    },
+    {
+      "hints": 852633,
+      "lin": 1628,
+      "name": "04-09-k19.json.gz",
+      "roots": 4159,
+      "sha256": "27db6d7177ae75b6f7a7c651fd8fd2a1c3d9a82dd553c9b70229be4ca07f6612",
+      "steps": 18374
+    },
+    {
+      "hints": 255310,
+      "lin": 970,
+      "name": "04-10-k19.json.gz",
+      "roots": 3050,
+      "sha256": "ae5ae9bcf62741557be9aeecba9cfc9f969e7930dd9b027cb6eda53e1f39dc95",
+      "steps": 7029
+    },
+    {
+      "hints": 74585,
+      "lin": 614,
+      "name": "04-11-k19.json.gz",
+      "roots": 2186,
+      "sha256": "7202dfbaccdbc75378e3e887c71f3218a92cf1975d9a9a5d1e0bc065e35ac2c0",
+      "steps": 2493
+    },
+    {
+      "hints": 5610,
+      "lin": 118,
+      "name": "04-12-k19.json.gz",
+      "roots": 647,
+      "sha256": "4838e652347cf87932df3cf273785b723c1e93c45d43e32ba89bc74ec310db75",
+      "steps": 333
+    },
+    {
+      "hints": 225,
+      "lin": 8,
+      "name": "04-13-k19.json.gz",
+      "roots": 95,
+      "sha256": "f3327df8e2f894c2f280d08e183ac1cc09da97f8491d2ef9477e94f29aafd290",
+      "steps": 31
+    },
+    {
+      "hints": 555870,
+      "lin": 1124,
+      "name": "05-06-k19.json.gz",
+      "roots": 3746,
+      "sha256": "0ab01532ea8f8bb86e8c856d2cbe586d520511e8af303a0c31e10e35fce01e82",
+      "steps": 15859
+    },
+    {
+      "hints": 2186718,
+      "lin": 2696,
+      "name": "05-07-k19.json.gz",
+      "roots": 5904,
+      "sha256": "22e1bb6e561bdf394132dba16e126cac322cffca0c7cef1edbd18eb944fae0a7",
+      "steps": 42867
+    },
+    {
+      "hints": 1367784,
+      "lin": 2555,
+      "name": "05-08-k19.json.gz",
+      "roots": 5891,
+      "sha256": "7b73f24908f6a1c730731726a1adb1ee9b8739af3c21440971b4ab1324a6e49d",
+      "steps": 30833
+    },
+    {
+      "hints": 456828,
+      "lin": 1824,
+      "name": "05-09-k19.json.gz",
+      "roots": 4645,
+      "sha256": "5584c4415926d8c5310d6b1a744182ee0d98435c19c335c4297d800537d655ee",
+      "steps": 12055
+    },
+    {
+      "hints": 67354,
+      "lin": 803,
+      "name": "05-10-k19.json.gz",
+      "roots": 2386,
+      "sha256": "fbf72fe1d2a221e79ff713daa0a45aaed6cb5401cb2c0a04eb560fc62d4fa0b8",
+      "steps": 2163
+    },
+    {
+      "hints": 11550,
+      "lin": 194,
+      "name": "05-11-k19.json.gz",
+      "roots": 886,
+      "sha256": "f4d3402c1ed6f2d679409551723c36e1d0905eaf7abc3955c3ed8dc7ca885055",
+      "steps": 577
+    },
+    {
+      "hints": 1985962,
+      "lin": 3193,
+      "name": "06-06-k19.json.gz",
+      "roots": 6633,
+      "sha256": "67b8392b52dbf1801cf25e6fac244d55a1eaea1ccbbf0885cefe2c1d2263c882",
+      "steps": 41173
+    },
+    {
+      "hints": 1399532,
+      "lin": 2710,
+      "name": "06-07-k19.json.gz",
+      "roots": 6333,
+      "sha256": "abec6a8f24813bad4dbf0e4c00b1a24ab9a8755e753ffcff05c925dbf1c67ea4",
+      "steps": 32741
+    },
+    {
+      "hints": 401678,
+      "lin": 1661,
+      "name": "06-08-k19.json.gz",
+      "roots": 4903,
+      "sha256": "1db1d6b088bd92d628a6b99888adfcbe6ae087164a02858bc7b2e8e00c8d3a42",
+      "steps": 10918
+    },
+    {
+      "hints": 65651,
+      "lin": 775,
+      "name": "06-09-k19.json.gz",
+      "roots": 2235,
+      "sha256": "ab9195f16f4b0ea3e290ae4f67e042b0d785c7f943f72c55aa627c99127af8c1",
+      "steps": 1951
+    },
+    {
+      "hints": 200907,
+      "lin": 1392,
+      "name": "07-07-k19.json.gz",
+      "roots": 4068,
+      "sha256": "0520939ad5075c22fd520b1da0b8bf1d399ee5b3627bc0bb8a7f2b464d9c238e",
+      "steps": 5829
+    }
+  ],
+  "total": {
+    "hints": 10911226,
+    "lin": 24030,
+    "roots": 64168,
+    "steps": 253063
+  }
+}

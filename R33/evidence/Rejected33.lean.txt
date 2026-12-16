@@ -1,0 +1,8 @@
+import Case05x10K19
+
+namespace Green28R16.Case05x10K19
+
+-- Exchange the first two clause hypotheses, preserving the integer recipe of h4666.
+integer_roots 5 10 19 "999999 4 -53 -94 -73 -26 1 0 8 2 4 -1 0 8 1 5 -1 0 5 2 1 1 0 3 1 1 8 9"
+
+end Green28R16.Case05x10K19

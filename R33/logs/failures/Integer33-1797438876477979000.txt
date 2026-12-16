@@ -1,0 +1,9 @@
+<R33>\lean\Integer33.lean:48:3: error: unexpected token 'seal'; expected identifier
+<R33>\lean\Integer33.lean:71:20: warning: unused variable `ns`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R33>\lean\Integer33.lean:71:36: warning: unused variable `K`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R33>\lean\Integer33.lean:111:6: warning: unused variable `term`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R33>\lean\Integer33.lean:112:7: error: unknown constant 'ns'
+<R33>\lean\Integer33.lean:112:11: error: unexpected token '['; expected command

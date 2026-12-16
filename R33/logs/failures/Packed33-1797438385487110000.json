@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 16.687,
+  "key": "4ed10064816910a256c5fca6c78046d62016aa25e4fd5bf56ac4f325b82b0c31",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    38461960192,
+    21255266304
+  ],
+  "memory_before": [
+    68304142336,
+    38444793856,
+    20818354176
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38444724224,
+    20818354176
+  ],
+  "module": "Packed33",
+  "output": "518c10ad9db259cfa3f796e88440d48dd25ee3678581c1a49bcbde4cd10fc837",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 267952128,
+  "source": "36000e841597a4d39ddb879fb287005010aba601d6f36e7ad86a3589ddcc257d"
+}
