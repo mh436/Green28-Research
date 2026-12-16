@@ -1,0 +1,16 @@
+<R32>\lean\Chain32.lean:79:51: error: application type mismatch
+  Nat.le_of_dvd (Nat.sub_pos_of_lt lt) (Nat.dvd_sub ?m.8604 di)
+argument
+  Nat.dvd_sub ?m.8604 di
+has type
+  p ∣ ?m.8586 → p ∣ i - ?m.8586 : Prop
+but is expected to have type
+  ?m.8576 ∣ j - i : Prop
+<R32>\lean\Chain32.lean:79:64: error: application type mismatch
+  Nat.dvd_sub dj
+argument
+  dj
+has type
+  p ∣ j : Prop
+but is expected to have type
+  ?m.8586 ≤ i : Prop

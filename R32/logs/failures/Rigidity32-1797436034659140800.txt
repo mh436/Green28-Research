@@ -1,0 +1,31 @@
+<R32>\lean\Rigidity32.lean:31:70: error: unknown identifier 'coeff_mul_zero'
+<R32>\lean\Rigidity32.lean:31:70: error: tactic 'rewrite' failed, equality or iff proof expected
+  ?m.6540
+case right
+L : Poly
+c : ℝ
+m : ℕ
+l0 : coeff L 0 = 1
+⊢ c * coeff (L * L) 0 = c
+<R32>\lean\Rigidity32.lean:46:4: error: unknown identifier 'coeff_mul_zero'
+<R32>\lean\Rigidity32.lean:46:4: error: tactic 'rewrite' failed, equality or iff proof expected
+  ?m.16341
+f g h : Poly
+p : ℕ
+pos : 0 < p
+bf : Binary f
+bg : Binary g
+bh : Binary h
+f0 : coeff f 0 = 1
+g0 : coeff g 0 = 1
+gf : Apart g (X ^ p * f)
+hg : Apart h (X ^ p * g)
+hf : Apart h (X ^ (p + p) * f)
+e r : ℝ
+eq : g ^ 2 - f * h = X ^ p * (-C e * (f * g) + C r * (X ^ p * f ^ 2))
+gp : coeff g p = 0
+hp : coeff h p = 0
+hm : coeff h (p + p) = 0
+low : Below (g ^ 2 - f * h) p
+row : -(e * coeff (f * g) 0) + (C r * (X ^ p * f ^ 2)).coeff 0 = 2 * coeff g p - coeff f p - coeff h p
+⊢ ∃ k, g = f - C e * (X ^ p * f) + C k * (X ^ (p + p) * f)

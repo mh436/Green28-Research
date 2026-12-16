@@ -1,0 +1,43 @@
+{
+  "all_integer": true,
+  "boundaries": 128,
+  "local_triples": [
+    {
+      "disjoint_triples": 1536,
+      "epsilon_rho_lambda": {
+        "0,0,0": 6,
+        "0,2,1": 1,
+        "1,1,1": 1
+      },
+      "full_identity": 8,
+      "max_mask_degree": 6,
+      "p": 1,
+      "through_2p": 1536,
+      "violations": 0
+    },
+    {
+      "disjoint_triples": 3456,
+      "epsilon_rho_lambda": {
+        "0,0,0": 8
+      },
+      "full_identity": 8,
+      "max_mask_degree": 6,
+      "p": 2,
+      "through_2p": 324,
+      "violations": 0
+    },
+    {
+      "disjoint_triples": 7776,
+      "epsilon_rho_lambda": {
+        "0,0,0": 9
+      },
+      "full_identity": 9,
+      "max_mask_degree": 6,
+      "p": 3,
+      "through_2p": 54,
+      "violations": 0
+    }
+  ],
+  "source": "0a7b484da4c8a5459d013e118e9a6cabd119fb2d99c682c524a8e0cc0fc5b9d3",
+  "synthetic_coordinates": 308
+}

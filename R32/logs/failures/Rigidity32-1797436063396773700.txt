@@ -1,0 +1,2 @@
+<R32>\lean\Rigidity32.lean:83:11: error: unknown constant 'k'
+<R32>\lean\Rigidity32.lean:85:29: error: unknown constant 'k'

@@ -1,0 +1,11 @@
+sole parent rejected R31/R30/R21 bindings
+rank rejected input key Affine32
+old object rejected input key SmallField32
+slot rejected invalid build Affine32
+proof output rejected compiler output AuditR32
+arithmetic rejected controls differ
+reviewer digest rejected initial inputs
+control code rejected control source
+third mask rejected input key Boundary32
+value count rejected input key Pairs32
+All ten in-memory mutations rejected. Lean processes=0.

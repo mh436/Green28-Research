@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 25.344,
+  "key": "007f263c1e903b9d73354ef3b13c7b4ce4874d47a6b9e7aa975ec8f0cf845c50",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    39338704896,
+    21027110912
+  ],
+  "memory_before": [
+    68304142336,
+    38986670080,
+    20875481088
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38986657792,
+    20875481088
+  ],
+  "module": "Affine32",
+  "output": "5793110c0fec691e01fdff4b07a3c588ce3cb3a151807d6aae9304c5c149d1cd",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 333680640,
+  "source": "1238c175e14678fb0c3d019f784d1d76acfcd96695f671b2e61bd7cdc50b5fe9"
+}

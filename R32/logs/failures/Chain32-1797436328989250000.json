@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 18.375,
+  "key": "702afa8731acf9512a1e857fb7a711d252b15d01e5912a524817cbb1134ca5b7",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    39581589504,
+    21507764224
+  ],
+  "memory_before": [
+    68304142336,
+    39423864832,
+    21017075712
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    39423791104,
+    21017075712
+  ],
+  "module": "Chain32",
+  "output": "843ccbab64b3d7bf6d8dedc11891695b779c2fb15b13944128d47293e9468dde",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 248193024,
+  "source": "a887fe8bb436fc4463b25646167362c1ccb770e48ef30a21b2da9f560438d766"
+}

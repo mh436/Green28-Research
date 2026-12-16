@@ -1,0 +1,41 @@
+{
+  "boundary": {
+    "disjoint": true,
+    "h_binary": false,
+    "p": [
+      1,
+      128
+    ],
+    "square_identity": true,
+    "third_term_beyond_2p": true
+  },
+  "gap": "For dim_Q A = 2 reject equality dim_Q K = card(strictValues B) + 1. The top three class polynomials must all be binary.",
+  "parent": "88eb168e25b0fdfc7b2ce36dac4ff04649bbb645",
+  "reviewer_inputs": {
+    "affine-boundaries.md": "38095b638c35921649d7e296934c8bd46c39aafc6c9c8a3341d66be2dc5812a2",
+    "affine-rigidity.md": "bae92a6885d8b7e234a9797921d49ba32d797ec02da1b1d46e705c6f3bd9a87f"
+  },
+  "sources": {
+    "R21/lean/StandardReal21.lean": {
+      "declarations": [
+        "binary_factors_of_totally_real"
+      ],
+      "sha256": "b920fd3e06bc573037d495fc45b5123d08153b005d0481540504955822c00aa1"
+    },
+    "R30/lean/Coefficient30.lean": {
+      "declarations": [
+        "coeffSpan",
+        "coeffField",
+        "common_field"
+      ],
+      "sha256": "077a8401fe438455bfcd22b19c58eb86054cdcee018774f17595bd07190ea2f2"
+    },
+    "R30/lean/TwoPositions30.lean": {
+      "declarations": [
+        "equal_pair",
+        "two_positions"
+      ],
+      "sha256": "66d14640ef76974e6e945f9e0dd7c4466b821c4e180dd1dce30ec106cd66d425"
+    }
+  }
+}

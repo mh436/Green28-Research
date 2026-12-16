@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 16.032,
+  "key": "dda424c9ee20b270c9c1d089b9e4f53b16ea75b0bda823dde857f22fdbfba5fe",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    40093696000,
+    22058442752
+  ],
+  "memory_before": [
+    68304142336,
+    40161284096,
+    22129676288
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    40161189888,
+    22129676288
+  ],
+  "module": "Rigidity32",
+  "output": "2b93b5f66d64bb766ff5fb3b5f59419c98aa01683649b4283594a88693f7473d",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 228655104,
+  "source": "05b0017002331c5352308bdb5b1cc1ef6f77a644f14004216ff0e2a4affee041"
+}

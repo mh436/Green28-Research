@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 22.015,
+  "key": "aa54763cdbf285688c785fd423fdd1bed28ee58e65842055178548f257117362",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    39980572672,
+    21903220736
+  ],
+  "memory_before": [
+    68304142336,
+    39891951616,
+    21942509568
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    39891881984,
+    21942509568
+  ],
+  "module": "Projection32",
+  "output": "07051e4665e033ec748126e3a2d334e7c362f69f13a93719923c0b22e3c49226",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 256172032,
+  "source": "d5ca8a33be1016cb959701c98eac7f37c91aacc0af0c6451222ae0be4b72af3d"
+}

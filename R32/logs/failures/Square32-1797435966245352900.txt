@@ -1,0 +1,72 @@
+<R32>\lean\Square32.lean:13:19: error: unsolved goals
+case inl.inl.inl.inl
+w : ℝ
+ne : ¬w = 0
+eq : True
+⊢ False
+
+case inl.inl.inl.inr
+w : ℝ
+ne : ¬w = 0
+eq : True
+⊢ False
+
+case inl.inr.inr.inl
+w : ℝ
+ne : ¬w = 0
+eq : True
+⊢ False
+
+case inl.inr.inr.inr
+w : ℝ
+ne : ¬w = 0
+eq : True
+⊢ False
+
+case inr.inl.inl.inl.inl
+w : ℝ
+ne : ¬w = 0
+eq : True
+⊢ False
+
+case inr.inl.inr.inl.inr
+w : ℝ
+ne : ¬w = 0
+eq : True
+⊢ False
+
+case inr.inl.inr.inr.inl
+w : ℝ
+ne : ¬w = 0
+eq : True
+⊢ False
+
+case inr.inr.inl.inl.inl
+w : ℝ
+ne : ¬w = 0
+eq : True
+⊢ False
+
+case inr.inr.inl.inr.inr
+w : ℝ
+ne : ¬w = 0
+eq : True
+⊢ False
+
+case inr.inr.inr.inr.inl
+w : ℝ
+ne : ¬w = 0
+eq : True
+⊢ False
+<R32>\lean\Square32.lean:45:10: error: invalid field 'not_ge', the environment does not contain 'LT.lt.not_ge'
+  lt
+has type
+  i < d
+<R32>\lean\Square32.lean:45:10: error: invalid field 'not_ge', the environment does not contain 'Nat.lt.not_ge'
+  lt
+has type
+  i.lt d
+<R32>\lean\Square32.lean:45:10: error: invalid field 'not_ge', the environment does not contain 'Nat.le.not_ge'
+  lt
+has type
+  i.succ.le d

@@ -1,0 +1,22 @@
+{
+  "https://github.com/twinheterodox/combinatorics-and-probability/blob/81024633499930c595247cfcb014a3b8c15e343a/letac-dice-and-representations/lean/LetacRollsChallenge.lean": {
+    "blob": "8874d534e5522979e8c20b85fdb91930b9794552",
+    "method": "Read-only GitHub source inspection, not recompiled"
+  },
+  "https://github.com/twinheterodox/combinatorics-and-probability/blob/81024633499930c595247cfcb014a3b8c15e343a/letac-dice-and-representations/lean/LetacRollsSolution.lean": {
+    "blob": "ca86b7e73ac4909fbf6fecb2743c02807d90145a",
+    "method": "Read-only GitHub source inspection, not recompiled"
+  },
+  "https://github.com/twinheterodox/combinatorics-and-probability/blob/4e193f50d0dc339f79f1a407411ed3337f890a2b/letac-unfair-dice/lean/README.md": {
+    "blob": "696c520e178287b8e970052541f593dac1cb662b",
+    "method": "Read-only GitHub source inspection, not recompiled"
+  },
+  "https://github.com/twinheterodox/combinatorics-and-probability/blob/4e193f50d0dc339f79f1a407411ed3337f890a2b/letac-unfair-dice/lean/Letac/FieldBounds.lean": {
+    "blob": "99d09bc9fb204621906fd42366ac6cee8f0ceda8",
+    "method": "Read-only GitHub source inspection, not recompiled"
+  },
+  "https://github.com/twinheterodox/combinatorics-and-probability/blob/4e193f50d0dc339f79f1a407411ed3337f890a2b/letac-unfair-dice/paper/field-bounds.tex": {
+    "blob": "a4177d1b1d2c873a3a297d76982aea836944ed81",
+    "method": "Read-only GitHub source inspection, not recompiled"
+  }
+}
