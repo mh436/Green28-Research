@@ -1,0 +1,6 @@
+<R31>\lean\Fibers31.lean:123:2: error: type mismatch
+  Eq.trans e (Eq.trans (cells_sum A B n) live)
+has type
+  (List.map (fun x => (List.map (weight A B) (List.map f x)).prod) R).sum = 1 : Prop
+but is expected to have type
+  rowValue (weight A B ∘ f) R = 1 : Prop

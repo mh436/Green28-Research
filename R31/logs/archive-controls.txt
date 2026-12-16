@@ -1,0 +1,11 @@
+sole parent rejected R30/R28 bindings
+cardinality rejected input key Sizes31
+old object rejected input key Fibers31
+slot rejected invalid build AuditR31
+proof output rejected compiler output AuditR31
+arithmetic rejected controls differ
+reviewer table rejected reviewer bytes
+rank search rejected rank source
+missing size rejected target coverage
+pattern rejected generated content evidence/patterns.json
+All ten in-memory mutations rejected. Lean processes=0.

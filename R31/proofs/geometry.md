@@ -1,0 +1,53 @@
+# Exact coverage by ordered classes
+
+## The discrete statement
+
+Write \(X,Y\) for increasing supports with zero as the first entry, \(U,V\) for the subsets tagged as unit weights, and \(r=|X|,c=|Y|,s=|X+Y|\). Each support contains both its endpoints in its unit subset and has at least one position outside it. Require that a cell \((x,y)\) be the only cell summing to \(x+y\) exactly when \(x\in U,y\in V\). We check \(19\le s\le23,\ 3\le r\le c,\ r+c<s\). This includes every candidate in the Lean reduction. For the stated discrete problem a path down the first column to row 1, across row 1, then down the last column has \(r+c-1\) ordered cells. The two other corners are unit pairs off this path with unique sums. Thus the restriction \(r+c<s\) also follows directly.
+
+A table records the rank of each cell in the ordered sumset, starting at zero, and the two unit masks. Directions are counted separately. The [new C traversal](../scripts/ranks.c) takes only \(r,c\) and the ceiling 23. Both the reviewer outputs and the row contradictions are absent from its inputs. One search for a given pair collects all the admissible sizes.
+
+## Enumerating ordered partitions
+
+At the start only cell \((0,0)\) has been placed. Each rank is a nonempty subset of the minimal unassigned cells in the product order. Indeed the sums strictly increase in each index. The lengths of the placed prefixes of rows form a weakly decreasing vector. If the current length is \(j<c\), the cell \((i,j)\) is minimal precisely if \(i=0\) or the preceding row length exceeds \(j\). For any interior cell on this frontier its two axis entries have already been placed.
+
+Both endpoints of both supports are marked as units from the start. When a new axis cell is placed, the weight of its position must be one exactly when it is a singleton, since the opposite origin has weight one. Therefore no preliminary mask enumeration is needed. An interior singleton is allowed only if both axis positions are units. A class of size at least two is taken from all frontier cells excluding already forced unit pairs. Newly assigned nonunit axis positions cannot also participate in an interior cell of that class. The traversal tries every such singleton and every such larger subset. The first and last fractional contacts are never imposed as tests. Both appear when checked afterwards.
+
+There is a simple lower bound for the number of ranks still required. Count the unplaced cells already forced to be singletons. Add the maximum number of other cells in an increasing path of the unfilled region. All these path cells require different ranks and none can share a rank with a forced singleton. The path bound is computed from bottom right, taking the maximum of the two successor entries and adding one at each unfilled cell outside the mandatory set. At already filled cells take the maximum without adding. The unfilled region is an upset. Entering it along a path prevents any return to a filled cell. Future singletons can only preserve or increase this lower bound. A state with insufficient ranks left is impossible.
+
+## Gap feasibility without rays
+
+Let \(0=z_0<\cdots<z_t\) be the ordered values of the ranks placed so far, and write \(g_i=z_i-z_{i-1}\). All equalities are homogeneous, so a finite sequence of strictly positive gaps can be rescaled to satisfy \(g_i\ge1\). The program keeps a matrix \(A\) and a common positive denominator \(D\) with
+\[
+ z_i = D^{-1}\sum_j A_{ij} g_{b_j}.
+\]
+The \(b_j\) select free gap coordinates on the linear solution space. Initially there are no free gaps and \(D=1\). Axis entries are stored by their ranks. If a new class consists only of axis entries, introduce its next gap as a free coordinate. Otherwise the first interior cell forces the new \(z_t\) to be the sum of two known axis values. Every further interior cell gives an equality on existing free gaps.
+
+For an equality with numerator vector \(v\), a zero vector does nothing. A nonzero one-sided vector cannot vanish with positive free gaps. Otherwise select \(v_k=a>0\) and eliminate that coordinate. For every row \(p\) of the old matrix the retained numerators become
+\[
+ p'_j=(a p_j-p_k v_j)/D,\qquad j\ne k,\qquad D'=a .
+\]
+This is direct substitution of the equality. The last column fills the vacated slot if needed. The integer division is checked at every use. Nonexact division stops the run with an error.
+
+After imposing a class, assigning every current free gap the value 1 gives an explicit test point. If all gaps are at least 1 the dictionary is feasible. Otherwise choose a deficient gap whose numerator vector \(v\) has sum below \(D\). If it has no positive entry, that gap cannot be positive at any solution. If \(v_k>0\), make the deficient gap itself the new free coordinate replacing \(g_{b_k}\). The old variable is determined by
+\[
+ v_k g_{b_k}=D g_{\rm new}-\sum_{j\ne k}v_jg_{b_j}.
+\]
+This gives the same numerator update, retaining \(p_k\) in the exchanged column. All actual solutions remain represented. The program chooses the earliest deficient gap and the positive column with the least free-gap label. Exhausting the pivot guard aborts the computation. Thus no assumption about convergence is needed to justify a completed run. The search also rejects a pending interior cell if its sum minus the current rank is nonpositive in every free coordinate. Such a cell cannot be strictly later. No assumption of a single free variable enters this calculation.
+
+At a completed table, the test point already supplies strictly increasing ranks. Multiplying by \(D\) gives integer coordinates. The implementation recomputes all cell equalities before emitting a table. There is no sorting by coefficient values, no reflection quotient and no bound on the original coordinates. The auxiliary comparison script requires the observed dimension to be one for this data set, after enumeration. A higher dimension would fail the comparison and be visible in the raw output.
+
+## Arithmetic and scope of the computation
+
+The target is a 32-bit signed int and 64-bit signed long long. The largest array dimension is 24, with row and column counts at most 11 and 19. The cap is 23. Subset masks use at most 19 bits. New numerator coordinates and denominators are checked to have absolute value below \(2^{23}\). The three-term differences are below \(3\cdot2^{23}\), gap sums and coordinates after summation fit a signed 32-bit integer, and each cross product and its subtraction fit a signed 64-bit integer. Array indices correspond to placed ranks, axis indices and free columns. The full rank table is kept only on the current branch. A failed guard, nonexact division or failed output equality produces an error rather than a discarded branch. The maximum recorded bounded coordinate was 60. Counts are accumulated as unsigned 64-bit integers.
+
+The [new record](../evidence/coverage.json) covers 81 pairs in 322 size groups with 579,142,987 visited states and 2,185,543,970 extension tests. Its 252 outputs match the reviewer's complete rank matrices and both unit masks, including the reflected orientations. Separate rational elimination on \(r+c-2\) support coordinates subtracts cells in each class from a fixed cell of that class. All 252 systems have nullity one. With each exhibited positive integer point, this establishes the one-ray observation independently. It is a consequence of coverage. The maximum primitive total degrees by size are 28, 32, 37, 34 and 38. Arbitrary enlargements of gaps by scaling are allowed.
+
+## Cross-check of the other pruning rules
+
+The reviewer's first-contact restriction follows already from the singleton rule. At the smaller of the first two nonunit exponents, an interior representation would have both coordinates strictly smaller, hence both unit. This would force a singleton even though a nonunit axis cell is present. The other nonunit axis must therefore be present at exactly that sum, with no third cell. Reflection at both maxima gives the other contact using distances measured from the two maxima. The new search found all 504 expected contacts without imposing this argument. Likewise if the two masks have a total of \(b\) unit-unit cells, all the other \(s-b\) classes consume at least two cells each, giving \(rc+b\ge 2s\). The reviewer's suffix recursion checks only combinatorial feasibility of the remaining classes. Failing that test precludes any realization.
+
+For the reviewer's alternative cone test, take successive gaps to be weakly nonnegative. All linear equations in them are homogeneous. Intersecting a finitely generated cone with a hyperplane uses the zero generators and nonnegative combinations of pairs on opposite sides with the signed evaluations cancelling. Indeed one can transport the positive evaluation mass to the negative evaluation mass pairwise. For a half-space one also retains generators on the accepted side to account for the excess. An appended axis rank has a fresh nonnegative gap, and an appended interior rank has its gap fixed by a linear function. After appending a fixed gap the resulting cone in gap coordinates is again a nonnegative orthant section by linear equalities. A nonzero ray in such a section is extreme precisely if its positive support is minimal. If a proper sub-support occurs, subtract the largest possible multiple of its vector to split the old vector. Two independent vectors on the same minimal support would give the same contradiction. Thus one representative per minimal support suffices. A strictly positive solution exists exactly when the union of positive supports covers every coordinate, by summing the retained generators. Merely allowing a nonzero weak solution would be inadequate. The independent traversal sidesteps this pruning argument by maintaining all gaps at least one up to homogeneous rescaling.
+
+## What is external
+
+The program, this completeness argument and the [matches to proof patterns](../evidence/patterns.json) give the discrete covering statement used in Lean. The check on an individual row match compares multisets of monomials, including duplicates and unit-only cells. The [other enumeration](../evidence/reviewer/cone_audit.py) uses a mask dynamic program and cone intersections. Its archived tables and certificates were replayed without repeating its expensive scan. The two searches share the elementary fact that the next class lies on the frontier. The new search derives unit labels from axes and uses coordinate elimination instead of the recorded cone routine. Only the separate algebra and reduction theorems are asserted to have been verified inside Lean.

@@ -1,0 +1,13 @@
+{
+  "round": "R31",
+  "research_side_new_paid_calls": 0,
+  "research_side_new_paid_usd": 0,
+  "scope": "Local research-side execution only. Reviewer finances and unrelated files excluded.",
+  "methods": [
+    "Local Codex",
+    "Lean 4.12.0 via shared one-worker guard",
+    "Python standard library",
+    "Standalone sequential C11 rank traversal",
+    "Read-only literature checks"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.172,
+  "key": "3e6f95a5a7e978d0af6a0950ba15e09d373c5def86b9fa0c83927ae074a6acfa",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37673418752,
+    22484262912
+  ],
+  "memory_before": [
+    68304142336,
+    37534138368,
+    22427324416
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    37534126080,
+    22427324416
+  ],
+  "module": "Fibers31",
+  "output": "64a3ccba5b8697a1f2d527aefd8e601b27f8feffbfe7596890aeac60d94edb59",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 247631872,
+  "source": "cef95e9e50f5de3285c73c4333c265def3d28a22e30cdacd2ce8f983235fc79c"
+}

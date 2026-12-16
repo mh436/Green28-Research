@@ -1,0 +1,148 @@
+{
+  "cases": [
+    {
+      "candidates": 16,
+      "certificates": {
+        "multi_unweighted": 4,
+        "one_pair": 12
+      },
+      "hashes": {
+        "full19.json": "7fd5e6706a2567dde33a4506ea6a9026154a88e4fe71bc6f6c85d05093a3474e",
+        "weighted19.json": "f12786c0f4e330201560f07f3cb3d3355ce129303d890aa6466f46b030f9ed66"
+      },
+      "max_representative_degree": 28,
+      "negative_controls": 16,
+      "numbers": {
+        "cut": 5073362,
+        "further": 4,
+        "future": 1313781,
+        "geometric": 16,
+        "patterns": 704,
+        "two_rows": 12,
+        "viable_masks": 704,
+        "visits": 1438638
+      },
+      "pairs": 49,
+      "s": 19
+    },
+    {
+      "candidates": 30,
+      "certificates": {
+        "multi_unweighted": 8,
+        "one_pair": 20,
+        "weighted": 2
+      },
+      "hashes": {
+        "full20.json": "8f7cfffac37d68d9719c0fc791ae8f9e83d0adee175ac70d7e7bafe320ab61a3",
+        "weighted20.json": "4e29413f744fed6740824e922e654d9c64c4af5b5487319788ec2a00ad98c54d"
+      },
+      "max_representative_degree": 32,
+      "negative_controls": 30,
+      "numbers": {
+        "cut": 17862989,
+        "further": 10,
+        "future": 4492377,
+        "geometric": 30,
+        "patterns": 1157,
+        "two_rows": 20,
+        "viable_masks": 1155,
+        "visits": 4272970
+      },
+      "pairs": 56,
+      "s": 20
+    },
+    {
+      "candidates": 38,
+      "certificates": {
+        "multi_unweighted": 4,
+        "one_pair": 24,
+        "weighted": 10
+      },
+      "hashes": {
+        "full21.json": "6f9933f697b31248ae7fa38c403be9576f996056a613e700cc1cb449b89e25f3",
+        "weighted21.json": "9ed5ef72c219ba4a30566e23e70fe6f9cc982ec34214032113681653d48b8a15"
+      },
+      "max_representative_degree": 37,
+      "negative_controls": 38,
+      "numbers": {
+        "cut": 62170881,
+        "further": 16,
+        "future": 15032967,
+        "geometric": 38,
+        "patterns": 1807,
+        "two_rows": 22,
+        "viable_masks": 1807,
+        "visits": 12474927
+      },
+      "pairs": 64,
+      "s": 21
+    },
+    {
+      "candidates": 66,
+      "certificates": {
+        "multi_unweighted": 18,
+        "one_pair": 42,
+        "polynomial": 6
+      },
+      "hashes": {
+        "extra22.json": "08ceb1e165df1ae0a97bf6bc8ad0eec0ae5a45182b31c0a515e2e3b2416313ec",
+        "full22.json": "dfb36071fd0dd6a1b37cba169a447d704ed3f2c5e827f163ffa30afd62ea583e",
+        "weighted22.json": "0458fc61610ff7326e17fa0857a13f993cf9b5aba105074e946b12f263fb0d90"
+      },
+      "max_representative_degree": 34,
+      "negative_controls": 66,
+      "numbers": {
+        "cut": 213910548,
+        "further": 26,
+        "future": 49864937,
+        "geometric": 66,
+        "patterns": 2769,
+        "two_rows": 40,
+        "viable_masks": 2769,
+        "visits": 36495300
+      },
+      "pairs": 72,
+      "s": 22
+    },
+    {
+      "candidates": 102,
+      "certificates": {
+        "multi_unweighted": 22,
+        "one_pair": 76,
+        "polynomial": 4
+      },
+      "hashes": {
+        "extra23.json": "da3d35f5cf829ebde0dd6ac7489411ac4a7b89a889a548ffd1fbc05755d14ac6",
+        "full23.json": "c6850cf0a37c4b7c44f9b8b957ad58b1deba0d46d56dfae257cce98f992b43d0",
+        "weighted23.json": "871ca70309700efdb174bd6d55ab083abb18fffbf9f80f4421a4936b36563ed4"
+      },
+      "max_representative_degree": 38,
+      "negative_controls": 102,
+      "numbers": {
+        "cut": 730125088,
+        "further": 32,
+        "future": 163144489,
+        "geometric": 102,
+        "patterns": 4316,
+        "two_rows": 70,
+        "viable_masks": 4312,
+        "visits": 106436108
+      },
+      "pairs": 81,
+      "s": 23
+    }
+  ],
+  "checked_tables": 252,
+  "enumeration_repeated": false,
+  "groups": 322,
+  "methods": {
+    "multi_unweighted": 56,
+    "one_pair": 174,
+    "polynomial": 10,
+    "weighted": 12
+  },
+  "negative_controls": 252,
+  "original_search_visits": 161117943,
+  "parent": "f02f56058e874ea177677ee5b08c7b0b42477468",
+  "scope": "Replay of reviewer tables and weights only. Independent coverage is separate."
+}

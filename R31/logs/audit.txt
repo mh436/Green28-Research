@@ -1,0 +1,337 @@
+@[reducible] def Green28.Poly : Type :=
+Polynomial ℝ
+def Green28.Nonneg : Green28.Poly → Prop :=
+fun F => ∀ (n : ℕ), 0 ≤ Polynomial.coeff F n
+def Green28.Binary : Green28.Poly → Prop :=
+fun F => ∀ (n : ℕ), Polynomial.coeff F n = 0 ∨ Polynomial.coeff F n = 1
+def Green28.Fair : Green28.Poly → Prop :=
+fun F =>
+  ∀ (A B : Green28.Poly),
+    Polynomial.Monic A →
+      Polynomial.Monic B → Green28.Nonneg A → Green28.Nonneg B → A * B = F → Green28.Binary A ∧ Green28.Binary B
+def Green28R17.units : Green28.Poly → Finset ℕ :=
+fun P => Finset.filter (fun i => Polynomial.coeff P i = 1) (Polynomial.support P)
+def Green28R17.fracs : Green28.Poly → Finset ℕ :=
+fun P => Finset.filter (fun i => Polynomial.coeff P i ≠ 1) (Polynomial.support P)
+def Green28R29.strictPositions : Green28.Poly → Finset ℕ :=
+fun P => Finset.filter (fun i => 0 < Polynomial.coeff P i ∧ Polynomial.coeff P i < 1) (Polynomial.support P)
+@[reducible] def Green28R31.Row : Type :=
+List (List ℕ)
+@[reducible] def Green28R31.Pattern : Type :=
+List Green28R31.Row
+def Green28R31.rowValue : (ℕ → ℝ) → Green28R31.Row → ℝ :=
+fun w row => (List.map (fun m => (List.map w m).prod) row).sum
+def Green28R31.holds : (ℕ → ℝ) → Green28R31.Pattern → Prop :=
+fun w x =>
+  List.brecOn x fun x f =>
+    (match (motive := (x : Green28R31.Pattern) → List.below x → Prop) x with
+      | [] => fun x => True
+      | row :: rest => fun x => Green28R31.rowValue w row = 1 ∧ x.1)
+      f
+def Green28R31.Impossible : Green28R31.Pattern → Prop :=
+fun p => ∀ (w : ℕ → ℝ), (∀ (i : ℕ), 0 < w i ∧ w i < 1) → Green28R31.holds w p → False
+def Green28R31.occupied : Finset ℕ → Finset ℕ → Finset ℕ :=
+fun X Y => Finset.image (fun p => p.1 + p.2) (X ×ˢ Y)
+def Green28R31.cells : Finset ℕ → Finset ℕ → ℕ → Finset (ℕ × ℕ) :=
+fun X Y n => Finset.filter (fun p => p.1 + p.2 = n) (X ×ˢ Y)
+@[reducible] def Green28R31.Letter : Type :=
+ℕ ⊕ ℕ
+def Green28R31.letters : Finset ℕ → Finset ℕ → Finset ℕ → Finset ℕ → Finset Green28R31.Letter :=
+fun X Y U V => Finset.image Sum.inl (X \ U) ∪ Finset.image Sum.inr (Y \ V)
+def Green28R31.tag : Finset ℕ → Finset ℕ → ℕ × ℕ → Multiset Green28R31.Letter :=
+fun U V p => (if p.1 ∈ U then 0 else {Sum.inl p.1}) + if p.2 ∈ V then 0 else {Sum.inr p.2}
+def Green28R31.weight : Green28.Poly → Green28.Poly → Green28R31.Letter → ℝ :=
+fun A B => Sum.elim (Polynomial.coeff A) (Polynomial.coeff B)
+def Green28R31.Occurs : Finset ℕ → Finset ℕ → Finset ℕ → Finset ℕ → Green28R31.Pattern → Prop :=
+fun X Y U V P =>
+  ∃ f,
+    (∀ (i : ℕ), f i ∈ Green28R31.letters X Y U V) ∧
+      ∀ R ∈ P,
+        ∃ n ∈ Green28R31.occupied X Y,
+          Multiset.map (fun m => Multiset.map f ↑m) ↑R = Multiset.map (Green28R31.tag U V) (Green28R31.cells X Y n).val
+def Green28R31.Side : Finset ℕ → Finset ℕ → Prop :=
+fun X U => U ⊆ X ∧ 0 ∈ U ∧ (∃ t ∈ U, ∀ i ∈ X, i ≤ t) ∧ 2 ≤ (X \ U).card
+def Green28R31.Sizes : ℕ → ℕ → ℕ → Prop :=
+fun r c s => 19 ≤ s ∧ s ≤ 23 ∧ 4 ≤ r ∧ r ≤ c ∧ 2 * r + c ≤ s + 2 ∧ 11 ≤ r + c ∧ (21 ≤ s → 12 ≤ r + c)
+def Green28R31.Candidate : Finset ℕ → Finset ℕ → Finset ℕ → Finset ℕ → Prop :=
+fun X Y U V =>
+  Green28R31.Side X U ∧
+    Green28R31.Side Y V ∧
+      Green28R31.Sizes X.card Y.card (Green28R31.occupied X Y).card ∧
+        ∀ i ∈ X, ∀ j ∈ Y, i ∈ U ∧ j ∈ V ↔ Green28R31.cells X Y (i + j) = {(i, j)}
+def Green28R31.shape00 : Green28R31.Pattern :=
+[[[0], [1]], [[0, 2], [1, 3]]]
+def Green28R31.shape01 : Green28R31.Pattern :=
+[[[0, 1], [2], [3]], [[0, 2], [3]]]
+def Green28R31.shape02 : Green28R31.Pattern :=
+[[[0], [1]], [[0, 2], [1]]]
+def Green28R31.shape03 : Green28R31.Pattern :=
+[[[0], [1]], [[0], [1], [2, 3]]]
+def Green28R31.shape04 : Green28R31.Pattern :=
+[[[0], [1]], [[0], [1], [2, 3], [4]]]
+def Green28R31.shape05 : Green28R31.Pattern :=
+[[[0], [1]], [[2], [3]], [[1], [2, 3]], [[0, 4], [3]]]
+def Green28R31.shape06 : Green28R31.Pattern :=
+[[[0], [1]], [[0, 2], [3], [4]], [[0, 1], [3]], [[0, 5], [4]]]
+def Green28R31.shape07 : Green28R31.Pattern :=
+[[[0], [1]], [[0, 2], [3], [4]], [[1], [3, 5]], [[0, 6], [3, 4]]]
+def Green28R31.shape08 : Green28R31.Pattern :=
+[[[0], [1]], [[2], [3]], [[1], [2, 3]], [[0, 4], [2, 5]]]
+def Green28R31.shape09 : Green28R31.Pattern :=
+[[[0], [1, 2], [3]], [[1, 4], [3]], [[0, 5], [1, 6], [7]], [[0, 6], [1, 7]]]
+def Green28R31.shape10 : Green28R31.Pattern :=
+[[[0], [1]], [[2], [3, 4], [5]], [[0, 6], [2]], [[1, 3], [5]]]
+def Green28R31.shape11 : Green28R31.Pattern :=
+[[[0], [1]], [[2], [3]], [[0], [3]], [[0, 1], [2]]]
+def Green28R31.shape12 : Green28R31.Pattern :=
+[[[0], [1]], [[0, 2], [3, 4], [5], [6]], [[0, 1], [5]], [[0, 7], [6]]]
+def Green28R31.shape13 : Green28R31.Pattern :=
+[[[0], [1]], [[1], [2]], [[2], [3]], [[0, 4], [3]]]
+def Green28R31.shape14 : Green28R31.Pattern :=
+[[[0], [1]], [[1], [2]], [[0, 1], [2], [3], [4]], [[0, 5], [3, 6]]]
+def Green28R31.shape15 : Green28R31.Pattern :=
+[[[0], [1]], [[1], [2]], [[2], [3], [4]], [[0, 5], [4]]]
+def Green28R31.shape16 : Green28R31.Pattern :=
+[[[0], [1]], [[2], [3]], [[0], [3]], [[1], [2], [4, 5]]]
+def Green28R31.shape17 : Green28R31.Pattern :=
+[[[0], [1]], [[1], [2]], [[2], [3]], [[4], [5]], [[0], [5]], [[0, 4], [3], [6]], [[0, 5], [6]]]
+def Green28R31.shape18 : Green28R31.Pattern :=
+[[[0], [1]], [[2], [3]], [[4], [5]], [[2], [5]], [[1], [2, 3], [4]], [[0, 6], [3]], [[0, 7], [2, 8], [6]],
+  [[0, 8], [2, 6]]]
+def Green28R31.shape19 : Green28R31.Pattern :=
+[[[0], [1]], [[2], [3]], [[0], [4]], [[3], [5]], [[1], [4], [5]], [[2, 5], [6]], [[0], [5, 6]], [[3, 5], [6]],
+  [[0, 2], [1, 5], [7]], [[0, 3], [4, 5], [7]]]
+def Green28R31.shape21 : Green28R31.Pattern :=
+[[[0], [1]], [[2], [3]], [[0], [4]], [[5], [6]], [[0, 4], [3], [6]], [[2], [5, 6], [7]], [[0, 1], [5]], [[1, 5], [4]],
+  [[0, 3], [1, 2], [8]], [[0, 8], [3, 5], [7]], [[0, 7], [2, 4], [5, 8]]]
+def Green28R31.shape20 : Green28R31.Pattern :=
+[[[0], [1]], [[2], [3]], [[3], [4]], [[4], [5]], [[1], [2, 3], [6]], [[2], [4, 5], [7]], [[0], [2, 7], [5, 6], [8]],
+  [[1, 5], [8]], [[3, 5], [7]], [[2, 4], [5, 7], [6]]]
+def Green28R31.shape22 : Green28R31.Pattern :=
+[[[0], [1]], [[2], [3]], [[4], [5]], [[2], [5]], [[1], [2, 3], [6]], [[0, 7], [3], [8]], [[2, 4], [7]], [[2, 9], [8]],
+  [[0, 5], [9]], [[0], [2, 5]], [[0, 4], [2, 7], [9]], [[0, 9], [2, 8], [6]]]
+def Green28R31.shape23 : Green28R31.Pattern :=
+[[[0], [1]], [[2], [3]], [[1], [4]], [[4], [5]], [[0, 1], [6], [7]], [[0, 7], [1, 6], [5], [8]], [[0, 4], [7]],
+  [[0], [2, 3]], [[4, 6], [8]], [[2, 9], [6]], [[0, 3], [1, 2], [9]], [[0, 9], [2, 7], [3, 6]],
+  [[2, 8], [3, 5], [6, 9]]]
+def Green28R31.shape24 : Green28R31.Pattern :=
+[[[0], [1]], [[2], [3]], [[4], [5]], [[2], [5]], [[1], [2, 3], [6]], [[0, 7], [3], [8]], [[2, 4], [7], [9]],
+  [[0], [2, 5], [9]], [[0, 1], [10]], [[0, 10], [7]], [[0, 3], [1, 2], [11]], [[0, 11], [2, 10], [4]],
+  [[0, 6], [2, 11], [10]], [[0, 4], [2, 7], [12]], [[0, 12], [2, 8], [6]], [[0, 9], [2, 12], [8]],
+  [[0, 5], [2, 9], [12]]]
+def Green28R31.catalog : List Green28R31.Pattern :=
+[Green28R31.shape00, Green28R31.shape01, Green28R31.shape02, Green28R31.shape03, Green28R31.shape04, Green28R31.shape05,
+  Green28R31.shape06, Green28R31.shape07, Green28R31.shape08, Green28R31.shape09, Green28R31.shape10,
+  Green28R31.shape11, Green28R31.shape12, Green28R31.shape13, Green28R31.shape14, Green28R31.shape15,
+  Green28R31.shape16, Green28R31.shape17, Green28R31.shape18, Green28R31.shape19, Green28R31.shape20,
+  Green28R31.shape21, Green28R31.shape22, Green28R31.shape23, Green28R31.shape24]
+def Green28R31.CoverAt : ℕ → Prop :=
+fun s =>
+  ∀ (X Y U V : Finset ℕ),
+    Green28R31.Candidate X Y U V →
+      (Green28R31.occupied X Y).card = s → ∃ P ∈ Green28R31.catalog, Green28R31.Occurs X Y U V P
+def Green28R31.Cover : Prop :=
+∀ (s : ℕ), 19 ≤ s → s ≤ 23 → Green28R31.CoverAt s
+def Green28R31.Miss : ℕ → ℕ → ℕ → Prop :=
+fun r c s =>
+  Green28R31.Sizes r c s ∧
+    ∃ X Y U V,
+      X.card = r ∧
+        Y.card = c ∧
+          (Green28R31.occupied X Y).card = s ∧
+            Green28R31.Candidate X Y U V ∧ ∀ P ∈ Green28R31.catalog, ¬Green28R31.Occurs X Y U V P
+Green28R06.shifted_binary {P Q : Green28.Poly} {t : ℕ} (eq : Polynomial.X ^ t * Q = P) (bits : Green28.Binary Q) :
+  Green28.Binary P
+'Green28R06.shifted_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R16.card_support_shift (P : Green28.Poly) (t : ℕ) :
+  (Polynomial.X ^ t * P).support.card = (Polynomial.support P).card
+'Green28R16.card_support_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R17.split_lowest {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A)
+  (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) :
+  ∃ a b U V, Polynomial.X ^ a * U = A ∧ Polynomial.X ^ b * V = B ∧ Green28R06.Normalized U V
+'Green28R17.split_lowest' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.combined_deficit {A B : Green28.Poly} (H : Green28R06.Normalized A B) (a : 2 ≤ (Green28R17.fracs A).card)
+  (b : 2 ≤ (Green28R17.fracs B).card) :
+  Polynomial.eval 1 A + Polynomial.eval 1 B + 2 ≤ ↑(Polynomial.support A).card + ↑(Polynomial.support B).card
+'Green28R27.combined_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.eleven_inputs {A B : Green28.Poly} (H : Green28R06.Normalized A B) (a : 2 ≤ (Green28R17.fracs A).card)
+  (b : 2 ≤ (Green28R17.fracs B).card) : 11 ≤ (Polynomial.support A).card + (Polynomial.support B).card
+'Green28R27.eleven_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.Fold.normalized_diameter {A B : Green28.Poly} (H : Green28R06.Normalized A B)
+  (lt : Polynomial.natDegree B < Polynomial.natDegree A) :
+  (Polynomial.support A).card + 2 * (Polynomial.support B).card ≤ (Polynomial.support (A * B)).card + 2
+'Green28R27.Fold.normalized_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R28.fair_of_support_card_le_eighteen (F : Green28.Poly) (bits : Green28.Binary F)
+  (size : (Polynomial.support F).card ≤ 18) : Green28.Fair F
+'Green28R28.fair_of_support_card_le_eighteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R28.card_product_of_bits {A B : Green28.Poly} (a : Green28.Binary A) (b : Green28.Binary B)
+  (bits : Green28.Binary (A * B)) :
+  (Polynomial.support A).card * (Polynomial.support B).card = (Polynomial.support (A * B)).card
+'Green28R28.card_product_of_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R28.unique_of_bits {A B : Green28.Poly} (ha : Green28.Nonneg A) (hb : Green28.Nonneg B)
+  (bits : Green28.Binary (A * B)) (a : Green28.Binary A) (b : Green28.Binary B) {i j k l : ℕ}
+  (hi : i ∈ Polynomial.support A) (hj : j ∈ Polynomial.support B) (hk : k ∈ Polynomial.support A)
+  (hl : l ∈ Polynomial.support B) (eq : i + j = k + l) : i = k ∧ j = l
+'Green28R28.unique_of_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.no_single_through_25 {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (size : (Polynomial.support (A * B)).card ≤ 25) :
+  (Green28R29.strictPositions A).card ≠ 1 ∧ (Green28R29.strictPositions B).card ≠ 1
+'Green28R29.no_single_through_25' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.all_rows {w : ℕ → ℝ} {p : Green28R31.Pattern} (h : ∀ r ∈ p, Green28R31.rowValue w r = 1) :
+  Green28R31.holds w p
+'Green28R31.all_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.strict_factor {x y : ℝ} (hx : 0 < x) (hy : y < 1) : 0 < x - x * y
+'Green28R31.strict_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.strict_times {x y : ℝ} (hx : 0 < x ∧ x < 1) (hy : 0 < y ∧ y < 1) : 0 < x * y ∧ x * y < 1
+'Green28R31.strict_times' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.sample : Green28R31.Impossible [[[0], [1]], [[0, 2], [1, 3]]]
+'Green28R31.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.mem_cells {X Y : Finset ℕ} {i j n : ℕ} : (i, j) ∈ Green28R31.cells X Y n ↔ (i ∈ X ∧ j ∈ Y) ∧ i + j = n
+'Green28R31.mem_cells' depends on axioms: [propext, Quot.sound]
+Green28R31.cells_sum (A B : Green28.Poly) (n : ℕ) :
+  ∑ p ∈ Green28R31.cells (Polynomial.support A) (Polynomial.support B) n,
+      Polynomial.coeff A p.1 * Polynomial.coeff B p.2 =
+    Polynomial.coeff (A * B) n
+'Green28R31.cells_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.occupied_eq {A B : Green28.Poly} (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) :
+  Green28R31.occupied (Polynomial.support A) (Polynomial.support B) = Polynomial.support (A * B)
+'Green28R31.occupied_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.unit_iff_single {A B : Green28.Poly} (H : Green28R06.Normalized A B) {i j : ℕ}
+  (hi : i ∈ Polynomial.support A) (hj : j ∈ Polynomial.support B) :
+  i ∈ Green28R17.units A ∧ j ∈ Green28R17.units B ↔
+    Green28R31.cells (Polynomial.support A) (Polynomial.support B) (i + j) = {(i, j)}
+'Green28R31.unit_iff_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.tag_product (A B : Green28.Poly) (p : ℕ × ℕ) :
+  (Multiset.map (Green28R31.weight A B) (Green28R31.tag (Green28R17.units A) (Green28R17.units B) p)).prod =
+    Polynomial.coeff A p.1 * Polynomial.coeff B p.2
+'Green28R31.tag_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.strict_weight {A B : Green28.Poly} (H : Green28R06.Normalized A B) {i : Green28R31.Letter}
+  (hi :
+    i ∈ Green28R31.letters (Polynomial.support A) (Polynomial.support B) (Green28R17.units A) (Green28R17.units B)) :
+  0 < Green28R31.weight A B i ∧ Green28R31.weight A B i < 1
+'Green28R31.strict_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.realize {A B : Green28.Poly} (H : Green28R06.Normalized A B) {P : Green28R31.Pattern}
+  (atP : Green28R31.Occurs (Polynomial.support A) (Polynomial.support B) (Green28R17.units A) (Green28R17.units B) P)
+  (bad : Green28R31.Impossible P) : False
+'Green28R31.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.large_side {P : Green28.Poly} (ma : Polynomial.Monic P) (one : Polynomial.coeff P 0 = 1)
+  (bad : ¬Green28.Binary P) (different : (Green28R17.fracs P).card ≠ 1) :
+  Green28R31.Side (Polynomial.support P) (Green28R17.units P) ∧
+    4 ≤ (Polynomial.support P).card ∧ 2 ≤ (Green28R17.fracs P).card
+'Green28R31.large_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.orientation_bound {A B : Green28.Poly} (H : Green28R06.Normalized A B) (na : ¬Green28.Binary A)
+  (order : (Polynomial.support A).card ≤ (Polynomial.support B).card) :
+  2 * (Polynomial.support A).card + (Polynomial.support B).card ≤ (Polynomial.support (A * B)).card + 2
+'Green28R31.orientation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.mass_threshold {A B : Green28.Poly} (H : Green28R06.Normalized A B) (a : 2 ≤ (Green28R17.fracs A).card)
+  (b : 2 ≤ (Green28R17.fracs B).card) (big : 21 ≤ (Polynomial.support (A * B)).card) :
+  12 ≤ (Polynomial.support A).card + (Polynomial.support B).card
+'Green28R31.mass_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.extract_candidate {A B : Green28.Poly} (H : Green28R06.Normalized A B) (na : ¬Green28.Binary A)
+  (nb : ¬Green28.Binary B) (order : (Polynomial.support A).card ≤ (Polynomial.support B).card)
+  (lo : 19 ≤ (Polynomial.support (A * B)).card) (hi : (Polynomial.support (A * B)).card ≤ 23) :
+  Green28R31.Candidate (Polynomial.support A) (Polynomial.support B) (Green28R17.units A) (Green28R17.units B)
+'Green28R31.extract_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.exclude00 : Green28R31.Impossible Green28R31.shape00
+'Green28R31.exclude00' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.exclude01 : Green28R31.Impossible Green28R31.shape01
+'Green28R31.exclude01' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.exclude02 : Green28R31.Impossible Green28R31.shape02
+'Green28R31.exclude02' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.exclude03 : Green28R31.Impossible Green28R31.shape03
+'Green28R31.exclude03' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.exclude04 : Green28R31.Impossible Green28R31.shape04
+'Green28R31.exclude04' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.exclude05 : Green28R31.Impossible Green28R31.shape05
+'Green28R31.exclude05' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.exclude06 : Green28R31.Impossible Green28R31.shape06
+'Green28R31.exclude06' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.exclude07 : Green28R31.Impossible Green28R31.shape07
+'Green28R31.exclude07' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.exclude08 : Green28R31.Impossible Green28R31.shape08
+'Green28R31.exclude08' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.exclude09 : Green28R31.Impossible Green28R31.shape09
+'Green28R31.exclude09' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.exclude10 : Green28R31.Impossible Green28R31.shape10
+'Green28R31.exclude10' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.exclude11 : Green28R31.Impossible Green28R31.shape11
+'Green28R31.exclude11' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.exclude12 : Green28R31.Impossible Green28R31.shape12
+'Green28R31.exclude12' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.exclude13 : Green28R31.Impossible Green28R31.shape13
+'Green28R31.exclude13' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.exclude14 : Green28R31.Impossible Green28R31.shape14
+'Green28R31.exclude14' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.exclude15 : Green28R31.Impossible Green28R31.shape15
+'Green28R31.exclude15' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.exclude16 : Green28R31.Impossible Green28R31.shape16
+'Green28R31.exclude16' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.exclude17 : Green28R31.Impossible Green28R31.shape17
+'Green28R31.exclude17' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.exclude18 : Green28R31.Impossible Green28R31.shape18
+'Green28R31.exclude18' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.exclude19 : Green28R31.Impossible Green28R31.shape19
+'Green28R31.exclude19' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.exclude21 : Green28R31.Impossible Green28R31.shape21
+'Green28R31.exclude21' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.exclude20 : Green28R31.Impossible Green28R31.shape20
+'Green28R31.exclude20' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.exclude22 : Green28R31.Impossible Green28R31.shape22
+'Green28R31.exclude22' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.exclude23 : Green28R31.Impossible Green28R31.shape23
+'Green28R31.exclude23' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.exclude24 : Green28R31.Impossible Green28R31.shape24
+'Green28R31.exclude24' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.catalog_closed {p : Green28R31.Pattern} (hp : p ∈ Green28R31.catalog) : Green28R31.Impossible p
+'Green28R31.catalog_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.normalized_miss {A B : Green28.Poly} (H : Green28R06.Normalized A B)
+  (lo : 19 ≤ (Polynomial.support (A * B)).card) (hi : (Polynomial.support (A * B)).card ≤ 23) (na : ¬Green28.Binary A)
+  (nb : ¬Green28.Binary B) (order : (Polynomial.support A).card ≤ (Polynomial.support B).card) :
+  Green28R31.Miss (Polynomial.support A).card (Polynomial.support B).card (Polynomial.support (A * B)).card
+'Green28R31.normalized_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.uncovered_of_nonbinary {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (hi : (Polynomial.support (A * B)).card ≤ 23) (bad : ¬(Green28.Binary A ∧ Green28.Binary B)) :
+  Green28R31.Miss (min (Polynomial.support A).card (Polynomial.support B).card)
+    (max (Polynomial.support A).card (Polynomial.support B).card) (Polynomial.support (A * B)).card
+'Green28R31.uncovered_of_nonbinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.factors_outside_sizes {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (hi : (Polynomial.support (A * B)).card ≤ 23)
+  (outside :
+    ¬Green28R31.Sizes (min (Polynomial.support A).card (Polynomial.support B).card)
+        (max (Polynomial.support A).card (Polynomial.support B).card) (Polynomial.support (A * B)).card) :
+  Green28.Binary A ∧ Green28.Binary B
+'Green28R31.factors_outside_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.fair_of_cover_at (F : Green28.Poly) (bits : Green28.Binary F) (hi : (Polynomial.support F).card ≤ 23)
+  (cover : Green28R31.CoverAt (Polynomial.support F).card) : Green28.Fair F
+'Green28R31.fair_of_cover_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.fair_through_23 (cover : Green28R31.Cover) (F : Green28.Poly) (bits : Green28.Binary F)
+  (hi : (Polynomial.support F).card ≤ 23) : Green28.Fair F
+'Green28R31.fair_through_23' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.monic_singleton {P : Green28.Poly} (mon : Polynomial.Monic P) (h : (Polynomial.support P).card = 1) :
+  P = Polynomial.X ^ Polynomial.natDegree P
+'Green28R31.monic_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.prime_of_binary {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (a : Green28.Binary A) (b : Green28.Binary B) (bits : Green28.Binary (A * B))
+  (prime : Nat.Prime (Polynomial.support (A * B)).card) :
+  A = Polynomial.X ^ Polynomial.natDegree A ∨ B = Polynomial.X ^ Polynomial.natDegree B
+'Green28R31.prime_of_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.prime_of_fair {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (fair : Green28.Fair (A * B))
+  (prime : Nat.Prime (Polynomial.support (A * B)).card) :
+  A = Polynomial.X ^ Polynomial.natDegree A ∨ B = Polynomial.X ^ Polynomial.natDegree B
+'Green28R31.prime_of_fair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.nineteen_or_twenty_three {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (size : (Polynomial.support (A * B)).card = 19 ∨ (Polynomial.support (A * B)).card = 23)
+  (cover : Green28R31.CoverAt (Polynomial.support (A * B)).card) :
+  A = Polynomial.X ^ Polynomial.natDegree A ∨ B = Polynomial.X ^ Polynomial.natDegree B
+'Green28R31.nineteen_or_twenty_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R31.unique_sums_through_23 (cover : Green28R31.Cover) {A B : Green28.Poly} (ma : Polynomial.Monic A)
+  (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (hi : (Polynomial.support (A * B)).card ≤ 23) {i j k l : ℕ} (ai : i ∈ Polynomial.support A)
+  (bj : j ∈ Polynomial.support B) (ak : k ∈ Polynomial.support A) (bl : l ∈ Polynomial.support B) (eq : i + j = k + l) :
+  i = k ∧ j = l
+'Green28R31.unique_sums_through_23' depends on axioms: [propext, Classical.choice, Quot.sound]

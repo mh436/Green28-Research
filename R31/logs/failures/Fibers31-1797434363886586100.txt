@@ -1,0 +1,24 @@
+<R31>\lean\Fibers31.lean:62:11: error: tactic 'subst' failed, invalid equality proof, it is not of the form (x = t) or (t = x)
+  (k, l) = (i, j)
+case mp.intro.h.mk.mpr
+A B : Poly
+H : Normalized A B
+i j : ℕ
+hi : i ∈ support A
+hj : j ∈ support B
+ai : coeff A i = 1
+bj : coeff B j = 1
+k l : ℕ
+a✝ : (k, l) = (i, j)
+⊢ (k, l) ∈ cells (support A) (support B) (i + j)
+<R31>\lean\Fibers31.lean:104:6: error: application type mismatch
+  Multiset.map (fun m => Multiset.map f m) ↑R
+argument
+  ↑R
+has type
+  Multiset (List ℕ) : Type
+but is expected to have type
+  Multiset (Multiset ℕ) : Type
+<R31>\lean\Fibers31.lean:107:8: warning: declaration uses 'sorry'
+<R31>\lean\Fibers31.lean:122:2: warning: 'exact e.trans ((cells_sum A B n).trans live)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
