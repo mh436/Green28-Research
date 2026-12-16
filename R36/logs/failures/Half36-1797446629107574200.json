@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 20.141,
+  "key": "ebacd3f9c01f8fba3319824ac0e27ebac8781b84a2f34ca995ed7c6c220912fe",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    43812089856,
+    38037200896
+  ],
+  "memory_before": [
+    68304142336,
+    43639492608,
+    38098366464
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    43639492608,
+    38099406848
+  ],
+  "module": "Half36",
+  "output": "6c2abc850cabe394b0f470f775fb10f9a06362c763082b19c292b4ec1097e3bb",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 318246912,
+  "source": "016498bb41daf7966960f02e57fcac1a6b3087599d697c9b618f31f629b11088"
+}

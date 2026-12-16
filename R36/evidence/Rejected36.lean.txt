@@ -1,0 +1,6 @@
+import Jump36
+open Green28R36
+
+-- Deliberately false. Equality is included at the lower endpoint.
+example : ¬ Large 9 (-8) := by
+  norm_num [Large]

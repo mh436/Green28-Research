@@ -1,0 +1,4 @@
+<R36>\lean\Cancel36.lean:38:28: error: function expected at
+  IsUnit.dvd unit
+term has type
+  r ∣ ?m.6987

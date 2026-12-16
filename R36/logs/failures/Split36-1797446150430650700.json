@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 21.344,
+  "key": "ee7e0e59b056f50effdf46e00c77e5a88aaedb21c8a826dcfa8a2625a820d777",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36542160896,
+    24087183360
+  ],
+  "memory_before": [
+    68304142336,
+    36443619328,
+    24180080640
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36443549696,
+    24180080640
+  ],
+  "module": "Split36",
+  "output": "8239589f0ed824e890c81fd40acd960fb75e9dceac9c8c4940fdaa20e6e55560",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 309878784,
+  "source": "2918d1459b7351040a020774d64d9b7876a285fb2077a82b7c70f28fbf421115"
+}

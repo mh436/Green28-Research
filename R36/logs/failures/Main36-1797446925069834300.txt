@@ -1,0 +1,30 @@
+<R36>\lean\Main36.lean:78:35: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g ≥ 5
+  f ≥ 0
+  c ≥ 0
+  c ≥ 4
+  c - g ≥ -1
+  a ≥ 0
+  a + c ≥ 0
+  a + c - f - g ≤ -2
+where
+ a := ↑(finrank ℚ ↥(coeffField A) - 1) * ↑(p + s)
+ c := ↑d
+ f := ↑h✝² * ↑(p + s)
+ g := ↑(finrank ℚ ↥(coeffField A))
+<R36>\lean\Main36.lean:84:33: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g ≥ 5
+  f ≥ 0
+  c ≥ 0
+  c ≥ 4
+  c - g ≥ -1
+  a ≥ 0
+  a + c ≥ 0
+  a + c - f - g ≤ -2
+where
+ a := ↑(finrank ℚ ↥(coeffField A) - 1) * ↑(p + s)
+ c := ↑d
+ f := ↑h✝² * ↑(p + s)
+ g := ↑(finrank ℚ ↥(coeffField A))

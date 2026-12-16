@@ -1,0 +1,21 @@
+<R36>\lean\Descent36.lean:55:8: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  ((-X ^ p) ^ h * S).natDegree
+case intro.intro.intro
+U V A B : Poly
+p t h d : ℕ
+φ : Form
+H : Normalized A B
+L : Ends A U V p t
+top : Green28R35.Top (coeff A p) h φ
+eq : natDegree B = h * (p + t) + d
+S : Poly
+e : track B (coeff A p) h φ h = Z p ^ h * S
+one : coeff S 0 = 1
+rat : ∀ (i : ℕ), ∃ q, coeff S i = ↑q
+ns : S ≠ 0
+r : Ray (track B (coeff A p) h φ h) p t (natDegree B) (leadingCoeff V) h
+deg : natDegree (Z p ^ h * S) + h * t = natDegree B
+lc : leadingCoeff (track B (coeff A p) h φ h) = (-leadingCoeff V) ^ h
+⊢ ∃ S,
+    track B (coeff A p) h φ h = Z p ^ h * S ∧
+      coeff S 0 = 1 ∧ S ≠ 0 ∧ RationalPoly S ∧ natDegree S = d ∧ leadingCoeff S = leadingCoeff V ^ h

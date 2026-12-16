@@ -1,0 +1,11 @@
+/.build/
+/site.json
+/Green28-R36-review.zip
+/Green28-R36-review.zip.sha256
+/Green28-R36.bundle
+/Green28-R36.bundle.sha256
+/ARCHIVE.json
+__pycache__/
+
+/generated/
+/inputs/

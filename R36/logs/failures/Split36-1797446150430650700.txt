@@ -1,0 +1,18 @@
+<R36>\lean\Split36.lean:61:58: error: application type mismatch
+  { vg := vg, ug := ug, g0 := g0, p0 := one, s0 := s0, gr := gr, pr := pr, sr := sr, dp := ?m.9951, ds := ds, gl := gl,
+    sl := sl, rows := wholeRow H L top vg ug ng e }
+argument
+  wholeRow H L top vg ug ng e
+has type
+  ?m.9962 ≤ h → track B (coeff A p) h φ ?m.9962 = Z p ^ ?m.9962 * P ^ (h - ?m.9962) * S : Prop
+but is expected to have type
+  ∀ k ≤ h, track B (coeff A p) h φ k = Z p ^ k * P ^ (h - k) * S : Prop
+Try this: ring_nf
+<R36>\lean\Split36.lean:64:33: error: unsolved goals
+g P S U V A B : Poly
+p t h d : ℕ
+φ : Form
+s : Split A B U V p t h d φ g P S
+L : Ends A U V p t
+f : A = U + C (coeff A p) * V
+⊢ g * P + g * C (coeff A p) * X ^ p = g * P + g * X ^ p * C (coeff (g * P + g * C (coeff A p) * X ^ p) p)

@@ -1,0 +1,108 @@
+[
+  {
+    "back": 1,
+    "d": 2,
+    "front": 2,
+    "last": [],
+    "pairs": 2,
+    "stats": {}
+  },
+  {
+    "back": 6,
+    "d": 3,
+    "front": 2,
+    "last": [],
+    "pairs": 12,
+    "stats": {}
+  },
+  {
+    "back": 7,
+    "d": 4,
+    "front": 11,
+    "last": [],
+    "pairs": 77,
+    "stats": {
+      "amgm": 3,
+      "discrepancy": 4
+    }
+  },
+  {
+    "back": 68,
+    "d": 5,
+    "front": 15,
+    "last": [],
+    "pairs": 1020,
+    "stats": {
+      "amgm": 70,
+      "discrepancy": 327
+    }
+  },
+  {
+    "back": 94,
+    "d": 6,
+    "front": 153,
+    "last": [],
+    "pairs": 14382,
+    "stats": {
+      "amgm": 400,
+      "discrepancy": 1269
+    }
+  },
+  {
+    "back": 1402,
+    "d": 7,
+    "front": 221,
+    "last": [],
+    "pairs": 309842,
+    "stats": {
+      "amgm": 6549,
+      "discrepancy": 32340
+    }
+  },
+  {
+    "back": 1886,
+    "d": 8,
+    "front": 3655,
+    "last": [
+      [
+        1,
+        0,
+        1,
+        0,
+        5,
+        0,
+        -4,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        5,
+        1,
+        -4,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        6,
+        0,
+        -3,
+        0,
+        1
+      ]
+    ],
+    "pairs": 6893330,
+    "stats": {
+      "amgm": 52662,
+      "discrepancy": 176740,
+      "newton": 3
+    }
+  }
+]

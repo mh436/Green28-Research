@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 19.547,
+  "key": "12c1bdd55198122260f2f1612c270b4b7dfa20646dec89e7f4cd335f315a7832",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    43590455296,
+    37850009600
+  ],
+  "memory_before": [
+    68304142336,
+    43493990400,
+    37817016320
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    43493920768,
+    37817016320
+  ],
+  "module": "Positive36",
+  "output": "441f51276b2a177fafac73f6c28bc36309da01fb6d27c59df514f9680808a3e7",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 309030912,
+  "source": "eef9454609c8cae5cdecc7ac5e121b1ae31a4ee22dcd2a5c60cbd6c8db2969f0"
+}

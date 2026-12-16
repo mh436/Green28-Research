@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 19.656,
+  "key": "5c120e1c782f8786c637c72122fa6931fa26eb274eecaf582f90e143becfffa5",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    43863969792,
+    38222286848
+  ],
+  "memory_before": [
+    68304142336,
+    43698073600,
+    38181322752
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    43698065408,
+    38181322752
+  ],
+  "module": "Jump36",
+  "output": "5a3dbc167cde8a174967a7f30034c52ea70f1b700cdd29b8bfc95d9309779f59",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 327032832,
+  "source": "c119771b5a56add9189ec89b8a6af65764937863fc68b155bbbd9b567cd77792"
+}

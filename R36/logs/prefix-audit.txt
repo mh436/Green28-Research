@@ -1,0 +1,22 @@
+def Green28R36.Cut : Green28.Poly → ℕ → ℕ → Prop :=
+fun S h j =>
+  0 < j ∧ (∀ i ≤ j, ¬Green28R36.Large h (Polynomial.coeff S i)) ∧ Polynomial.coeff S j ≠ 0 ∧ Polynomial.coeff S j ≠ 1
+Green28R36.readCut {A B U V S P : Green28.Poly} {h p t j : ℕ} {φ : Green28R35.Form} (H : Green28R06.Normalized A B)
+  (L : Green28R35.Ends A U V p t) (degree : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) = h + 1)
+  (top : Green28R35.Top (Polynomial.coeff A p) h φ) (zero : Green28R35.track B (Polynomial.coeff A p) h φ 0 = P ^ h * S)
+  (cut : Green28R36.Cut S h j) (s0 : Polynomial.coeff S 0 = 1) (po : Polynomial.coeff P 0 = 1)
+  (int : ∀ i < p, ∃ z, Polynomial.coeff P i = ↑z) : p ≤ j ∧ Green28R32.Below (P - 1) p
+'Green28R36.readCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R36.twoCuts {A B g U V S P : Green28.Poly} {h p t d j : ℕ} {φ : Green28R35.Form} {l : ℕ}
+  (H : Green28R06.Normalized A B) (L : Green28R35.Ends A U V p t)
+  (dim : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan A) = 2)
+  (degree : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) = h + 1)
+  (top : Green28R35.Top (Polynomial.coeff A p) h φ) (eq : Polynomial.natDegree B = h * (p + t) + d) (low : d < h)
+  (F : Green28R36.FactorData A B U V p t h d φ g P S) (orient : t < p) (left : Green28R36.Cut S h j)
+  (right : Green28R36.Cut (Polynomial.reverse S) h l) :
+  p ≤ j ∧
+    t ≤ l ∧
+      Polynomial.coeff S p = (Polynomial.reverse S).coeff t ∧
+        (Polynomial.coeff S t = 0 ∧ Polynomial.coeff S (p + t) ≤ 1 - ↑h ∨
+          Polynomial.coeff S t = 1 ∧ Polynomial.coeff S p - Polynomial.coeff S (p + t) = ↑h)
+'Green28R36.twoCuts' depends on axioms: [propext, Classical.choice, Quot.sound]

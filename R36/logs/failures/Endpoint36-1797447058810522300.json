@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.063,
+  "key": "748863639df1d7cf9974d8b4acdeb6b1aa9e571066c68c34c92ff04e266624e1",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    43809542144,
+    38178000896
+  ],
+  "memory_before": [
+    68304142336,
+    43637555200,
+    38224556032
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    43637485568,
+    38225551360
+  ],
+  "module": "Endpoint36",
+  "output": "7fd29d378e10366204ae797bcf0b5e2f95fdea3e98b2c23f9fe973b91c12bf7b",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 318578688,
+  "source": "cdc8494a2a2a71cd939ca8b89290a122a01e715f3535c0169b51a35553b860bb"
+}

@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 21.922,
+  "key": "d2314d40a767376b7736b3eea6ea839ccab88d32e6ce39644421eb6776341a78",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    43858980864,
+    38249148416
+  ],
+  "memory_before": [
+    68304142336,
+    43733991424,
+    38172356608
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    43733303296,
+    38171942912
+  ],
+  "module": "Cubic36",
+  "output": "df7d256d9f821ea5ee6ed86f17071a681af5067e8b857274cd3aa7046101bc4b",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 318595072,
+  "source": "9de125a7f99831dd512c63e95f67980ad422553c67f0f7d1dedf451096384d15"
+}

@@ -1,0 +1,2 @@
+<R36>\lean\Jump36.lean:21:7: warning: unused variable `pos`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

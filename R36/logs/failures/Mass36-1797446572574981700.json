@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 20.688,
+  "key": "2ba4319b7de9c76f42b9056c9cd487b9a66b5259a4f2b46ad02a1d589a8e20f1",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    43797962752,
+    38130888704
+  ],
+  "memory_before": [
+    68304142336,
+    43835895808,
+    38173642752
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    43835895808,
+    38173642752
+  ],
+  "module": "Mass36",
+  "output": "a3acf1d94e59fbaebb807441952828bc663c2112391c4cff9f492e17fd823db4",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 309690368,
+  "source": "2c1954ecd14fe481d3f87948178857127c466ef2db7ecf6bb3505ed1e0273210"
+}

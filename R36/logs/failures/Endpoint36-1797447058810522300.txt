@@ -1,0 +1,31 @@
+<R36>\lean\Endpoint36.lean:42:88: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  natDegree P
+case intro.intro.intro.intro.intro.intro.intro.refine_2
+A B g U V S P : Poly
+h p t d : ℕ
+φ : Form
+H : Normalized A B
+L : Ends A U V p t
+dim : finrank ℚ ↥(coeffSpan A) = 2
+degree : finrank ℚ ↥(coeffField A) = h + 1
+top : Green28R35.Top (coeff A p) h φ
+eq : natDegree B = h * (p + t) + d
+low : d < h
+F : FactorData A B U V p t h d φ g P S
+ok : Mild S h
+s : Split A B U V p t h d φ g P S
+R : Normalized (reverse A) (reverse B)
+Y W w✝¹ w✝ : Poly
+N : Ends (reverse A) Y W t p
+left✝ : Split (reverse A) (reverse B) Y W t p h d φ w✝¹ w✝ (reverse S)
+dr : finrank ℚ ↥(coeffField (reverse A)) = h + 1
+tr : Green28R35.Top ((reverse A).coeff t) h φ
+a : (reverse A).coeff t = coeff A p
+step : track (reverse B) ((reverse A).coeff t) h φ 0 = reverse P ^ h * reverse S
+ro : (reverse S).coeff 0 = 1
+po : (reverse P).coeff 0 = 1
+front : Below (P - 1) p
+back : Below (reverse P - 1) t
+pair : coeff B p = (reverse B).coeff t
+read : coeff S p + ↑h * coeff P p = coeff S ((revAt (natDegree S)) t) + ↑h * (reverse P).coeff t
+⊢ coeff S p = (reverse S).coeff t

@@ -1,0 +1,80 @@
+<R36>\lean\Cubic36.lean:36:27: error: linarith failed to find a contradiction
+case intro.refine_1.h
+A B S : Poly
+H : Normalized A B
+sd : S ∣ B
+one : coeff S 0 = 1
+mon : Monic S
+three : natDegree S = 3
+r : reverse S ∣ reverse A * reverse B
+rr : Normalized (reverse A) (reverse B)
+ro : (reverse S).coeff 0 = 1
+rc : (reverse S).Monic
+rd : (reverse S).natDegree = 3
+v : 0 < 1 + coeff S 1 + coeff S 2 + 1
+w : 1 / 8 < 1 + -(coeff S 1 * (1 / 2)) + coeff S 2 * (1 / 4)
+z : 1 / 8 < 1 + -(coeff S 2 * (1 / 2)) + coeff S 1 * (1 / 4)
+a✝ : -2 ≥ coeff S 1
+⊢ False
+failed
+<R36>\lean\Cubic36.lean:36:27: error: linarith failed to find a contradiction
+case intro.refine_3.h
+A B S : Poly
+H : Normalized A B
+sd : S ∣ B
+one : coeff S 0 = 1
+mon : Monic S
+three : natDegree S = 3
+r : reverse S ∣ reverse A * reverse B
+rr : Normalized (reverse A) (reverse B)
+ro : (reverse S).coeff 0 = 1
+rc : (reverse S).Monic
+rd : (reverse S).natDegree = 3
+v : 0 < 1 + coeff S 1 + coeff S 2 + 1
+w : 1 / 8 < 1 + -(coeff S 1 * (1 / 2)) + coeff S 2 * (1 / 4)
+z : 1 / 8 < 1 + -(coeff S 2 * (1 / 2)) + coeff S 1 * (1 / 4)
+a✝ : -2 ≥ coeff S 2
+⊢ False
+failed
+<R36>\lean\Cubic36.lean:19:63: error: unsolved goals
+case intro.refine_1
+A B S : Poly
+H : Normalized A B
+sd : S ∣ B
+one : coeff S 0 = 1
+mon : Monic S
+three : natDegree S = 3
+r : reverse S ∣ reverse A * reverse B
+rr : Normalized (reverse A) (reverse B)
+ro : (reverse S).coeff 0 = 1
+rc : (reverse S).Monic
+rd : (reverse S).natDegree = 3
+v : 0 < 1 + coeff S 1 + coeff S 2 + 1
+w : 1 / 8 < 1 + -(coeff S 1 * (1 / 2)) + coeff S 2 * (1 / 4)
+z : 1 / 8 < 1 + -(coeff S 2 * (1 / 2)) + coeff S 1 * (1 / 4)
+⊢ -2 < coeff S 1
+
+case intro.refine_3
+A B S : Poly
+H : Normalized A B
+sd : S ∣ B
+one : coeff S 0 = 1
+mon : Monic S
+three : natDegree S = 3
+r : reverse S ∣ reverse A * reverse B
+rr : Normalized (reverse A) (reverse B)
+ro : (reverse S).coeff 0 = 1
+rc : (reverse S).Monic
+rd : (reverse S).natDegree = 3
+v : 0 < 1 + coeff S 1 + coeff S 2 + 1
+w : 1 / 8 < 1 + -(coeff S 1 * (1 / 2)) + coeff S 2 * (1 / 4)
+z : 1 / 8 < 1 + -(coeff S 2 * (1 / 2)) + coeff S 1 * (1 / 4)
+⊢ -2 < coeff S 2
+<R36>\lean\Cubic36.lean:61:10: error: invalid field 'not_gt', the environment does not contain 'LE.le.not_gt'
+  sep
+has type
+  ↑h ≤ |coeff S 2 - 1|
+<R36>\lean\Cubic36.lean:61:10: error: invalid field 'not_gt', the environment does not contain '_private.Mathlib.Data.Real.Basic.0.Real.le.not_gt'
+  sep
+has type
+  Real.le ↑h |coeff S 2 - 1|

@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.829,
+  "key": "e977b43306edd2ec8865f8555817ac526ff94a558e9f41c0521bfd3236e4ecc7",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    43856457728,
+    38249558016
+  ],
+  "memory_before": [
+    68304142336,
+    43754274816,
+    38302732288
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    43754205184,
+    38302732288
+  ],
+  "module": "Main36",
+  "output": "5e57a6bf723912bac1bb22d4c49827055178632af72053beb2c2d07ece259c4b",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 349544448,
+  "source": "00451b2feb5e1537a568a12dd959b8a87e0d9538c90410af7a340558faf67130"
+}

@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 21.203,
+  "key": "51e27189440c71e8a30c27dd4fc237c9af4c8158b54946c88f34623e6cd8bdb2",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36536066048,
+    24100671488
+  ],
+  "memory_before": [
+    68304142336,
+    36470886400,
+    24094920704
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36470849536,
+    24094920704
+  ],
+  "module": "Cancel36",
+  "output": "e18e404f97f2421cc2de2f52b73d538f83ce948c07635c0b0068f779b73f5804",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 300208128,
+  "source": "408303928b9bfcd09c57f944df2f98c54692e86fc90b81c377e36b5dc744b6e3"
+}

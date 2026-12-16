@@ -1,0 +1,51 @@
+<R36>\lean\Mass36.lean:32:4: error: no goals to be solved
+<R36>\lean\Mass36.lean:45:90: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 1
+  c - d ≤ -1
+  a ≥ 2
+where
+ a := ↑h
+ c := ↑r
+ d := ↑p
+<R36>\lean\Mass36.lean:45:90: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 1
+  c - d ≤ -1
+  a ≥ 2
+where
+ a := ↑h
+ c := ↑r
+ d := ↑p
+<R36>\lean\Mass36.lean:40:66: error: unsolved goals
+case inr.intro.intro.intro.intro.inl.inl
+S : Poly
+h p : ℕ
+hh : 2 ≤ h
+b : Binary S
+ge : 2 ≤ ↑h
+r : ℕ
+left✝² : 0 < r
+left✝¹ : r < p
+left✝ : coeff S r = 1
+f : coeff S p = 0
+g : coeff S (p + r) = 0
+x : ↑h ≤ 0
+⊢ False
+
+case inr.intro.intro.intro.intro.inr.inr
+S : Poly
+h p : ℕ
+hh : 2 ≤ h
+b : Binary S
+ge : 2 ≤ ↑h
+r : ℕ
+left✝² : 0 < r
+left✝¹ : r < p
+left✝ : coeff S r = 1
+f : coeff S p = 1
+g : coeff S (p + r) = 1
+x : ↑h ≤ 0
+⊢ False
