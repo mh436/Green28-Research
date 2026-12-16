@@ -1,0 +1,10 @@
+{
+  "all_member_bytes_identical": true,
+  "bundle_verified": true,
+  "cause": "The payload filter rejected any absolute path containing .build, including the temporary root above R37.",
+  "correction": "Inspect only paths relative to the restored R37 root. Re-check the whole restoration. No change to proof inputs or compiler outputs.",
+  "error": "KeyError: 'logs/verification.json'",
+  "exit_code": 1,
+  "stage": "Temporary sparse checkout under the candidate build directory",
+  "unexported_commit": "6bc887b56edc6c43974009460c470b8867ac8a6e"
+}

@@ -1,0 +1,17 @@
+{
+  "Bridge37-1797448631143514300": {
+    "portable_sha256": "90537977200073db309338b74412e14d53b78043579667cd12b0ab1528dacd30",
+    "raw_bytes": 194,
+    "raw_sha256": "2f03659f1b292967366802aaabd9628f3854a4e813f9dbc88d95eebcdb6b26a2"
+  },
+  "Rejected37-1797449018305863600": {
+    "portable_sha256": "a941575bc1ed0e28b4ea2bbbd75cc83ce77d637d902e5428d2101ddebb9b5004",
+    "raw_bytes": 137,
+    "raw_sha256": "79474ce0999ba32b90a575f9bd24149c6c621c93b1cbabeadadaeb410593dfac"
+  },
+  "Strict37-1797448903935505800": {
+    "portable_sha256": "6e77e76180f395782ffba2789d7a34f41899279adc809028db8942fcc5b3727c",
+    "raw_bytes": 408,
+    "raw_sha256": "1b719e9d6bd6c27d338a4b1f57d61c5aa7f70e4051bbadd5dc518a66c453886c"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 14.922,
+  "key": "2602d70b03116184f53bf3b5af370508c2ed13b854144f3821aa54875661c172",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    43398856704,
+    37905428480
+  ],
+  "memory_before": [
+    68304142336,
+    43402412032,
+    37931962368
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    43402342400,
+    37931962368
+  ],
+  "module": "Bridge37",
+  "output": "2f03659f1b292967366802aaabd9628f3854a4e813f9dbc88d95eebcdb6b26a2",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 302317568,
+  "source": "fecaeef8eed115d20e9ba0f6ecf0d8e6b96e402a1d8cd6ea1b789fc1aa52fe95"
+}

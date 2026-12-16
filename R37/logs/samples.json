@@ -1,0 +1,85 @@
+{
+  "mode": "clang -O1 -fsanitize=undefined -fsanitize-trap=undefined",
+  "samples": [
+    {
+      "actual": "6b3440f9af5f7941a5450d0845b45799b5a3b0b3ed33ae82bc8efefb73eeb8bb",
+      "arm": "rank25",
+      "byte_equal": true,
+      "c": 8,
+      "program": "1de7def5c8dca231a95803b176042b2caf70f1da7248a18c3589667f780e84c6",
+      "r": 4,
+      "seconds": 0.11,
+      "source": "fd34327849c888c52e1a612e0df8aa2c281f48a6b5d31532969bd2a60e1a91fd"
+    },
+    {
+      "actual": "84fbaf3ec8aae56aadc3960d62520d2f3899d596ccdcf2e1406d42af7235a174",
+      "arm": "rank25",
+      "byte_equal": true,
+      "c": 16,
+      "program": "1de7def5c8dca231a95803b176042b2caf70f1da7248a18c3589667f780e84c6",
+      "r": 4,
+      "seconds": 0.031,
+      "source": "fd34327849c888c52e1a612e0df8aa2c281f48a6b5d31532969bd2a60e1a91fd"
+    },
+    {
+      "actual": "1f9db4c1bad4b66e9f2655ab8821a2220c40e7a3b7833f6a9801267d34721890",
+      "arm": "rank25",
+      "byte_equal": true,
+      "c": 13,
+      "program": "1de7def5c8dca231a95803b176042b2caf70f1da7248a18c3589667f780e84c6",
+      "r": 5,
+      "seconds": 1.062,
+      "source": "fd34327849c888c52e1a612e0df8aa2c281f48a6b5d31532969bd2a60e1a91fd"
+    },
+    {
+      "actual": "2bd92f3f45c74ca439ba139f6f951d4b6fdf07828567c2e0db9b6110ec6cfbbe",
+      "arm": "rank25",
+      "byte_equal": true,
+      "c": 7,
+      "program": "1de7def5c8dca231a95803b176042b2caf70f1da7248a18c3589667f780e84c6",
+      "r": 6,
+      "seconds": 3.907,
+      "source": "fd34327849c888c52e1a612e0df8aa2c281f48a6b5d31532969bd2a60e1a91fd"
+    },
+    {
+      "actual": "146669e2935ee622252c1a38a94fc0f5c8b3822459d802f0085b917192247d80",
+      "arm": "rays25",
+      "byte_equal": true,
+      "c": 8,
+      "program": "70b2b351c089b189c7051d91f1e25f52a290c97a4b52619a54330c8195191958",
+      "r": 4,
+      "seconds": 0.032,
+      "source": "ebdc3ae2fd16c6f846363f2ccfdf784e2fec1a96a9a97b7e15ef45e7cca2fadc"
+    },
+    {
+      "actual": "ada4e6bf53bcabdda913442a3c1c5df6ce2a85711067e75c50dbe1fa02ad4f30",
+      "arm": "rays25",
+      "byte_equal": true,
+      "c": 16,
+      "program": "70b2b351c089b189c7051d91f1e25f52a290c97a4b52619a54330c8195191958",
+      "r": 4,
+      "seconds": 0.031,
+      "source": "ebdc3ae2fd16c6f846363f2ccfdf784e2fec1a96a9a97b7e15ef45e7cca2fadc"
+    },
+    {
+      "actual": "c651ebf577848922505ef107f5d505084d3c35bb8038847d84a978425474c775",
+      "arm": "rays25",
+      "byte_equal": true,
+      "c": 13,
+      "program": "70b2b351c089b189c7051d91f1e25f52a290c97a4b52619a54330c8195191958",
+      "r": 5,
+      "seconds": 0.594,
+      "source": "ebdc3ae2fd16c6f846363f2ccfdf784e2fec1a96a9a97b7e15ef45e7cca2fadc"
+    },
+    {
+      "actual": "8b84f3d03a42160e9a0d6b7d8ef32a63d8530b092114fa7657daf0618201574a",
+      "arm": "rays25",
+      "byte_equal": true,
+      "c": 7,
+      "program": "70b2b351c089b189c7051d91f1e25f52a290c97a4b52619a54330c8195191958",
+      "r": 6,
+      "seconds": 5.875,
+      "source": "ebdc3ae2fd16c6f846363f2ccfdf784e2fec1a96a9a97b7e15ef45e7cca2fadc"
+    }
+  ]
+}

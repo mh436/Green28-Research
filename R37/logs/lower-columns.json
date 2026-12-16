@@ -1,0 +1,37 @@
+[
+  {
+    "c": 14,
+    "leaves": 58,
+    "seconds": 25.047
+  },
+  {
+    "c": 13,
+    "leaves": 60,
+    "seconds": 87.266
+  },
+  {
+    "c": 12,
+    "leaves": 24,
+    "seconds": 254.609
+  },
+  {
+    "c": 11,
+    "leaves": 10,
+    "seconds": 344.953
+  },
+  {
+    "c": 10,
+    "leaves": 0,
+    "seconds": 161.531
+  },
+  {
+    "c": 9,
+    "leaves": 0,
+    "seconds": 37.438
+  },
+  {
+    "c": 8,
+    "leaves": 0,
+    "seconds": 5.437
+  }
+]

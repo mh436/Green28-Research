@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 22.797,
+  "key": "7b8fd5d7d4c1772742e0e7618b6aa6475fae27d36ca4599c9ba93a49726ce651",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    43394863104,
+    37964009472
+  ],
+  "memory_before": [
+    68304142336,
+    43325923328,
+    38007345152
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    43325923328,
+    38007345152
+  ],
+  "module": "Strict37",
+  "output": "1b719e9d6bd6c27d338a4b1f57d61c5aa7f70e4051bbadd5dc518a66c453886c",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 365518848,
+  "source": "ba278bebe05de3b221530d75891757cc907eb8d70f9be6f209ef44c135f8f163"
+}

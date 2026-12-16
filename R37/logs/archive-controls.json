@@ -1,0 +1,70 @@
+[
+  [
+    "parent",
+    "R36 binding"
+  ],
+  [
+    "parallel",
+    "guard record"
+  ],
+  [
+    "history",
+    "guard record"
+  ],
+  [
+    "slot",
+    "evidence manifest"
+  ],
+  [
+    "memory",
+    "evidence manifest"
+  ],
+  [
+    "inherited digest",
+    "source and object index"
+  ],
+  [
+    "bound",
+    "input key Main37"
+  ],
+  [
+    "prior",
+    "input key Main37"
+  ],
+  [
+    "negative control",
+    "evidence manifest"
+  ],
+  [
+    "strictness",
+    "input key Strict37"
+  ],
+  [
+    "type output",
+    "type record"
+  ],
+  [
+    "axiom output",
+    "type record"
+  ],
+  [
+    "initial proof",
+    "input record"
+  ],
+  [
+    "raw rank",
+    "evidence manifest"
+  ],
+  [
+    "raw ray",
+    "evidence manifest"
+  ],
+  [
+    "wrong class",
+    "incorrect full convolution class"
+  ],
+  [
+    "wrong letter",
+    "assignment not fractional"
+  ]
+]

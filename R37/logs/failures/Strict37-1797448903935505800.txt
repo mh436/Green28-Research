@@ -1,0 +1,4 @@
+<R37>\lean\Strict37.lean:70:12: warning: unused variable `pl`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R37>\lean\Strict37.lean:71:12: warning: unused variable `ql`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

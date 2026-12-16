@@ -1,0 +1,6 @@
+import Sizes37
+open Green28R37
+
+-- A necessary size screen is deliberately confused with exclusion by the actual weights.
+example : ¬ Window 4 8 24 := by
+  norm_num [Window]

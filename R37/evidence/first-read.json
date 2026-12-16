@@ -1,0 +1,43 @@
+{
+  "hashes": {
+    "full24.json": "f01bc0bf329ffb8ce243f80fe2a4680c6488bb4463b1758406bb0ab6ddc9bad2",
+    "full25.json": "8a057e55a66527487e3f5044f23c4837be0ed783a23cdea5094ffcce810e7429",
+    "proof24.json": "aec16cc5c1bac1068984c69578046cd3461faca4c4b1bda7d3053e1d848cd42c",
+    "proof25.json": "7cb01cb9f26e8968d92b6f068fb816ef3388f03b266be1e4749c3dfc77bc8c5f",
+    "ranks25.c": "fd34327849c888c52e1a612e0df8aa2c281f48a6b5d31532969bd2a60e1a91fd",
+    "rays25.c": "ebdc3ae2fd16c6f846363f2ccfdf784e2fec1a96a9a97b7e15ef45e7cca2fadc",
+    "small25.json": "f51cff4a1c4b185c3fed7dfe5ebd00800f858c0d8b643e0960389dc786eb8ee8",
+    "support25.md": "3e632eea7ca606b4073fc2c588c6dd8009692186d4f2ac823c9c47b418f83595"
+  },
+  "parent": "e6c4f3cca4904572daebb98c7c8508a3453ab79f",
+  "raw_groups": 45,
+  "stage": "Read both raw log sets. Compared rank and mask keys after R29, raw counts, file digests and proof indices. Per-size case numbering was rejected. The proofs use contiguous indices for 24 and 25 combined for each shape. No C search.",
+  "totals": {
+    "24": {
+      "after_R29": 278,
+      "extra": 16,
+      "first": 294,
+      "groups": 39,
+      "max_sum": 47,
+      "types": {
+        "identity": 15,
+        "linear": 64,
+        "multiplier": 11,
+        "pair": 204
+      }
+    },
+    "25": {
+      "after_R29": 364,
+      "extra": 20,
+      "first": 384,
+      "groups": 45,
+      "max_sum": 48,
+      "types": {
+        "identity": 17,
+        "linear": 52,
+        "multiplier": 9,
+        "pair": 306
+      }
+    }
+  }
+}

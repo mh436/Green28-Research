@@ -1,0 +1,44 @@
+{
+  "byte_equal": {
+    "proof24.json": "aec16cc5c1bac1068984c69578046cd3461faca4c4b1bda7d3053e1d848cd42c",
+    "proof25.json": "7cb01cb9f26e8968d92b6f068fb816ef3388f03b266be1e4749c3dfc77bc8c5f",
+    "small25.json": "f51cff4a1c4b185c3fed7dfe5ebd00800f858c0d8b643e0960389dc786eb8ee8"
+  },
+  "executed_c": 0,
+  "seconds": 4.703,
+  "tables": {
+    "groups": 45,
+    "max_pivot": 72,
+    "max_ray": 277,
+    "pivots": 4951131241,
+    "rays": 3157299349,
+    "totals": {
+      "24": {
+        "geometric": 294,
+        "groups": 39,
+        "identity": 15,
+        "linear": 64,
+        "matched": 278,
+        "max_projection_dimension": 1,
+        "max_rep_degree": 47,
+        "multiplier": 11,
+        "negative": 294,
+        "pair": 204,
+        "r29_single": 16
+      },
+      "25": {
+        "geometric": 384,
+        "groups": 45,
+        "identity": 17,
+        "linear": 52,
+        "matched": 364,
+        "max_projection_dimension": 1,
+        "max_rep_degree": 48,
+        "multiplier": 9,
+        "negative": 384,
+        "pair": 306,
+        "r29_single": 20
+      }
+    }
+  }
+}

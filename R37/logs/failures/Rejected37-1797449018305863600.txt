@@ -1,0 +1,2 @@
+<R37>\.build\negative\Rejected37.lean:5:29: error: unsolved goals
+⊢ False
