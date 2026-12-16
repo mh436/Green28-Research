@@ -1,0 +1,6 @@
+<R30>\lean\Reduce30.lean:93:4: error: failed to synthesize
+  AddCommGroup (↥(coeffSpan B) ^ 2)
+Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<R30>\lean\Reduce30.lean:93:15: error: failed to synthesize
+  HPow Type ℕ Type
+Additional diagnostic information may be available using the `set_option diagnostics true` command.

@@ -1,0 +1,19 @@
+<R30>\lean\Coefficient30.lean:18:51: error: invalid field notation, function 'Subalgebra.toSubmodule' does not have argument with type (Subalgebra ...) that can be used, it must be explicit or implicit with a unique name
+<R30>\lean\Coefficient30.lean:32:2: error: type mismatch
+  coeff_in_field P i
+has type
+  coeff P i ∈ coeffField P : Prop
+but is expected to have type
+  coeff P i ∈ ↑(asSpace (coeffField P)) : Prop
+<R30>\lean\Coefficient30.lean:59:12: error: unknown identifier 'n'
+<R30>\lean\Coefficient30.lean:59:2: error: tactic 'induction' failed, major premise type is not an inductive type 
+  ?m.6317
+case intro
+A B : Poly
+mb : Monic B
+bits : Binary (A * B)
+L : IntermediateField ℚ ℝ := coeffField B
+i : ℕ
+x✝ : ?m.6317
+⊢ coeff A i ∈ L
+<R30>\lean\Coefficient30.lean:59:14: error: unexpected token ':'; expected command

@@ -1,0 +1,752 @@
+{
+  "elimination": {
+    "double_contacts": 741,
+    "gap_at_least_word_length": 815,
+    "words_with_gaps": 3900
+  },
+  "negative_controls": {
+    "ambient_vs_generated": {
+      "ambient": 2,
+      "cut": 2,
+      "generated": 1,
+      "naive_wrong_degree": 2,
+      "p": 5,
+      "side": 0
+    },
+    "coefficient_one_instead_of_two": {
+      "actual": [
+        0,
+        2,
+        0
+      ],
+      "columns": [
+        "ff",
+        "fg",
+        "gg"
+      ],
+      "d": 1,
+      "incorrect": [
+        0,
+        1,
+        0
+      ],
+      "row": 1,
+      "word": "fg"
+    },
+    "equal_complements": {
+      "S": [
+        "f"
+      ],
+      "after_erasing_f": [],
+      "g": "f",
+      "square_to_remove_present": false
+    },
+    "missing_forward_shift": {
+      "d": 1,
+      "expected": "0",
+      "i": 1,
+      "j": 0,
+      "word": [
+        "1",
+        "2/5",
+        "0",
+        "3/7",
+        "1"
+      ],
+      "wrong": "33/175"
+    },
+    "missing_tail": {
+      "columns": [
+        "ff",
+        "fg",
+        "gg"
+      ],
+      "d": 1,
+      "discard_tail": true,
+      "missing_dimensions": 1,
+      "rows": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "word": "fg"
+    },
+    "one_less_power": {
+      "cost": 2,
+      "cut": 1,
+      "full": 3,
+      "m": 1,
+      "p": 7,
+      "prefix": 0,
+      "reduced": 2,
+      "side": 1
+    },
+    "third_position": {
+      "fractional_values": [
+        "2/5",
+        "3/7",
+        "2/5"
+      ],
+      "full": "4/5",
+      "right_readings": [
+        1,
+        0,
+        1
+      ],
+      "two_terms_only": "2/5"
+    },
+    "wrong_last_value": {
+      "columns": [
+        "ff",
+        "fg",
+        "fz",
+        "gg",
+        "gz",
+        "zz"
+      ],
+      "d": 1,
+      "discard_tail": false,
+      "missing_dimensions": 1,
+      "rows": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "word": "fgz"
+    }
+  },
+  "prefix": {
+    "checked": 771,
+    "examples": [
+      {
+        "cut": 1,
+        "generated": 2,
+        "h": 1,
+        "k": 1,
+        "modulus": [
+          -1,
+          1,
+          1
+        ],
+        "p": 5,
+        "power_dimensions": [
+          1,
+          2
+        ],
+        "scale": 2,
+        "side": 0
+      },
+      {
+        "cut": 1,
+        "generated": 2,
+        "h": 1,
+        "k": 1,
+        "modulus": [
+          -1,
+          1,
+          1
+        ],
+        "p": 5,
+        "power_dimensions": [
+          1,
+          2
+        ],
+        "scale": 3,
+        "side": 1
+      },
+      {
+        "cut": 2,
+        "generated": 1,
+        "h": 0,
+        "k": 0,
+        "modulus": [
+          -1,
+          1,
+          1
+        ],
+        "p": 5,
+        "power_dimensions": [
+          1
+        ],
+        "scale": 3,
+        "side": 0
+      },
+      {
+        "cut": 2,
+        "generated": 1,
+        "h": 0,
+        "k": 0,
+        "modulus": [
+          -1,
+          1,
+          1
+        ],
+        "p": 5,
+        "power_dimensions": [
+          1
+        ],
+        "scale": 1,
+        "side": 1
+      },
+      {
+        "cut": 1,
+        "generated": 3,
+        "h": 1,
+        "k": 2,
+        "modulus": [
+          -1,
+          -2,
+          1,
+          1
+        ],
+        "p": 7,
+        "power_dimensions": [
+          1,
+          3
+        ],
+        "scale": 2,
+        "side": 0
+      },
+      {
+        "cut": 1,
+        "generated": 3,
+        "h": 2,
+        "k": 1,
+        "modulus": [
+          -1,
+          -2,
+          1,
+          1
+        ],
+        "p": 7,
+        "power_dimensions": [
+          1,
+          2,
+          3
+        ],
+        "scale": 3,
+        "side": 1
+      },
+      {
+        "cut": 2,
+        "generated": 3,
+        "h": 2,
+        "k": 1,
+        "modulus": [
+          -1,
+          -2,
+          1,
+          1
+        ],
+        "p": 7,
+        "power_dimensions": [
+          1,
+          2,
+          3
+        ],
+        "scale": 3,
+        "side": 0
+      },
+      {
+        "cut": 2,
+        "generated": 3,
+        "h": 1,
+        "k": 2,
+        "modulus": [
+          -1,
+          -2,
+          1,
+          1
+        ],
+        "p": 7,
+        "power_dimensions": [
+          1,
+          3
+        ],
+        "scale": 1,
+        "side": 1
+      },
+      {
+        "cut": 1,
+        "generated": 5,
+        "h": 1,
+        "k": 4,
+        "modulus": [
+          1,
+          3,
+          -3,
+          -4,
+          1,
+          1
+        ],
+        "p": 11,
+        "power_dimensions": [
+          1,
+          5
+        ],
+        "scale": 2,
+        "side": 0
+      },
+      {
+        "cut": 1,
+        "generated": 5,
+        "h": 4,
+        "k": 1,
+        "modulus": [
+          1,
+          3,
+          -3,
+          -4,
+          1,
+          1
+        ],
+        "p": 11,
+        "power_dimensions": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scale": 3,
+        "side": 1
+      },
+      {
+        "cut": 2,
+        "generated": 5,
+        "h": 2,
+        "k": 3,
+        "modulus": [
+          1,
+          3,
+          -3,
+          -4,
+          1,
+          1
+        ],
+        "p": 11,
+        "power_dimensions": [
+          1,
+          4,
+          5
+        ],
+        "scale": 3,
+        "side": 0
+      },
+      {
+        "cut": 2,
+        "generated": 5,
+        "h": 3,
+        "k": 2,
+        "modulus": [
+          1,
+          3,
+          -3,
+          -4,
+          1,
+          1
+        ],
+        "p": 11,
+        "power_dimensions": [
+          1,
+          3,
+          5,
+          5
+        ],
+        "scale": 1,
+        "side": 1
+      },
+      {
+        "cut": 4,
+        "generated": 5,
+        "h": 4,
+        "k": 1,
+        "modulus": [
+          1,
+          3,
+          -3,
+          -4,
+          1,
+          1
+        ],
+        "p": 11,
+        "power_dimensions": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scale": 2,
+        "side": 0
+      },
+      {
+        "cut": 4,
+        "generated": 5,
+        "h": 1,
+        "k": 4,
+        "modulus": [
+          1,
+          3,
+          -3,
+          -4,
+          1,
+          1
+        ],
+        "p": 11,
+        "power_dimensions": [
+          1,
+          5
+        ],
+        "scale": 3,
+        "side": 1
+      },
+      {
+        "cut": 1,
+        "generated": 6,
+        "h": 1,
+        "k": 5,
+        "modulus": [
+          -1,
+          3,
+          6,
+          -4,
+          -5,
+          1,
+          1
+        ],
+        "p": 13,
+        "power_dimensions": [
+          1,
+          6
+        ],
+        "scale": 2,
+        "side": 0
+      },
+      {
+        "cut": 1,
+        "generated": 6,
+        "h": 5,
+        "k": 1,
+        "modulus": [
+          -1,
+          3,
+          6,
+          -4,
+          -5,
+          1,
+          1
+        ],
+        "p": 13,
+        "power_dimensions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "scale": 3,
+        "side": 1
+      },
+      {
+        "cut": 2,
+        "generated": 6,
+        "h": 2,
+        "k": 4,
+        "modulus": [
+          -1,
+          3,
+          6,
+          -4,
+          -5,
+          1,
+          1
+        ],
+        "p": 13,
+        "power_dimensions": [
+          1,
+          5,
+          6
+        ],
+        "scale": 3,
+        "side": 0
+      },
+      {
+        "cut": 2,
+        "generated": 6,
+        "h": 4,
+        "k": 2,
+        "modulus": [
+          -1,
+          3,
+          6,
+          -4,
+          -5,
+          1,
+          1
+        ],
+        "p": 13,
+        "power_dimensions": [
+          1,
+          3,
+          6,
+          6,
+          6
+        ],
+        "scale": 1,
+        "side": 1
+      },
+      {
+        "cut": 5,
+        "generated": 6,
+        "h": 5,
+        "k": 1,
+        "modulus": [
+          -1,
+          3,
+          6,
+          -4,
+          -5,
+          1,
+          1
+        ],
+        "p": 13,
+        "power_dimensions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "scale": 3,
+        "side": 0
+      },
+      {
+        "cut": 5,
+        "generated": 6,
+        "h": 1,
+        "k": 5,
+        "modulus": [
+          -1,
+          3,
+          6,
+          -4,
+          -5,
+          1,
+          1
+        ],
+        "p": 13,
+        "power_dimensions": [
+          1,
+          6
+        ],
+        "scale": 1,
+        "side": 1
+      },
+      {
+        "cut": 1,
+        "generated": 8,
+        "h": 1,
+        "k": 7,
+        "modulus": [
+          1,
+          -4,
+          -10,
+          10,
+          15,
+          -6,
+          -7,
+          1,
+          1
+        ],
+        "p": 17,
+        "power_dimensions": [
+          1,
+          8
+        ],
+        "scale": 2,
+        "side": 0
+      },
+      {
+        "cut": 1,
+        "generated": 8,
+        "h": 7,
+        "k": 1,
+        "modulus": [
+          1,
+          -4,
+          -10,
+          10,
+          15,
+          -6,
+          -7,
+          1,
+          1
+        ],
+        "p": 17,
+        "power_dimensions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "scale": 3,
+        "side": 1
+      },
+      {
+        "cut": 2,
+        "generated": 8,
+        "h": 2,
+        "k": 5,
+        "modulus": [
+          1,
+          -4,
+          -10,
+          10,
+          15,
+          -6,
+          -7,
+          1,
+          1
+        ],
+        "p": 17,
+        "power_dimensions": [
+          1,
+          6,
+          8
+        ],
+        "scale": 3,
+        "side": 0
+      },
+      {
+        "cut": 2,
+        "generated": 8,
+        "h": 5,
+        "k": 2,
+        "modulus": [
+          1,
+          -4,
+          -10,
+          10,
+          15,
+          -6,
+          -7,
+          1,
+          1
+        ],
+        "p": 17,
+        "power_dimensions": [
+          1,
+          3,
+          6,
+          8,
+          8,
+          8
+        ],
+        "scale": 1,
+        "side": 1
+      },
+      {
+        "cut": 7,
+        "generated": 8,
+        "h": 7,
+        "k": 1,
+        "modulus": [
+          1,
+          -4,
+          -10,
+          10,
+          15,
+          -6,
+          -7,
+          1,
+          1
+        ],
+        "p": 17,
+        "power_dimensions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "scale": 2,
+        "side": 0
+      },
+      {
+        "cut": 7,
+        "generated": 8,
+        "h": 1,
+        "k": 7,
+        "modulus": [
+          1,
+          -4,
+          -10,
+          10,
+          15,
+          -6,
+          -7,
+          1,
+          1
+        ],
+        "p": 17,
+        "power_dimensions": [
+          1,
+          8
+        ],
+        "scale": 3,
+        "side": 1
+      }
+    ],
+    "strict_failures_below_budget": 191
+  },
+  "shift": {
+    "lagged": 1365,
+    "rows": 2185
+  }
+}

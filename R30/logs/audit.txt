@@ -1,0 +1,310 @@
+@[reducible] def Green28.Poly : Type :=
+Polynomial ℝ
+def Green28.Binary : Green28.Poly → Prop :=
+fun F => ∀ (n : ℕ), Polynomial.coeff F n = 0 ∨ Polynomial.coeff F n = 1
+def Green28.Nonneg : Green28.Poly → Prop :=
+fun F => ∀ (n : ℕ), 0 ≤ Polynomial.coeff F n
+def Green28R17.units : Green28.Poly → Finset ℕ :=
+fun P => Finset.filter (fun i => Polynomial.coeff P i = 1) (Polynomial.support P)
+def Green28R17.fracs : Green28.Poly → Finset ℕ :=
+fun P => Finset.filter (fun i => Polynomial.coeff P i ≠ 1) (Polynomial.support P)
+def Green28R17.weightValues : Green28.Poly → Finset ℝ :=
+fun B => Finset.image (Polynomial.coeff B) (Green28R17.fracs B)
+def Green28R22.slot : Green28.Poly → ℕ → ℕ → ℝ :=
+fun B p j => if p ≤ j then Polynomial.coeff B (j - p) else 0
+def Green28R29.strictPositions : Green28.Poly → Finset ℕ :=
+fun P => Finset.filter (fun i => 0 < Polynomial.coeff P i ∧ Polynomial.coeff P i < 1) (Polynomial.support P)
+def Green28R29.strictValues : Green28.Poly → Finset ℝ :=
+fun P => Finset.image (Polynomial.coeff P) (Green28R29.strictPositions P)
+@[reducible] def Green28R30.Space : Type :=
+Submodule ℚ ℝ
+def Green28R30.coeffSpan : Green28.Poly → Green28R30.Space :=
+fun P => Submodule.span ℚ (Set.range (Polynomial.coeff P))
+def Green28R30.coeffField : Green28.Poly → IntermediateField ℚ ℝ :=
+fun P => IntermediateField.adjoin ℚ (Set.range (Polynomial.coeff P))
+def Green28R30.asSpace : IntermediateField ℚ ℝ → Green28R30.Space :=
+fun L => Subalgebra.toSubmodule L.toSubalgebra
+def Green28R30.front : Green28.Poly → ℕ → Green28R30.Space :=
+fun A i => Submodule.span ℚ (insert 1 (Polynomial.coeff A '' {j | j < i}))
+def Green28R30.pairs : Finset ℝ → Finset ℝ :=
+fun S => Finset.image (fun p => p.1 * p.2) (S ×ˢ S)
+def Green28R30.reduced : Finset ℝ → ℝ → ℝ → Finset ℝ :=
+fun S f g => insert 1 S ∪ (Green28R30.pairs (S.erase f)).erase (g * g)
+def Green28R30.small : Green28.Poly → ℝ → ℝ → Green28R30.Space :=
+fun B f g => Submodule.span ℚ ↑(Green28R30.reduced (Green28R17.weightValues B) f g)
+def Green28R30.pairField : ℝ → ℝ → IntermediateField ℚ ℝ :=
+fun a b => ℚ⟮a, b⟯
+Green28R17.mem_fracs {P : Green28.Poly} {i : ℕ} :
+  i ∈ Green28R17.fracs P ↔ Polynomial.coeff P i ≠ 0 ∧ Polynomial.coeff P i ≠ 1
+'Green28R17.mem_fracs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R17.fracs_shift (P : Green28.Poly) (b : ℕ) :
+  Green28R17.fracs (Polynomial.X ^ b * P) = Finset.image (fun x => b + x) (Green28R17.fracs P)
+'Green28R17.fracs_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R17.split_lowest {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A)
+  (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) :
+  ∃ a b U V, Polynomial.X ^ a * U = A ∧ Polynomial.X ^ b * V = B ∧ Green28R06.Normalized U V
+'Green28R17.split_lowest' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R21.factor_integral {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (bits : Green28.Binary (A * B)) (i : ℕ) : IsIntegral ℤ (Polynomial.coeff A i)
+'Green28R21.factor_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.first_deficit {A B : Green28.Poly} (H : Green28R06.Normalized A B) (ne : (Green28R17.fracs A).Nonempty) :
+  ∃ t ∈ Green28R17.fracs A,
+    t ∈ Green28R17.fracs B ∧
+      Polynomial.coeff A t + Polynomial.coeff B t = 1 ∧
+        (∀ i ∈ Green28R17.fracs A, t ≤ i) ∧ ∀ i ∈ Green28R17.fracs B, t ≤ i
+'Green28R27.first_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R27.last_deficit {A B : Green28.Poly} (H : Green28R06.Normalized A B) (ne : (Green28R17.fracs A).Nonempty) :
+  ∃ i ∈ Green28R17.fracs A,
+    ∃ j ∈ Green28R17.fracs B,
+      Polynomial.coeff A i + Polynomial.coeff B j = 1 ∧
+        (∀ k ∈ Green28R17.fracs A, k ≤ i) ∧ ∀ k ∈ Green28R17.fracs B, k ≤ j
+'Green28R27.last_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R29.strict_eq {A B : Green28.Poly} (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B)
+  (bits : Green28.Binary (A * B)) : Green28R29.strictPositions A = Green28R17.fracs A
+'Green28R29.strict_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.inSpan (P : Green28.Poly) (i : ℕ) : Polynomial.coeff P i ∈ Green28R30.coeffSpan P
+'Green28R30.inSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.span_one {P : Green28.Poly} (mon : Polynomial.Monic P) : 1 ∈ Green28R30.coeffSpan P
+'Green28R30.span_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.coeff_in_field (P : Green28.Poly) (i : ℕ) : Polynomial.coeff P i ∈ Green28R30.coeffField P
+'Green28R30.coeff_in_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.span_le_field (P : Green28.Poly) : Green28R30.coeffSpan P ≤ Green28R30.asSpace (Green28R30.coeffField P)
+'Green28R30.span_le_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.isolate {A B : Green28.Poly} {i j : ℕ} {M : Green28R30.Space} (w : ℝ)
+  (total : Polynomial.coeff (A * B) (i + j) * w ∈ M)
+  (rest : ∀ (a b : ℕ), a + b = i + j → a ≠ i → Polynomial.coeff A a * Polynomial.coeff B b * w ∈ M) :
+  Polynomial.coeff A i * Polynomial.coeff B j * w ∈ M
+'Green28R30.isolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.field_le {A B : Green28.Poly} (mb : Polynomial.Monic B) (bits : Green28.Binary (A * B)) :
+  Green28R30.coeffField A ≤ Green28R30.coeffField B
+'Green28R30.field_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.common_field {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (bits : Green28.Binary (A * B)) : Green28R30.coeffField A = Green28R30.coeffField B
+'Green28R30.common_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.front_one (A : Green28.Poly) (i : ℕ) : 1 ∈ Green28R30.front A i
+'Green28R30.front_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.front_coeff (A : Green28.Poly) {i j : ℕ} (lt : j < i) : Polynomial.coeff A j ∈ Green28R30.front A i
+'Green28R30.front_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.front_zero (A : Green28.Poly) : Green28R30.front A 0 = 1
+'Green28R30.front_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.front_mono (A : Green28.Poly) {i j : ℕ} (le : i ≤ j) : Green28R30.front A i ≤ Green28R30.front A j
+'Green28R30.front_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.front_le {A : Green28.Poly} (ma : Polynomial.Monic A) (i : ℕ) : Green28R30.front A i ≤ Green28R30.coeffSpan A
+'Green28R30.front_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.front_full {A : Green28.Poly} (ma : Polynomial.Monic A) {i : ℕ} (hi : Polynomial.natDegree A < i) :
+  Green28R30.front A i = Green28R30.coeffSpan A
+'Green28R30.front_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.weight_member {P : Green28.Poly} {i : ℕ} (h0 : Polynomial.coeff P i ≠ 0) (h1 : Polynomial.coeff P i ≠ 1) :
+  Polynomial.coeff P i ∈ Green28R17.weightValues P
+'Green28R30.weight_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.span_weights (P : Green28.Poly) :
+  Green28R30.coeffSpan P ≤ Submodule.span ℚ ↑(insert 1 (Green28R17.weightValues P))
+'Green28R30.span_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.span_finite (P : Green28.Poly) : FiniteDimensional ℚ ↥(Green28R30.coeffSpan P)
+'Green28R30.span_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.rank_le_card {M : Green28R30.Space} {S : Finset ℝ} (sub : M ≤ Submodule.span ℚ ↑S) :
+  FiniteDimensional.finrank ℚ ↥M ≤ S.card
+'Green28R30.rank_le_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.rank_le_weights (P : Green28.Poly) :
+  FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan P) ≤ (Green28R17.weightValues P).card + 1
+'Green28R30.rank_le_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.coeff_mul_le {W T : Green28R30.Space} (B : Green28.Poly)
+  (h : ∀ (i : ℕ), ∀ w ∈ W, Polynomial.coeff B i * w ∈ T) : Green28R30.coeffSpan B * W ≤ T
+'Green28R30.coeff_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.drop_prefix {A B : Green28.Poly} {i m : ℕ} (mb : Polynomial.Monic B) (bits : Green28.Binary (A * B))
+  (prev :
+    Green28R30.coeffSpan A * Green28R30.coeffSpan B ^ m ≤ Green28R30.front A (i + 1) * Green28R30.coeffSpan B ^ m) :
+  Green28R30.coeffSpan A * Green28R30.coeffSpan B ^ (m + 1) ≤ Green28R30.front A i * Green28R30.coeffSpan B ^ (m + 1)
+'Green28R30.drop_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.prefix_power {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (bits : Green28.Binary (A * B)) (i m : ℕ)
+  (budget :
+    FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan A) ≤ FiniteDimensional.finrank ℚ ↥(Green28R30.front A i) + m) :
+  Green28R30.coeffSpan A * Green28R30.coeffSpan B ^ m = Green28R30.front A i * Green28R30.coeffSpan B ^ m
+'Green28R30.prefix_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.stable_power {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (bits : Green28.Binary (A * B)) (m : ℕ) (budget : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan A) ≤ m + 1) :
+  Green28R30.coeffSpan A * Green28R30.coeffSpan B ^ m = Green28R30.coeffSpan B ^ m
+'Green28R30.stable_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.integral_range {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (bits : Green28.Binary (A * B)) (x : ℝ) : x ∈ Set.range (Polynomial.coeff A) → IsIntegral ℚ x
+'Green28R30.integral_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.finite_field {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (bits : Green28.Binary (A * B)) : FiniteDimensional ℚ ↥(Green28R30.coeffField A)
+'Green28R30.finite_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.power_le_field (B : Green28.Poly) (m : ℕ) :
+  Green28R30.coeffSpan B ^ m ≤ Green28R30.asSpace (Green28R30.coeffField B)
+'Green28R30.power_le_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.field_le_stable {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (bits : Green28.Binary (A * B)) {W : Green28R30.Space} (unit : 1 ∈ W) (st : Green28R30.coeffSpan A * W ≤ W) :
+  Green28R30.asSpace (Green28R30.coeffField A) ≤ W
+'Green28R30.field_le_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.power_eq_field {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (bits : Green28.Binary (A * B)) (m : ℕ) (budget : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan A) ≤ m + 1) :
+  Green28R30.coeffSpan B ^ m = Green28R30.asSpace (Green28R30.coeffField A)
+'Green28R30.power_eq_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.common_power {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (bits : Green28.Binary (A * B)) :
+  FiniteDimensional ℚ ↥(Green28R30.coeffField A) ∧
+    Green28R30.coeffField A = Green28R30.coeffField B ∧
+      Green28R30.coeffSpan B ^ (FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan A) - 1) =
+          Green28R30.asSpace (Green28R30.coeffField A) ∧
+        Green28R30.coeffSpan A ^ (FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan B) - 1) =
+          Green28R30.asSpace (Green28R30.coeffField A)
+'Green28R30.common_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.distinct_power {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (m : ℕ)
+  (num : (Green28R29.strictValues A).card ≤ m) :
+  Green28R30.coeffSpan B ^ m = Green28R30.asSpace (Green28R30.coeffField A)
+'Green28R30.distinct_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.split_products (S : Finset ℝ) (a : ℝ) (m : ℕ) :
+  insert a S ^ (m + 1) ⊆ S ^ (m + 1) ∪ Finset.image (fun x => a * x) (insert a S ^ m)
+'Green28R30.split_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.product_count (m : ℕ) (S : Finset ℝ) : (S ^ m).card ≤ (S.card + m - 1).choose m
+'Green28R30.product_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.span_basis (W : Green28R30.Space) [FiniteDimensional ℚ ↥W] :
+  ∃ S, S.card = FiniteDimensional.finrank ℚ ↥W ∧ Submodule.span ℚ ↑S = W
+'Green28R30.span_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.power_rank_bound (W : Green28R30.Space) [FiniteDimensional ℚ ↥W] (m : ℕ) :
+  FiniteDimensional.finrank ℚ ↥(W ^ m) ≤ (FiniteDimensional.finrank ℚ ↥W + m - 1).choose m
+'Green28R30.power_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.binomial_bound {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (bits : Green28.Binary (A * B)) :
+  FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) ≤
+    (FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan A) - 1 +
+          (FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan B) - 1)).choose
+      (FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan A) - 1)
+'Green28R30.binomial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.coeff_at_shift (A : Green28.Poly) (p i : ℕ) : (Polynomial.X ^ p * A).coeff (p + i) = Polynomial.coeff A i
+'Green28R30.coeff_at_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.end_contacts {A B : Green28.Poly} {p r : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (lt : p < r)
+  (two : Green28R17.fracs A = {p, r}) :
+  1 - Polynomial.coeff A p ∈ Green28R17.weightValues B ∧
+    ∃ j ∈ Green28R17.fracs B, Polynomial.coeff B j = 1 - Polynomial.coeff A r ∧ ∀ k ∈ Green28R17.fracs B, k ≤ j
+'Green28R30.end_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.two_decomp {A : Green28.Poly} {p r : ℕ} (lt : p < r) (two : Green28R17.fracs A = {p, r}) :
+  A =
+    Green28R13.Examples.ofSet (Green28R17.units A) + (Polynomial.monomial p) (Polynomial.coeff A p) +
+      (Polynomial.monomial r) (Polynomial.coeff A r)
+'Green28R30.two_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.slot_in (B : Green28.Poly) (d i : ℕ) : Green28R22.slot B d i ∈ Green28R30.coeffSpan B
+'Green28R30.slot_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.shifted_row {A B : Green28.Poly} {p r : ℕ} (mb : Polynomial.Monic B) (bits : Green28.Binary (A * B))
+  (lt : p < r) (two : Green28R17.fracs A = {p, r}) (i : ℕ) :
+  Polynomial.coeff A p * Polynomial.coeff B i + Polynomial.coeff A r * Green28R22.slot B (r - p) i ∈
+    Green28R30.coeffSpan B
+'Green28R30.shifted_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.complement_row {A B : Green28.Poly} {p r : ℕ} (mb : Polynomial.Monic B) (bits : Green28.Binary (A * B))
+  (lt : p < r) (two : Green28R17.fracs A = {p, r}) (i : ℕ) :
+  (1 - Polynomial.coeff A p) * Polynomial.coeff B i + (1 - Polynomial.coeff A r) * Green28R22.slot B (r - p) i ∈
+    Green28R30.coeffSpan B
+'Green28R30.complement_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.translated_first {B : Green28.Poly} {a b : ℝ} {d : ℕ} (pos : 0 < d)
+  (row : ∀ (i : ℕ), a * Polynomial.coeff B i + b * Green28R22.slot B d i ∈ Green28R30.coeffSpan B) (i j : ℕ) :
+  a * Polynomial.coeff B i * Polynomial.coeff B j ∈ Green28R30.coeffSpan B ^ 2
+'Green28R30.translated_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.translated_second {B : Green28.Poly} {a b : ℝ} {d : ℕ} (pos : 0 < d)
+  (row : ∀ (i : ℕ), a * Polynomial.coeff B i + b * Green28R22.slot B d i ∈ Green28R30.coeffSpan B) (i j : ℕ) :
+  b * Polynomial.coeff B i * Polynomial.coeff B j ∈ Green28R30.coeffSpan B ^ 2
+'Green28R30.translated_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.shift_elimination {A B : Green28.Poly} {p r : ℕ} (mb : Polynomial.Monic B) (bits : Green28.Binary (A * B))
+  (lt : p < r) (two : Green28R17.fracs A = {p, r}) (i j : ℕ) :
+  Polynomial.coeff A p * Polynomial.coeff B i * Polynomial.coeff B j ∈ Green28R30.coeffSpan B ^ 2 ∧
+    Polynomial.coeff A r * Polynomial.coeff B i * Polynomial.coeff B j ∈ Green28R30.coeffSpan B ^ 2
+'Green28R30.shift_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.shift_equal {A B : Green28.Poly} {p r : ℕ} (mb : Polynomial.Monic B) (bits : Green28.Binary (A * B))
+  (lt : p < r) (two : Green28R17.fracs A = {p, r}) (eq : Polynomial.coeff A p = Polynomial.coeff A r) (i : ℕ) :
+  Polynomial.coeff A p * Polynomial.coeff B i ∈ Green28R30.coeffSpan B
+'Green28R30.shift_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.pair_mem {x y : ℝ} {S : Finset ℝ} (hx : x ∈ S) (hy : y ∈ S) : x * y ∈ Green28R30.pairs S
+'Green28R30.pair_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.pairs_card (S : Finset ℝ) : 2 * (Green28R30.pairs S).card ≤ S.card * (S.card + 1)
+'Green28R30.pairs_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.reduced_card {S : Finset ℝ} {f g : ℝ} (hf : f ∈ S) (hg : g ∈ S) (ne : g ≠ f) :
+  (Green28R30.reduced S f g).card ≤ S.card * (S.card + 1) / 2
+'Green28R30.reduced_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.small_linear (B : Green28.Poly) (f g : ℝ) : Green28R30.coeffSpan B ≤ Green28R30.small B f g
+'Green28R30.small_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.inSpan_weight {B : Green28.Poly} {y : ℝ} (h : y ∈ Green28R17.weightValues B) : y ∈ Green28R30.coeffSpan B
+'Green28R30.inSpan_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.small_product {B : Green28.Poly} {f g x y : ℝ} (sq : g * g ∈ Green28R30.coeffSpan B)
+  (hx : x ∈ (Green28R17.weightValues B).erase f) (hy : y ∈ (Green28R17.weightValues B).erase f) :
+  x * y ∈ Green28R30.small B f g
+'Green28R30.small_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.square_le {B : Green28.Poly} {W : Green28R30.Space}
+  (h : ∀ (i j : ℕ), Polynomial.coeff B i * Polynomial.coeff B j ∈ W) : Green28R30.coeffSpan B ^ 2 ≤ W
+'Green28R30.square_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.final_square {B : Green28.Poly} {f g : ℝ} {d j : ℕ} (pos : 0 < d) (hf : f ∈ Green28R17.weightValues B)
+  (endval : Polynomial.coeff B j = g) (last : ∀ k ∈ Green28R17.fracs B, k ≤ j)
+  (row : ∀ (i : ℕ), f * Polynomial.coeff B i + g * Green28R22.slot B d i ∈ Green28R30.coeffSpan B) :
+  g * g ∈ Green28R30.coeffSpan B
+'Green28R30.final_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.g_times_other {B : Green28.Poly} {f g : ℝ} (hg : g ∈ Green28R17.weightValues B) (ne : g ≠ f)
+  (sq : g * g ∈ Green28R30.coeffSpan B) (i : ℕ) (diff : Polynomial.coeff B i ≠ f) :
+  g * Polynomial.coeff B i ∈ Green28R30.small B f g
+'Green28R30.g_times_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.cross_value {B : Green28.Poly} {f g : ℝ} {d : ℕ} (hg : g ∈ Green28R17.weightValues B) (ne : g ≠ f)
+  (sq : g * g ∈ Green28R30.coeffSpan B)
+  (row : ∀ (i : ℕ), f * Polynomial.coeff B i + g * Green28R22.slot B d i ∈ Green28R30.coeffSpan B) :
+  f * g ∈ Green28R30.small B f g
+'Green28R30.cross_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.eliminate_first {B : Green28.Poly} {f g : ℝ} {d : ℕ} (hg : g ∈ Green28R17.weightValues B) (ne : g ≠ f)
+  (sq : g * g ∈ Green28R30.coeffSpan B)
+  (row : ∀ (i : ℕ), f * Polynomial.coeff B i + g * Green28R22.slot B d i ∈ Green28R30.coeffSpan B) (i : ℕ) :
+  f * Polynomial.coeff B i ∈ Green28R30.small B f g
+'Green28R30.eliminate_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.reduced_square {B : Green28.Poly} {f g : ℝ} {d : ℕ} (hg : g ∈ Green28R17.weightValues B) (ne : g ≠ f)
+  (sq : g * g ∈ Green28R30.coeffSpan B)
+  (row : ∀ (i : ℕ), f * Polynomial.coeff B i + g * Green28R22.slot B d i ∈ Green28R30.coeffSpan B) :
+  Green28R30.coeffSpan B ^ 2 ≤ Green28R30.small B f g
+'Green28R30.reduced_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.sharp_span {A B : Green28.Poly} {p r : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (lt : p < r)
+  (two : Green28R17.fracs A = {p, r}) (diff : Polynomial.coeff A p ≠ Polynomial.coeff A r) :
+  FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan B ^ 2) ≤
+    (Green28R17.weightValues B).card * ((Green28R17.weightValues B).card + 1) / 2
+'Green28R30.sharp_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.field_of_pair {A : Green28.Poly} {p r : ℕ} (two : Green28R17.fracs A = {p, r}) :
+  Green28R30.coeffField A = Green28R30.pairField (Polynomial.coeff A p) (Polynomial.coeff A r)
+'Green28R30.field_of_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.two_square {A B : Green28.Poly} {p r : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (bits : Green28.Binary (A * B)) (two : Green28R17.fracs A = {p, r}) :
+  Green28R30.coeffSpan B ^ 2 = Green28R30.asSpace (Green28R30.coeffField A)
+'Green28R30.two_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.equal_pair {A B : Green28.Poly} {p r : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (bits : Green28.Binary (A * B)) (two : Green28R17.fracs A = {p, r})
+  (eq : Polynomial.coeff A p = Polynomial.coeff A r) :
+  Green28R30.coeffSpan B = Green28R30.asSpace (Green28R30.coeffField A) ∧
+    FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) ≤ (Green28R17.weightValues B).card + 1
+'Green28R30.equal_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.two_positions {A B : Green28.Poly} {p r : ℕ} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (lt : p < r)
+  (two : Green28R29.strictPositions A = {p, r}) :
+  FiniteDimensional ℚ ↥(Green28R30.coeffField A) ∧
+    Green28R30.coeffField A = Green28R30.coeffField B ∧
+      Green28R30.coeffField A = Green28R30.pairField (Polynomial.coeff A p) (Polynomial.coeff A r) ∧
+        Green28R30.coeffSpan B ^ 2 = Green28R30.asSpace (Green28R30.coeffField A) ∧
+          (Polynomial.coeff A p ≠ Polynomial.coeff A r →
+              FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) ≤
+                (Green28R29.strictValues B).card * ((Green28R29.strictValues B).card + 1) / 2) ∧
+            (Polynomial.coeff A p = Polynomial.coeff A r →
+              Green28R30.coeffSpan B = Green28R30.asSpace (Green28R30.coeffField A) ∧
+                FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) ≤ (Green28R29.strictValues B).card + 1)
+'Green28R30.two_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R30.exactly_two {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A)
+  (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (count : (Green28R29.strictPositions A).card = 2) :
+  FiniteDimensional ℚ ↥(Green28R30.coeffField A) ∧
+    Green28R30.coeffField A = Green28R30.coeffField B ∧
+      Green28R30.coeffSpan B ^ 2 = Green28R30.asSpace (Green28R30.coeffField A) ∧
+        ∃ p r,
+          p < r ∧
+            Green28R29.strictPositions A = {p, r} ∧
+              Green28R30.coeffField A = Green28R30.pairField (Polynomial.coeff A p) (Polynomial.coeff A r) ∧
+                (Polynomial.coeff A p ≠ Polynomial.coeff A r →
+                    FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) ≤
+                      (Green28R29.strictValues B).card * ((Green28R29.strictValues B).card + 1) / 2) ∧
+                  (Polynomial.coeff A p = Polynomial.coeff A r →
+                    Green28R30.coeffSpan B = Green28R30.asSpace (Green28R30.coeffField A) ∧
+                      FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) ≤ (Green28R29.strictValues B).card + 1)
+'Green28R30.exactly_two' depends on axioms: [propext, Classical.choice, Quot.sound]

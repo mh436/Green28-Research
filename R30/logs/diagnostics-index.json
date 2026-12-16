@@ -1,0 +1,37 @@
+{
+  "Binomial30-1797432891425606600": {
+    "portable_sha256": "a361f912634a9fa754f9503a42a28221c9e70cbf03aaf750b46cfc2c92a81a43",
+    "raw_bytes": 923,
+    "raw_sha256": "9fa145a003949aa7ab3c194d5f144556df4a2609d9cfc0f0e47d3ed6612be67d"
+  },
+  "Coefficient30-1797432394891527100": {
+    "portable_sha256": "ea439b25cdfee5a10e2b3c3390611a41613d134b4ecacfda6787f3149b74fead",
+    "raw_bytes": 1150,
+    "raw_sha256": "e10255c6e560722e0823fe01ba8e302a9ad49c7a06cdb9241fb2f8eefa3ad3d1"
+  },
+  "Contacts30-1797432662486889100": {
+    "portable_sha256": "3e294f6e8a26e344becf9d958425bd2bce5484747199ff89e35e2c7690e7b11c",
+    "raw_bytes": 683,
+    "raw_sha256": "3c939cd525fb1c94fe90dec57c4c8a1871007f1b971da291b6830bdeaf75404a"
+  },
+  "Descent30-1797432533626418400": {
+    "portable_sha256": "d42d8fafe531803a1e598fd5c1b506bb3342a86a104142939276a38f97d22cda",
+    "raw_bytes": 1088,
+    "raw_sha256": "8129ba2916f47c33e866dc67e64151f1ee75cb86f6de158857bb3cdca4153007"
+  },
+  "Power30-1797432598479707600": {
+    "portable_sha256": "a23d33b9f6de1a0c8c8f39872c67f0196f2e790a1883d67d134cfaedeb095697",
+    "raw_bytes": 30572,
+    "raw_sha256": "ba29f79ec088fa1acf9acceb9239aebedd706feff06d35b110efce346ba8bb35"
+  },
+  "Prefix30-1797432475750626700": {
+    "portable_sha256": "da7cfdd5bbe3acb34d1297416807633912fcd04d9f2d49684e869957c097f8c0",
+    "raw_bytes": 363,
+    "raw_sha256": "ef78cf317cf375e4d241fe6c8c981278025e1412adfedb53c4af54d3ee1b6d9d"
+  },
+  "Reduce30-1797432754423437700": {
+    "portable_sha256": "a7b018d5fbee6dfc2432cf6e5b3c92ed22e8fc36faccf9cfb315d3a54bb2ea8f",
+    "raw_bytes": 500,
+    "raw_sha256": "9305f2adee74a93acde24c7029aef048e5a7542fcaa02bf076f7db50e199ae16"
+  }
+}

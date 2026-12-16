@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 21.078,
+  "key": "8737710c0f25dbc9bb2cd0beea19332d11696bc94e9335727ce57c459dc78492",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37061500928,
+    20441612288
+  ],
+  "memory_before": [
+    68304142336,
+    36934381568,
+    20704333824
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36628996096,
+    19833335808
+  ],
+  "module": "Descent30",
+  "output": "8129ba2916f47c33e866dc67e64151f1ee75cb86f6de158857bb3cdca4153007",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 257298432,
+  "source": "277935bfc8d6fcab21e155c97a4fb5aa6f0c7dc33ba1895899b071411d5ebbe5"
+}

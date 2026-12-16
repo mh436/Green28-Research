@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.438,
+  "key": "cc4987114357b3c61bd9c3a50a01aaa3e8b8543657a8e7c3657012b223cdba6b",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    38442123264,
+    22686146560
+  ],
+  "memory_before": [
+    68304142336,
+    38323572736,
+    22570602496
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    38323564544,
+    22570602496
+  ],
+  "module": "Coefficient30",
+  "output": "e10255c6e560722e0823fe01ba8e302a9ad49c7a06cdb9241fb2f8eefa3ad3d1",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 247500800,
+  "source": "03029a3e2a2210aa71f8755f82a04f05fe1baacc4148163a161bef251d763807"
+}

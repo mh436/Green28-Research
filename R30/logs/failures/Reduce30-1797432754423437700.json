@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 20.75,
+  "key": "5e406e8391db1f8232dd4c719b582f8dffc8db87f2c991fafa996910341a8a08",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37011755008,
+    20687798272
+  ],
+  "memory_before": [
+    68304142336,
+    36795084800,
+    20294373376
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36795052032,
+    20294373376
+  ],
+  "module": "Reduce30",
+  "output": "9305f2adee74a93acde24c7029aef048e5a7542fcaa02bf076f7db50e199ae16",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 248451072,
+  "source": "fa69b98bf7fde5e155b7772b58556303afef1143f31951676e3e14c2316ef9df"
+}

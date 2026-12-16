@@ -1,0 +1,11 @@
+<R30>\lean\Prefix30.lean:75:8: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  0 * ?a
+case refine_2
+W T : Space
+B : Poly
+h : ∀ (i : ℕ), ∀ w ∈ W, coeff B i * w ∈ T
+x : ℝ
+hx : x ∈ coeffSpan B
+w : ℝ
+hw : w ∈ W
+⊢ (fun z => z * w ∈ T) 0

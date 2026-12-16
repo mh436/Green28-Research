@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 21.469,
+  "key": "9ee7bbc24eee7ec02e6af61292d453f8b1e9fdaebf3f68fa391623f9b90ee01c",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36953284608,
+    21035888640
+  ],
+  "memory_before": [
+    68304142336,
+    36956438528,
+    20986175488
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36956360704,
+    20987207680
+  ],
+  "module": "Binomial30",
+  "output": "9fa145a003949aa7ab3c194d5f144556df4a2609d9cfc0f0e47d3ed6612be67d",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 266686464,
+  "source": "2cf6e7483018f3565b35181f9d0dd1fe05279e82cdf9d8c131743e667bda0a90"
+}

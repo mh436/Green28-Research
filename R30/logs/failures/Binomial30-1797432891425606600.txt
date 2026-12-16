@@ -1,0 +1,21 @@
+<R30>\lean\Binomial30.lean:16:9: error: unsolved goals
+case zero
+S : Finset ℝ
+a : ℝ
+⊢ insert a S ⊆ S ∪ {a}
+<R30>\lean\Binomial30.lean:30:43: error: application type mismatch
+  mul_mem_mul hz
+argument
+  hz
+has type
+  a * z * y ∈ insert a S ^ (m + 1) * insert a S : Prop
+but is expected to have type
+  z ∈ insert a S ^ m : Prop
+<R30>\lean\Binomial30.lean:50:35: error: invalid field 'subtype_injective', the environment does not contain 'Green28R30.Space.subtype_injective'
+  W
+has type
+  Space
+<R30>\lean\Binomial30.lean:50:35: error: invalid field 'subtype_injective', the environment does not contain 'Submodule.subtype_injective'
+  W
+has type
+  Submodule ℚ ℝ

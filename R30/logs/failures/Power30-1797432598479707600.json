@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 20.594,
+  "key": "3d5dca9907a6b8fa9cd635a61168cc2052276e5ff016de1025b17053b4aa0e90",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    37154922496,
+    20985131008
+  ],
+  "memory_before": [
+    68304142336,
+    37129453568,
+    20603043840
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    36963549184,
+    20548067328
+  ],
+  "module": "Power30",
+  "output": "ba29f79ec088fa1acf9acceb9239aebedd706feff06d35b110efce346ba8bb35",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 266194944,
+  "source": "4811394ac2f35ca7426d070c1dd39466f77040480d6b698a5dee55f1da5fcccb"
+}

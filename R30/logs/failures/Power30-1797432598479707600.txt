@@ -1,0 +1,422 @@
+<R30>\lean\Power30.lean:65:65: error: application type mismatch
+  Submodule.pow_mem_pow ?m.10380 m
+argument
+  m
+has type
+  ℕ : Type
+but is expected to have type
+  ?m.10381 ∈ ?m.10380 : Prop
+<R30>\lean\Power30.lean:65:51: error: application type mismatch
+  @Submodule.pow_mem_pow ?m.9479 ?m.9480 ?m.9481 ?m.9482 ?m.9483 (span_one mb)
+argument
+  span_one mb
+has type
+  1 ∈ coeffSpan B : Prop
+but is expected to have type
+  Submodule ?m.9479 ?m.9481 : Type ?u.9477
+<R30>\lean\Power30.lean:67:0: error: invalid occurrence of universe level 'u_1' at 'Green28R30.common_power', it does not occur at the declaration type, nor it is explicit universe level provided by the user, occurring at expression
+  power_eq_field.{u_1, u_2} ma mb bits (HSub.hSub.{0, 0, 0} (finrank.{0, 0} Rat ↥(coeffSpan A)) 1)
+    (Decidable.byContradiction fun a =>
+      Or.casesOn Lean.Omega.Int.ofNat_sub_dichotomy
+        (fun h =>
+          Lean.Omega.Constraint.not_sat'_of_isImpossible (of_decide_eq_true (id.{0} (Eq.refl.{1} true)))
+            (Lean.Omega.Constraint.combine_sat'
+              (Lean.Omega.tidy_sat
+                (Lean.Omega.Constraint.addEquality_sat
+                  (Eq.trans.{1}
+                    (Eq.symm.{1}
+                      (Eq.trans.{1}
+                        (Lean.Omega.Int.sub_congr (Eq.symm.{1} Lean.Omega.LinearCombo.coordinate_eval_1)
+                          (Eq.trans.{1}
+                            (Lean.Omega.Int.sub_congr (Eq.symm.{1} Lean.Omega.LinearCombo.coordinate_eval_0)
+                              (id.{0} (Eq.refl.{1} ↑1)))
+                            (Eq.symm.{1}
+                              (Lean.Omega.LinearCombo.sub_eval
+                                (Lean.Omega.LinearCombo.mk 0 (List.cons.{0} 1 List.nil.{0}))
+                                (Lean.Omega.LinearCombo.mk 1 List.nil.{0})
+                                (Lean.Omega.Coeffs.ofList
+                                  (List.cons.{0} (↑(finrank.{0, 0} Rat ↥(coeffSpan A)))
+                                    (List.cons.{0} (↑(HSub.hSub.{0, 0, 0} (finrank.{0, 0} Rat ↥(coeffSpan A)) 1))
+                                      List.nil.{0})))))))
+                        (Eq.symm.{1}
+                          (Lean.Omega.LinearCombo.sub_eval
+                            (Lean.Omega.LinearCombo.mk 0 (List.cons.{0} 0 (List.cons.{0} 1 List.nil.{0})))
+                            (Lean.Omega.LinearCombo.mk (-1) (List.cons.{0} 1 List.nil.{0}))
+                            (Lean.Omega.Coeffs.ofList
+                              (List.cons.{0} (↑(finrank.{0, 0} Rat ↥(coeffSpan A)))
+                                (List.cons.{0} (↑(HSub.hSub.{0, 0, 0} (finrank.{0, 0} Rat ↥(coeffSpan A)) 1))
+                                  List.nil.{0})))))))
+                    (Int.sub_eq_zero_of_eq (And.right h)))))
+              (Lean.Omega.Constraint.addInequality_sat
+                (le_of_le_of_eq.{0}
+                  (Int.sub_nonneg_of_le (Int.add_one_le_of_lt (Lean.Omega.Int.ofNat_lt_of_lt (Nat.lt_of_not_le a))))
+                  (Eq.trans.{1}
+                    (Lean.Omega.Int.sub_congr (Eq.symm.{1} Lean.Omega.LinearCombo.coordinate_eval_0)
+                      (Eq.trans.{1}
+                        (Lean.Omega.Int.add_congr
+                          (Eq.trans.{1} (Int.ofNat_add (HSub.hSub.{0, 0, 0} (finrank.{0, 0} Rat ↥(coeffSpan A)) 1) 1)
+                            (Eq.trans.{1}
+                              (Lean.Omega.Int.add_congr (Eq.symm.{1} Lean.Omega.LinearCombo.coordinate_eval_1)
+                                (id.{0} (Eq.refl.{1} ↑1)))
+                              (Eq.symm.{1}
+                                (Lean.Omega.LinearCombo.add_eval
+                                  (Lean.Omega.LinearCombo.mk 0 (List.cons.{0} 0 (List.cons.{0} 1 List.nil.{0})))
+                                  (Lean.Omega.LinearCombo.mk 1 List.nil.{0})
+                                  (Lean.Omega.Coeffs.ofList
+                                    (List.cons.{0} (↑(finrank.{0, 0} Rat ↥(coeffSpan A)))
+                                      (List.cons.{0} (↑(HSub.hSub.{0, 0, 0} (finrank.{0, 0} Rat ↥(coeffSpan A)) 1))
+                                        List.nil.{0})))))))
+                          (id.{0} (Eq.refl.{1} 1)))
+                        (Eq.symm.{1}
+                          (Lean.Omega.LinearCombo.add_eval
+                            (Lean.Omega.LinearCombo.mk 1 (List.cons.{0} 0 (List.cons.{0} 1 List.nil.{0})))
+                            (Lean.Omega.LinearCombo.mk 1 List.nil.{0})
+                            (Lean.Omega.Coeffs.ofList
+                              (List.cons.{0} (↑(finrank.{0, 0} Rat ↥(coeffSpan A)))
+                                (List.cons.{0} (↑(HSub.hSub.{0, 0, 0} (finrank.{0, 0} Rat ↥(coeffSpan A)) 1))
+                                  List.nil.{0})))))))
+                    (Eq.symm.{1}
+                      (Lean.Omega.LinearCombo.sub_eval (Lean.Omega.LinearCombo.mk 0 (List.cons.{0} 1 List.nil.{0}))
+                        (Lean.Omega.LinearCombo.mk 2 (List.cons.{0} 0 (List.cons.{0} 1 List.nil.{0})))
+                        (Lean.Omega.Coeffs.ofList
+                          (List.cons.{0} (↑(finrank.{0, 0} Rat ↥(coeffSpan A)))
+                            (List.cons.{0} (↑(HSub.hSub.{0, 0, 0} (finrank.{0, 0} Rat ↥(coeffSpan A)) 1))
+                              List.nil.{0}))))))))))
+        fun h =>
+        Lean.Omega.Constraint.not_sat'_of_isImpossible (of_decide_eq_true (id.{0} (Eq.refl.{1} true)))
+          (Lean.Omega.Constraint.combine_sat'
+            (Lean.Omega.Constraint.addInequality_sat
+              (le_of_le_of_eq.{0} (Int.ofNat_nonneg (HSub.hSub.{0, 0, 0} (finrank.{0, 0} Rat ↥(coeffSpan A)) 1))
+                (Eq.symm.{1} Lean.Omega.LinearCombo.coordinate_eval_1)))
+            (Lean.Omega.tidy_sat
+              (Lean.Omega.combo_sat' (Lean.Omega.Constraint.mk (some.{0} 0) (some.{0} 0))
+                (Lean.Omega.Constraint.mk (some.{0} 2) none.{0}) (-1) (List.cons.{0} 1 List.nil.{0}) 1
+                (List.cons.{0} 1 (List.cons.{0} (-1) List.nil.{0}))
+                (Lean.Omega.Coeffs.ofList
+                  (List.cons.{0} (↑(finrank.{0, 0} Rat ↥(coeffSpan A)))
+                    (List.cons.{0} (↑(HSub.hSub.{0, 0, 0} (finrank.{0, 0} Rat ↥(coeffSpan A)) 1)) List.nil.{0})))
+                (Lean.Omega.Constraint.combine_sat'
+                  (Lean.Omega.tidy_sat
+                    (Lean.Omega.Constraint.addInequality_sat
+                      (le_of_le_of_eq.{0}
+                        (Int.sub_nonneg_of_le (Int.add_one_le_of_lt (Lean.Omega.Int.ofNat_lt_of_lt (And.left h))))
+                        (Eq.trans.{1}
+                          (Lean.Omega.Int.sub_congr (id.{0} (Eq.refl.{1} ↑1))
+                            (Eq.trans.{1}
+                              (Lean.Omega.Int.add_congr (Eq.symm.{1} Lean.Omega.LinearCombo.coordinate_eval_0)
+                                (id.{0} (Eq.refl.{1} 1)))
+                              (Eq.symm.{1}
+                                (Lean.Omega.LinearCombo.add_eval
+                                  (Lean.Omega.LinearCombo.mk 0 (List.cons.{0} 1 List.nil.{0}))
+                                  (Lean.Omega.LinearCombo.mk 1 List.nil.{0})
+                                  (Lean.Omega.Coeffs.ofList
+                                    (List.cons.{0} (↑(finrank.{0, 0} Rat ↥(coeffSpan A)))
+                                      (List.cons.{0} (↑(HSub.hSub.{0, 0, 0} (finrank.{0, 0} Rat ↥(coeffSpan A)) 1))
+                                        List.nil.{0})))))))
+                          (Eq.symm.{1}
+                            (Lean.Omega.LinearCombo.sub_eval (Lean.Omega.LinearCombo.mk 1 List.nil.{0})
+                              (Lean.Omega.LinearCombo.mk 1 (List.cons.{0} 1 List.nil.{0}))
+                              (Lean.Omega.Coeffs.ofList
+                                (List.cons.{0} (↑(finrank.{0, 0} Rat ↥(coeffSpan A)))
+                                  (List.cons.{0} (↑(HSub.hSub.{0, 0, 0} (finrank.{0, 0} Rat ↥(coeffSpan A)) 1))
+                                    List.nil.{0})))))))))
+                  (Lean.Omega.Constraint.addInequality_sat
+                    (le_of_le_of_eq.{0} (Int.ofNat_nonneg (finrank.{0, 0} Rat ↥(coeffSpan A)))
+                      (Eq.symm.{1} Lean.Omega.LinearCombo.coordinate_eval_0))))
+                (Lean.Omega.Constraint.addInequality_sat
+                  (le_of_le_of_eq.{0}
+                    (Int.sub_nonneg_of_le (Int.add_one_le_of_lt (Lean.Omega.Int.ofNat_lt_of_lt (Nat.lt_of_not_le a))))
+                    (Eq.trans.{1}
+                      (Lean.Omega.Int.sub_congr (Eq.symm.{1} Lean.Omega.LinearCombo.coordinate_eval_0)
+                        (Eq.trans.{1}
+                          (Lean.Omega.Int.add_congr
+                            (Eq.trans.{1} (Int.ofNat_add (HSub.hSub.{0, 0, 0} (finrank.{0, 0} Rat ↥(coeffSpan A)) 1) 1)
+                              (Eq.trans.{1}
+                                (Lean.Omega.Int.add_congr (Eq.symm.{1} Lean.Omega.LinearCombo.coordinate_eval_1)
+                                  (id.{0} (Eq.refl.{1} ↑1)))
+                                (Eq.symm.{1}
+                                  (Lean.Omega.LinearCombo.add_eval
+                                    (Lean.Omega.LinearCombo.mk 0 (List.cons.{0} 0 (List.cons.{0} 1 List.nil.{0})))
+                                    (Lean.Omega.LinearCombo.mk 1 List.nil.{0})
+                                    (Lean.Omega.Coeffs.ofList
+                                      (List.cons.{0} (↑(finrank.{0, 0} Rat ↥(coeffSpan A)))
+                                        (List.cons.{0} (↑(HSub.hSub.{0, 0, 0} (finrank.{0, 0} Rat ↥(coeffSpan A)) 1))
+                                          List.nil.{0})))))))
+                            (id.{0} (Eq.refl.{1} 1)))
+                          (Eq.symm.{1}
+                            (Lean.Omega.LinearCombo.add_eval
+                              (Lean.Omega.LinearCombo.mk 1 (List.cons.{0} 0 (List.cons.{0} 1 List.nil.{0})))
+                              (Lean.Omega.LinearCombo.mk 1 List.nil.{0})
+                              (Lean.Omega.Coeffs.ofList
+                                (List.cons.{0} (↑(finrank.{0, 0} Rat ↥(coeffSpan A)))
+                                  (List.cons.{0} (↑(HSub.hSub.{0, 0, 0} (finrank.{0, 0} Rat ↥(coeffSpan A)) 1))
+                                    List.nil.{0})))))))
+                      (Eq.symm.{1}
+                        (Lean.Omega.LinearCombo.sub_eval (Lean.Omega.LinearCombo.mk 0 (List.cons.{0} 1 List.nil.{0}))
+                          (Lean.Omega.LinearCombo.mk 2 (List.cons.{0} 0 (List.cons.{0} 1 List.nil.{0})))
+                          (Lean.Omega.Coeffs.ofList
+                            (List.cons.{0} (↑(finrank.{0, 0} Rat ↥(coeffSpan A)))
+                              (List.cons.{0} (↑(HSub.hSub.{0, 0, 0} (finrank.{0, 0} Rat ↥(coeffSpan A)) 1))
+                                List.nil.{0}))))))))))))
+at declaration body
+  fun {A B : Poly} (ma : Monic A) (mb : Monic B) (bits : Binary (A * B)) =>
+    ⟨finite_field ma mb bits,
+      ⟨common_field ma mb bits,
+        ⟨power_eq_field ma mb bits (finrank ℚ ↥(coeffSpan A) - 1)
+            (Decidable.byContradiction fun (a : ¬finrank ℚ ↥(coeffSpan A) ≤ finrank ℚ ↥(coeffSpan A) - 1 + 1) =>
+              Or.casesOn Lean.Omega.Int.ofNat_sub_dichotomy
+                (fun
+                    (h :
+                      1 ≤ finrank ℚ ↥(coeffSpan A) ∧
+                        ↑(finrank ℚ ↥(coeffSpan A) - 1) = ↑(finrank ℚ ↥(coeffSpan A)) - ↑1) =>
+                  Lean.Omega.Constraint.not_sat'_of_isImpossible (of_decide_eq_true (id (Eq.refl true)))
+                    (Lean.Omega.Constraint.combine_sat'
+                      (Lean.Omega.tidy_sat
+                        (Lean.Omega.Constraint.addEquality_sat
+                          (Eq.trans
+                            (Eq.symm
+                              (Eq.trans
+                                (Lean.Omega.Int.sub_congr (Eq.symm Lean.Omega.LinearCombo.coordinate_eval_1)
+                                  (Eq.trans
+                                    (Lean.Omega.Int.sub_congr (Eq.symm Lean.Omega.LinearCombo.coordinate_eval_0)
+                                      (id (Eq.refl ↑1)))
+                                    (Eq.symm
+                                      (Lean.Omega.LinearCombo.sub_eval { const := 0, coeffs := [1] }
+                                        { const := 1, coeffs := [] }
+                                        (Lean.Omega.Coeffs.ofList
+                                          [↑(finrank ℚ ↥(coeffSpan A)), ↑(finrank ℚ ↥(coeffSpan A) - 1)])))))
+                                (Eq.symm
+                                  (Lean.Omega.LinearCombo.sub_eval { const := 0, coeffs := [0, 1] }
+                                    { const := -1, coeffs := [1] }
+                                    (Lean.Omega.Coeffs.ofList
+                                      [↑(finrank ℚ ↥(coeffSpan A)), ↑(finrank ℚ ↥(coeffSpan A) - 1)])))))
+                            (Int.sub_eq_zero_of_eq h.right))))
+                      (Lean.Omega.Constraint.addInequality_sat
+                        (le_of_le_of_eq
+                          (Int.sub_nonneg_of_le
+                            (Int.add_one_le_of_lt (Lean.Omega.Int.ofNat_lt_of_lt (Nat.lt_of_not_le a))))
+                          (Eq.trans
+                            (Lean.Omega.Int.sub_congr (Eq.symm Lean.Omega.LinearCombo.coordinate_eval_0)
+                              (Eq.trans
+                                (Lean.Omega.Int.add_congr
+                                  (Eq.trans (Int.ofNat_add (finrank ℚ ↥(coeffSpan A) - 1) 1)
+                                    (Eq.trans
+                                      (Lean.Omega.Int.add_congr (Eq.symm Lean.Omega.LinearCombo.coordinate_eval_1)
+                                        (id (Eq.refl ↑1)))
+                                      (Eq.symm
+                                        (Lean.Omega.LinearCombo.add_eval { const := 0, coeffs := [0, 1] }
+                                          { const := 1, coeffs := [] }
+                                          (Lean.Omega.Coeffs.ofList
+                                            [↑(finrank ℚ ↥(coeffSpan A)), ↑(finrank ℚ ↥(coeffSpan A) - 1)])))))
+                                  (id (Eq.refl 1)))
+                                (Eq.symm
+                                  (Lean.Omega.LinearCombo.add_eval { const := 1, coeffs := [0, 1] }
+                                    { const := 1, coeffs := [] }
+                                    (Lean.Omega.Coeffs.ofList
+                                      [↑(finrank ℚ ↥(coeffSpan A)), ↑(finrank ℚ ↥(coeffSpan A) - 1)])))))
+                            (Eq.symm
+                              (Lean.Omega.LinearCombo.sub_eval { const := 0, coeffs := [1] }
+                                { const := 2, coeffs := [0, 1] }
+                                (Lean.Omega.Coeffs.ofList
+                                  [↑(finrank ℚ ↥(coeffSpan A)), ↑(finrank ℚ ↥(coeffSpan A) - 1)]))))))))
+                fun (h : finrank ℚ ↥(coeffSpan A) < 1 ∧ ↑(finrank ℚ ↥(coeffSpan A) - 1) = 0) =>
+                Lean.Omega.Constraint.not_sat'_of_isImpossible (of_decide_eq_true (id (Eq.refl true)))
+                  (Lean.Omega.Constraint.combine_sat'
+                    (Lean.Omega.Constraint.addInequality_sat
+                      (le_of_le_of_eq (Int.ofNat_nonneg (finrank ℚ ↥(coeffSpan A) - 1))
+                        (Eq.symm Lean.Omega.LinearCombo.coordinate_eval_1)))
+                    (Lean.Omega.tidy_sat
+                      (Lean.Omega.combo_sat' { lowerBound := some 0, upperBound := some 0 }
+                        { lowerBound := some 2, upperBound := none } (-1) [1] 1 [1, -1]
+                        (Lean.Omega.Coeffs.ofList [↑(finrank ℚ ↥(coeffSpan A)), ↑(finrank ℚ ↥(coeffSpan A) - 1)])
+                        (Lean.Omega.Constraint.combine_sat'
+                          (Lean.Omega.tidy_sat
+                            (Lean.Omega.Constraint.addInequality_sat
+                              (le_of_le_of_eq
+                                (Int.sub_nonneg_of_le (Int.add_one_le_of_lt (Lean.Omega.Int.ofNat_lt_of_lt h.left)))
+                                (Eq.trans
+                                  (Lean.Omega.Int.sub_congr (id (Eq.refl ↑1))
+                                    (Eq.trans
+                                      (Lean.Omega.Int.add_congr (Eq.symm Lean.Omega.LinearCombo.coordinate_eval_0)
+                                        (id (Eq.refl 1)))
+                                      (Eq.symm
+                                        (Lean.Omega.LinearCombo.add_eval { const := 0, coeffs := [1] }
+                                          { const := 1, coeffs := [] }
+                                          (Lean.Omega.Coeffs.ofList
+                                            [↑(finrank ℚ ↥(coeffSpan A)), ↑(finrank ℚ ↥(coeffSpan A) - 1)])))))
+                                  (Eq.symm
+                                    (Lean.Omega.LinearCombo.sub_eval { const := 1, coeffs := [] }
+                                      { const := 1, coeffs := [1] }
+                                      (Lean.Omega.Coeffs.ofList
+                                        [↑(finrank ℚ ↥(coeffSpan A)), ↑(finrank ℚ ↥(coeffSpan A) - 1)])))))))
+                          (Lean.Omega.Constraint.addInequality_sat
+                            (le_of_le_of_eq (Int.ofNat_nonneg (finrank ℚ ↥(coeffSpan A)))
+                              (Eq.symm Lean.Omega.LinearCombo.coordinate_eval_0))))
+                        (Lean.Omega.Constraint.addInequality_sat
+                          (le_of_le_of_eq
+                            (Int.sub_nonneg_of_le
+                              (Int.add_one_le_of_lt (Lean.Omega.Int.ofNat_lt_of_lt (Nat.lt_of_not_le a))))
+                            (Eq.trans
+                              (Lean.Omega.Int.sub_congr (Eq.symm Lean.Omega.LinearCombo.coordinate_eval_0)
+                                (Eq.trans
+                                  (Lean.Omega.Int.add_congr
+                                    (Eq.trans (Int.ofNat_add (finrank ℚ ↥(coeffSpan A) - 1) 1)
+                                      (Eq.trans
+                                        (Lean.Omega.Int.add_congr (Eq.symm Lean.Omega.LinearCombo.coordinate_eval_1)
+                                          (id (Eq.refl ↑1)))
+                                        (Eq.symm
+                                          (Lean.Omega.LinearCombo.add_eval { const := 0, coeffs := [0, 1] }
+                                            { const := 1, coeffs := [] }
+                                            (Lean.Omega.Coeffs.ofList
+                                              [↑(finrank ℚ ↥(coeffSpan A)), ↑(finrank ℚ ↥(coeffSpan A) - 1)])))))
+                                    (id (Eq.refl 1)))
+                                  (Eq.symm
+                                    (Lean.Omega.LinearCombo.add_eval { const := 1, coeffs := [0, 1] }
+                                      { const := 1, coeffs := [] }
+                                      (Lean.Omega.Coeffs.ofList
+                                        [↑(finrank ℚ ↥(coeffSpan A)), ↑(finrank ℚ ↥(coeffSpan A) - 1)])))))
+                              (Eq.symm
+                                (Lean.Omega.LinearCombo.sub_eval { const := 0, coeffs := [1] }
+                                  { const := 2, coeffs := [0, 1] }
+                                  (Lean.Omega.Coeffs.ofList
+                                    [↑(finrank ℚ ↥(coeffSpan A)), ↑(finrank ℚ ↥(coeffSpan A) - 1)])))))))))),
+          Eq.mpr
+            (id
+              (congrArg (fun (_a : IntermediateField ℚ ℝ) => coeffSpan A ^ (finrank ℚ ↥(coeffSpan B) - 1) = asSpace _a)
+                (common_field ma mb bits)))
+            (power_eq_field mb ma (Eq.mpr (id (congrArg (fun (_a : Poly) => Binary _a) (mul_comm B A))) bits)
+              (finrank ℚ ↥(coeffSpan B) - 1)
+              (Decidable.byContradiction fun (a : ¬finrank ℚ ↥(coeffSpan B) ≤ finrank ℚ ↥(coeffSpan B) - 1 + 1) =>
+                Or.casesOn Lean.Omega.Int.ofNat_sub_dichotomy
+                  (fun
+                      (h :
+                        1 ≤ finrank ℚ ↥(coeffSpan B) ∧
+                          ↑(finrank ℚ ↥(coeffSpan B) - 1) = ↑(finrank ℚ ↥(coeffSpan B)) - ↑1) =>
+                    Lean.Omega.Constraint.not_sat'_of_isImpossible (of_decide_eq_true (id (Eq.refl true)))
+                      (Lean.Omega.Constraint.combine_sat'
+                        (Lean.Omega.tidy_sat
+                          (Lean.Omega.Constraint.addEquality_sat
+                            (Eq.trans
+                              (Eq.symm
+                                (Eq.trans
+                                  (Lean.Omega.Int.sub_congr (Eq.symm Lean.Omega.LinearCombo.coordinate_eval_1)
+                                    (Eq.trans
+                                      (Lean.Omega.Int.sub_congr (Eq.symm Lean.Omega.LinearCombo.coordinate_eval_0)
+                                        (id (Eq.refl ↑1)))
+                                      (Eq.symm
+                                        (Lean.Omega.LinearCombo.sub_eval { const := 0, coeffs := [1] }
+                                          { const := 1, coeffs := [] }
+                                          (Lean.Omega.Coeffs.ofList
+                                            [↑(finrank ℚ ↥(coeffSpan B)), ↑(finrank ℚ ↥(coeffSpan B) - 1)])))))
+                                  (Eq.symm
+                                    (Lean.Omega.LinearCombo.sub_eval { const := 0, coeffs := [0, 1] }
+                                      { const := -1, coeffs := [1] }
+                                      (Lean.Omega.Coeffs.ofList
+                                        [↑(finrank ℚ ↥(coeffSpan B)), ↑(finrank ℚ ↥(coeffSpan B) - 1)])))))
+                              (Int.sub_eq_zero_of_eq h.right))))
+                        (Lean.Omega.Constraint.addInequality_sat
+                          (le_of_le_of_eq
+                            (Int.sub_nonneg_of_le
+                              (Int.add_one_le_of_lt (Lean.Omega.Int.ofNat_lt_of_lt (Nat.lt_of_not_le a))))
+                            (Eq.trans
+                              (Lean.Omega.Int.sub_congr (Eq.symm Lean.Omega.LinearCombo.coordinate_eval_0)
+                                (Eq.trans
+                                  (Lean.Omega.Int.add_congr
+                                    (Eq.trans (Int.ofNat_add (finrank ℚ ↥(coeffSpan B) - 1) 1)
+                                      (Eq.trans
+                                        (Lean.Omega.Int.add_congr (Eq.symm Lean.Omega.LinearCombo.coordinate_eval_1)
+                                          (id (Eq.refl ↑1)))
+                                        (Eq.symm
+                                          (Lean.Omega.LinearCombo.add_eval { const := 0, coeffs := [0, 1] }
+                                            { const := 1, coeffs := [] }
+                                            (Lean.Omega.Coeffs.ofList
+                                              [↑(finrank ℚ ↥(coeffSpan B)), ↑(finrank ℚ ↥(coeffSpan B) - 1)])))))
+                                    (id (Eq.refl 1)))
+                                  (Eq.symm
+                                    (Lean.Omega.LinearCombo.add_eval { const := 1, coeffs := [0, 1] }
+                                      { const := 1, coeffs := [] }
+                                      (Lean.Omega.Coeffs.ofList
+                                        [↑(finrank ℚ ↥(coeffSpan B)), ↑(finrank ℚ ↥(coeffSpan B) - 1)])))))
+                              (Eq.symm
+                                (Lean.Omega.LinearCombo.sub_eval { const := 0, coeffs := [1] }
+                                  { const := 2, coeffs := [0, 1] }
+                                  (Lean.Omega.Coeffs.ofList
+                                    [↑(finrank ℚ ↥(coeffSpan B)), ↑(finrank ℚ ↥(coeffSpan B) - 1)]))))))))
+                  fun (h : finrank ℚ ↥(coeffSpan B) < 1 ∧ ↑(finrank ℚ ↥(coeffSpan B) - 1) = 0) =>
+                  Lean.Omega.Constraint.not_sat'_of_isImpossible (of_decide_eq_true (id (Eq.refl true)))
+                    (Lean.Omega.Constraint.combine_sat'
+                      (Lean.Omega.Constraint.addInequality_sat
+                        (le_of_le_of_eq (Int.ofNat_nonneg (finrank ℚ ↥(coeffSpan B) - 1))
+                          (Eq.symm Lean.Omega.LinearCombo.coordinate_eval_1)))
+                      (Lean.Omega.tidy_sat
+                        (Lean.Omega.combo_sat' { lowerBound := some 0, upperBound := some 0 }
+                          { lowerBound := some 2, upperBound := none } (-1) [1] 1 [1, -1]
+                          (Lean.Omega.Coeffs.ofList [↑(finrank ℚ ↥(coeffSpan B)), ↑(finrank ℚ ↥(coeffSpan B) - 1)])
+                          (Lean.Omega.Constraint.combine_sat'
+                            (Lean.Omega.tidy_sat
+                              (Lean.Omega.Constraint.addInequality_sat
+                                (le_of_le_of_eq
+                                  (Int.sub_nonneg_of_le (Int.add_one_le_of_lt (Lean.Omega.Int.ofNat_lt_of_lt h.left)))
+                                  (Eq.trans
+                                    (Lean.Omega.Int.sub_congr (id (Eq.refl ↑1))
+                                      (Eq.trans
+                                        (Lean.Omega.Int.add_congr (Eq.symm Lean.Omega.LinearCombo.coordinate_eval_0)
+                                          (id (Eq.refl 1)))
+                                        (Eq.symm
+                                          (Lean.Omega.LinearCombo.add_eval { const := 0, coeffs := [1] }
+                                            { const := 1, coeffs := [] }
+                                            (Lean.Omega.Coeffs.ofList
+                                              [↑(finrank ℚ ↥(coeffSpan B)), ↑(finrank ℚ ↥(coeffSpan B) - 1)])))))
+                                    (Eq.symm
+                                      (Lean.Omega.LinearCombo.sub_eval { const := 1, coeffs := [] }
+                                        { const := 1, coeffs := [1] }
+                                        (Lean.Omega.Coeffs.ofList
+                                          [↑(finrank ℚ ↥(coeffSpan B)), ↑(finrank ℚ ↥(coeffSpan B) - 1)])))))))
+                            (Lean.Omega.Constraint.addInequality_sat
+                              (le_of_le_of_eq (Int.ofNat_nonneg (finrank ℚ ↥(coeffSpan B)))
+                                (Eq.symm Lean.Omega.LinearCombo.coordinate_eval_0))))
+                          (Lean.Omega.Constraint.addInequality_sat
+                            (le_of_le_of_eq
+                              (Int.sub_nonneg_of_le
+                                (Int.add_one_le_of_lt (Lean.Omega.Int.ofNat_lt_of_lt (Nat.lt_of_not_le a))))
+                              (Eq.trans
+                                (Lean.Omega.Int.sub_congr (Eq.symm Lean.Omega.LinearCombo.coordinate_eval_0)
+                                  (Eq.trans
+                                    (Lean.Omega.Int.add_congr
+                                      (Eq.trans (Int.ofNat_add (finrank ℚ ↥(coeffSpan B) - 1) 1)
+                                        (Eq.trans
+                                          (Lean.Omega.Int.add_congr (Eq.symm Lean.Omega.LinearCombo.coordinate_eval_1)
+                                            (id (Eq.refl ↑1)))
+                                          (Eq.symm
+                                            (Lean.Omega.LinearCombo.add_eval { const := 0, coeffs := [0, 1] }
+                                              { const := 1, coeffs := [] }
+                                              (Lean.Omega.Coeffs.ofList
+                                                [↑(finrank ℚ ↥(coeffSpan B)), ↑(finrank ℚ ↥(coeffSpan B) - 1)])))))
+                                      (id (Eq.refl 1)))
+                                    (Eq.symm
+                                      (Lean.Omega.LinearCombo.add_eval { const := 1, coeffs := [0, 1] }
+                                        { const := 1, coeffs := [] }
+                                        (Lean.Omega.Coeffs.ofList
+                                          [↑(finrank ℚ ↥(coeffSpan B)), ↑(finrank ℚ ↥(coeffSpan B) - 1)])))))
+                                (Eq.symm
+                                  (Lean.Omega.LinearCombo.sub_eval { const := 0, coeffs := [1] }
+                                    { const := 2, coeffs := [0, 1] }
+                                    (Lean.Omega.Coeffs.ofList
+                                      [↑(finrank ℚ ↥(coeffSpan B)), ↑(finrank ℚ ↥(coeffSpan B) - 1)])))))))))))⟩⟩⟩
+<R30>\lean\Power30.lean:75:0: error: invalid occurrence of universe level 'u_1' at 'Green28R30.distinct_power', it does not occur at the declaration type, nor it is explicit universe level provided by the user, occurring at expression
+  power_eq_field.{u_1, u_2} ma mb bits m
+    (LE.le.trans.{0} (rank_le_weights A)
+      (Nat.add_le_add_right
+        (Eq.mp.{0}
+          (congrArg.{1, 1} (fun _a => LE.le.{0} (card.{0} (image.{0, 0} (coeff.{0} A) _a)) m) (strict_eq mb ha hb bits))
+          (Eq.mp.{0} (congrArg.{1, 1} (fun _a => LE.le.{0} (card.{0} _a) m) (strictValues.eq_1 A)) num))
+        1))
+at declaration body
+  fun {A B : Poly} (ma : Monic A) (mb : Monic B) (ha : Nonneg A) (hb : Nonneg B) (bits : Binary (A * B)) (m : ℕ)
+      (num : (strictValues A).card ≤ m) =>
+    power_eq_field ma mb bits m
+      (LE.le.trans (rank_le_weights A)
+        (Nat.add_le_add_right
+          (Eq.mp (congrArg (fun (_a : Finset ℕ) => (image (coeff A) _a).card ≤ m) (strict_eq mb ha hb bits))
+            (Eq.mp (congrArg (fun (_a : Finset ℝ) => _a.card ≤ m) (strictValues.eq_1 A)) num))
+          1))

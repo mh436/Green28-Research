@@ -1,0 +1,13 @@
+<R30>\lean\Contacts30.lean:79:46: error: tactic 'rewrite' failed, motive is not type correct
+A B : Poly
+p r : ℕ
+mb : Monic B
+bits : Binary (A * B)
+lt : p < r
+two : fracs A = {p, r}
+i : ℕ
+eq :
+  coeff (A * B) (p + i) = ∑ j ∈ units A, slot B j (p + i) + coeff A p * slot B p (p + i) + coeff A r * slot B r (p + i)
+lead : slot B p (p + i) = coeff B i
+⊢ (if r ≤ p + i then coeff B (i - (r - p)) else 0) = if r - p ≤ i then coeff B (i - (r - p)) else 0
+<R30>\lean\Contacts30.lean:86:4: error: invalid argument name 's' for function 'Submodule.sum_mem'

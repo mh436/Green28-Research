@@ -1,0 +1,7 @@
+sole parent rejected R29/R28 bindings
+cardinality rejected input key TwoPositions30
+old object rejected input key Coefficient30
+slot rejected invalid build AuditR30
+proof output rejected compiler output AuditR30
+arithmetic rejected controls differ
+All six in-memory mutations rejected. Lean processes=0.
