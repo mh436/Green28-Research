@@ -1,0 +1,12 @@
+{
+  "Case05x09K18Set0-1797425306534585600": {
+    "portable_sha256": "0476729d89ccebeaab38ba5a73e055ebae14b87efaff35f0e11421de282505b8",
+    "raw_bytes": 88,
+    "raw_sha256": "0476729d89ccebeaab38ba5a73e055ebae14b87efaff35f0e11421de282505b8"
+  },
+  "Rejected28-1797426220239556400": {
+    "portable_sha256": "af98236e5a7428d7d54aaa9183ccc138757fe4dfc090d0d0e1c462da9e309971",
+    "raw_bytes": 272,
+    "raw_sha256": "1615418d8216f556dd9674f9cfb43769a952590f6586b7fea5ff1ccdb6d9902a"
+  }
+}

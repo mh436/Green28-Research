@@ -1,0 +1,66 @@
+@[reducible] def Green28.Poly : Type :=
+Polynomial ℝ
+def Green28.Binary : Green28.Poly → Prop :=
+fun F => ∀ (n : ℕ), Polynomial.coeff F n = 0 ∨ Polynomial.coeff F n = 1
+def Green28.Nonneg : Green28.Poly → Prop :=
+fun F => ∀ (n : ℕ), 0 ≤ Polynomial.coeff F n
+def Green28.Fair : Green28.Poly → Prop :=
+fun F =>
+  ∀ (A B : Green28.Poly),
+    Polynomial.Monic A →
+      Polynomial.Monic B → Green28.Nonneg A → Green28.Nonneg B → A * B = F → Green28.Binary A ∧ Green28.Binary B
+def Green28R27.TailSize : ℕ → ℕ → Prop :=
+fun r c => r = 5 ∧ 6 ≤ c ∧ c ≤ 10 ∨ r = 6 ∧ 6 ≤ c ∧ c ≤ 8
+def Green28R27.TailClosed : Prop :=
+∀ {r c s : ℕ}, Green28R27.TailSize r c → Green28R16.Grid r c s → s ≤ 18 → False
+def Green28R28.Sizes18 : ℕ → ℕ → Prop :=
+fun r c => r = 1 ∧ c = 18 ∨ r = 2 ∧ c = 9 ∨ r = 3 ∧ c = 6
+Green28R27.fair_of_eight_sectors (tail : Green28R27.TailClosed) (F : Green28.Poly) (bits : Green28.Binary F)
+  (size : (Polynomial.support F).card ≤ 18) : Green28.Fair F
+'Green28R27.fair_of_eight_sectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R16.Case05x06K18.closed {s : ℕ} (G : Green28R16.Grid 5 6 s) (cap : s ≤ 18) : False
+'Green28R16.Case05x06K18.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R16.Case05x07K18.closed {s : ℕ} (G : Green28R16.Grid 5 7 s) (cap : s ≤ 18) : False
+'Green28R16.Case05x07K18.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R16.Case05x08K18.closed {s : ℕ} (G : Green28R16.Grid 5 8 s) (cap : s ≤ 18) : False
+'Green28R16.Case05x08K18.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R16.Case05x09K18.closed {s : ℕ} (G : Green28R16.Grid 5 9 s) (cap : s ≤ 18) : False
+'Green28R16.Case05x09K18.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R16.Case05x10K18.closed {s : ℕ} (G : Green28R16.Grid 5 10 s) (cap : s ≤ 18) : False
+'Green28R16.Case05x10K18.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R16.Case06x06K18.closed {s : ℕ} (G : Green28R16.Grid 6 6 s) (cap : s ≤ 18) : False
+'Green28R16.Case06x06K18.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R16.Case06x07K18.closed {s : ℕ} (G : Green28R16.Grid 6 7 s) (cap : s ≤ 18) : False
+'Green28R16.Case06x07K18.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R16.Case06x08K18.closed {s : ℕ} (G : Green28R16.Grid 6 8 s) (cap : s ≤ 18) : False
+'Green28R16.Case06x08K18.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R28.sizes_of_product {r c : ℕ} (ord : r ≤ c) (h : r * c = 18) : Green28R28.Sizes18 r c
+'Green28R28.sizes_of_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R28.card_product_of_bits {A B : Green28.Poly} (a : Green28.Binary A) (b : Green28.Binary B)
+  (bits : Green28.Binary (A * B)) :
+  (Polynomial.support A).card * (Polynomial.support B).card = (Polynomial.support (A * B)).card
+'Green28R28.card_product_of_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R28.unique_of_bits {A B : Green28.Poly} (ha : Green28.Nonneg A) (hb : Green28.Nonneg B)
+  (bits : Green28.Binary (A * B)) (a : Green28.Binary A) (b : Green28.Binary B) {i j k l : ℕ}
+  (hi : i ∈ Polynomial.support A) (hj : j ∈ Polynomial.support B) (hk : k ∈ Polynomial.support A)
+  (hl : l ∈ Polynomial.support B) (eq : i + j = k + l) : i = k ∧ j = l
+'Green28R28.unique_of_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R28.tail_closed : Green28R27.TailClosed
+'Green28R28.tail_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R28.fair_of_support_card_le_eighteen (F : Green28.Poly) (bits : Green28.Binary F)
+  (size : (Polynomial.support F).card ≤ 18) : Green28.Fair F
+'Green28R28.fair_of_support_card_le_eighteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R28.binary_factors (A B : Green28.Poly) (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (size : (Polynomial.support (A * B)).card ≤ 18) : Green28.Binary A ∧ Green28.Binary B
+'Green28R28.binary_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R28.unique_sums (A B : Green28.Poly) (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A)
+  (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (size : (Polynomial.support (A * B)).card ≤ 18) {i j k l : ℕ}
+  (hi : i ∈ Polynomial.support A) (hj : j ∈ Polynomial.support B) (hk : k ∈ Polynomial.support A)
+  (hl : l ∈ Polynomial.support B) (eq : i + j = k + l) : i = k ∧ j = l
+'Green28R28.unique_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R28.exact_eighteen_sizes (A B : Green28.Poly) (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (size : (Polynomial.support (A * B)).card = 18) (ord : (Polynomial.support A).card ≤ (Polynomial.support B).card) :
+  Green28R28.Sizes18 (Polynomial.support A).card (Polynomial.support B).card
+'Green28R28.exact_eighteen_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]

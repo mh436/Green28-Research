@@ -1,0 +1,211 @@
+{
+  "05-06": {
+    "checked_steps": 29962,
+    "empty_clause_id": 44618,
+    "rejections": {
+      "duplicate_id": "Duplicate or invalid clause ID",
+      "future_premise": "Missing premise",
+      "literal_zero": "Invalid literal",
+      "missing_hint": "Invalid addition order or missing hints",
+      "unfinished": "No final contradiction"
+    },
+    "root_dependencies": {
+      "advance": 356,
+      "eqge": 1541,
+      "first": 10,
+      "frac": 2,
+      "last": 11,
+      "lin": 1081,
+      "mateA": 18,
+      "mateB": 20,
+      "nest": 175,
+      "same": 796,
+      "unit": 4,
+      "unitneq": 258,
+      "weight": 2
+    },
+    "rup_dependencies": 29962
+  },
+  "05-07": {
+    "checked_steps": 72743,
+    "empty_clause_id": 94161,
+    "rejections": {
+      "duplicate_id": "Duplicate or invalid clause ID",
+      "future_premise": "Missing premise",
+      "literal_zero": "Invalid literal",
+      "missing_hint": "Invalid addition order or missing hints",
+      "unfinished": "No final contradiction"
+    },
+    "root_dependencies": {
+      "advance": 372,
+      "eqge": 1890,
+      "first": 11,
+      "frac": 1,
+      "last": 9,
+      "lin": 1927,
+      "mateA": 21,
+      "mateB": 25,
+      "nest": 172,
+      "same": 961,
+      "unit": 4,
+      "unitneq": 348,
+      "weight": 1
+    },
+    "rup_dependencies": 72743
+  },
+  "05-08": {
+    "checked_steps": 32947,
+    "empty_clause_id": 47521,
+    "rejections": {
+      "duplicate_id": "Duplicate or invalid clause ID",
+      "future_premise": "Missing premise",
+      "literal_zero": "Invalid literal",
+      "missing_hint": "Invalid addition order or missing hints",
+      "unfinished": "No final contradiction"
+    },
+    "root_dependencies": {
+      "advance": 366,
+      "eqge": 1888,
+      "first": 9,
+      "frac": 1,
+      "last": 7,
+      "lin": 1501,
+      "mateA": 24,
+      "mateB": 30,
+      "nest": 156,
+      "same": 941,
+      "unit": 4,
+      "unitneq": 317
+    },
+    "rup_dependencies": 32947
+  },
+  "05-09": {
+    "checked_steps": 9766,
+    "empty_clause_id": 19446,
+    "rejections": {
+      "duplicate_id": "Duplicate or invalid clause ID",
+      "future_premise": "Missing premise",
+      "literal_zero": "Invalid literal",
+      "missing_hint": "Invalid addition order or missing hints",
+      "unfinished": "No final contradiction"
+    },
+    "root_dependencies": {
+      "advance": 340,
+      "capdist": 15,
+      "eqge": 1338,
+      "first": 3,
+      "last": 4,
+      "lin": 802,
+      "mateA": 25,
+      "mateB": 30,
+      "nest": 97,
+      "same": 769,
+      "unit": 4,
+      "unitneq": 217
+    },
+    "rup_dependencies": 9766
+  },
+  "05-10": {
+    "checked_steps": 1523,
+    "empty_clause_id": 9991,
+    "rejections": {
+      "duplicate_id": "Duplicate or invalid clause ID",
+      "future_premise": "Missing premise",
+      "literal_zero": "Invalid literal",
+      "missing_hint": "Invalid addition order or missing hints",
+      "unfinished": "No final contradiction"
+    },
+    "root_dependencies": {
+      "advance": 266,
+      "capdist": 50,
+      "eqge": 264,
+      "first": 2,
+      "last": 2,
+      "lin": 223,
+      "mateA": 9,
+      "mateB": 7,
+      "nest": 24,
+      "same": 342,
+      "unit": 4,
+      "unitneq": 104
+    },
+    "rup_dependencies": 1523
+  },
+  "06-06": {
+    "checked_steps": 104729,
+    "empty_clause_id": 137570,
+    "rejections": {
+      "duplicate_id": "Duplicate or invalid clause ID",
+      "future_premise": "Missing premise",
+      "literal_zero": "Invalid literal",
+      "missing_hint": "Invalid addition order or missing hints",
+      "unfinished": "No final contradiction"
+    },
+    "root_dependencies": {
+      "advance": 387,
+      "eqge": 1994,
+      "first": 13,
+      "frac": 2,
+      "last": 10,
+      "lin": 2139,
+      "mateA": 24,
+      "mateB": 24,
+      "nest": 181,
+      "same": 1029,
+      "unit": 4,
+      "unitneq": 366
+    },
+    "rup_dependencies": 104729
+  },
+  "06-07": {
+    "checked_steps": 47302,
+    "empty_clause_id": 69007,
+    "rejections": {
+      "duplicate_id": "Duplicate or invalid clause ID",
+      "future_premise": "Missing premise",
+      "literal_zero": "Invalid literal",
+      "missing_hint": "Invalid addition order or missing hints",
+      "unfinished": "No final contradiction"
+    },
+    "root_dependencies": {
+      "advance": 390,
+      "eqge": 2157,
+      "first": 6,
+      "last": 6,
+      "lin": 1835,
+      "mateA": 28,
+      "mateB": 30,
+      "nest": 151,
+      "same": 1099,
+      "unit": 4,
+      "unitneq": 321
+    },
+    "rup_dependencies": 47302
+  },
+  "06-08": {
+    "checked_steps": 10616,
+    "empty_clause_id": 22136,
+    "rejections": {
+      "duplicate_id": "Duplicate or invalid clause ID",
+      "future_premise": "Missing premise",
+      "literal_zero": "Invalid literal",
+      "missing_hint": "Invalid addition order or missing hints",
+      "unfinished": "No final contradiction"
+    },
+    "root_dependencies": {
+      "advance": 376,
+      "capdist": 5,
+      "eqge": 1611,
+      "first": 5,
+      "last": 2,
+      "lin": 1160,
+      "mateA": 26,
+      "mateB": 33,
+      "nest": 107,
+      "same": 976,
+      "unit": 4,
+      "unitneq": 233
+    },
+    "rup_dependencies": 10616
+  }
+}

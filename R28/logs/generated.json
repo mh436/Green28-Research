@@ -1,0 +1,602 @@
+{
+  "Case05x06K18": {
+    "bytes": 3944945,
+    "hints": 201943,
+    "roots": 0,
+    "sector": "05-06",
+    "source": "45bdbb7599ace87b77d6b9075eef2e6de3ab7903cde93ffc64e91d0ad34158bc",
+    "steps": 5962
+  },
+  "Case05x06K18Set0": {
+    "bytes": 505365,
+    "hints": 0,
+    "roots": 1900,
+    "sector": "05-06",
+    "source": "6d83e0c2d804cc46380ec7e70b2cb502e76d694e22ab80570f7a9a5a2f48a70b",
+    "steps": 0
+  },
+  "Case05x06K18Set1": {
+    "bytes": 542125,
+    "hints": 0,
+    "roots": 1731,
+    "sector": "05-06",
+    "source": "1937b02bb089d0f9f916eff6dab3507afff6b94292ca84557d136394b5c9c6c5",
+    "steps": 0
+  },
+  "Case05x06K18Set2": {
+    "bytes": 290562,
+    "hints": 0,
+    "roots": 441,
+    "sector": "05-06",
+    "source": "03c2b29186158f236a5c00acf64ca9c8015af0438594692ced7248f30cfcbc14",
+    "steps": 0
+  },
+  "Case05x06K18Set3": {
+    "bytes": 138240,
+    "hints": 0,
+    "roots": 202,
+    "sector": "05-06",
+    "source": "47d6a377bf585c9ab61eb74cb330d6cf372b3984dcf73e18158e6de537129713",
+    "steps": 0
+  },
+  "Case05x06K18Set4": {
+    "bytes": 8185899,
+    "hints": 398508,
+    "roots": 0,
+    "sector": "05-06",
+    "source": "f6719453360a236dbb60404af4ba5e4474a156decd6a967aaf6062313235d883",
+    "steps": 12736
+  },
+  "Case05x06K18Set5": {
+    "bytes": 8160911,
+    "hints": 421834,
+    "roots": 0,
+    "sector": "05-06",
+    "source": "02d0eacbce5709d53e7fda1f3893ca8306fe40d0cd6dd36d5f5f7b2fcbdc2a67",
+    "steps": 11264
+  },
+  "Case05x07K18": {
+    "bytes": 6742086,
+    "hints": 343362,
+    "roots": 0,
+    "sector": "05-07",
+    "source": "c766abe3adff934d2bce38e297c7e05f55a47cd6922bfa3d9fcd590d75b31d7e",
+    "steps": 7591
+  },
+  "Case05x07K18Set0": {
+    "bytes": 530624,
+    "hints": 0,
+    "roots": 1900,
+    "sector": "05-07",
+    "source": "b0a7ebb2cc6227ca7ee927276a94ebb84cc232057f6339306baaa02753a9abc4",
+    "steps": 0
+  },
+  "Case05x07K18Set1": {
+    "bytes": 408120,
+    "hints": 0,
+    "roots": 1900,
+    "sector": "05-07",
+    "source": "a37c82c0eca7238c82aa700b6a01ba64720268e72d6f7ab376ced00ca52f67ba",
+    "steps": 0
+  },
+  "Case05x07K18Set10": {
+    "bytes": 8187154,
+    "hints": 383428,
+    "roots": 0,
+    "sector": "05-07",
+    "source": "bc9950889ea01a8251ea17fdf229adde2240d83c180f37f749021258182a1343",
+    "steps": 7568
+  },
+  "Case05x07K18Set11": {
+    "bytes": 8153209,
+    "hints": 382540,
+    "roots": 0,
+    "sector": "05-07",
+    "source": "e28d09f14fdbab2248321020be155c049041700be6d6e9726f074517c72868cc",
+    "steps": 6736
+  },
+  "Case05x07K18Set12": {
+    "bytes": 8199458,
+    "hints": 398966,
+    "roots": 0,
+    "sector": "05-07",
+    "source": "5974708df50370d02b1a6af8b9e5477f4a337b86a74b016c73d356213031b264",
+    "steps": 6352
+  },
+  "Case05x07K18Set13": {
+    "bytes": 8196846,
+    "hints": 387021,
+    "roots": 0,
+    "sector": "05-07",
+    "source": "3f9071c6311c1fc5bca8d730139616a51c6424f921c16ac161915b7f98ec2976",
+    "steps": 8864
+  },
+  "Case05x07K18Set14": {
+    "bytes": 8154479,
+    "hints": 421016,
+    "roots": 0,
+    "sector": "05-07",
+    "source": "00e266d0865de40337db12e56de3e42453731ca37e8a13efa9832a65d5cd9361",
+    "steps": 7904
+  },
+  "Case05x07K18Set2": {
+    "bytes": 282848,
+    "hints": 0,
+    "roots": 454,
+    "sector": "05-07",
+    "source": "cd77adca5b7496b1ff412a508c70046e9e9a63df70949e6549270ff6f7b27bb5",
+    "steps": 0
+  },
+  "Case05x07K18Set3": {
+    "bytes": 298126,
+    "hints": 0,
+    "roots": 440,
+    "sector": "05-07",
+    "source": "f8391137fa87cdd326dae87a0c6fe6595b73afbf1aad71b241a9c9df36679782",
+    "steps": 0
+  },
+  "Case05x07K18Set4": {
+    "bytes": 299961,
+    "hints": 0,
+    "roots": 440,
+    "sector": "05-07",
+    "source": "4304846e98d9c90c414b162f898d0acd56bf82b878f7cfea9a80029766de3f10",
+    "steps": 0
+  },
+  "Case05x07K18Set5": {
+    "bytes": 307568,
+    "hints": 0,
+    "roots": 440,
+    "sector": "05-07",
+    "source": "521dc37245899b088677a927334f03d1e81109189171ce63bc550947461c9b6a",
+    "steps": 0
+  },
+  "Case05x07K18Set6": {
+    "bytes": 122233,
+    "hints": 0,
+    "roots": 168,
+    "sector": "05-07",
+    "source": "b201173187b701bdd322d3bd920b32b414135555af592f572a6c5e0247579fdf",
+    "steps": 0
+  },
+  "Case05x07K18Set7": {
+    "bytes": 8179538,
+    "hints": 413374,
+    "roots": 0,
+    "sector": "05-07",
+    "source": "afd79f9db20a5e5e9aba148adca377f983ef0d5bb28150ba99e46e44f5627cfa",
+    "steps": 10032
+  },
+  "Case05x07K18Set8": {
+    "bytes": 8166796,
+    "hints": 415664,
+    "roots": 0,
+    "sector": "05-07",
+    "source": "6dda04981794be82e69c0158e80b4cd7bba074b0e59190e2098776db8e39f640",
+    "steps": 9104
+  },
+  "Case05x07K18Set9": {
+    "bytes": 8168229,
+    "hints": 419444,
+    "roots": 0,
+    "sector": "05-07",
+    "source": "1f949fbe8fc4c3a8863adf5d940d4f7aeae97625303892de081c91ca1d81f83c",
+    "steps": 8592
+  },
+  "Case05x08K18": {
+    "bytes": 2058072,
+    "hints": 104224,
+    "roots": 0,
+    "sector": "05-08",
+    "source": "1da5a014bac5b58e2bb8b937909b329e19de1cda63b0f6074cacccdc777826fb",
+    "steps": 3043
+  },
+  "Case05x08K18Set0": {
+    "bytes": 543779,
+    "hints": 0,
+    "roots": 1900,
+    "sector": "05-08",
+    "source": "c5e2febeb258ebf37087ca583fa2963047319d5e609563806d6570474c592bba",
+    "steps": 0
+  },
+  "Case05x08K18Set1": {
+    "bytes": 440899,
+    "hints": 0,
+    "roots": 1900,
+    "sector": "05-08",
+    "source": "52eab9a59e91357f4866381b7953c9a103bfa02711cf602c68f3130e45135346",
+    "steps": 0
+  },
+  "Case05x08K18Set2": {
+    "bytes": 304073,
+    "hints": 0,
+    "roots": 440,
+    "sector": "05-08",
+    "source": "0157367d9a8900aa1c78e4622238978d686f656db458244411b7b18429efaf7a",
+    "steps": 0
+  },
+  "Case05x08K18Set3": {
+    "bytes": 308835,
+    "hints": 0,
+    "roots": 440,
+    "sector": "05-08",
+    "source": "a1f1a8794f889ea8816663389c8490b6fb3de44b5bec0b22241ad6d357a94c78",
+    "steps": 0
+  },
+  "Case05x08K18Set4": {
+    "bytes": 314928,
+    "hints": 0,
+    "roots": 440,
+    "sector": "05-08",
+    "source": "77f5ee4f65e428fe457d622c3ed24df6cbb4472c9f0bb3d0a49ed456c13b356e",
+    "steps": 0
+  },
+  "Case05x08K18Set5": {
+    "bytes": 91126,
+    "hints": 0,
+    "roots": 124,
+    "sector": "05-08",
+    "source": "52a1a43e8e344c69eb2b072c22184bba9195976dd0b6e1921acc8be576a3e51a",
+    "steps": 0
+  },
+  "Case05x08K18Set6": {
+    "bytes": 8180051,
+    "hints": 407291,
+    "roots": 0,
+    "sector": "05-08",
+    "source": "d7fa539dc704db30419ae53b796f0c0042a4c8f150c9c1d7c8b3d0eacba2306d",
+    "steps": 10656
+  },
+  "Case05x08K18Set7": {
+    "bytes": 8169309,
+    "hints": 409096,
+    "roots": 0,
+    "sector": "05-08",
+    "source": "ebcca8ee712c8e7be48762e4393bda4ab9d1652cc8de77b3cdd9e7970a423164",
+    "steps": 9792
+  },
+  "Case05x08K18Set8": {
+    "bytes": 8160196,
+    "hints": 418397,
+    "roots": 0,
+    "sector": "05-08",
+    "source": "3ff257fcf9f51056a9844fcd9277d21a2de638826322b23545b56ee1d23f84fd",
+    "steps": 9456
+  },
+  "Case05x09K18": {
+    "bytes": 6695061,
+    "hints": 341374,
+    "roots": 0,
+    "sector": "05-09",
+    "source": "f16c8db21e9909f2327c835a54f82c9f8d5d500d9c2713b08557474c778a8912",
+    "steps": 9766
+  },
+  "Case05x09K18Set0": {
+    "bytes": 548118,
+    "hints": 0,
+    "roots": 1900,
+    "sector": "05-09",
+    "source": "1d18230cfdebc5dd3fe3f8d2a871d53147f6c37d37bf2e49677c6a60a99587b3",
+    "steps": 0
+  },
+  "Case05x09K18Set1": {
+    "bytes": 537984,
+    "hints": 0,
+    "roots": 1382,
+    "sector": "05-09",
+    "source": "c1b508b85978344bcffa22795e8a14bcae274ddf956fdcfd8f255cae5a1d9832",
+    "steps": 0
+  },
+  "Case05x09K18Set2": {
+    "bytes": 267622,
+    "hints": 0,
+    "roots": 362,
+    "sector": "05-09",
+    "source": "62d80d80a43717c3cc8e4ac09ca430c39b3cedd802a224fbb3f38979a2daa414",
+    "steps": 0
+  },
+  "Case05x10K18": {
+    "bytes": 1198777,
+    "hints": 37895,
+    "roots": 1297,
+    "sector": "05-10",
+    "source": "a4af9cd021e7a82fecaec24bbef26b1b55c4a5d13f23988595884b6dfeb911d7",
+    "steps": 1523
+  },
+  "Case06x06K18": {
+    "bytes": 3336337,
+    "hints": 165951,
+    "roots": 0,
+    "sector": "06-06",
+    "source": "feecdada0b9fbac5475905b1379000da3eccdf8b726a37aaf6516d147f90281c",
+    "steps": 3689
+  },
+  "Case06x06K18Set0": {
+    "bytes": 541308,
+    "hints": 0,
+    "roots": 1900,
+    "sector": "06-06",
+    "source": "6defe9a2c89fededd824613731f9dc0ff35a911a67730c79fc16b320b2081970",
+    "steps": 0
+  },
+  "Case06x06K18Set1": {
+    "bytes": 406944,
+    "hints": 0,
+    "roots": 1900,
+    "sector": "06-06",
+    "source": "d749c2dc4687d601696c64569e23883168ad07c74018dcdebea4d121788b0b68",
+    "steps": 0
+  },
+  "Case06x06K18Set10": {
+    "bytes": 8184808,
+    "hints": 393537,
+    "roots": 0,
+    "sector": "06-06",
+    "source": "1eb125b32a460a4cd58648bbf5acf1cdde82b760aac0366cb47429782d281dd2",
+    "steps": 7760
+  },
+  "Case06x06K18Set11": {
+    "bytes": 8159718,
+    "hints": 385795,
+    "roots": 0,
+    "sector": "06-06",
+    "source": "2a9ccfd2a820608a5a11072c8363342b10e0d6cd172789a5c850f0aab52ec37c",
+    "steps": 7424
+  },
+  "Case06x06K18Set12": {
+    "bytes": 8156956,
+    "hints": 399785,
+    "roots": 0,
+    "sector": "06-06",
+    "source": "9a8de29d06d1e5aec88c841fc7c8f53636884d39f7934def5cea422905438877",
+    "steps": 7808
+  },
+  "Case06x06K18Set13": {
+    "bytes": 8176658,
+    "hints": 407460,
+    "roots": 0,
+    "sector": "06-06",
+    "source": "d8af1c53e90fca367b854c0375f40f41c83ddbe70ac127a1a54ac8f24b87cfa6",
+    "steps": 8192
+  },
+  "Case06x06K18Set14": {
+    "bytes": 8167445,
+    "hints": 419360,
+    "roots": 0,
+    "sector": "06-06",
+    "source": "13f01cdff612b76e9235b340f1bed0a918b6cb15bc4386c54650c853c2e95855",
+    "steps": 7904
+  },
+  "Case06x06K18Set15": {
+    "bytes": 8157319,
+    "hints": 414277,
+    "roots": 0,
+    "sector": "06-06",
+    "source": "5752841bd3d9f261598bb3406b2d5883971ed613fea0b9b9b0351bd15f0ea538",
+    "steps": 8288
+  },
+  "Case06x06K18Set16": {
+    "bytes": 8179881,
+    "hints": 413087,
+    "roots": 0,
+    "sector": "06-06",
+    "source": "949931ea3b8843270d05453215abb0151e1c3057ebb8194179df0a207572d9bb",
+    "steps": 8096
+  },
+  "Case06x06K18Set17": {
+    "bytes": 8185233,
+    "hints": 411863,
+    "roots": 0,
+    "sector": "06-06",
+    "source": "08589935ef360202c6bfa70fb2bf0c82f70a3e3bff6ce9a45b631870595f3ba1",
+    "steps": 8432
+  },
+  "Case06x06K18Set18": {
+    "bytes": 8182658,
+    "hints": 402158,
+    "roots": 0,
+    "sector": "06-06",
+    "source": "53a6dbd269f819dceafc7c2fc2b4cbc1fa6706d7757768c1d723fb1af37dda98",
+    "steps": 8448
+  },
+  "Case06x06K18Set2": {
+    "bytes": 332175,
+    "hints": 0,
+    "roots": 674,
+    "sector": "06-06",
+    "source": "ad9ee705dc2264a2d9cd0afbb9d4aa3212d1c933e70d26f1f5569edebd1aee8d",
+    "steps": 0
+  },
+  "Case06x06K18Set3": {
+    "bytes": 307378,
+    "hints": 0,
+    "roots": 440,
+    "sector": "06-06",
+    "source": "6ff47ee8115e34bd375bbc30c302b02b01f0ba3b72e490a648a8f8be98b2e6c7",
+    "steps": 0
+  },
+  "Case06x06K18Set4": {
+    "bytes": 304650,
+    "hints": 0,
+    "roots": 440,
+    "sector": "06-06",
+    "source": "f36df09d7979202c45ad885e4c5a39e60d815f64bc68391fbba0a987ddb3f1ca",
+    "steps": 0
+  },
+  "Case06x06K18Set5": {
+    "bytes": 317442,
+    "hints": 0,
+    "roots": 440,
+    "sector": "06-06",
+    "source": "b5e442a9d8ed60bd4120e3ab5f3e2c67768592980e264e0bb1e7e05bdb583631",
+    "steps": 0
+  },
+  "Case06x06K18Set6": {
+    "bytes": 277131,
+    "hints": 0,
+    "roots": 379,
+    "sector": "06-06",
+    "source": "2c8ee5d72d5134dcdce768fc0e7b6bdc9b3fe29e5ea9af0d2e79ff11aee09441",
+    "steps": 0
+  },
+  "Case06x06K18Set7": {
+    "bytes": 8155985,
+    "hints": 399700,
+    "roots": 0,
+    "sector": "06-06",
+    "source": "0d10dd6b6b58caad98ab8dabb7aef6eb522e93aa12e86cc713ffc8ef41a04315",
+    "steps": 11344
+  },
+  "Case06x06K18Set8": {
+    "bytes": 8191926,
+    "hints": 411305,
+    "roots": 0,
+    "sector": "06-06",
+    "source": "79ec9812d5b118c4ac6dafbc722c369aa4431a460ea111dffbb3ab756fdcf4b6",
+    "steps": 9744
+  },
+  "Case06x06K18Set9": {
+    "bytes": 8161491,
+    "hints": 397195,
+    "roots": 0,
+    "sector": "06-06",
+    "source": "a6c9d751413313ddfde7364465b0b1b5dc0bb62ecb87bf73b77879b54822b86c",
+    "steps": 7600
+  },
+  "Case06x07K18": {
+    "bytes": 5955178,
+    "hints": 287675,
+    "roots": 0,
+    "sector": "06-07",
+    "source": "ec03c2250aa9a37a613eeb5055e7199fbe256468ed2e688e63751590313bbe20",
+    "steps": 6918
+  },
+  "Case06x07K18Set0": {
+    "bytes": 557892,
+    "hints": 0,
+    "roots": 1900,
+    "sector": "06-07",
+    "source": "a985f0403d0c279351b301002e046d4de76de8fbab2f0735c2afc84a03e4ea0c",
+    "steps": 0
+  },
+  "Case06x07K18Set1": {
+    "bytes": 412292,
+    "hints": 0,
+    "roots": 1900,
+    "sector": "06-07",
+    "source": "f816333e545ca55d580ab9058eb41c3022e56e653523c958d802553ed3cb3a3a",
+    "steps": 0
+  },
+  "Case06x07K18Set10": {
+    "bytes": 8199522,
+    "hints": 390327,
+    "roots": 0,
+    "sector": "06-07",
+    "source": "cd37542b657100ee4c1776cee96b6a668fd6e9b47defedac4230113a17842568",
+    "steps": 9216
+  },
+  "Case06x07K18Set2": {
+    "bytes": 386630,
+    "hints": 0,
+    "roots": 832,
+    "sector": "06-07",
+    "source": "ddb320e29259209908ec4ed7e4c357efe968570dbd3b0c9e6a364eb5720e89b4",
+    "steps": 0
+  },
+  "Case06x07K18Set3": {
+    "bytes": 307743,
+    "hints": 0,
+    "roots": 440,
+    "sector": "06-07",
+    "source": "dea1b4ad283f966404eebb827c3d8132fbbc9359f705a26b59bebe7463fbe2e5",
+    "steps": 0
+  },
+  "Case06x07K18Set4": {
+    "bytes": 317422,
+    "hints": 0,
+    "roots": 440,
+    "sector": "06-07",
+    "source": "0f967909ead197a59ac222827ce5f825b8abb66c82d8427358f310e8554b68fc",
+    "steps": 0
+  },
+  "Case06x07K18Set5": {
+    "bytes": 332326,
+    "hints": 0,
+    "roots": 440,
+    "sector": "06-07",
+    "source": "6ec87d421477b8cc7739ed2ec52393d1b245b08c9706ca51bca04ce6205b38aa",
+    "steps": 0
+  },
+  "Case06x07K18Set6": {
+    "bytes": 59450,
+    "hints": 0,
+    "roots": 75,
+    "sector": "06-07",
+    "source": "f719dca13329959eb32b143652f12a357be25688b1ecd8ba07c4dcc3f50d8ba3",
+    "steps": 0
+  },
+  "Case06x07K18Set7": {
+    "bytes": 8176773,
+    "hints": 398782,
+    "roots": 0,
+    "sector": "06-07",
+    "source": "3f0818412448e29d6538a8c3d40702473dd8b3d607da38eed2851d9427164f24",
+    "steps": 11632
+  },
+  "Case06x07K18Set8": {
+    "bytes": 8175895,
+    "hints": 410645,
+    "roots": 0,
+    "sector": "06-07",
+    "source": "39e108dedd98abede82e0852e6d76bafdfc13fa9ccbf8eabe36215977181947a",
+    "steps": 10608
+  },
+  "Case06x07K18Set9": {
+    "bytes": 8199226,
+    "hints": 386404,
+    "roots": 0,
+    "sector": "06-07",
+    "source": "a4436bbff443249e2ac88d7725b4f55a0442085f57e1bc2c3921b8685059cede",
+    "steps": 8928
+  },
+  "Case06x08K18": {
+    "bytes": 7421869,
+    "hints": 371690,
+    "roots": 0,
+    "sector": "06-08",
+    "source": "30f767e56c57004993069f73d8dbc99eb2568ea3b1f9bbf0bbf5fad2f85a32d3",
+    "steps": 10616
+  },
+  "Case06x08K18Set0": {
+    "bytes": 569545,
+    "hints": 0,
+    "roots": 1900,
+    "sector": "06-08",
+    "source": "c83070a3a5a0a3f17a0093a9bf7054811615d892f4e4d6565c4a9231a90f849f",
+    "steps": 0
+  },
+  "Case06x08K18Set1": {
+    "bytes": 636620,
+    "hints": 0,
+    "roots": 1900,
+    "sector": "06-08",
+    "source": "51c20c928192e9c2d3d6086c46e416ea52682bf601bbd20abad277f70cd088b2",
+    "steps": 0
+  },
+  "Case06x08K18Set2": {
+    "bytes": 314179,
+    "hints": 0,
+    "roots": 440,
+    "sector": "06-08",
+    "source": "4cdf20fa21cd16298078e9fcec60d74d584fc13ef908ce88fdb5a843e2f68d0b",
+    "steps": 0
+  },
+  "Case06x08K18Set3": {
+    "bytes": 224433,
+    "hints": 0,
+    "roots": 298,
+    "sector": "06-08",
+    "source": "51b5fa600931948dc891926c12c2a089a569554aca6dc134815dc7c809ec0e44",
+    "steps": 0
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 3221226505,
+  "elapsed_seconds": 127.782,
+  "key": "46466db25052de0590ca3999d204105c68cd44be15cae666e1b028ea21fcca00",
+  "limit_bytes": 1301331968,
+  "memory_after": [
+    68304142336,
+    36429213696,
+    14191828992
+  ],
+  "memory_before": [
+    68304142336,
+    34446241792,
+    9891266560
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    34446147584,
+    9891266560
+  ],
+  "module": "Case05x09K18Set0",
+  "output": "0476729d89ccebeaab38ba5a73e055ebae14b87efaff35f0e11421de282505b8",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 1308643328,
+  "source": "0dbe4e0182df218d3d9a8a2bdd2307d7ab3c63908c8dabb1e51b84775b58710d"
+}

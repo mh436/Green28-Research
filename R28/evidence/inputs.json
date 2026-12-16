@@ -1,0 +1,95 @@
+{
+  "parent": "7bf42489cc702c4dea65299e03852b3a15518f88",
+  "prior_audit": "a0dcccf8be0e025882312219c319dc679296a18fe2fe4bd820393210ad7ccf10",
+  "sectors": [
+    {
+      "compressed": 1911204,
+      "hints": 1022285,
+      "linear": 1081,
+      "max_clause": 57,
+      "name": "evidence/05-06-k18.json.gz",
+      "plain": 6996189,
+      "roots": 4274,
+      "sha256": "e7d03fc14f99bf8c157ecd5435f0e07aeb87f93bf92d34d944f490593e3cb1a7",
+      "steps": 29962
+    },
+    {
+      "compressed": 5977079,
+      "hints": 3564815,
+      "linear": 1927,
+      "max_clause": 63,
+      "name": "evidence/05-07-k18.json.gz",
+      "plain": 23368098,
+      "roots": 5742,
+      "sha256": "63e5360016c1a58f74d17a9421043aeeef817fcfe2d68f28b2fc9ca6b87a0762",
+      "steps": 72743
+    },
+    {
+      "compressed": 2463696,
+      "hints": 1339008,
+      "linear": 1501,
+      "max_clause": 59,
+      "name": "evidence/05-08-k18.json.gz",
+      "plain": 9188138,
+      "roots": 5244,
+      "sha256": "70d93b7f6006a3d7ad95757c76a0e01f93028b47e51f3c3a4f59100a806870bf",
+      "steps": 32947
+    },
+    {
+      "compressed": 653793,
+      "hints": 341374,
+      "linear": 802,
+      "max_clause": 44,
+      "name": "evidence/05-09-k18.json.gz",
+      "plain": 2477662,
+      "roots": 3644,
+      "sha256": "82c5a122cc999938f14f32576ccc43279c3be3dcb65d84c64229e6282d9b6dda",
+      "steps": 9766
+    },
+    {
+      "compressed": 82862,
+      "hints": 37895,
+      "linear": 223,
+      "max_clause": 23,
+      "name": "evidence/05-10-k18.json.gz",
+      "plain": 320339,
+      "roots": 1297,
+      "sha256": "62072b1d181ab1b67b1ead3d9cc85580c5335aca02db3c2074d0c01b7d7504e7",
+      "steps": 1523
+    },
+    {
+      "compressed": 8737944,
+      "hints": 5021473,
+      "linear": 2139,
+      "max_clause": 70,
+      "name": "evidence/06-06-k18.json.gz",
+      "plain": 33421653,
+      "roots": 6173,
+      "sha256": "71e626b421a289aa053ec0f5241235171bfeff992072bb70c595802bfa7a98ce",
+      "steps": 104729
+    },
+    {
+      "compressed": 3601419,
+      "hints": 1873833,
+      "linear": 1835,
+      "max_clause": 65,
+      "name": "evidence/06-07-k18.json.gz",
+      "plain": 13347196,
+      "roots": 6027,
+      "sha256": "58386d2c16dade8d55e230e57521cbcbebcf7d6bddb3647f42ee6d7ca8591204",
+      "steps": 47302
+    },
+    {
+      "compressed": 744421,
+      "hints": 371690,
+      "linear": 1160,
+      "max_clause": 60,
+      "name": "evidence/06-08-k18.json.gz",
+      "plain": 2858937,
+      "roots": 4538,
+      "sha256": "9771741b45822e17867b9cdbbfaff4a965672e790761de1ea687353108cff126",
+      "steps": 10616
+    }
+  ],
+  "verification": "c6d2354f722aabce8cf40d38f29febe4eb282533b2949085985144969b89cc03"
+}
