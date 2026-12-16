@@ -1,0 +1,29 @@
+{
+  "blob": "d8da6f5c9db4af7ae7f6ef1b9ac884c9573b72f0",
+  "indexing": "remaining, one-based",
+  "matched": 36,
+  "row04": [
+    -1,
+    0,
+    1,
+    -1,
+    0,
+    2,
+    0,
+    0,
+    1
+  ],
+  "row05": [
+    -1,
+    0,
+    1,
+    -1,
+    0,
+    2,
+    1,
+    -1,
+    1
+  ],
+  "source_R34": "136f0630ecb2402867399aa94a456f4330d83923a91931b91ee1b72d6134d676",
+  "url": "https://github.com/twinheterodox/combinatorics-and-probability/blob/81024633499930c595247cfcb014a3b8c15e343a/letac-dice-and-representations/lean/LetacRolls/Catalog.lean"
+}

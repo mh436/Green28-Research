@@ -1,0 +1,21 @@
+<R38>\lean\Cross38.lean:25:70: error: application type mismatch
+  @Iff.mpr (i, j)
+argument
+  (i, j)
+has type
+  ℕ × ℕ : Type
+but is expected to have type
+  Prop : Type
+<R38>\lean\Cross38.lean:43:6: error: unknown identifier 'notMem_support_iff.mp'
+<R38>\lean\Cross38.lean:43:6: error: tactic 'rewrite' failed, equality or iff proof expected
+  ?m.7918
+case neg
+M : ZP
+a : NN M
+i : ℕ
+h : i ∉ support M
+⊢ coeff M i ≤ eval 1 M
+<R38>\lean\Cross38.lean:58:53: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<R38>\lean\Cross38.lean:58:67: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`

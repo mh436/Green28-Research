@@ -1,0 +1,56 @@
+<R38>\lean\Gap38.lean:39:68: error: simp made no progress
+<R38>\lean\Gap38.lean:39:68: error: simp made no progress
+<R38>\lean\Gap38.lean:39:36: error: unsolved goals
+case inl
+a : ℝ
+A B : Poly
+c : Fits row04 a A B
+x y : ℕ
+py : 0 < y
+ax : coeff A x = 1
+by1 : coeff B y = 1
+axy : coeff A (x + y) = 1
+S : Finset (ℕ × ℕ) := {(x, y), (x + y, 0)}
+sub : S ⊆ antidiagonal (x + y)
+le :
+  ∑ i ∈ S, (fun z => coeff A z.1 * coeff B z.2) i ≤ ∑ i ∈ antidiagonal (x + y), (fun z => coeff A z.1 * coeff B z.2) i
+h : coeff (A * B) ?m.6760 = 0
+⊢ coeff (A * B) (x + y) ≤ 1
+
+case inr
+a : ℝ
+A B : Poly
+c : Fits row04 a A B
+x y : ℕ
+py : 0 < y
+ax : coeff A x = 1
+by1 : coeff B y = 1
+axy : coeff A (x + y) = 1
+S : Finset (ℕ × ℕ) := {(x, y), (x + y, 0)}
+sub : S ⊆ antidiagonal (x + y)
+le :
+  ∑ i ∈ S, (fun z => coeff A z.1 * coeff B z.2) i ≤ ∑ i ∈ antidiagonal (x + y), (fun z => coeff A z.1 * coeff B z.2) i
+h : coeff (A * B) ?m.6760 = 1
+⊢ coeff (A * B) (x + y) ≤ 1
+<R38>\lean\Gap38.lean:67:35: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  l ≤ -1
+  k ≥ 2
+  0 ≤ j ≤ 1
+  g ≥ 2
+  f ≥ 1
+  e ≥ 0
+  d ≥ 1
+  b ≥ 0
+  b - e - f ≤ 0
+  b - f ≥ 0
+  2*b - e - f ≤ -1
+where
+ b := ↑i
+ d := ∑ x ∈ antidiagonal (i + tr.p), coeff tr.b.V x.1 * coeff tr.b.D x.2
+ e := ↑s
+ f := ↑y
+ g := coeff tr.b.V s
+ j := coeff tr.b.Q s
+ k := coeff tr.b.R s
+ l := coeff tr.b.V (s, y).1 * coeff tr.b.D (s, y).2

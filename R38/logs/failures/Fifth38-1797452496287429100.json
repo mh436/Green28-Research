@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 12.687,
+  "key": "a286e6bf9986f81fea5b2804b921a3857b959916e21b3a173ac4f85d3a314d0a",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    45226512384,
+    39985672192
+  ],
+  "memory_before": [
+    68304142336,
+    45175808000,
+    39953756160
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    45175738368,
+    39953756160
+  ],
+  "module": "Fifth38",
+  "output": "258003fc9ba87f10f426b4fcb4c986936bbc77708690f3c7a032dffe0844a19a",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 219193344,
+  "source": "b8c3f997c092ffec7ba91252b60e6ef061cf4e2db2b85d5637f2fad8f056867f"
+}

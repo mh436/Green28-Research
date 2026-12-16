@@ -1,0 +1,32 @@
+<R38>\lean\Demand38.lean:10:38: warning: unused variable `nd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R38>\lean\Demand38.lean:11:27: warning: unused variable `ng`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R38>\lean\Demand38.lean:19:5: warning: unused variable `ny`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R38>\lean\Demand38.lean:33:2: error: type mismatch
+  five_scalar (NN.mul d.u d.y n) (NN.mul d.u d.h n) (NN.mul d.u d.j n) (NN.mul d.u d.k n) (NN.mul d.v d.y n)
+    (NN.mul d.v d.h n) (NN.mul d.v d.j n) (NN.mul d.v d.k n) m q r
+has type
+  coeff (d.U * d.Y) n + coeff (d.U * d.K) n + (coeff (d.V * d.Y) n + coeff (d.V * d.K) n) ≤ 1 ∧
+    2 * coeff (d.V * d.Y) n + 3 * coeff (d.V * d.K) n ≤
+      coeff (d.U * d.H) n + coeff (d.U * d.H) n + coeff (d.U * d.J) n +
+        (coeff (d.V * d.H) n + coeff (d.V * d.H) n + coeff (d.V * d.J) n) : Prop
+but is expected to have type
+  coeff (d.U * d.Y) n + coeff (d.V * d.Y) n + (coeff (d.U * d.K) n + coeff (d.V * d.K) n) ≤ 1 ∧
+    2 * coeff (d.V * d.Y) n + 3 * coeff (d.V * d.K) n ≤
+      coeff (d.U * d.H) n + coeff (d.V * d.H) n + (coeff (d.U * d.H) n + coeff (d.V * d.H) n) +
+        (coeff (d.U * d.J) n + coeff (d.V * d.J) n) : Prop
+<R38>\lean\Demand38.lean:43:2: error: type mismatch
+  four_scalar (NN.mul d.u d.y n) (NN.mul d.u d.h n) (NN.mul d.u d.j n) (NN.mul d.u d.k n) (NN.mul d.v d.y n)
+    (NN.mul d.v d.h n) (NN.mul d.v d.j n) (NN.mul d.v d.k n) m q r
+has type
+  coeff (d.U * d.Y) n + coeff (d.V * d.Y) n ≤ 1 ∧
+    2 * coeff (d.V * d.Y) n ≤
+      coeff (d.U * d.H) n + coeff (d.U * d.H) n + coeff (d.U * d.J) n +
+        (coeff (d.V * d.H) n + coeff (d.V * d.H) n + coeff (d.V * d.J) n) : Prop
+but is expected to have type
+  coeff (d.U * d.Y) n + coeff (d.V * d.Y) n ≤ 1 ∧
+    2 * coeff (d.V * d.Y) n ≤
+      coeff (d.U * d.H) n + coeff (d.V * d.H) n + (coeff (d.U * d.H) n + coeff (d.V * d.H) n) +
+        (coeff (d.U * d.J) n + coeff (d.V * d.J) n) : Prop

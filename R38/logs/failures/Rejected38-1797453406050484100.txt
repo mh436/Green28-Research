@@ -1,0 +1,17 @@
+<R38>\.build\negative\Rejected38.lean:10:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  k ≥ 0
+  j ≥ 0
+  i ≥ 0
+  e ≥ 0
+  e + i - j ≥ 0
+  a ≥ 0
+  a - e - i - j - k ≥ -1
+  a - j - k ≤ -1
+  2*a - i - 2*j - k ≤ 0
+where
+ a := c
+ e := y
+ i := f
+ j := g
+ k := h

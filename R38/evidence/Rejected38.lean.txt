@@ -1,0 +1,10 @@
+import Demand38
+-- Deliberately invalid transfer of the row 5 capacity to row 4.
+-- UK = VK = 1, all other entries zero. All three row equations
+-- for type 4 hold, but the proposed Y+K capacity is two.
+example : ∀ x b c d y f g h : ℤ, 0 ≤ x → 0 ≤ b → 0 ≤ c → 0 ≤ d →
+    0 ≤ y → 0 ≤ f → 0 ≤ g → 0 ≤ h →
+    x+b-c+(g+g+h) = 1 → b = y+f-g → c+c+d = f+(g+g+h) →
+    x+y+(d+h) ≤ 1 := by
+  intro x b c d y f g h nx nb nc nd ny nf ng nh mass q r
+  omega

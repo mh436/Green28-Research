@@ -1,0 +1,21 @@
+<R38>\lean\Masks38.lean:84:10: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  (tr.L ?i).r
+e : Bool
+t : Row
+A B : Poly
+a : ℝ
+pick : Pick e t
+rel : Cubic t a
+c : Fits t a A B
+root : rootCheck t = true
+tr : Trace t
+la : ∀ (i : ℕ), coeff A i = WeightA a (tr.L i)
+lb : ∀ (i : ℕ), coeff B i = WeightB a (tr.L i)
+left✝ : t.l = -1
+m : t.m = 0
+k : t.k = 1
+i : ℕ
+hi : i ≥ natDegree tr.b.R + 1
+⊢ (fun i => if (tr.L i).r = 2 then 1 else 0) i = 0
+<R38>\lean\Masks38.lean:98:39: error: unknown constant 'K'
+<R38>\lean\Masks38.lean:99:54: error: unknown constant 'Y'

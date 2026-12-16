@@ -1,0 +1,51 @@
+[
+  {
+    "longest": 22,
+    "p": 6,
+    "stop_length": 25,
+    "surviving": 0,
+    "visits": 6231
+  },
+  {
+    "longest": 24,
+    "p": 7,
+    "stop_length": 29,
+    "surviving": 0,
+    "visits": 29097
+  },
+  {
+    "longest": 28,
+    "p": 8,
+    "stop_length": 33,
+    "surviving": 0,
+    "visits": 123500
+  },
+  {
+    "longest": 34,
+    "p": 9,
+    "stop_length": 37,
+    "surviving": 0,
+    "visits": 546484
+  },
+  {
+    "longest": 38,
+    "p": 10,
+    "stop_length": 41,
+    "surviving": 0,
+    "visits": 2224514
+  },
+  {
+    "longest": 42,
+    "p": 11,
+    "stop_length": 45,
+    "surviving": 0,
+    "visits": 9429928
+  },
+  {
+    "longest": 46,
+    "p": 12,
+    "stop_length": 49,
+    "surviving": 0,
+    "visits": 37478319
+  }
+]

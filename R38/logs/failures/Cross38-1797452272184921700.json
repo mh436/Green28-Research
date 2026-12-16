@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 12.938,
+  "key": "357c4298af1e4cff0ad7af2487d01247bc0e6813b8a0ac6ddb6252dd304c0137",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    45196869632,
+    39948226560
+  ],
+  "memory_before": [
+    68304142336,
+    45209448448,
+    39956832256
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    45209796608,
+    39956832256
+  ],
+  "module": "Cross38",
+  "output": "b8fdf0e55053d0e0cc99de13823970f25c482f7355fee42daa5129ea6502ff77",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 219582464,
+  "source": "cae842bf0f3b6efd413abf71121f79e81ba95f46350d53578a52bf1bb22e457c"
+}

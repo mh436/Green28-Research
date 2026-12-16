@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 12.984,
+  "key": "f1439e436c5749d3b7d365506bed267f590396e565263db935d66d5d0ae78eae",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    45185769472,
+    39936225280
+  ],
+  "memory_before": [
+    68304142336,
+    45176029184,
+    39927291904
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    45176029184,
+    39927291904
+  ],
+  "module": "Integral38",
+  "output": "ecd8fb857c66975a8e4049bdc2783d6a3f1ddc28ad1b518b40aeb7a5726c2ec3",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 220602368,
+  "source": "b6ef0f97c60f55214883085435a1aa0f97516035968eb2b55137813ae9a74464"
+}

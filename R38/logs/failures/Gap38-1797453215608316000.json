@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 12.766,
+  "key": "fb360c52a79e3efea7bcc31988d631737267144f77dd2c2fd55cbc7b2ee1b80e",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    45322444800,
+    40102694912
+  ],
+  "memory_before": [
+    68304142336,
+    45298675712,
+    40061145088
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    45298675712,
+    40061145088
+  ],
+  "module": "Gap38",
+  "output": "0f6832c8085c80adf5056fa4b7e2775eb26a2fa02e73ae57e77fb645aeeac1b0",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 229113856,
+  "source": "c055223fdd856afb60c18f976cdc4fb899a1bc33e7797f4f361bda314b169ad4"
+}

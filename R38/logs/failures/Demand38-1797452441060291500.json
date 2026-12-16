@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 14.328,
+  "key": "0598b4a4ec57c5d2b8b4c35a39779885974fcd3f1abbdd55fc2f6d4613c1431a",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    45279473664,
+    40052854784
+  ],
+  "memory_before": [
+    68304142336,
+    45265264640,
+    40027627520
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    45265473536,
+    40027627520
+  ],
+  "module": "Demand38",
+  "output": "007c4a2c4f2d1b3f07b3a4870bcedf31f4c252f2a613085a2dca89c8fad2eab8",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 228323328,
+  "source": "5b976c5df67de0cc884f6879b55c3e75394748552a69515a7ee9b8a05b25dd61"
+}

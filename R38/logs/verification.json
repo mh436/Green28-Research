@@ -1,0 +1,819 @@
+{
+  "all_attempt_peak_bytes": 255787008,
+  "all_attempt_seconds": 441.265,
+  "all_queries": 84,
+  "axiom_lists": {
+    "": 1,
+    "propext": 1,
+    "propext, Classical.choice, Quot.sound": 80,
+    "propext, Quot.sound": 2
+  },
+  "compiler_executable_sha256": "6c452451091de622ead57bcb9e8677dcd20170716c58bee54092d268ee8bc945",
+  "failed_inputs": 10,
+  "guard_sha256": "6b7eb86a017bd74538bdb5968ca3c4986586ab05a27ac2aa62ea9e7fc30c576e",
+  "historical_modules_recompiled": 0,
+  "historical_project_objects": {
+    "Bridge34": {
+      "object": "828041b8a51383c2cb7db50457c9a96b3d61a370650f9c15d79fdc94de020fa4",
+      "path": "R34/lean/Bridge34.lean",
+      "source": "1d97e5b9b088b11cb1c22312507e3b40bc086a577c1f881e65284d4792b6a81c"
+    },
+    "Contact34": {
+      "object": "359829a942bf72522283aa645d20c928a29daf09e99fa5148e732e32821bf401",
+      "path": "R34/lean/Contact34.lean",
+      "source": "35fa453677c8b25cb5f00c0ebf7da4cf62dc15fc24ddb899600635c03e774a95"
+    },
+    "Coordinates34": {
+      "object": "2b71da6a9c788a78d93ac3cad8877ec0d7dff0c8010efbd12ece6eecf95df84a",
+      "path": "R34/lean/Coordinates34.lean",
+      "source": "a0ceb005377e7671dab27cd27452a9cde303e58e31c41abf025f2a89a6570bac"
+    },
+    "Cubic34": {
+      "object": "dd79243dd1f69f26d46b87efd33eecc6427c462d077eebd56d02801f1ab084a7",
+      "path": "R34/lean/Cubic34.lean",
+      "source": "87877844980132e249373247afcfecc128e6cdf380ddb8a163b643720b8ab0ab"
+    },
+    "CubicTables34": {
+      "object": "15ee541d9a1fd33655c2b0c088dbc5ab1e82d07edbd51202282826682970d1ed",
+      "path": "R34/lean/CubicTables34.lean",
+      "source": "6bbaffc1e328c559cf99cd4a314975db5fe5cceeaaa71678b0d8656d9f0cabc0"
+    },
+    "DoubleMass34": {
+      "object": "ae66fc15bb601209e23ee3180b50de240bcf4ba2fb4eec44797cb7f53096baed",
+      "path": "R34/lean/DoubleMass34.lean",
+      "source": "1ffeb0c46eed45a942e1620d6e949d8546b5ce0bd386c0d7c32657c97133ee93"
+    },
+    "EarlyUnits34": {
+      "object": "cdd3f3e773712f0c51b4c45d388be73ae2bab42e49c5d830fba51a696459eba9",
+      "path": "R34/lean/EarlyUnits34.lean",
+      "source": "54fe83bd2d4f5389a90f606f24f5c8a2747441f414dae26d649b1f5c141cc01b"
+    },
+    "Green28.CoefficientWindows": {
+      "object": "d84d77a7cd3434a9eb1c7d9a0415656db770cd60ce5833aea303d1d305d22680",
+      "path": "lean/Green28/CoefficientWindows.lean",
+      "source": "787e36a195dd721d1e3fe5ced54fbede22e4768bc326c14b244990e1245cb82a"
+    },
+    "Green28.Fairness": {
+      "object": "533386abf12ffb7454051f8048c86cb8226aba9ddd1acf04b971cfe4e2643454",
+      "path": "lean/Green28/Fairness.lean",
+      "source": "79345243cc22e18598301a9caaf943e5d2ac0dcf627d113270d9aaa1761511d4"
+    },
+    "Green28.RealWindows": {
+      "object": "a82fad962446d56ea0e18f098ee078555384b438d33adcf78ae3bea8b82ed6e0",
+      "path": "lean/Green28/RealWindows.lean",
+      "source": "3b679832a38199d895e8b393500987e15db91b6169986e91350757b57a827e6d"
+    },
+    "Letters34": {
+      "object": "594a8aebae4a4718462c38063f0c7b51f44c9ab250e154a89df521689575eb33",
+      "path": "R34/lean/Letters34.lean",
+      "source": "256cbae2f2b60627ea26d7c7ec7fe50b1dda932e16cec5f8cea1c5499e0c12b1"
+    },
+    "Pilot34": {
+      "object": "d19a65fb0f833eb6c72272f8ea47db21ed21a286af4205f0f2197054059aa453",
+      "path": "R34/lean/Pilot34.lean",
+      "source": "0a758db6d3019f954ca2869f1e6636eec86701255db688ef403a1a11bb2f3689"
+    },
+    "Prefix34": {
+      "object": "71630fd7cd619e6b3a5add22d851d6a10286c45772ede217df5edc4746770c46",
+      "path": "R34/lean/Prefix34.lean",
+      "source": "99f9ca79c694ec8569840266dd9906cf9ef6c24f3ecec996c3453806cf701ad7"
+    },
+    "RealLetters34": {
+      "object": "a10072144b7d53da5398b63b1a0b7086734bce98797aef4a6e19e0255ee5fcd4",
+      "path": "R34/lean/RealLetters34.lean",
+      "source": "b164c27907f67635b042bef39856bb644bf92a47113c8bbc514d006ddf196c04"
+    },
+    "Registry34": {
+      "object": "36f77b55ebcc04faa834cab2dd637a0e024d15c6b328acbd59bcebe8cd0b693d",
+      "path": "R34/lean/Registry34.lean",
+      "source": "75812527f80a443b5991977071e8d1fa13cd1f84ef0af8837755de7c80605833"
+    },
+    "Walk34": {
+      "object": "e025ccf01f2b60760bae639c363657f65a3bf284878a42de3b3d7b8805c9455c",
+      "path": "R34/lean/Walk34.lean",
+      "source": "54c6aa7688c16b42ebf059ae5d07f2a5cab065bedeaeb2ffe16dd11991e669bf"
+    }
+  },
+  "historical_queries": 10,
+  "new_modules": [
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 14.031,
+      "key": "248c7ea4789503d37e873da64ddb5c614fa407407c149f8a91adef67e679a73c",
+      "limit_bytes": 12884901888,
+      "memory_after": [
+        68304142336,
+        45340004352,
+        40122793984
+      ],
+      "memory_before": [
+        68304142336,
+        45346938880,
+        40112336896
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        45346865152,
+        40112336896
+      ],
+      "module": "All38",
+      "object": "808cfa002f15c17e91e109c660f52823f07ac55a818e672da75cd9e3898b0847",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Both38"
+      ],
+      "reserve_bytes": 17179869184,
+      "slot_peak_commit_bytes": 238829568,
+      "source": "5fe2f75e8cb124bfef57074672c48c23cd5326f639f81133ab1e87889a1436f2"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 17.907,
+      "key": "d0228d8047987fa3a5015e2977f373dbea8f21397fee173202ff279fe9ed4371",
+      "limit_bytes": 12884901888,
+      "memory_after": [
+        68304142336,
+        45239496704,
+        39968133120
+      ],
+      "memory_before": [
+        68304142336,
+        45234388992,
+        39973863424
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        45234651136,
+        39974916096
+      ],
+      "module": "AuditR38",
+      "object": "ad2c39a5d7d60c0280369067df22ad413a2c0eabf1f6adb674510392017ecae3",
+      "output": "00b461b1e9172f4d762faa11e575a33bb1e75b551867078fe27a910f1741470b",
+      "project_imports": [
+        "Mass38"
+      ],
+      "reserve_bytes": 17179869184,
+      "slot_peak_commit_bytes": 220119040,
+      "source": "9d7c304f32c9a1d1c6e4c123b366540f64f936737f180e8da2a53dad1366672b"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 12.953,
+      "key": "c4fc1d7a578f51218df3c9365fdabe25ef7e7ea57bdf1ee7169a8f9b3bcb4680",
+      "limit_bytes": 12884901888,
+      "memory_after": [
+        68304142336,
+        45311373312,
+        40083324928
+      ],
+      "memory_before": [
+        68304142336,
+        45214658560,
+        40002289664
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        45214560256,
+        40002289664
+      ],
+      "module": "Both38",
+      "object": "60fa0e3a8ca46d74d5856d740e028aaf64416df4fdc4d553602de6f4341385fe",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Gram38",
+        "CubicTables34"
+      ],
+      "reserve_bytes": 17179869184,
+      "slot_peak_commit_bytes": 239230976,
+      "source": "3febf28c9f5b0c8bd4e4cb2253c13f4470c894a42e4f43cceed8f46af8343b97"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 12.609,
+      "key": "4037136b83bf3df8c45d9d5903fd662264bc7753769b4e216f14e43a130b0e91",
+      "limit_bytes": 12884901888,
+      "memory_after": [
+        68304142336,
+        45294178304,
+        40020578304
+      ],
+      "memory_before": [
+        68304142336,
+        45279735808,
+        40012189696
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        45279666176,
+        40012189696
+      ],
+      "module": "Catalogue38",
+      "object": "4134442982421862eb63ba6b3a85553bad9994863f26d6431f8d09bdc6b9bbdf",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Fourth38"
+      ],
+      "reserve_bytes": 17179869184,
+      "slot_peak_commit_bytes": 228433920,
+      "source": "4f444a902009cc770540e842edb01be7a43eb392973b68bb626e339c0ee8ecc6"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 12.89,
+      "key": "fba9fa03316e732f148b9cde6704fcc63f94ff78a0d57e9b5805dc8a9a8001ae",
+      "limit_bytes": 12884901888,
+      "memory_after": [
+        68304142336,
+        45211353088,
+        39959584768
+      ],
+      "memory_before": [
+        68304142336,
+        45184507904,
+        39928307712
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        45184438272,
+        39928307712
+      ],
+      "module": "Cross38",
+      "object": "ad15d91ef8149a0d9bdc349cd52a45cf06b9a4851b17ec22a9531722f6a16a38",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Prefix34"
+      ],
+      "reserve_bytes": 17179869184,
+      "slot_peak_commit_bytes": 228659200,
+      "source": "a3438e907d54b8722cd1032f49d5699c3cf8011d90107d8f0efe8753b7d84c05"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 12.781,
+      "key": "a03252753fbe4a02b0b8183989227eb1cf161b99b3c6bbbf41c3a76c51fe8a29",
+      "limit_bytes": 12884901888,
+      "memory_after": [
+        68304142336,
+        44983963648,
+        39681556480
+      ],
+      "memory_before": [
+        68304142336,
+        45197840384,
+        39940472832
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        45198090240,
+        39940472832
+      ],
+      "module": "Demand38",
+      "object": "b586fcbb02959d66f08dbc7503d2dfe573c54362dac9b3e3f1d40585669aaa3d",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Masks38"
+      ],
+      "reserve_bytes": 17179869184,
+      "slot_peak_commit_bytes": 238075904,
+      "source": "d2e9591dd4a0dddf0c30f83f6a737f03e2e64c6e9d2b016063ac5cde374ec48c"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 12.875,
+      "key": "e3cf332ddf84602cb2e193601724b3cdf1635502a57d52a2648ecd49038e5537",
+      "limit_bytes": 12884901888,
+      "memory_after": [
+        68304142336,
+        45224501248,
+        39912816640
+      ],
+      "memory_before": [
+        68304142336,
+        45152915456,
+        39890767872
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        45152845824,
+        39890767872
+      ],
+      "module": "Fifth38",
+      "object": "13144de739ac63de18969e09cdbe2312b897b16e9fd8e697562c02d996c82081",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Demand38"
+      ],
+      "reserve_bytes": 17179869184,
+      "slot_peak_commit_bytes": 229437440,
+      "source": "e0b9dd42ab1b44da3449cbf55c38feff9d4975ffb458f670e445e3f72d9fad0a"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 13.156,
+      "key": "195b5d4d23605464a2b71057591dc9212bee90366d418f35b5010bd19bd4b9fe",
+      "limit_bytes": 12884901888,
+      "memory_after": [
+        68304142336,
+        45321166848,
+        40059400192
+      ],
+      "memory_before": [
+        68304142336,
+        45320654848,
+        40054153216
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        45320556544,
+        40054153216
+      ],
+      "module": "Fourth38",
+      "object": "60e37ab47daeca9774a0b7e4e9080d6bfb56e19ef941838dc742e33738171441",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Spacing38"
+      ],
+      "reserve_bytes": 17179869184,
+      "slot_peak_commit_bytes": 246669312,
+      "source": "be6c10339634e023c984e3681a4ae90c4ff2fc5cb91d19a555521beb1b12fc7c"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 12.906,
+      "key": "864ce82a68fad480e21e54a9f8d6e7d79aee67c13e4f68d3e23bd5d8287727f3",
+      "limit_bytes": 12884901888,
+      "memory_after": [
+        68304142336,
+        45265432576,
+        40016801792
+      ],
+      "memory_before": [
+        68304142336,
+        45305196544,
+        40089989120
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        45305475072,
+        40089989120
+      ],
+      "module": "Gap38",
+      "object": "7f22293bd008e91aedd990be89eceb6ff18ef706f736243ac30beb4ced451402",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Shift38"
+      ],
+      "reserve_bytes": 17179869184,
+      "slot_peak_commit_bytes": 238211072,
+      "source": "494e60e8d59a426f51f0ef0308b0f96cfb3fb9c91520edade4ffd1e66600ce23"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 14.015,
+      "key": "f947283e0ba9e0cb921ec9385be9c27157dd9d3ffb8b70f3d25d4fd52263ebce",
+      "limit_bytes": 12884901888,
+      "memory_after": [
+        68304142336,
+        45185351680,
+        39887650816
+      ],
+      "memory_before": [
+        68304142336,
+        45169442816,
+        39874416640
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        45169291264,
+        39874416640
+      ],
+      "module": "General38",
+      "object": "9f7122a24a68aa477dcea3e533027d8bef0f9bcc7af0f4bb3468c5eb33b55aca",
+      "output": "b31473e8d306474af960685a2b03156007752e47ea3c344609c6e6a565818829",
+      "project_imports": [
+        "Seal38",
+        "Mixed38"
+      ],
+      "reserve_bytes": 17179869184,
+      "slot_peak_commit_bytes": 230367232,
+      "source": "c415b6d0e974959ac33f535cae2998e415fa26cd76adf19a726febaca1ceb3fe"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 12.859,
+      "key": "4ef479ecc5695914534def64d7408082732f01586b51ed1bb13955d2d3cc8708",
+      "limit_bytes": 12884901888,
+      "memory_after": [
+        68304142336,
+        45193338880,
+        39970779136
+      ],
+      "memory_before": [
+        68304142336,
+        45162844160,
+        39935459328
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        45162745856,
+        39935459328
+      ],
+      "module": "Gram38",
+      "object": "31cf135643bbbda77583df055f132b8ad6697e925be390fd5adb21a7f3aa4556",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Integral38"
+      ],
+      "reserve_bytes": 17179869184,
+      "slot_peak_commit_bytes": 255787008,
+      "source": "c151c5290bd538f0eeecce7287490dcbc74ef63653c9473fa377ac431a087e4e"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 12.922,
+      "key": "877a4a89de1c6a146dec4bd1cbca536a832874019390832fdc9d1ab84000d91c",
+      "limit_bytes": 12884901888,
+      "memory_after": [
+        68304142336,
+        45187936256,
+        39952830464
+      ],
+      "memory_before": [
+        68304142336,
+        45179973632,
+        39925051392
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        45179904000,
+        39925051392
+      ],
+      "module": "Integral38",
+      "object": "34747e4be024b872688f5e1de6ab80ef016a80a9d7d4ab05f108072f4f0262d7",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Cross38"
+      ],
+      "reserve_bytes": 17179869184,
+      "slot_peak_commit_bytes": 230129664,
+      "source": "5cbe4dec9b30750ac342b4ba7049f3fb98dde0f01be3753db3595109c75e0103"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 13.375,
+      "key": "920c8cc22a3d107b35ae048a79b027026697cdbed73ff644a70c90ca1d21a04e",
+      "limit_bytes": 12884901888,
+      "memory_after": [
+        68304142336,
+        45204946944,
+        39940423680
+      ],
+      "memory_before": [
+        68304142336,
+        45256081408,
+        40039370752
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        45256011776,
+        40039370752
+      ],
+      "module": "Masks38",
+      "object": "c4553141a00238183e75768e369d6e92d4c091e069a3672a776f93a9c6d721aa",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "CubicTables34",
+        "Cross38"
+      ],
+      "reserve_bytes": 17179869184,
+      "slot_peak_commit_bytes": 239407104,
+      "source": "cb0724d0654230c87bfb6d0cb09363e58d32159e255137bf39e1217a0c3ead79"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 12.718,
+      "key": "15ad69e858a8ea4878d314723a51368002d5a45ceb9bf30dd6db6cc345607ccf",
+      "limit_bytes": 12884901888,
+      "memory_after": [
+        68304142336,
+        45291401216,
+        40062193664
+      ],
+      "memory_before": [
+        68304142336,
+        45237784576,
+        39983788032
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        45237714944,
+        39983788032
+      ],
+      "module": "Mass38",
+      "object": "6d87d7fdf839bacd18ec335508d8019625ac48fb1d789941b368f960810032f1",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Ratio38"
+      ],
+      "reserve_bytes": 17179869184,
+      "slot_peak_commit_bytes": 229302272,
+      "source": "65e7803c1975b48d4bb9d505f554d6bf9df9d3b05b4e32399ac7bd63fb205cb2"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 12.672,
+      "key": "00b5c39ed0c8af5c1f0848f74b8599e8f45d74a0dd77ce4b477da9edd31b294a",
+      "limit_bytes": 12884901888,
+      "memory_after": [
+        68304142336,
+        45234794496,
+        39966384128
+      ],
+      "memory_before": [
+        68304142336,
+        45180239872,
+        39894626304
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        45180170240,
+        39894626304
+      ],
+      "module": "Mixed38",
+      "object": "d1078398a9b245c9b5d763df6f23a8e58ad7397066a50e3151ec3825dd78b3de",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Round38"
+      ],
+      "reserve_bytes": 17179869184,
+      "slot_peak_commit_bytes": 230023168,
+      "source": "2f5c29d12d84d4ff22a35ffe06d5787c8bc692c95b6a652bf59fdc19848a1754"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 12.719,
+      "key": "0169b39dec938c1aeacd9de9a2ee3c13d81d7d7a066c5c44204b04d734f272b1",
+      "limit_bytes": 12884901888,
+      "memory_after": [
+        68304142336,
+        45234601984,
+        39966613504
+      ],
+      "memory_before": [
+        68304142336,
+        45261897728,
+        40005787648
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        45261897728,
+        40005787648
+      ],
+      "module": "Ratio38",
+      "object": "736f1324dc92623d81c53d8efac3341d62f0bc2457e3508d783cbde627164a4b",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Catalogue38"
+      ],
+      "reserve_bytes": 17179869184,
+      "slot_peak_commit_bytes": 229097472,
+      "source": "6d43385939b399dd6629ad14ac2b515db7289a54e8d6ac012073545e44d369bb"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 12.907,
+      "key": "7b160125702b2a71bdd5bc8f6a788518be982c20838835a73410d5ad4073582e",
+      "limit_bytes": 12884901888,
+      "memory_after": [
+        68304142336,
+        45386887168,
+        40086044672
+      ],
+      "memory_before": [
+        68304142336,
+        45441277952,
+        40164171776
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        45441347584,
+        40164171776
+      ],
+      "module": "Rigid38",
+      "object": "9716217ea68cf87d7ab9dd0d596c2287ac853bf49b0bbcdcc676d0393a9b9592",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Both38"
+      ],
+      "reserve_bytes": 17179869184,
+      "slot_peak_commit_bytes": 239325184,
+      "source": "43baeb5deb7cc3e81715e221ec9dc2e9dc7ec4a47750ff658aee64f0e3187560"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 15.375,
+      "key": "95d7978973df42b3ea98ef8e9f270e590ba8c694e70fa21b4ef50bea8818d987",
+      "limit_bytes": 12884901888,
+      "memory_after": [
+        68304142336,
+        45194334208,
+        39899037696
+      ],
+      "memory_before": [
+        68304142336,
+        45161730048,
+        39881969664
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        45162508288,
+        39881969664
+      ],
+      "module": "Round38",
+      "object": "b66a4736920eb1e60657914eeddfd6008428e99ee852a8eafa3ad8c50a297af0",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Wide38"
+      ],
+      "reserve_bytes": 17179869184,
+      "slot_peak_commit_bytes": 239915008,
+      "source": "19ad12597006c3a49de4d3471ddef83b872f5de6d83e7d2669b712f82c2b4779"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 14.562,
+      "key": "a06d4ae0a1d46472675b7044e626204e39cb6e0987d14e576ccfbdaabe1fac4b",
+      "limit_bytes": 12884901888,
+      "memory_after": [
+        68304142336,
+        45401804800,
+        40215457792
+      ],
+      "memory_before": [
+        68304142336,
+        45390708736,
+        40198361088
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        45390635008,
+        40198361088
+      ],
+      "module": "Seal38",
+      "object": "47955e5fe416fe6a92f64c3844a739dc6d74634727280a0b9a3b47560ff2559f",
+      "output": "e421d85e3321a618570b1f5edbfe1aca2ba7bdd3aa8361f2b3717fc32ff67a3d",
+      "project_imports": [
+        "AuditR38",
+        "All38"
+      ],
+      "reserve_bytes": 17179869184,
+      "slot_peak_commit_bytes": 230363136,
+      "source": "7bc2d4aef7e50a7e9dcc442934239b3dcf1b0914938c6c732a0e7a81cd1718e8"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 12.86,
+      "key": "a8577f3eb747337cc0971b7f1bba2722de518f9a860cc7a58f2a877a501f4911",
+      "limit_bytes": 12884901888,
+      "memory_after": [
+        68304142336,
+        45396611072,
+        40097103872
+      ],
+      "memory_before": [
+        68304142336,
+        45372407808,
+        40064737280
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        45372256256,
+        40064737280
+      ],
+      "module": "Separate38",
+      "object": "48b7021562983eb18cdf4505f8c58947ac546ab2f8587ce7185012db7033d676",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Rigid38"
+      ],
+      "reserve_bytes": 17179869184,
+      "slot_peak_commit_bytes": 238993408,
+      "source": "9a6a510fd854f0cb465cb6169e8fb823b6b98f87683fb203fd1d16a3c3e89d9e"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 12.86,
+      "key": "f60ab21c9121f3875809c6535c07b6837ae0418783a62b3262f1edde53d9bcff",
+      "limit_bytes": 12884901888,
+      "memory_after": [
+        68304142336,
+        45250584576,
+        39992823808
+      ],
+      "memory_before": [
+        68304142336,
+        45230497792,
+        39975555072
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        45230428160,
+        39975555072
+      ],
+      "module": "Shift38",
+      "object": "c4992cd03e96ad4eb25a721519891927a3f54eed69c9ebe9efc453e269ce61fa",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Fifth38"
+      ],
+      "reserve_bytes": 17179869184,
+      "slot_peak_commit_bytes": 237916160,
+      "source": "98fe8169a6c1d3e217ecefea653de24d5db51028952ef8870350e07a01e08473"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 13.125,
+      "key": "4554c5fb9d5185493e91dbfc0b085470b4d6180b986cf53281f8a9ca5844e4ae",
+      "limit_bytes": 12884901888,
+      "memory_after": [
+        68304142336,
+        45320499200,
+        40042745856
+      ],
+      "memory_before": [
+        68304142336,
+        45315948544,
+        40047263744
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        45315878912,
+        40047263744
+      ],
+      "module": "Spacing38",
+      "object": "b6e794a4f556c3a9be68565a32ba4911486f712edbbc96611f70b91328920cad",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Gap38"
+      ],
+      "reserve_bytes": 17179869184,
+      "slot_peak_commit_bytes": 247459840,
+      "source": "92d2256935ee16b199e60c2679412716dafa17854a7fe3cd43b1f9b286df3736"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 13.188,
+      "key": "affec8d74f4d6293db36e969734bf93cfe267a6d3df1180f1df9a676ce95f650",
+      "limit_bytes": 12884901888,
+      "memory_after": [
+        68304142336,
+        45364883456,
+        40060600320
+      ],
+      "memory_before": [
+        68304142336,
+        45349810176,
+        40054104064
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        45349744640,
+        40054104064
+      ],
+      "module": "Wide38",
+      "object": "99577300b2211ac049bd8301ddb609e65be9577e4832e386aee78ff90a9689a4",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Separate38"
+      ],
+      "reserve_bytes": 17179869184,
+      "slot_peak_commit_bytes": 239407104,
+      "source": "5d97c0981f9198605749f858474719c8ce1c41dceed7c97951fb4f101735daa1"
+    }
+  ],
+  "number_of_project_modules": 23,
+  "observed_job_limits_bytes": [
+    12884901888
+  ],
+  "observed_reserves_bytes": [
+    17179869184
+  ],
+  "parent": "6be2d6ecfc73b4c2d934fa739a2df8fc007bf473",
+  "parent_verification_sha256": "cd5eabf95accf5048b948b2a622b97130ddc059468108e6a49557ea8b2a62427",
+  "pinned_packages": {
+    "Cli": "2cf1030dc2ae6b3632c84a09350b675ef3e347d0",
+    "LeanSearchClient": "2ba60fa2c384a94735454db11a2d523612eaabff",
+    "Qq": "2c8ae451ce9ffc83554322b14437159c1a9703f9",
+    "aesop": "28fa80508edc97d96ed6342c9a771a67189e0baa",
+    "batteries": "4756e0fc48acce0cc808df0ad149de5973240df6",
+    "importGraph": "e285a7ade149c551c17a4b24f127e1ef782e4bb1",
+    "mathlib": "809c3fb3b5c8f5d7dace56e200b426187516535a",
+    "proofwidgets": "eb08eee94098fe530ccd6d8751a86fe405473d4c"
+  },
+  "public_queries": 74,
+  "r34_verification_sha256": "8539fa0a3199c6dcd7f143b6227f770ab52ef8c54f78dec7da3c27ab9a000705",
+  "successful_compiler_seconds": 308.265,
+  "successful_peak_bytes": 255787008,
+  "toolchain": "Lean (version 4.12.0, x86_64-w64-windows-gnu, commit dc2533473114, Release)",
+  "work_threads": 1
+}

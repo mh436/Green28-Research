@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 15.125,
+  "key": "1f1463d5db7ecba9e616b384c31e983066b3d377d38aceb48c1e3471fef0dfaf",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    45290213376,
+    39976407040
+  ],
+  "memory_before": [
+    68304142336,
+    45330694144,
+    40040177664
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    45330624512,
+    40040177664
+  ],
+  "module": "Round38",
+  "output": "fa8045c64a254969e3eccb355e82cb360be0a2b346fc6287a4707c996eab7c55",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 239792128,
+  "source": "a0798bb79b6de9a7c8038300093a934c55ccec37a2cd267949706ec158a58123"
+}

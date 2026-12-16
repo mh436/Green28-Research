@@ -1,0 +1,8 @@
+<R38>\lean\Integral38.lean:30:57: error: application type mismatch
+  eval₂_reflect_mul_pow (RingHom.id ℤ) 1 f
+argument
+  f
+has type
+  ZP : Type
+but is expected to have type
+  ℕ : Type

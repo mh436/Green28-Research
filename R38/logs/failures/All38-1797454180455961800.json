@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 14.0,
+  "key": "0ec5fc3f5ffebc1e5f1345b6526a19983b234eb351f68d0f79fe6a298e5d7323",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    45368446976,
+    40137125888
+  ],
+  "memory_before": [
+    68304142336,
+    45335552000,
+    40101810176
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    45335552000,
+    40101810176
+  ],
+  "module": "All38",
+  "output": "199c8ac6a1430e93430d975aa9633098708151ff8bcf0a99de372b999753aff9",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 239157248,
+  "source": "33e96b0cd23aacc0cf63277c731da87613db32334922e6793c4efab2b108247b"
+}

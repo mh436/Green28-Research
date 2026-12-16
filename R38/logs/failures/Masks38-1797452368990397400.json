@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 13.125,
+  "key": "a2207cb6ff90afea1f78e2e011f8df5e0c7bb3c7560b90b98374637ba0b462e8",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    45274746880,
+    40048631808
+  ],
+  "memory_before": [
+    68304142336,
+    45212217344,
+    39944941568
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    45212119040,
+    39944941568
+  ],
+  "module": "Masks38",
+  "output": "fa8d95fd33e4aa18cab2f4a0985795f2c3c1ff29614973133ce1bda6776ad962",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 227692544,
+  "source": "5b7aebe2e48ae91ceef3207413f1e5388f347f68ef34e89655a32d5c790b46f4"
+}
