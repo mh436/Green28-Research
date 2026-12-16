@@ -1,0 +1,110 @@
+<R34>\lean\Bridge34.lean:14:71: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  L i
+t : Row
+a : ℝ
+A B : Poly
+c : Fits t a A B
+rel : Cubic t a
+ind : Independent3 a
+L : ℕ → Letter
+st : L 0 = origin
+leg : ∀ (i : ℕ), 0 < i → L i ∈ alphabet t
+la : ∀ (i : ℕ), coeff A i = WeightA a (L i)
+lb : ∀ (i : ℕ), coeff B i = WeightB a (L i)
+N : ℕ
+fin : ∀ i ≥ N, L i = zeroL
+i : ℕ
+h : i ≥ N
+⊢ (fun i => (L i).u) i = 0
+<R34>\lean\Bridge34.lean:15:71: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  L i
+t : Row
+a : ℝ
+A B : Poly
+c : Fits t a A B
+rel : Cubic t a
+ind : Independent3 a
+L : ℕ → Letter
+st : L 0 = origin
+leg : ∀ (i : ℕ), 0 < i → L i ∈ alphabet t
+la : ∀ (i : ℕ), coeff A i = WeightA a (L i)
+lb : ∀ (i : ℕ), coeff B i = WeightB a (L i)
+N : ℕ
+fin : ∀ i ≥ N, L i = zeroL
+U : ZP
+u : ∀ (i : ℕ), coeff U i = (L i).u
+i : ℕ
+h : i ≥ N
+⊢ (fun i => (L i).v) i = 0
+<R34>\lean\Bridge34.lean:16:71: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  L i
+t : Row
+a : ℝ
+A B : Poly
+c : Fits t a A B
+rel : Cubic t a
+ind : Independent3 a
+L : ℕ → Letter
+st : L 0 = origin
+leg : ∀ (i : ℕ), 0 < i → L i ∈ alphabet t
+la : ∀ (i : ℕ), coeff A i = WeightA a (L i)
+lb : ∀ (i : ℕ), coeff B i = WeightB a (L i)
+N : ℕ
+fin : ∀ i ≥ N, L i = zeroL
+U : ZP
+u : ∀ (i : ℕ), coeff U i = (L i).u
+V : ZP
+v : ∀ (i : ℕ), coeff V i = (L i).v
+i : ℕ
+h : i ≥ N
+⊢ (fun i => (L i).w) i = 0
+<R34>\lean\Bridge34.lean:17:71: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  L i
+t : Row
+a : ℝ
+A B : Poly
+c : Fits t a A B
+rel : Cubic t a
+ind : Independent3 a
+L : ℕ → Letter
+st : L 0 = origin
+leg : ∀ (i : ℕ), 0 < i → L i ∈ alphabet t
+la : ∀ (i : ℕ), coeff A i = WeightA a (L i)
+lb : ∀ (i : ℕ), coeff B i = WeightB a (L i)
+N : ℕ
+fin : ∀ i ≥ N, L i = zeroL
+U : ZP
+u : ∀ (i : ℕ), coeff U i = (L i).u
+V : ZP
+v : ∀ (i : ℕ), coeff V i = (L i).v
+P : ZP
+w : ∀ (i : ℕ), coeff P i = (L i).w
+i : ℕ
+h : i ≥ N
+⊢ (fun i => (L i).q) i = 0
+<R34>\lean\Bridge34.lean:18:71: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  L i
+t : Row
+a : ℝ
+A B : Poly
+c : Fits t a A B
+rel : Cubic t a
+ind : Independent3 a
+L : ℕ → Letter
+st : L 0 = origin
+leg : ∀ (i : ℕ), 0 < i → L i ∈ alphabet t
+la : ∀ (i : ℕ), coeff A i = WeightA a (L i)
+lb : ∀ (i : ℕ), coeff B i = WeightB a (L i)
+N : ℕ
+fin : ∀ i ≥ N, L i = zeroL
+U : ZP
+u : ∀ (i : ℕ), coeff U i = (L i).u
+V : ZP
+v : ∀ (i : ℕ), coeff V i = (L i).v
+P : ZP
+w : ∀ (i : ℕ), coeff P i = (L i).w
+Q : ZP
+q : ∀ (i : ℕ), coeff Q i = (L i).q
+i : ℕ
+h : i ≥ N
+⊢ (fun i => (L i).r) i = 0

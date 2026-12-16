@@ -1,0 +1,47 @@
+{
+  "Bridge34-1797442060648228800": {
+    "portable_sha256": "71281c0b1cb8ece165dbccddc8a569b2fd6adcf48cbb7270b9a66837868c8a44",
+    "raw_bytes": 3185,
+    "raw_sha256": "28c9d1f6df17e9c1b9eaba38a0f0a527a1f1a90795a126856c97117cf043a115"
+  },
+  "Coordinates34-1797442003325547700": {
+    "portable_sha256": "655292b4cafb9f7f9af988e5e1c6f34ba7d977ef4773d2e8ef2edd062087aead",
+    "raw_bytes": 874,
+    "raw_sha256": "6c273071faba406cbb9f82b5ec5dbb03978356330dadb03575505ae63d49c8f2"
+  },
+  "Letters34-1797441779722835400": {
+    "portable_sha256": "4846f961255c049a957ae5376fa3c48794f0ff527bb910889c316331c42879a5",
+    "raw_bytes": 375,
+    "raw_sha256": "a13453d34d125aa31a1be77a865d6dbad8a713388611c58211ce08ccd3af2c9d"
+  },
+  "Prefix34-1797441656996498300": {
+    "portable_sha256": "3995a7705b3b8d7c4b1af7afb2859cb6d67aa44d6aeba576db44d24f658baf49",
+    "raw_bytes": 374,
+    "raw_sha256": "ea8f6d5e6fac1ad6a5156c3636354eb4f5d48ee8f947ec0f90c562fd6fd68d4b"
+  },
+  "Prefix34-1797441687176357600": {
+    "portable_sha256": "39d5640b3e55e464e0f501e78b11fd87df53afc801b285f79d4634707e6f31c9",
+    "raw_bytes": 403,
+    "raw_sha256": "fb3e8d31c5b952f489905bdf97958bd0d73480654983e994891f43f62614259c"
+  },
+  "RealLetters34-1797441953085181100": {
+    "portable_sha256": "d4420a97204d4e13af122ffc545f21e09eea81ec7d316c88016a411232b49b4d",
+    "raw_bytes": 378,
+    "raw_sha256": "b824d3dabd74b31a08577f2a0413efa8bb219992ffd5b739a6379b64931c753a"
+  },
+  "Rejected34-1797442784967185200": {
+    "portable_sha256": "75ef357d06e5b0b0fe5f7c67f2571ac1337636f2141dcf3d0a7ea98b1f166a8f",
+    "raw_bytes": 425,
+    "raw_sha256": "ba3ab8820c6a546de72fc9593179879f88e27544b6ae60602f92a2e5fda0a379"
+  },
+  "Walk34-1797441845922011600": {
+    "portable_sha256": "7ad21d1b6aa88c22191f15606a1a70f6886faf8eed87a9c5ec37e7b395552447",
+    "raw_bytes": 904,
+    "raw_sha256": "46b5beaf50c015cc765ebe32704301d767d76eca33f5a20fc8056800d8ebe9ff"
+  },
+  "Walk34-1797441878447391400": {
+    "portable_sha256": "f13adc261afed573cfa0b37d215aff486e672558ed70924a9b17698c5fdce4ab",
+    "raw_bytes": 406,
+    "raw_sha256": "5b76d2e3a4a0767aa8efcfbf86eff4ea9b21a248e5b1f30d792af402c2c92a76"
+  }
+}

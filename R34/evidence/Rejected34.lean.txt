@@ -1,0 +1,4 @@
+import Pilot34
+open Green28R34
+-- Negative control. Row 4 has a feasible first departure.
+example : screen row04 4 = true := by rfl

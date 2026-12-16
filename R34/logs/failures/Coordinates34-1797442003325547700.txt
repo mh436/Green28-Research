@@ -1,0 +1,22 @@
+<R34>\lean\Coordinates34.lean:30:4: error: ring failed, ring expressions not equal
+t : Row
+a : ℝ
+A B : Poly
+rel : a ^ 3 + ↑t.k * a ^ 2 + ↑t.m * a + ↑t.l = 0
+ind : Independent3 a
+bits : Binary (A * B)
+L : ℕ → Letter
+la : ∀ (i : ℕ), coeff A i = WeightA a (L i)
+lb : ∀ (i : ℕ), coeff B i = WeightB a (L i)
+U V P Q R D' T' : ZP
+u : ∀ (i : ℕ), coeff U i = (L i).u
+v : ∀ (i : ℕ), coeff V i = (L i).v
+w : ∀ (i : ℕ), coeff P i = (L i).w
+q : ∀ (i : ℕ), coeff Q i = (L i).q
+r : ∀ (i : ℕ), coeff R i = (L i).r
+d : ∀ (i : ℕ), coeff D' i = D t (L i)
+e : ∀ (i : ℕ), coeff T' i = T t (L i)
+i : ℕ
+z : ℕ × ℕ
+a✝ : z ∈ antidiagonal i
+⊢ -(↑(L z.1).v * ↑(L z.2).r * ↑t.l) + ∑ x ∈ antidiagonal z.2, ↑((C t.l).coeff z.1) * ↑(coeff V x.1) * ↑(coeff R x.2) = 0

@@ -1,0 +1,18 @@
+{
+  "guard": "D:/local/Green28-tools/r17-adaptive/lean_guard.py",
+  "history": "D:/local/Green28-R33/.build/history.git",
+  "lean": "D:/local/Green28-Research/.tools/lean-4.12.0-windows/bin/lean.exe",
+  "library_overlay": [
+    "D:/local/Green28-R21/.build/deps/.lake/build/lib",
+    "D:/local/Green28-R21/.build/deps/.lake/packages/aesop/.lake/build/lib",
+    "D:/local/Green28-R21/.build/deps/.lake/packages/batteries/.lake/build/lib",
+    "D:/local/Green28-R21/.build/deps/.lake/packages/importGraph/.lake/build/lib",
+    "D:/local/Green28-R21/.build/deps/.lake/packages/LeanSearchClient/.lake/build/lib",
+    "D:/local/Green28-R21/.build/deps/.lake/packages/proofwidgets/.lake/build/lib",
+    "D:/local/Green28-R21/.build/deps/.lake/packages/Qq/.lake/build/lib"
+  ],
+  "object_roots": [
+    "D:/local/cache/green28-historical"
+  ],
+  "packages": "D:/local/Green28-Research/lean/.lake/packages"
+}

@@ -1,0 +1,483 @@
+{
+  "all_attempt_peak_bytes": 468697088,
+  "all_attempt_seconds": 449.936,
+  "axiom_lists": {
+    "": 3,
+    "propext": 1,
+    "propext, Classical.choice, Quot.sound": 39,
+    "propext, Quot.sound": 1
+  },
+  "compiler_executable_sha256": "6c452451091de622ead57bcb9e8677dcd20170716c58bee54092d268ee8bc945",
+  "failed_inputs": 9,
+  "guard_sha256": "6b7eb86a017bd74538bdb5968ca3c4986586ab05a27ac2aa62ea9e7fc30c576e",
+  "historical_modules_recompiled": 0,
+  "historical_project_objects": {
+    "Green28.CoefficientWindows": {
+      "object": "d84d77a7cd3434a9eb1c7d9a0415656db770cd60ce5833aea303d1d305d22680",
+      "path": "lean/Green28/CoefficientWindows.lean",
+      "source": "787e36a195dd721d1e3fe5ced54fbede22e4768bc326c14b244990e1245cb82a"
+    },
+    "Green28.Fairness": {
+      "object": "533386abf12ffb7454051f8048c86cb8226aba9ddd1acf04b971cfe4e2643454",
+      "path": "lean/Green28/Fairness.lean",
+      "source": "79345243cc22e18598301a9caaf943e5d2ac0dcf627d113270d9aaa1761511d4"
+    },
+    "Green28.RealWindows": {
+      "object": "a82fad962446d56ea0e18f098ee078555384b438d33adcf78ae3bea8b82ed6e0",
+      "path": "lean/Green28/RealWindows.lean",
+      "source": "3b679832a38199d895e8b393500987e15db91b6169986e91350757b57a827e6d"
+    }
+  },
+  "historical_queries": 6,
+  "new_modules": [
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 20.375,
+      "key": "1c9c4316f956a3e3be3a13c049ecbaaa53ae6a065acd7ca6b53821fab1284f5e",
+      "limit_bytes": 8589934592,
+      "memory_after": [
+        68304142336,
+        38903672832,
+        22797852672
+      ],
+      "memory_before": [
+        68304142336,
+        38825152512,
+        22678364160
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        38827347968,
+        22680981504
+      ],
+      "module": "AuditR34",
+      "object": "216c819f3709500af7bf78ac3ca33ef537857e7b9697985f7e4dcc8960968b38",
+      "output": "e9fbe46e419609adf48a41e36042f74a56933568714beb963574d20e077011c4",
+      "project_imports": [
+        "CubicTables34"
+      ],
+      "reserve_bytes": 8589934592,
+      "slot_peak_commit_bytes": 219398144,
+      "source": "5f61d7a4b23f27b9833abc5f7985c201780bfea98891f6a58957e9fbb248473a"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 15.203,
+      "key": "335d8143f8da6cf8ed268c627a9884d02b58aeb2871b54590d738e4860d66364",
+      "limit_bytes": 8589934592,
+      "memory_after": [
+        68304142336,
+        39237943296,
+        22048276480
+      ],
+      "memory_before": [
+        68304142336,
+        39234338816,
+        22567256064
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        39234527232,
+        22567256064
+      ],
+      "module": "Bridge34",
+      "object": "828041b8a51383c2cb7db50457c9a96b3d61a370650f9c15d79fdc94de020fa4",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Coordinates34",
+        "Walk34"
+      ],
+      "reserve_bytes": 8589934592,
+      "slot_peak_commit_bytes": 228290560,
+      "source": "1d97e5b9b088b11cb1c22312507e3b40bc086a577c1f881e65284d4792b6a81c"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 15.766,
+      "key": "8ccdb34dce329c348fb256d4636683bfd950e29a4b548085a84d0222fa66e84a",
+      "limit_bytes": 8589934592,
+      "memory_after": [
+        68304142336,
+        39061434368,
+        22419132416
+      ],
+      "memory_before": [
+        68304142336,
+        38902902784,
+        22313713664
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        38902833152,
+        22313713664
+      ],
+      "module": "Contact34",
+      "object": "359829a942bf72522283aa645d20c928a29daf09e99fa5148e732e32821bf401",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Bridge34",
+        "Registry34"
+      ],
+      "reserve_bytes": 8589934592,
+      "slot_peak_commit_bytes": 271249408,
+      "source": "35fa453677c8b25cb5f00c0ebf7da4cf62dc15fc24ddb899600635c03e774a95"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 17.61,
+      "key": "55b4e367a32fa23505ac0a3e64216d987ac691b8755b07729031bff26a3ee1e7",
+      "limit_bytes": 8589934592,
+      "memory_after": [
+        68304142336,
+        39553064960,
+        22334500864
+      ],
+      "memory_before": [
+        68304142336,
+        39570145280,
+        22179024896
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        39570087936,
+        22179024896
+      ],
+      "module": "Coordinates34",
+      "object": "2b71da6a9c788a78d93ac3cad8877ec0d7dff0c8010efbd12ece6eecf95df84a",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "RealLetters34"
+      ],
+      "reserve_bytes": 8589934592,
+      "slot_peak_commit_bytes": 228859904,
+      "source": "a0ceb005377e7671dab27cd27452a9cde303e58e31c41abf025f2a89a6570bac"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 20.703,
+      "key": "4fe4cc24e5454545d4b762b0f012b6ece8179c980da6ac7a9ed4d953f401ac62",
+      "limit_bytes": 8589934592,
+      "memory_after": [
+        68304142336,
+        39027625984,
+        21296037888
+      ],
+      "memory_before": [
+        68304142336,
+        39634120704,
+        22702206976
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        39634382848,
+        22702206976
+      ],
+      "module": "Cubic34",
+      "object": "dd79243dd1f69f26d46b87efd33eecc6427c462d077eebd56d02801f1ab084a7",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "RealLetters34"
+      ],
+      "reserve_bytes": 8589934592,
+      "slot_peak_commit_bytes": 239439872,
+      "source": "87877844980132e249373247afcfecc128e6cdf380ddb8a163b643720b8ab0ab"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 15.953,
+      "key": "2101c7608e34f25f349c4d04c219b28fa64a18d299e707c9022832f41649ffc2",
+      "limit_bytes": 8589934592,
+      "memory_after": [
+        68304142336,
+        38787256320,
+        22458437632
+      ],
+      "memory_before": [
+        68304142336,
+        38812745728,
+        22551756800
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        38812712960,
+        22551756800
+      ],
+      "module": "CubicTables34",
+      "object": "15ee541d9a1fd33655c2b0c088dbc5ab1e82d07edbd51202282826682970d1ed",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Registry34",
+        "EarlyUnits34",
+        "Green28.Fairness"
+      ],
+      "reserve_bytes": 8589934592,
+      "slot_peak_commit_bytes": 236806144,
+      "source": "6bbaffc1e328c559cf99cd4a314975db5fe5cceeaaa71678b0d8656d9f0cabc0"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 15.984,
+      "key": "19c045e10620bc75ca5197ccf51c29b60598c7ea47b7b63a47031301b70d6e5d",
+      "limit_bytes": 8589934592,
+      "memory_after": [
+        68304142336,
+        38768996352,
+        22575714304
+      ],
+      "memory_before": [
+        68304142336,
+        38723100672,
+        22480699392
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        38723084288,
+        22480699392
+      ],
+      "module": "DoubleMass34",
+      "object": "ae66fc15bb601209e23ee3180b50de240bcf4ba2fb4eec44797cb7f53096baed",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Contact34"
+      ],
+      "reserve_bytes": 8589934592,
+      "slot_peak_commit_bytes": 228864000,
+      "source": "1ffeb0c46eed45a942e1620d6e949d8546b5ce0bd386c0d7c32657c97133ee93"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 15.578,
+      "key": "5e6a8d2f51579c4f3c5afe16445bcbf0525f9de969a7ab56221cb4e493f30799",
+      "limit_bytes": 8589934592,
+      "memory_after": [
+        68304142336,
+        38878732288,
+        22825984000
+      ],
+      "memory_before": [
+        68304142336,
+        38865911808,
+        22893907968
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        38865969152,
+        22893907968
+      ],
+      "module": "EarlyUnits34",
+      "object": "cdd3f3e773712f0c51b4c45d388be73ae2bab42e49c5d830fba51a696459eba9",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "DoubleMass34"
+      ],
+      "reserve_bytes": 8589934592,
+      "slot_peak_commit_bytes": 229384192,
+      "source": "54fe83bd2d4f5389a90f606f24f5c8a2747441f414dae26d649b1f5c141cc01b"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 17.546,
+      "key": "417da09fc49e9a09ce1f91876e2481ec81fa95ffbcbe8369307e74045fbc96d5",
+      "limit_bytes": 8589934592,
+      "memory_after": [
+        68304142336,
+        39917666304,
+        22861598720
+      ],
+      "memory_before": [
+        68304142336,
+        40188547072,
+        22255366144
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        40188547072,
+        22255366144
+      ],
+      "module": "Letters34",
+      "object": "594a8aebae4a4718462c38063f0c7b51f44c9ab250e154a89df521689575eb33",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Prefix34"
+      ],
+      "reserve_bytes": 8589934592,
+      "slot_peak_commit_bytes": 230801408,
+      "source": "256cbae2f2b60627ea26d7c7ec7fe50b1dda932e16cec5f8cea1c5499e0c12b1"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 18.016,
+      "key": "898464e99fd9b1f2fb01a3499a0f59a64606ba8795c27716c65d2171bf164edc",
+      "limit_bytes": 8589934592,
+      "memory_after": [
+        68304142336,
+        39573184512,
+        22519320576
+      ],
+      "memory_before": [
+        68304142336,
+        39532023808,
+        22329253888
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        39608520704,
+        22396588032
+      ],
+      "module": "Pilot34",
+      "object": "d19a65fb0f833eb6c72272f8ea47db21ed21a286af4205f0f2197054059aa453",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Walk34"
+      ],
+      "reserve_bytes": 8589934592,
+      "slot_peak_commit_bytes": 269660160,
+      "source": "0a758db6d3019f954ca2869f1e6636eec86701255db688ef403a1a11bb2f3689"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 16.593,
+      "key": "cfe45ff49382b1d9fc125ac492b2fc939f71d189c7e3c5ed6ccd0c42a5cff5e1",
+      "limit_bytes": 8589934592,
+      "memory_after": [
+        68304142336,
+        40234192896,
+        22358552576
+      ],
+      "memory_before": [
+        68304142336,
+        39735361536,
+        22323556352
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        39735291904,
+        22323556352
+      ],
+      "module": "Prefix34",
+      "object": "71630fd7cd619e6b3a5add22d851d6a10286c45772ede217df5edc4746770c46",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Green28.RealWindows"
+      ],
+      "reserve_bytes": 8589934592,
+      "slot_peak_commit_bytes": 229781504,
+      "source": "99f9ca79c694ec8569840266dd9906cf9ef6c24f3ecec996c3453806cf701ad7"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 18.891,
+      "key": "8f5f757739733daa35f7f517e0b4f6c609ecf9ade3d16c5363b716d65baf6cbc",
+      "limit_bytes": 8589934592,
+      "memory_after": [
+        68304142336,
+        39433969664,
+        22173974528
+      ],
+      "memory_before": [
+        68304142336,
+        39294791680,
+        21776273408
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        39294955520,
+        21776273408
+      ],
+      "module": "RealLetters34",
+      "object": "a10072144b7d53da5398b63b1a0b7086734bce98797aef4a6e19e0255ee5fcd4",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Letters34"
+      ],
+      "reserve_bytes": 8589934592,
+      "slot_peak_commit_bytes": 229511168,
+      "source": "b164c27907f67635b042bef39856bb644bf92a47113c8bbc514d006ddf196c04"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 20.656,
+      "key": "8aed54f969503e8b27a52c3563e210539e77a13300b8e92ece48b01444ee7344",
+      "limit_bytes": 8589934592,
+      "memory_after": [
+        68304142336,
+        39454281728,
+        22410739712
+      ],
+      "memory_before": [
+        68304142336,
+        39380992000,
+        22455193600
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        39380893696,
+        22455193600
+      ],
+      "module": "Registry34",
+      "object": "36f77b55ebcc04faa834cab2dd637a0e024d15c6b328acbd59bcebe8cd0b693d",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Pilot34",
+        "Cubic34"
+      ],
+      "reserve_bytes": 8589934592,
+      "slot_peak_commit_bytes": 468697088,
+      "source": "75812527f80a443b5991977071e8d1fa13cd1f84ef0af8837755de7c80605833"
+    },
+    {
+      "compiler_exit": 0,
+      "elapsed_seconds": 16.516,
+      "key": "d8aee0fa437ba62defd7179338441aa7e1cf2ab476d1aad22492990902d05904",
+      "limit_bytes": 8589934592,
+      "memory_after": [
+        68304142336,
+        39710978048,
+        22400552960
+      ],
+      "memory_before": [
+        68304142336,
+        39726878720,
+        22625710080
+      ],
+      "memory_on_acquire": [
+        68304142336,
+        39726862336,
+        22625710080
+      ],
+      "module": "Walk34",
+      "object": "e025ccf01f2b60760bae639c363657f65a3bf284878a42de3b3d7b8805c9455c",
+      "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_imports": [
+        "Letters34"
+      ],
+      "reserve_bytes": 8589934592,
+      "slot_peak_commit_bytes": 229109760,
+      "source": "54c6aa7688c16b42ebf059ae5d07f2a5cab065bedeaeb2ffe16dd11991e669bf"
+    }
+  ],
+  "number_of_project_modules": 14,
+  "observed_job_limits_bytes": [
+    8589934592
+  ],
+  "observed_reserves_bytes": [
+    8589934592
+  ],
+  "parent": "2e17a96114e4a5dc460c5013649aa37e2fada34a",
+  "parent_verification_sha256": "9163514f00661c6a742ca47beddaaaefb7f1c91fd52ae4507bf82149af5dc5b0",
+  "pinned_packages": {
+    "Cli": "2cf1030dc2ae6b3632c84a09350b675ef3e347d0",
+    "LeanSearchClient": "2ba60fa2c384a94735454db11a2d523612eaabff",
+    "Qq": "2c8ae451ce9ffc83554322b14437159c1a9703f9",
+    "aesop": "28fa80508edc97d96ed6342c9a771a67189e0baa",
+    "batteries": "4756e0fc48acce0cc808df0ad149de5973240df6",
+    "importGraph": "e285a7ade149c551c17a4b24f127e1ef782e4bb1",
+    "mathlib": "809c3fb3b5c8f5d7dace56e200b426187516535a",
+    "proofwidgets": "eb08eee94098fe530ccd6d8751a86fe405473d4c"
+  },
+  "public_queries": 44,
+  "successful_compiler_seconds": 245.39,
+  "successful_peak_bytes": 468697088,
+  "toolchain": "Lean (version 4.12.0, x86_64-w64-windows-gnu, commit dc2533473114, Release)",
+  "work_threads": 1
+}

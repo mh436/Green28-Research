@@ -1,0 +1,3 @@
+<R34>\lean\RealLetters34.lean:83:49: error: unknown constant 'N'
+<R34>\lean\RealLetters34.lean:85:72: error: unknown constant 'N'
+<R34>\lean\RealLetters34.lean:86:72: error: unknown constant 'N'

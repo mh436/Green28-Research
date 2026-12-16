@@ -1,0 +1,5 @@
+<R34>\lean\Letters34.lean:110:49: error: invalid field notation, type is not of the form (C ...) where C is a constant
+  beq_iff_eq
+has type
+  ∀ (a b : ?m.13791), (a == b) = true ↔ a = b
+<R34>\lean\Letters34.lean:111:8: error: no goals to be solved

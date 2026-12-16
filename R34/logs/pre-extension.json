@@ -1,0 +1,86 @@
+{
+  "Bridge34": {
+    "compiler_exit": 0,
+    "elapsed_seconds": 17.547,
+    "key": "f773a9999edb906a7f6823fee392f55ac6125131f0f656e186bfddfe8e982934",
+    "limit_bytes": 8589934592,
+    "memory_after": [
+      68304142336,
+      39535345664,
+      22330277888
+    ],
+    "memory_before": [
+      68304142336,
+      39608520704,
+      22396588032
+    ],
+    "memory_on_acquire": [
+      68304142336,
+      39608520704,
+      22396588032
+    ],
+    "module": "Bridge34",
+    "object": "7ee0d8a2103c6c219f878b0a5312bf09a11ab5fc1d0aa085f240d1971c5f3836",
+    "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reason": "Strengthen trace to carry the original coefficient identities and link the two unresolved rows.",
+    "reserve_bytes": 8589934592,
+    "slot_peak_commit_bytes": 228073472,
+    "source": "d8d384abc7476611609b55c4944f29de626f3d8c3924a636acbb67f3ce869eca"
+  },
+  "Contact34": {
+    "compiler_exit": 0,
+    "elapsed_seconds": 15.891,
+    "key": "c7edd679829e2b7cba27ab6c1aac71cebf6a5822cb1eb520dbd14e76c230fd4e",
+    "limit_bytes": 8589934592,
+    "memory_after": [
+      68304142336,
+      38682038272,
+      22207660032
+    ],
+    "memory_before": [
+      68304142336,
+      38657400832,
+      21853167616
+    ],
+    "memory_on_acquire": [
+      68304142336,
+      38657400832,
+      21853167616
+    ],
+    "module": "Contact34",
+    "object": "b81c6b50f8d8d0eae91c5714ee23eb0d3392ef19f8fd4502baef6f5843e943ff",
+    "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reason": "Expose low residual invariant for the proof of two early units.",
+    "reserve_bytes": 8589934592,
+    "slot_peak_commit_bytes": 270946304,
+    "source": "907e8ee028d7a00e563ceffc984bc3bc6807298e68d4ad7fdf466b53d366359b"
+  },
+  "CubicTables34": {
+    "compiler_exit": 0,
+    "elapsed_seconds": 17.718,
+    "key": "ac5d6f383166edd5e5005bc335bcfdfdd395b83d3a14c3c6181fab87683845fc",
+    "limit_bytes": 8589934592,
+    "memory_after": [
+      68304142336,
+      39163445248,
+      22051778560
+    ],
+    "memory_before": [
+      68304142336,
+      39339069440,
+      22184992768
+    ],
+    "memory_on_acquire": [
+      68304142336,
+      39337025536,
+      22178398208
+    ],
+    "module": "CubicTables34",
+    "object": "7ac22033339f72cbd8937ba9202f1c5d86199883a6d05e37feb8119b86ed7300",
+    "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reason": "Strengthen trace to carry the original coefficient identities and link the two unresolved rows.",
+    "reserve_bytes": 8589934592,
+    "slot_peak_commit_bytes": 227823616,
+    "source": "0e48d88b8f6ba78c2da146f3e2686f184290592a4a22021f97a92710b03ca64d"
+  }
+}

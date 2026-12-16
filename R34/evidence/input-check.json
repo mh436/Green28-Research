@@ -1,0 +1,18 @@
+{
+  "bytes": 2951,
+  "catalog_sha256": "9829135a9e789668c8050965c97a7ccbab8ef62a4efd64e77893a189dac9411f",
+  "git_blob": "d8da6f5c9db4af7ae7f6ef1b9ac884c9573b72f0",
+  "independent_screen_sha256": "347b9adbf69f173f5eb107b1d2cf3e3ad1d9c3ce61dd6b0f5499a85424473220",
+  "matches": 36,
+  "matches_all_levels": true,
+  "matching_departures": 4,
+  "matching_prefixes": 53,
+  "parent": "2e17a96114e4a5dc460c5013649aa37e2fada34a",
+  "reviewer_inputs": {
+    "cubic-prefix.md": "83b83f33c8797bff9a634f3610f98d266d52a2d1935e2f065462d5234fc6c266",
+    "palette-axis.json": "cc5a755f93da25f018d278b04deb8bc464a993731351861217b3b48cc1e3f965",
+    "palette_axis.py": "0ebbe6cb2cbd341760d7f3a705bf217052f76ef8f7ae0129c6293c19105ff695",
+    "remaining36.json": "136f0630ecb2402867399aa94a456f4330d83923a91931b91ee1b72d6134d676"
+  },
+  "source": "https://github.com/twinheterodox/combinatorics-and-probability/blob/81024633499930c595247cfcb014a3b8c15e343a/letac-dice-and-representations/lean/LetacRolls/Catalog.lean"
+}

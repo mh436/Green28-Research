@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 15.328,
+  "key": "c9b6b18ba155136ab156056064b61462680c4efbb4b6a31b77fd8094d8083f95",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    40370466816,
+    22537699328
+  ],
+  "memory_before": [
+    68304142336,
+    40064020480,
+    22000922624
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    40063963136,
+    22000922624
+  ],
+  "module": "Letters34",
+  "output": "a13453d34d125aa31a1be77a865d6dbad8a713388611c58211ce08ccd3af2c9d",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 219226112,
+  "source": "b7226d9e5503c4eab8295ba0b5041fca33968b7ad38e7ef1b4493ec408ca68bb"
+}

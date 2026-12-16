@@ -1,0 +1,4 @@
+<R34>\lean\Walk34.lean:63:8: warning: unused variable `resid`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R34>\lean\Walk34.lean:83:8: warning: unused variable `inc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

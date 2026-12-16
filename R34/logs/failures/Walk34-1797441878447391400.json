@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 17.688,
+  "key": "a4274f6b6ab76392ed6d405101f9c91cded88294eddcbdd67db92efe612e988c",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    39699857408,
+    22770167808
+  ],
+  "memory_before": [
+    68304142336,
+    39693242368,
+    22753812480
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    39693242368,
+    22753812480
+  ],
+  "module": "Walk34",
+  "output": "5b76d2e3a4a0767aa8efcfbf86eff4ea9b21a248e5b1f30d792af402c2c92a76",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 228737024,
+  "source": "61772d8e2aef62a8899f2da946216e78b0a762a3e9758d642f9c388464e0899c"
+}

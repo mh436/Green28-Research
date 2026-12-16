@@ -1,0 +1,8 @@
+<R34>\lean\Walk34.lean:42:11: warning: unused variable `hp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R34>\lean\Walk34.lean:64:8: warning: unused variable `r`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R34>\lean\Walk34.lean:84:8: warning: unused variable `d`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R34>\lean\Walk34.lean:105:18: error: unknown constant 'Bool.and_eq_true.mp'
+<R34>\lean\Walk34.lean:105:9: error: rcases tactic failed: x✝ : ?m.8372 is not an inductive datatype

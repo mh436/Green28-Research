@@ -1,0 +1,9 @@
+Try this: ring_nf
+<R34>\lean\Prefix34.lean:89:17: error: unsolved goals
+case cons
+p : ℕ
+z c : ℤ
+cs : List ℤ
+ih : mask p (cs ++ [z]) = mask p cs + X ^ ((cs.length + 1) * p) * C z
+⊢ X ^ p * C c + X ^ p * mask p (cs.append [z]) =
+    X ^ p * C c + X ^ p * mask p cs + X ^ (p * 2) * X ^ (p * cs.length) * C z

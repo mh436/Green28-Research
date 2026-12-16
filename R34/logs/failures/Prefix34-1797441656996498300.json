@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 16.765,
+  "key": "8dc27a618243634b2ea8718fd52de6f5f8377177a4aa9ae1173a1ebf4da6bba1",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    39890571264,
+    22377799680
+  ],
+  "memory_before": [
+    68304142336,
+    40255565824,
+    22648217600
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    40255496192,
+    22648217600
+  ],
+  "module": "Prefix34",
+  "output": "ea8f6d5e6fac1ad6a5156c3636354eb4f5d48ee8f947ec0f90c562fd6fd68d4b",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 235855872,
+  "source": "e85ebf42c9c5f90950e8fd3763ef367cc9456aaa404929ef29ab0e83edb79a3f"
+}

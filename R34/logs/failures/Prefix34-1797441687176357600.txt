@@ -1,0 +1,9 @@
+<R34>\lean\Prefix34.lean:91:12: error: tactic 'rewrite' failed, equality or iff proof expected
+  ZP
+case cons
+p : ℕ
+z c : ℤ
+cs : List ℤ
+ih : mask p (cs ++ [z]) = mask p cs + X ^ ((cs.length + 1) * p) * C z
+⊢ X ^ p * (C c + (mask p cs + X ^ ((cs.length + 1) * p) * C z)) =
+    mask p (c :: cs) + X ^ (((c :: cs).length + 1) * p) * C z

@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 19.062,
+  "key": "2848dba06eef76bd2b5a49742e85665616dd9328315bfedfe160cae0feb68d1b",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    39649316864,
+    22112710656
+  ],
+  "memory_before": [
+    68304142336,
+    39711453184,
+    22400139264
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    39726862336,
+    22625710080
+  ],
+  "module": "RealLetters34",
+  "output": "b824d3dabd74b31a08577f2a0413efa8bb219992ffd5b739a6379b64931c753a",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 229109760,
+  "source": "74f50bef1d634a5391cd0b5133694299109e949c5e5786b8fadf5d641a014036"
+}
