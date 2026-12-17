@@ -1,0 +1,8 @@
+import GapStart40
+
+-- Copying the first off-axis step with an extra value 2 would be invalid.
+-- A blank earlier letter and a new joint contact have w=0, d=q=1.
+example : ∀ w d q z : ℤ, 0 ≤ w → w ≤ 1 → q=d+w → z=d+q →
+    0≤z → z≤2 → d=0 := by
+  intro w d q z lo hi eq read zr zt
+  omega

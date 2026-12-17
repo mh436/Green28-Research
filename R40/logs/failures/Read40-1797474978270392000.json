@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 26.031,
+  "key": "79a7f11e3a9901c0b59ee86590a952add34239ebf83146f43228de970134d20a",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    44386844672,
+    38846373888
+  ],
+  "memory_before": [
+    68304142336,
+    44441382912,
+    38862548992
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    44335116288,
+    38763487232
+  ],
+  "module": "Read40",
+  "output": "115c9451f9beae8c38f8731c6a35ca3a30e48167f5100d471d869f4517b95720",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 317669376,
+  "source": "84c65f38073ebba74e272288d89981572cc4283e02c8339ac5430dc8579b0f39"
+}

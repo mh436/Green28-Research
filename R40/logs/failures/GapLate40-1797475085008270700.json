@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 30.156,
+  "key": "46f136295a66fd5537bbe8079e11f33a790539dcc7e163d194726d5ae769d0d2",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    44514922496,
+    39234940928
+  ],
+  "memory_before": [
+    68304142336,
+    44374188032,
+    39263387648
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    44374134784,
+    39263387648
+  ],
+  "module": "GapLate40",
+  "output": "58f029b4cead5cba5bc21eee5591ec13585227d9264a9502b69081cee9072d12",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 1022070784,
+  "source": "84361b039e13bc0241d314a7304677e5a87e8a41c3adaded20202ada94c7e12e"
+}

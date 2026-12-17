@@ -1,0 +1,30 @@
+<R40>\lean\Shape40.lean:51:83: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≤ -1
+  d ≥ 0
+  c ≥ 0
+  c - 2*d ≥ 1
+where
+ c := ↑(Nat.find ex)
+ d := ↑u.b.p
+ e := (u.b.L s).r
+<R40>\lean\Shape40.lean:53:68: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≤ -1
+  d ≥ 0
+  c ≥ 0
+  c - 2*d ≥ 1
+where
+ c := ↑(Nat.find ex)
+ d := ↑u.b.p
+ e := (u.b.L s).r
+<R40>\lean\Shape40.lean:54:61: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≤ -1
+  d ≥ 0
+  c ≥ 0
+  c - 2*d ≥ 1
+where
+ c := ↑(Nat.find ex)
+ d := ↑u.b.p
+ e := (u.b.L s).r

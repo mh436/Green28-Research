@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 23.344,
+  "key": "a29abf21d569d029ee43eb9f1d519e2d9c3740b701a64bb9433d39b34e6b3e11",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    44197847040,
+    39000109056
+  ],
+  "memory_before": [
+    68304142336,
+    43927752704,
+    38335803392
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    43928530944,
+    38335803392
+  ],
+  "module": "Palette40",
+  "output": "f6d1bb616c7404adfe88429853f0700008588b09e9eb9211e9786bbe39018319",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 300642304,
+  "source": "67952d946b579104665891719166cf13074365094cbccf2ec663720c416affbc"
+}

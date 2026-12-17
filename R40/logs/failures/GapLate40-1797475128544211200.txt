@@ -1,0 +1,6 @@
+<R40>\lean\GapLate40.lean:61:8: error: failed to synthesize
+  Decidable (digit (1 - 1 + 0))
+Additional diagnostic information may be available using the `set_option diagnostics true` command.
+<R40>\lean\GapLate40.lean:66:6: error: failed to synthesize
+  Decidable (digit (1 - 1 + 1))
+Additional diagnostic information may be available using the `set_option diagnostics true` command.

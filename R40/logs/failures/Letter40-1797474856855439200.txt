@@ -1,0 +1,7 @@
+<R40>\lean\Letter40.lean:38:4: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≤ -1
+  b - c ≥ 1
+where
+ b := w
+ c := Int.negSucc 0

@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 23.969,
+  "key": "73e0f62af2834e3c52d91635540c1cd71021fb4fc3d9f72887a0341e2213d067",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    44525707264,
+    39010037760
+  ],
+  "memory_before": [
+    68304142336,
+    44583174144,
+    39250423808
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    44583092224,
+    39251472384
+  ],
+  "module": "Letter40",
+  "output": "3ca2e94d0e6a25e099cd50e19562fb8b18367560b5bb3f6bb03171d9aa725056",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 332374016,
+  "source": "c24257df349a1206971a6833f05255e723cca3b4acafe1f18666f6012a660578"
+}

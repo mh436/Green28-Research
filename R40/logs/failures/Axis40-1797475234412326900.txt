@@ -1,0 +1,14 @@
+<R40>\lean\Axis40.lean:32:61: error: linarith failed to find a contradiction
+case h1.h
+t : Row
+b : Book t
+rb : RBits b
+hp : 0 < b.p
+a2 : State b.b (mask b.p [1]) (([1].length + 1) * b.p)
+n2 : (b.L (2 * b.p)).r = 1 ∧ (b.L (2 * b.p)).q = (b.L (2 * b.p)).v + 1
+r3 : (b.L (3 * b.p)).r = (b.L (2 * b.p)).v + ((b.L (2 * b.p)).q + t.k * (b.L (2 * b.p)).r)
+s2 : State b.b (mask b.p [1, (b.L (2 * b.p)).v]) (2 * b.p + 1)
+bit : digit (b.L (3 * b.p)).r
+a✝ : (b.L (3 * b.p)).r < 1 + 2 * (b.L (2 * b.p)).v + t.k
+⊢ False
+failed

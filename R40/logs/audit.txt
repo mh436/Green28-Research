@@ -1,0 +1,498 @@
+@[reducible] def Green28.Poly : Type :=
+Polynomial ℝ
+def Green28.Nonneg : Green28.Poly → Prop :=
+fun F => ∀ (n : ℕ), 0 ≤ Polynomial.coeff F n
+def Green28.Binary : Green28.Poly → Prop :=
+fun F => ∀ (n : ℕ), Polynomial.coeff F n = 0 ∨ Polynomial.coeff F n = 1
+def Green28R29.strictPositions : Green28.Poly → Finset ℕ :=
+fun P => Finset.filter (fun i => 0 < Polynomial.coeff P i ∧ Polynomial.coeff P i < 1) (Polynomial.support P)
+def Green28R29.strictValues : Green28.Poly → Finset ℝ :=
+fun P => Finset.image (Polynomial.coeff P) (Green28R29.strictPositions P)
+def Green28R34.LeftSet : ℝ → ℝ → Prop :=
+fun a x => x = 0 ∨ x = 1 ∨ x = a
+def Green28R34.Independent3 : ℝ → Prop :=
+fun a => ∀ (x y z : ℤ), ↑x + a * ↑y + a ^ 2 * ↑z = 0 → y = 0 ∧ z = 0
+def Green28R34.Cubic : Green28R34.Row → ℝ → Prop :=
+fun t a => a ^ 3 + ↑t.k * a ^ 2 + ↑t.m * a + ↑t.l = 0
+def Green28R38.LinearBit : ℝ → ℝ → Prop :=
+fun a x => ∃ w q r, Green28R38.digit q ∧ x = ↑w - a * ↑q + a ^ 2 * ↑r
+def Green28R38.digit : ℤ → Prop :=
+fun v => v = 0 ∨ v = 1
+def Green28R40.Rep : ℝ → ℝ → Prop :=
+fun a x => ∃ w q r, x = ↑w - a * ↑q + a ^ 2 * ↑r
+structure Green28R40.Rule : Green28R34.Letter → Prop
+number of parameters: 1
+constructor:
+Green28R40.Rule.mk : ∀ {z : Green28R34.Letter},
+  Green28R38.digit z.u →
+    Green28R38.digit z.v →
+      (z.r ≠ 0 ∨ z.q ≠ 0 → z.u = 0) →
+        (z.r = 0 → z.q = 0 → Green28R38.digit z.w) →
+          (z.r = 0 → z.q = 0 → z.v = 1 → z.w = 0) →
+            (z.r = 0 → z.q = 1 → z.w = 1) →
+              (z.r = 0 → z.q = -1 → z.w = 0) →
+                (z.r = 1 → z.q = 1 → z.w = 1) →
+                  (z.r = 1 → z.q = 2 → z.w = 1) → (z.r = 1 → z.q = -1 → z.w ≤ 0) → Green28R40.Rule z
+fields:
+u : Green28R38.digit z.u
+v : Green28R38.digit z.v
+occupied : z.r ≠ 0 ∨ z.q ≠ 0 → z.u = 0
+zero : z.r = 0 → z.q = 0 → Green28R38.digit z.w
+unit : z.r = 0 → z.q = 0 → z.v = 1 → z.w = 0
+touch : z.r = 0 → z.q = 1 → z.w = 1
+neg : z.r = 0 → z.q = -1 → z.w = 0
+one : z.r = 1 → z.q = 1 → z.w = 1
+plus : z.r = 1 → z.q = 2 → z.w = 1
+minus : z.r = 1 → z.q = -1 → z.w ≤ 0
+def Green28R40.Legal : Green28R34.Letter → Prop :=
+fun z => z.u = 0 ∧ z.v = 0 ∨ z.u = 1 ∧ z.v = 0 ∨ z.u = 0 ∧ z.v = 1
+structure Green28R40.Book : Green28R34.Row → Type
+number of parameters: 1
+constructor:
+Green28R40.Book.mk : {t : Green28R34.Row} →
+  (p : ℕ) →
+    0 < p →
+      (b : Green28R34.System34) →
+        (L : ℕ → Green28R34.Letter) →
+          L 0 = Green28R34.origin →
+            L p = Green28R34.touch →
+              (∀ (i : ℕ), 0 < i → Green28R40.Rule (L i)) →
+                Green28R34.Low b.V p →
+                  Green28R34.Low b.T p →
+                    (∀ (i : ℕ), Polynomial.coeff b.U i = (L i).u) →
+                      (∀ (i : ℕ), Polynomial.coeff b.V i = (L i).v) →
+                        (∀ (i : ℕ), Polynomial.coeff b.Q i = (L i).q) →
+                          (∀ (i : ℕ), Polynomial.coeff b.R i = (L i).r) →
+                            (∀ (i : ℕ), Polynomial.coeff b.D i = Green28R34.D t (L i)) →
+                              (∀ (i : ℕ), Polynomial.coeff b.T i = Green28R34.T t (L i)) → Green28R40.Book t
+fields:
+p : ℕ
+hp : 0 < self.p
+b : Green28R34.System34
+L : ℕ → Green28R34.Letter
+start : self.L 0 = Green28R34.origin
+first : self.L self.p = Green28R34.touch
+legal : ∀ (i : ℕ), 0 < i → Green28R40.Rule (self.L i)
+quiet : Green28R34.Low self.b.V self.p
+low : Green28R34.Low self.b.T self.p
+u : ∀ (i : ℕ), Polynomial.coeff self.b.U i = (self.L i).u
+v : ∀ (i : ℕ), Polynomial.coeff self.b.V i = (self.L i).v
+q : ∀ (i : ℕ), Polynomial.coeff self.b.Q i = (self.L i).q
+r : ∀ (i : ℕ), Polynomial.coeff self.b.R i = (self.L i).r
+data : ∀ (i : ℕ), Polynomial.coeff self.b.D i = Green28R34.D t (self.L i)
+tail : ∀ (i : ℕ), Polynomial.coeff self.b.T i = Green28R34.T t (self.L i)
+def Green28R40.RBits : {t : Green28R34.Row} → Green28R40.Book t → Prop :=
+fun {t} b => ∀ (i : ℕ), Green28R38.digit (b.L i).r
+def Green28R40.Now : Green28R34.Row → List ℤ → List Green28R34.Letter → Green28R34.Letter → ℤ → Prop :=
+fun t cs h z d => z.r = Green28R34.dot (Green28R34.T t) cs h ∧ z.q = d + Green28R34.dot (Green28R34.D t) cs h
+def Green28R40.Peek : Green28R34.Row → List ℤ → List Green28R34.Letter → Green28R34.Letter → ℤ → Prop :=
+fun t cs h z d => Green28R38.digit (d + Green28R34.dot (Green28R34.T t) cs (z :: h))
+def Green28R40.Past : Green28R34.Row → List ℤ → List Green28R34.Letter → Prop :=
+fun t cs x =>
+  List.brecOn x fun x f =>
+    (match (motive := (x : List Green28R34.Letter) → List.below x → Prop) x with
+      | [] => fun x => True
+      | z :: h => fun x => Green28R40.Rule z ∧ Green28R40.Now t cs h z 0 ∧ x.1)
+      f
+def Green28R40.Gap : Green28R34.Row → List ℤ → Prop :=
+fun t cs =>
+  ∀ (h : List Green28R34.Letter),
+    h.length = cs.length →
+      Green28R40.Past t cs h →
+        ∀ (z : Green28R34.Letter) (d : ℤ), Green28R40.Now t cs h z d → Green28R40.Peek t cs h z d → d = 0
+def Green28R40.Band : Green28R34.Row → Prop :=
+fun t => 0 ≤ t.m ∧ 1 ≤ t.m + t.k
+def Green28R40.At : Green28R34.Letter → ℤ → ℤ → Prop :=
+fun z q r => z.q = q ∧ z.r = r
+structure Green28R40.Third : {t : Green28R34.Row} → Green28R40.Book t → Prop
+number of parameters: 2
+constructor:
+Green28R40.Third.mk : ∀ {t : Green28R34.Row} {b : Green28R40.Book t},
+  (b.L (2 * b.p)).u = 0 →
+    (b.L (2 * b.p)).q = 1 + (b.L (2 * b.p)).v →
+      (b.L (2 * b.p)).r = 1 →
+        (b.L (2 * b.p)).w = 1 →
+          (b.L (3 * b.p)).r = 1 + 2 * (b.L (2 * b.p)).v + t.k →
+            (b.L (3 * b.p)).q = (b.L (3 * b.p)).v + 1 - t.m + (b.L (2 * b.p)).v →
+              (b.L (4 * b.p)).r =
+                  (b.L (3 * b.p)).v + (b.L (3 * b.p)).q + t.k * (b.L (3 * b.p)).r +
+                    (b.L (2 * b.p)).v * ((b.L (2 * b.p)).q + t.k) →
+                Green28R34.State b.b (Green28R34.mask b.p [1, (b.L (2 * b.p)).v, (b.L (3 * b.p)).v]) (3 * b.p + 1) →
+                  Green28R40.Third b
+fields:
+u2 : (b.L (2 * b.p)).u = 0
+q2 : (b.L (2 * b.p)).q = 1 + (b.L (2 * b.p)).v
+r2 : (b.L (2 * b.p)).r = 1
+w2 : (b.L (2 * b.p)).w = 1
+r3 : (b.L (3 * b.p)).r = 1 + 2 * (b.L (2 * b.p)).v + t.k
+q3 : (b.L (3 * b.p)).q = (b.L (3 * b.p)).v + 1 - t.m + (b.L (2 * b.p)).v
+r4 : (b.L (4 * b.p)).r =
+  (b.L (3 * b.p)).v + (b.L (3 * b.p)).q + t.k * (b.L (3 * b.p)).r + (b.L (2 * b.p)).v * ((b.L (2 * b.p)).q + t.k)
+st : Green28R34.State b.b (Green28R34.mask b.p [1, (b.L (2 * b.p)).v, (b.L (3 * b.p)).v]) (3 * b.p + 1)
+def Green28R40.Pair : {t : Green28R34.Row} → Green28R40.Book t → Prop :=
+fun {t} b => Green28R40.At (b.L (2 * b.p)) 1 1 ∧ Green28R40.At (b.L (3 * b.p)) 0 1
+def Green28R40.Remaining : Green28R34.Row → Green28R34.Letter → Prop :=
+fun t z =>
+  t.m = 2 ∧ t.k = -1 ∧ Green28R40.At z 0 0 ∨
+    t.m = 3 ∧ t.k = -1 ∧ Green28R40.At z (-1) 0 ∨ t.m = 3 ∧ t.k = 0 ∧ Green28R40.At z (-1) 1
+def Green28R40.HalfStop : {t : Green28R34.Row} → Green28R40.Book t → Prop :=
+fun {t} b => t.m = 2 → t.k = -1 → ∀ (i : ℕ), 0 < i → (b.L i).r = 0 → (b.L i).q = -1 → (b.L i).v = 0
+def Green28R40.Four : {t : Green28R34.Row} → Green28R40.Book t → Prop :=
+fun {t} b =>
+  Green28R40.At (b.L (2 * b.p)) 1 1 ∧
+    Green28R40.At (b.L (3 * b.p)) (-1) 1 ∧ (b.L (4 * b.p)).r = 0 ∧ (b.L (4 * b.p)).q ≤ -1
+def Green28R40.label : Green28R34.Letter → ℤ × ℤ :=
+fun z => (z.q, z.r)
+def Green28R40.Small : {t : Green28R34.Row} → Green28R40.Book t → Prop :=
+fun {t} b =>
+  ∀ (i j n d : ℕ),
+    Green28R40.label (b.L i) ≠ (0, 0) →
+      Green28R40.label (b.L j) ≠ (0, 0) →
+        Green28R40.label (b.L n) ≠ (0, 0) →
+          Green28R40.label (b.L d) ≠ (0, 0) →
+            Green28R40.label (b.L i) ≠ Green28R40.label (b.L j) →
+              Green28R40.label (b.L i) ≠ Green28R40.label (b.L n) →
+                Green28R40.label (b.L j) ≠ Green28R40.label (b.L n) →
+                  Green28R40.label (b.L d) = Green28R40.label (b.L i) ∨
+                    Green28R40.label (b.L d) = Green28R40.label (b.L j) ∨
+                      Green28R40.label (b.L d) = Green28R40.label (b.L n)
+structure Green28R40.Input : ℝ → Green28.Poly → Green28.Poly → Type
+number of parameters: 3
+constructor:
+Green28R40.Input.mk : {a : ℝ} →
+  {A B : Green28.Poly} →
+    (t : Green28R34.Row) →
+      (b : Green28R40.Book t) →
+        0 < a →
+          a < 1 →
+            Green28R34.Cubic t a →
+              Green28R34.Independent3 a →
+                (∀ (x : ℝ), 0 < x ^ 2 + (↑t.k + a) * x + (↑t.m + ↑t.k * a + a ^ 2)) →
+                  t.l < 0 →
+                    0 ≤ t.m →
+                      1 ≤ t.m + t.k →
+                        (∀ (i : ℕ),
+                            Polynomial.coeff A (i + Polynomial.natTrailingDegree A) = Green28R34.WeightA a (b.L i)) →
+                          (∀ (i : ℕ),
+                              Polynomial.coeff B (i + Polynomial.natTrailingDegree B) = Green28R34.WeightB a (b.L i)) →
+                            Green28R40.HalfStop b →
+                              Green28R40.Small b →
+                                (∃ i, ¬Green28R38.digit (b.L i).q) →
+                                  (Green28R29.strictValues B).card = 3 →
+                                    (minpoly ℤ a).natDegree = 3 → Green28R40.Input a A B
+fields:
+t : Green28R34.Row
+b : Green28R40.Book self.t
+pos : 0 < a
+lt : a < 1
+rel : Green28R34.Cubic self.t a
+ind : Green28R34.Independent3 a
+nonreal : ∀ (x : ℝ), 0 < x ^ 2 + (↑self.t.k + a) * x + (↑self.t.m + ↑self.t.k * a + a ^ 2)
+neg : self.t.l < 0
+low : 0 ≤ self.t.m
+bound : 1 ≤ self.t.m + self.t.k
+left : ∀ (i : ℕ), Polynomial.coeff A (i + Polynomial.natTrailingDegree A) = Green28R34.WeightA a (self.b.L i)
+right : ∀ (i : ℕ), Polynomial.coeff B (i + Polynomial.natTrailingDegree B) = Green28R34.WeightB a (self.b.L i)
+stop : Green28R40.HalfStop self.b
+small : Green28R40.Small self.b
+out : ∃ i, ¬Green28R38.digit (self.b.L i).q
+count : (Green28R29.strictValues B).card = 3
+degree : (minpoly ℤ a).natDegree = 3
+structure Green28R40.Shape : {a : ℝ} → {A B : Green28.Poly} → Green28R40.Input a A B → Type
+number of parameters: 4
+constructor:
+Green28R40.Shape.mk : {a : ℝ} →
+  {A B : Green28.Poly} →
+    {u : Green28R40.Input a A B} →
+      (s : ℕ) →
+        2 * u.b.p < s →
+          (∀ i < s, Green28R38.digit (u.b.L i).r) →
+            (u.b.L (2 * u.b.p)).r = 1 →
+              ¬Green28R38.digit (u.b.L s).r →
+                (∀ (i : ℕ),
+                    Green28R40.label (u.b.L i) = (0, 0) ∨
+                      Green28R40.label (u.b.L i) = (1, 0) ∨
+                        Green28R40.label (u.b.L i) = Green28R40.label (u.b.L (2 * u.b.p)) ∨
+                          Green28R40.label (u.b.L i) = Green28R40.label (u.b.L s)) →
+                  ¬Green28R38.digit (u.b.L (2 * u.b.p)).q ∨ ¬Green28R38.digit (u.b.L s).q → Green28R40.Shape u
+fields:
+s : ℕ
+later : 2 * u.b.p < self.s
+before : ∀ i < self.s, Green28R38.digit (u.b.L i).r
+second : (u.b.L (2 * u.b.p)).r = 1
+exceptional : ¬Green28R38.digit (u.b.L self.s).r
+palette : ∀ (i : ℕ),
+  Green28R40.label (u.b.L i) = (0, 0) ∨
+    Green28R40.label (u.b.L i) = (1, 0) ∨
+      Green28R40.label (u.b.L i) = Green28R40.label (u.b.L (2 * u.b.p)) ∨
+        Green28R40.label (u.b.L i) = Green28R40.label (u.b.L self.s)
+linear : ¬Green28R38.digit (u.b.L (2 * u.b.p)).q ∨ ¬Green28R38.digit (u.b.L self.s).q
+def Green28R40.QuadraticBit : ℝ → ℝ → Prop :=
+fun a x => ∃ w q r, Green28R38.digit r ∧ x = ↑w - a * ↑q + a ^ 2 * ↑r
+def Green28R40.Affine : ℝ → ℝ → Prop :=
+fun a x => ∃ d w q, d ≠ 0 ∧ ↑d * x = ↑w - a * ↑q
+Green28R21.factor_integral {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (bits : Green28.Binary (A * B)) (i : ℕ) : IsIntegral ℤ (Polynomial.coeff A i)
+'Green28R21.factor_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R21.rational_min_degree {u : ℝ} (hu : IsIntegral ℤ u) : (minpoly ℚ u).natDegree = (minpoly ℤ u).natDegree
+'Green28R21.rational_min_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R32.two_of_le {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A)
+  (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) (bad : ¬Green28.Binary A)
+  (upper : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan A) ≤ 2) :
+  FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan A) = 2
+'Green28R32.two_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R32.affine_spectrum {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (dim : FiniteDimensional.finrank ℚ ↥(Green28R30.coeffSpan A) = 2) :
+  FiniteDimensional ℚ ↥(Green28R30.coeffField A) ∧
+    Green28R30.coeffField A = Green28R30.coeffField B ∧
+      Green28R30.coeffSpan B = Green28R30.asSpace (Green28R30.coeffField A) ∧
+        3 ≤ FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) ∧
+          FiniteDimensional.finrank ℚ ↥(Green28R30.coeffField A) ≤ (Green28R29.strictValues B).card
+'Green28R32.affine_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R34.transmit {U J E D : Green28R34.ZP} {r s : ℕ} (u : Polynomial.coeff U 0 = 1) (eq : U * J = E * D)
+  (e : Green28R34.Low E r) (d : Green28R34.Low D s) :
+  Green28R34.Low J (r + s) ∧ Polynomial.coeff J (r + s) = Polynomial.coeff E r * Polynomial.coeff D s
+'Green28R34.transmit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R34.productEntries {t : Green28R34.Row} {a : ℝ} {A B : Green28.Poly} (rel : Green28R34.Cubic t a)
+  (ind : Green28R34.Independent3 a) (bits : Green28.Binary (A * B)) {L : ℕ → Green28R34.Letter}
+  (la : ∀ (i : ℕ), Polynomial.coeff A i = Green28R34.WeightA a (L i))
+  (lb : ∀ (i : ℕ), Polynomial.coeff B i = Green28R34.WeightB a (L i)) {U V P Q R D' T' : Green28R34.ZP}
+  (u : ∀ (i : ℕ), Polynomial.coeff U i = (L i).u) (v : ∀ (i : ℕ), Polynomial.coeff V i = (L i).v)
+  (w : ∀ (i : ℕ), Polynomial.coeff P i = (L i).w) (q : ∀ (i : ℕ), Polynomial.coeff Q i = (L i).q)
+  (r : ∀ (i : ℕ), Polynomial.coeff R i = (L i).r) (d : ∀ (i : ℕ), Polynomial.coeff D' i = Green28R34.D t (L i))
+  (e : ∀ (i : ℕ), Polynomial.coeff T' i = Green28R34.T t (L i)) : U * Q = V * D' ∧ U * R = V * T'
+'Green28R34.productEntries' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R34.readings {b : Green28R34.System34} {p n : ℕ} {W : Green28R34.ZP} (t : Green28R34.Low b.T p)
+  (tp : Polynomial.coeff b.T p = 1) (h : Green28R34.State b W n) :
+  Polynomial.coeff (b.Q - W * b.D) n = Polynomial.coeff (b.V - W * b.U) n ∧
+    Green28R34.Low (b.R - W * b.T) (n + p) ∧
+      Polynomial.coeff (b.R - W * b.T) (n + p) = Polynomial.coeff (b.V - W * b.U) n
+'Green28R34.readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R34.advance {b : Green28R34.System34} {p n : ℕ} {cs : List ℤ} (h : Green28R34.State b (Green28R34.mask p cs) n)
+  (hn : n = (cs.length + 1) * p) (z : ℤ) (hz : z = Polynomial.coeff (b.V - Green28R34.mask p cs * b.U) n) :
+  Green28R34.State b (Green28R34.mask p (cs ++ [z])) (n + 1)
+'Green28R34.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R34.dot_read {W : Green28R34.ZP} {p r : ℕ} {f : Green28R34.Letter → ℤ} {L : ℕ → Green28R34.Letter}
+  (coef : ∀ (i : ℕ), Polynomial.coeff W i = f (L i)) (hr : r < p) (j : ℕ) (cs : List ℤ) :
+  Polynomial.coeff (Green28R34.mask p cs * W) (r + j * p) = Green28R34.dot f cs (Green28R34.history L p r j)
+'Green28R34.dot_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R39.binary_cubic {a : ℝ} {m k l : ℤ} {A B : Green28.Poly} (pos : 0 < a) (lt : a < 1)
+  (rel : a ^ 3 + ↑k * a ^ 2 + ↑m * a + ↑l = 0) (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (left : ∀ (j : ℕ), Green28R34.LeftSet a (Polynomial.coeff A j))
+  (right : ∀ (j : ℕ), Green28R38.LinearBit a (Polynomial.coeff B j)) : Green28.Binary A ∧ Green28.Binary B
+'Green28R39.binary_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R39.nonreal_weight {a : ℝ} {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (left : ∀ (j : ℕ), Green28R34.LeftSet a (Polynomial.coeff A j)) (bad : ¬(Green28.Binary A ∧ Green28.Binary B)) :
+  ∃ σ, (σ (IntermediateField.AdjoinSimple.gen ℚ a)).im ≠ 0
+'Green28R39.nonreal_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R39.independent_of_nonreal {a : ℝ} {σ : ↥ℚ⟮a⟯ →+* ℂ} (ne : (σ (IntermediateField.AdjoinSimple.gen ℚ a)).im ≠ 0) :
+  Green28R34.Independent3 a
+'Green28R39.independent_of_nonreal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R39.quotient_positive {a : ℝ} {σ : ↥ℚ⟮a⟯ →+* ℂ} {m k l : ℤ} (rel : a ^ 3 + ↑k * a ^ 2 + ↑m * a + ↑l = 0)
+  (ne : (σ (IntermediateField.AdjoinSimple.gen ℚ a)).im ≠ 0) (x : ℝ) : 0 < x ^ 2 + (↑k + a) * x + (↑m + ↑k * a + a ^ 2)
+'Green28R39.quotient_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R39.band_of_positive {a : ℝ} {m k l : ℤ} (pos : 0 < a) (lt : a < 1) (rel : a ^ 3 + ↑k * a ^ 2 + ↑m * a + ↑l = 0)
+  (h : ∀ (x : ℝ), 0 < x ^ 2 + (↑k + a) * x + (↑m + ↑k * a + a ^ 2)) :
+  0 ≤ m ∧ 1 ≤ m + k ∧ l < 0 ∧ 0 < 1 + k + m + l ∧ ↑k - a < 1 + (↑m + a ^ 2)
+'Green28R39.band_of_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.single_field {a : ℝ} {A : Green28.Poly} (left : ∀ (i : ℕ), Green28R34.LeftSet a (Polynomial.coeff A i))
+  (used : ∃ i, Polynomial.coeff A i = a) : Green28R30.coeffField A = ℚ⟮a⟯
+'Green28R40.single_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.cubic_of_three {a : ℝ} {A B : Green28.Poly} (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (left : ∀ (j : ℕ), Green28R34.LeftSet a (Polynomial.coeff A j)) (few : (Green28R29.strictValues B).card ≤ 3)
+  (bad : ¬(Green28.Binary A ∧ Green28.Binary B)) :
+  (Green28R29.strictValues B).card = 3 ∧ (minpoly ℤ a).natDegree = 3 ∧ ∃ k m l, a ^ 3 + ↑k * a ^ 2 + ↑m * a + ↑l = 0
+'Green28R40.cubic_of_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.Rep.of_bit {a x : ℝ} (bit : x = 0 ∨ x = 1) : Green28R40.Rep a x
+'Green28R40.Rep.of_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.Rep.add {a x y : ℝ} (s : Green28R40.Rep a x) (t : Green28R40.Rep a y) : Green28R40.Rep a (x + y)
+'Green28R40.Rep.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.Rep.sub {a x y : ℝ} (s : Green28R40.Rep a x) (t : Green28R40.Rep a y) : Green28R40.Rep a (x - y)
+'Green28R40.Rep.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.Rep.sum.{u_1} {a : ℝ} {ι : Type u_1} (S : Finset ι) (f : ι → ℝ) (e : ∀ i ∈ S, Green28R40.Rep a (f i)) :
+  Green28R40.Rep a (∑ i ∈ S, f i)
+'Green28R40.Rep.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.Rep.scale {a x y : ℝ} {k m l : ℤ} (rel : a ^ 3 + ↑k * a ^ 2 + ↑m * a + ↑l = 0)
+  (left : Green28R34.LeftSet a x) (t : Green28R40.Rep a y) : Green28R40.Rep a (x * y)
+'Green28R40.Rep.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.normalized_rep {a : ℝ} {A B : Green28.Poly} {k m l : ℤ} (rel : a ^ 3 + ↑k * a ^ 2 + ↑m * a + ↑l = 0)
+  (a0 : Polynomial.coeff A 0 = 1) (bits : Green28.Binary (A * B))
+  (left : ∀ (j : ℕ), Green28R34.LeftSet a (Polynomial.coeff A j)) (n : ℕ) : Green28R40.Rep a (Polynomial.coeff B n)
+'Green28R40.normalized_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.automatic_rep {a : ℝ} {A B : Green28.Poly} {k m l : ℤ} (rel : a ^ 3 + ↑k * a ^ 2 + ↑m * a + ↑l = 0)
+  (ma : Polynomial.Monic A) (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B)
+  (bits : Green28.Binary (A * B)) (left : ∀ (j : ℕ), Green28R34.LeftSet a (Polynomial.coeff A j)) (n : ℕ) :
+  Green28R40.Rep a (Polynomial.coeff B n)
+'Green28R40.automatic_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.unit_rule {a : ℝ} {z : Green28R34.Letter} (pos : 0 < a) (lt : a < 1) (ind : Green28R34.Independent3 a)
+  (h : Green28R40.Legal z) (lo : 0 ≤ Green28R34.WeightB a z)
+  (hi : Green28R34.WeightA a z + Green28R34.WeightB a z ≤ 1) : Green28R40.Rule z
+'Green28R40.unit_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.coordinate_unique {a : ℝ} (ind : Green28R34.Independent3 a) {y z : Green28R34.Letter}
+  (eq : Green28R34.WeightB a y = Green28R34.WeightB a z) : y.q = z.q ∧ y.r = z.r ∧ y.w = z.w
+'Green28R40.coordinate_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.real_ends {A B : Green28.Poly} (a0 : Polynomial.coeff A 0 = 1) (b0 : Polynomial.coeff B 0 = 1)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) {i : ℕ} (hi : 0 < i) :
+  Polynomial.coeff A i + Polynomial.coeff B i ≤ 1
+'Green28R40.real_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.pick_symbol {a x y : ℝ} (hx : Green28R34.LeftSet a x) (hy : Green28R40.Rep a y) :
+  ∃ z, Green28R40.Legal z ∧ x = Green28R34.WeightA a z ∧ y = Green28R34.WeightB a z
+'Green28R40.pick_symbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.pick_symbols {a : ℝ} {A B : Green28.Poly} (a0 : Polynomial.coeff A 0 = 1) (b0 : Polynomial.coeff B 0 = 1)
+  (left : ∀ (i : ℕ), Green28R34.LeftSet a (Polynomial.coeff A i))
+  (right : ∀ (i : ℕ), Green28R40.Rep a (Polynomial.coeff B i)) :
+  ∃ L,
+    L 0 = Green28R34.origin ∧
+      (∀ (i : ℕ), Green28R40.Legal (L i)) ∧
+        (∀ (i : ℕ), Polynomial.coeff A i = Green28R34.WeightA a (L i)) ∧
+          (∀ (i : ℕ), Polynomial.coeff B i = Green28R34.WeightB a (L i)) ∧ ∃ N, ∀ i ≥ N, L i = Green28R34.zeroL
+'Green28R40.pick_symbols' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.extract_book {a : ℝ} {A B : Green28.Poly} {t : Green28R34.Row} (pos : 0 < a) (lt : a < 1)
+  (rel : Green28R34.Cubic t a) (ind : Green28R34.Independent3 a) (a0 : Polynomial.coeff A 0 = 1)
+  (b0 : Polynomial.coeff B 0 = 1) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (left : ∀ (i : ℕ), Green28R34.LeftSet a (Polynomial.coeff A i)) (use : ∃ i, Polynomial.coeff A i = a) :
+  ∃ tr,
+    (∀ (i : ℕ), Polynomial.coeff A i = Green28R34.WeightA a (tr.L i)) ∧
+      ∀ (i : ℕ), Polynomial.coeff B i = Green28R34.WeightB a (tr.L i)
+'Green28R40.extract_book' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.Book.observe {t : Green28R34.Row} (b : Green28R40.Book t) {r j : ℕ} (hr : r < b.p) (cs : List ℤ)
+  (s : Green28R34.State b.b (Green28R34.mask b.p cs) (r + j * b.p)) :
+  let h := Green28R34.history b.L b.p r j;
+  let z := b.L (r + j * b.p);
+  let d := Polynomial.coeff (b.b.V - Green28R34.mask b.p cs * b.b.U) (r + j * b.p);
+  d = Green28R34.delta cs h z ∧
+    Green28R40.Now t cs h z d ∧ (b.L (r + j * b.p + b.p)).r = d + Green28R34.dot (Green28R34.T t) cs (z :: h)
+'Green28R40.Book.observe' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.Book.past {t : Green28R34.Row} (b : Green28R40.Book t) {r j : ℕ} (hr : r < b.p) (pos : 0 < r) (cs : List ℤ)
+  (s : Green28R34.State b.b (Green28R34.mask b.p cs) (r + j * b.p)) :
+  Green28R40.Past t cs (Green28R34.history b.L b.p r j)
+'Green28R40.Book.past' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.hist_length {t : Green28R34.Row} (b : Green28R40.Book t) (r j : ℕ) :
+  (Green28R34.history b.L b.p r j).length = j
+'Green28R40.hist_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.Book.interval {t : Green28R34.Row} (b : Green28R40.Book t) (rb : Green28R40.RBits b) {cs : List ℤ}
+  (s : Green28R34.State b.b (Green28R34.mask b.p cs) (cs.length * b.p + 1)) (g : Green28R40.Gap t cs) :
+  Green28R34.State b.b (Green28R34.mask b.p cs) ((cs.length + 1) * b.p)
+'Green28R40.Book.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.Book.probe {t : Green28R34.Row} (b : Green28R40.Book t) {cs : List ℤ}
+  (s : Green28R34.State b.b (Green28R34.mask b.p cs) ((cs.length + 1) * b.p)) :
+  let j := cs.length + 1;
+  let h := Green28R34.history b.L b.p 0 j;
+  let z := b.L (j * b.p);
+  let d := Green28R34.delta cs h z;
+  Green28R40.Now t cs h z d ∧
+    (b.L ((j + 1) * b.p)).r = d + Green28R34.dot (Green28R34.T t) cs (z :: h) ∧
+      Green28R34.State b.b (Green28R34.mask b.p (cs ++ [d])) ((cs ++ [d]).length * b.p + 1)
+'Green28R40.Book.probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.Book.begin_read {t : Green28R34.Row} (b : Green28R40.Book t) :
+  Green28R34.State b.b (Green28R34.mask b.p [1]) (b.p + 1)
+'Green28R40.Book.begin_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.trap {z d : ℤ} (bit : Green28R38.digit z) (twice : Green28R38.digit (2 * d + z)) : d = 0
+'Green28R40.trap' depends on axioms: [propext, Quot.sound]
+Green28R40.gap_one (t : Green28R34.Row) : Green28R40.Gap t [1]
+'Green28R40.gap_one' depends on axioms: [propext, Quot.sound]
+Green28R40.gap_two {t : Green28R34.Row} {v : ℤ} (e : Green28R38.digit (1 + 2 * v + t.k)) : Green28R40.Gap t [1, v]
+'Green28R40.gap_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.gap_three {t : Green28R34.Row} (mh : t.m = 2 ∨ t.m = 3) (kh : t.k = -1 ∨ t.k = 0) :
+  Green28R40.Gap t [1, 0, 1]
+'Green28R40.gap_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.gap_four {t : Green28R34.Row} (mh : t.m = 2) (kh : t.k = -1) : Green28R40.Gap t [1, 0, 1, 0]
+'Green28R40.gap_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.gap_four_three {t : Green28R34.Row} (mh : t.m = 3) (kh : t.k = -1) : Green28R40.Gap t [1, 0, 1, 0]
+'Green28R40.gap_four_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.halfStop {t : Green28R34.Row} {a : ℝ} {A B : Green28.Poly} (b : Green28R40.Book t)
+  (rel : Green28R34.Cubic t a) (neg : t.l < 0) (pos : 0 < a) (lt : a < 1)
+  (la : ∀ (i : ℕ), Polynomial.coeff A i = Green28R34.WeightA a (b.L i))
+  (lb : ∀ (i : ℕ), Polynomial.coeff B i = Green28R34.WeightB a (b.L i)) (a0 : Polynomial.coeff A 0 = 1)
+  (b0 : Polynomial.coeff B 0 = 1) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B)) :
+  Green28R40.HalfStop b
+'Green28R40.halfStop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.Book.third {t : Green28R34.Row} (b : Green28R40.Book t) (rb : Green28R40.RBits b) : Green28R40.Third b
+'Green28R40.Book.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.split_numbers {t : Green28R34.Row} {x y q r f : ℤ} (bd : Green28R40.Band t) (bx : Green28R38.digit x)
+  (by' : Green28R38.digit y) (br : Green28R38.digit r) (bf : Green28R38.digit f) (rr : r = 1 + 2 * x + t.k)
+  (qq : q = y + 1 - t.m + x) (ff : f = y + q + t.k * r + x * (1 + x + t.k)) :
+  x = 0 ∧
+    (r = 1 ∧ q = 0 ∨
+      y = 1 ∧
+        (t.m = 2 ∧ t.k = -1 ∧ q = 0 ∧ r = 0 ∨ t.m = 3 ∧ t.k = -1 ∧ q = -1 ∧ r = 0 ∨ t.m = 3 ∧ t.k = 0 ∧ q = -1 ∧ r = 1))
+'Green28R40.split_numbers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.Third.split {t : Green28R34.Row} {b : Green28R40.Book t} (p : Green28R40.Third b) (bd : Green28R40.Band t)
+  (rb : Green28R40.RBits b) :
+  Green28R40.Pair b ∨
+    Green28R40.At (b.L (2 * b.p)) 1 1 ∧
+      (b.L (3 * b.p)).v = 1 ∧
+        Green28R40.Remaining t (b.L (3 * b.p)) ∧ Green28R34.State b.b (Green28R34.mask b.p [1, 0, 1]) (3 * b.p + 1)
+'Green28R40.Third.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.Book.fifth {t : Green28R34.Row} (b : Green28R40.Book t) (rb : Green28R40.RBits b)
+  (stop : Green28R40.HalfStop b) (s : Green28R40.Third b) (k : t.k = -1) (m : t.m = 2 ∨ t.m = 3)
+  (q2 : (b.L (2 * b.p)).q = 1) (r3 : (b.L (3 * b.p)).r = 0) (q3 : (b.L (3 * b.p)).q = 2 - t.m)
+  (q4 : (b.L (4 * b.p)).q = 1) (r4 : (b.L (4 * b.p)).r = 3 - t.m)
+  (st : Green28R34.State b.b (Green28R34.mask b.p [1, 0, 1, 0]) (4 * b.p + 1)) : False
+'Green28R40.Book.fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.Book.binary_rows {t : Green28R34.Row} (b : Green28R40.Book t) (bd : Green28R40.Band t)
+  (rb : Green28R40.RBits b) (stop : Green28R40.HalfStop b) : Green28R40.Pair b ∨ Green28R40.Four b
+'Green28R40.Book.binary_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.strict_of_label {a : ℝ} {B : Green28.Poly} (ind : Green28R34.Independent3 a) {z : Green28R34.Letter}
+  (nonzero : Green28R40.label z ≠ (0, 0)) {j : ℕ} (eq : Polynomial.coeff B j = Green28R34.WeightB a z)
+  (lo : 0 ≤ Polynomial.coeff B j) (up : Polynomial.coeff B j ≤ 1) : Green28R34.WeightB a z ∈ Green28R29.strictValues B
+'Green28R40.strict_of_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.small_of_three {a : ℝ} {B : Green28.Poly} {t : Green28R34.Row} (ind : Green28R34.Independent3 a)
+  (b : Green28R40.Book t) (few : (Green28R29.strictValues B).card ≤ 3)
+  (src : ∀ (i : ℕ), Polynomial.coeff B (i + Polynomial.natTrailingDegree B) = Green28R34.WeightB a (b.L i))
+  (lo : Green28.Nonneg B) (up : ∀ (i : ℕ), Polynomial.coeff B i ≤ 1) : Green28R40.Small b
+'Green28R40.small_of_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.prepare {a : ℝ} {A B : Green28.Poly} (pos : 0 < a) (lt : a < 1) (ma : Polynomial.Monic A)
+  (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (left : ∀ (j : ℕ), Green28R34.LeftSet a (Polynomial.coeff A j)) (few : (Green28R29.strictValues B).card ≤ 3)
+  (bad : ¬(Green28.Binary A ∧ Green28.Binary B)) : Nonempty (Green28R40.Input a A B)
+'Green28R40.prepare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.Book.two_quadratics {t : Green28R34.Row} (b : Green28R40.Book t) (bd : Green28R40.Band t)
+  (rb : Green28R40.RBits b) (stop : Green28R40.HalfStop b) :
+  Green28R40.At (b.L (2 * b.p)) 1 1 ∧ (Green28R40.At (b.L (3 * b.p)) 0 1 ∨ Green28R40.At (b.L (3 * b.p)) (-1) 1)
+'Green28R40.Book.two_quadratics' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.Pair.bits {t : Green28R34.Row} {b : Green28R40.Book t} (p : Green28R40.Pair b) (sm : Green28R40.Small b)
+  (i : ℕ) : Green28R38.digit (b.L i).q
+'Green28R40.Pair.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.Four.impossible {t : Green28R34.Row} {b : Green28R40.Book t} (p : Green28R40.Four b)
+  (sm : Green28R40.Small b) : False
+'Green28R40.Four.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.Book.wide {t : Green28R34.Row} (b : Green28R40.Book t) (bd : Green28R40.Band t)
+  (stop : Green28R40.HalfStop b) (sm : Green28R40.Small b) (bad : ∃ i, ¬Green28R38.digit (b.L i).q) :
+  ∃ i, ¬Green28R38.digit (b.L i).r
+'Green28R40.Book.wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.Book.second {t : Green28R34.Row} (b : Green28R40.Book t) :
+  Green28R34.Low b.b.R (2 * b.p) ∧ (b.L (2 * b.p)).r = 1
+'Green28R40.Book.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.Input.shape {a : ℝ} {A B : Green28.Poly} (u : Green28R40.Input a A B) : Nonempty (Green28R40.Shape u)
+'Green28R40.Input.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.quadratic_escape {a : ℝ} {A B : Green28.Poly} (pos : 0 < a) (lt : a < 1) (ma : Polynomial.Monic A)
+  (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (left : ∀ (j : ℕ), Green28R34.LeftSet a (Polynomial.coeff A j)) (few : (Green28R29.strictValues B).card ≤ 3)
+  (bad : ¬(Green28.Binary A ∧ Green28.Binary B)) :
+  ∃ u g, ¬Green28R40.QuadraticBit a (Polynomial.coeff B (g.s + Polynomial.natTrailingDegree B))
+'Green28R40.quadratic_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.binary_quadratic_bit {a : ℝ} {A B : Green28.Poly} (pos : 0 < a) (lt : a < 1) (ma : Polynomial.Monic A)
+  (mb : Polynomial.Monic B) (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (left : ∀ (j : ℕ), Green28R34.LeftSet a (Polynomial.coeff A j)) (few : (Green28R29.strictValues B).card ≤ 3)
+  (right : ∀ (j : ℕ), Green28R40.QuadraticBit a (Polynomial.coeff B j)) : Green28.Binary A ∧ Green28.Binary B
+'Green28R40.binary_quadratic_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.affine_of_zero {a : ℝ} (z : Green28R34.Letter) (r : z.r = 0) : Green28R40.Affine a (Green28R34.WeightB a z)
+'Green28R40.affine_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.affine_iff {a : ℝ} (ind : Green28R34.Independent3 a) (z : Green28R34.Letter) :
+  Green28R40.Affine a (Green28R34.WeightB a z) ↔ z.r = 0
+'Green28R40.affine_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Green28R40.binary_single_outside {a : ℝ} {A B : Green28.Poly} {k m l : ℤ} (pos : 0 < a) (lt : a < 1)
+  (rel : a ^ 3 + ↑k * a ^ 2 + ↑m * a + ↑l = 0) (ma : Polynomial.Monic A) (mb : Polynomial.Monic B)
+  (ha : Green28.Nonneg A) (hb : Green28.Nonneg B) (bits : Green28.Binary (A * B))
+  (left : ∀ (j : ℕ), Green28R34.LeftSet a (Polynomial.coeff A j))
+  (one :
+    ∀ (i j : ℕ),
+      ¬Green28R40.Affine a (Polynomial.coeff B i) →
+        ¬Green28R40.Affine a (Polynomial.coeff B j) → Polynomial.coeff B i = Polynomial.coeff B j) :
+  Green28.Binary A ∧ Green28.Binary B
+'Green28R40.binary_single_outside' depends on axioms: [propext, Classical.choice, Quot.sound]

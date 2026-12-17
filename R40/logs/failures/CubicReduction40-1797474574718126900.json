@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 21.313,
+  "key": "8ca368c299428bcf143dd724744dbe4e989deb39bae5629e52e31048e2857797",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    45268344832,
+    40387719168
+  ],
+  "memory_before": [
+    68304142336,
+    45143101440,
+    40304992256
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    45143064576,
+    40304992256
+  ],
+  "module": "CubicReduction40",
+  "output": "5051cc123fa9a7ae29bfde007454a56fe19469bc0e941bf4665193b7ec5e81d0",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 321622016,
+  "source": "ba087db3adb3aa3ae97c93050efd51eeaa810defe3bda0e6ef44b900724ea74c"
+}

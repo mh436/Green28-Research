@@ -1,0 +1,14 @@
+<R40>\lean\Finish40.lean:65:53: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a ≥ 1
+where
+ a := ↑b.p
+<R40>\lean\Finish40.lean:72:67: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≤ 0
+  d ≥ 0
+  c ≥ 1
+where
+ c := ↑b.p
+ d := (b.L (4 * b.p)).q
+ f := (b.L (3 * b.p)).w

@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 22.109,
+  "key": "eb4957cb753028fe49e046ef6b714ad0eace4b5457e117bbe55e272d1b3ce7a1",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    44448444416,
+    38589853696
+  ],
+  "memory_before": [
+    68304142336,
+    44454526976,
+    38967754752
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    44427067392,
+    38853959680
+  ],
+  "module": "Book40",
+  "output": "67f2da033fde956870c54a8b1cebd6e812830c0bf6f14ecf9a0d2ba2210366be",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 326324224,
+  "source": "79e5414975d832e34d6cb80b683b931ef66ce346194867805b5c3e9ba1212529"
+}

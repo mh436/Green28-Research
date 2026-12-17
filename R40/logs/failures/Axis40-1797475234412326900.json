@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 25.031,
+  "key": "55ee9539703b470375e21a2b45b1359dfe6c197fe080dea3e3ff631b6cb6ff6d",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    44596310016,
+    38998487040
+  ],
+  "memory_before": [
+    68304142336,
+    44317736960,
+    39041175552
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    44441370624,
+    39269695488
+  ],
+  "module": "Axis40",
+  "output": "37236b4fd84c76ebf34361635e2a7d27b0522bbba4ceca8f6c4027c1f38e9b31",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 317063168,
+  "source": "074e3c9a8d5b39dfcfb9e7f654ba4bda872629624e1548466b7090cf3e77ed19"
+}

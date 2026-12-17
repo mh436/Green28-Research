@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 25.984,
+  "key": "13110e7590894d451983a717c1077fc51d0124d3e2342e89190f48d05c78859a",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    43459035136,
+    37694152704
+  ],
+  "memory_before": [
+    68304142336,
+    43294687232,
+    37785972736
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    43294642176,
+    37785972736
+  ],
+  "module": "Shape40",
+  "output": "fce2f24b035677ecf8eb4555e4f48fd6408fc0be862478b2485d377ede4c3186",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 309161984,
+  "source": "c2fbb18c531db4f6bf0961ac23f2d9faf359054eccb035ef99f05c6f8aa8dde4"
+}

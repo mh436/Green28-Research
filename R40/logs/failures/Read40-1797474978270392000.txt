@@ -1,0 +1,4 @@
+<R40>\lean\Read40.lean:35:7: warning: unused variable `hp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R40>\lean\Read40.lean:75:8: warning: unused variable `r`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

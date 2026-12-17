@@ -1,0 +1,1 @@
+<R40>\lean\Book40.lean:89:43: error: unknown identifier 'c.bits'

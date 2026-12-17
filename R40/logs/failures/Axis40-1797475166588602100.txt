@@ -1,0 +1,16 @@
+<R40>\lean\Axis40.lean:25:37: error: application type mismatch
+  interval b rb (begin_read b)
+argument
+  begin_read b
+has type
+  State b.b (mask b.p [1]) (b.p + 1) : Prop
+but is expected to have type
+  State b.b (mask b.p [1]) ([1].length * b.p + 1) : Prop
+<R40>\lean\Axis40.lean:33:4: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  2*c + d ≤ -2
+  a ≥ 1
+where
+ a := ↑b.p
+ c := (b.L (2 * b.p)).v
+ d := t.k

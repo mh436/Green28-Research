@@ -1,0 +1,8 @@
+<R40>\.build\negative\Rejected40.lean:8:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ b ≤ 2
+  a ≥ 1
+  -1 ≤ 2*a - b ≤ 0
+where
+ a := d
+ b := z

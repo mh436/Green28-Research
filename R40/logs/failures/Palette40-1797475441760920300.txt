@@ -1,0 +1,1 @@
+<R40>\lean\Palette40.lean:52:4: error: simp made no progress
