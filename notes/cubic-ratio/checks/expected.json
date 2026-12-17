@@ -1,0 +1,23 @@
+{
+  "before_real_row_checks": 4,
+  "chain_slot_tests": 4080,
+  "endpoint_needs_shift": 120,
+  "excluded_by_real_row": 2,
+  "excluded_by_swapped_row": 2,
+  "five_reads_possible": 3,
+  "gap_orientation_raw": 323,
+  "glued_negative_controls": 5,
+  "long_end_next_interval": 4,
+  "long_negative_words": 20,
+  "new_primitive_first": 99,
+  "new_primitive_second": 148,
+  "new_ratio_hits_unreduced": 999,
+  "overlap_boundary_control": 1,
+  "overlap_words": 39366,
+  "ratios_tested": 44850,
+  "separated_prefix_controls": 9,
+  "short_raw_slot_tests": 8160,
+  "short_words": 1024,
+  "two_ends_polynomial_tests": 72,
+  "two_ends_raw_index_pairs": 34680
+}

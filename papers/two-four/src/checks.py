@@ -97,3 +97,39 @@ for e in (0,1):
     kk=2*v+e
     eq(4*(a**2+v*a+m-(v*v+v*e)),4*m+2*kk*a+3*a*a-kk*kk+((1-a)**2 if e else a*a))
 print("PASS  three-part corollary for both parities of the cubic coefficient")
+
+# Appendix A. Directly divide the two norm series before simplifying the two reads.
+def norm_reads(n,p,t,s):
+    N=2*p
+    def prod(l,r):
+        return [sum(l[j]*r[i-j] for j in range(i+1)) for i in range(N+1)]
+    def divide(l,r):
+        g=[]
+        for i in range(N+1):
+            g.append(l[i]-sum(r[j]*g[i-j] for j in range(1,i+1)))
+        return g
+    def mulpow(v,m):
+        ans=[1]+[0]*N
+        for i in range(m): ans=prod(ans,v)
+        return ans
+    def norm(u,v):
+        y=[0]*(N+1)
+        for j,c in enumerate([1,t,s]+[j+1 for j in range(3,n+1)]):
+            h=prod(mulpow(u,n-j),mulpow(v,j))
+            y=[l+c*r for l,r in zip(y,h)]
+        return y
+    u=[int(i%3==0 and i!=p) for i in range(N+1)]
+    u2=[a if i<=p else 1-a for i,a in enumerate(u)]
+    v=[int(i==p or i==N) for i in range(N+1)]
+    v2=[int(i==p+1) for i in range(N+1)]
+    w=[int(i in (0,p,N) or i%5==2) for i in range(N+1)]
+    den=norm(u,v)
+    diff=divide(prod(w,[l-r for l,r in zip(den,norm(u2,v2))]),den)
+    read=divide(prod(w,mulpow(u,n-1)),den)
+    du=[l-r for l,r in zip(u,u2)]
+    dv=[l-r for l,r in zip(v,v2)]
+    assert diff[p]==t
+    assert diff[N]==n*prod(du,read)[N]+t*prod(dv,read)[N]+s
+for n,p,t,s in product(range(3,7),range(1,7),(-1,0,1,2),(-2,1)):
+    norm_reads(n,p,t,s)
+print("PASS  Appendix A, 192 signed norm expansions before saturation")

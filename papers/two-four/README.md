@@ -2,9 +2,15 @@
 
 **[论文全文 · Read the paper](paper.pdf)** · [LaTeX 源码 · Source](src/) · [Lean 定理 · Theorem](../../R42/lean/Uniform42.lean#L70) · [项目首页 · Project](../../README.md)
 
-Green28 Research · 17 December 2026 · Research draft 2
+Green28 Research · 17 December 2026 · Research draft 3
 
 If two independent dice with finite integer supports have a uniform sum, must both dice be fair? This paper proves the implication when one die has at most two distinct positive probabilities and the other at most four. Every attainable sum then has a unique representation. The proof places no prior bound on the number of representations.
+
+**第三稿新增附录 A。** 去掉第二枚骰子的概率种数限制后，若第一枚恰有两种正概率，且其比值 $a$（小除以大）的代数次数为三，则和均匀要求 $a^3+a=1$。这是一条必要条件。恰好三个点数取小概率时，两种排列仍待解决。详见[配套研究笔记](../../notes/cubic-ratio/)。
+
+**New in draft 3.** Appendix A proves a necessary condition with an unrestricted second die. If the first die uses exactly two positive probabilities whose ratio $a$ has degree three, a uniform sum forces $a^3+a=1$. The [companion notes](../../notes/cubic-ratio/) examine the locations of the smaller-probability labels. Theorem 1.1 is unchanged.
+
+[上一稿 · Draft 2 (PDF)](https://github.com/mh436/Green28-Research/blob/263569c024f71568ddacd480aabfa6864c5a6495/papers/two-four/paper.pdf)
 
 ## 中文导读
 
@@ -50,10 +56,11 @@ If two independent dice with finite integer supports have a uniform sum, must bo
 | 3–7 | 三次域中的整数坐标、二次型与核心矛盾 · Integer coordinates, the norm and the central contradiction |
 | 7–14 | 为什么只剩三次域，为什么一定出现位置 $j$ · Proofs of the two reductions |
 | 14–16 | 推论、适用范围、Lean 声明与文献 · Extensions, scope, formal statements and references |
-| 17–18 | 中文摘要与导读 · Chinese abstract and guide |
+| 17–18 | 附录 A，三次比值的必要条件 · Appendix A, a necessary condition on cubic ratios |
+| 19–20 | 中文摘要与导读 · Chinese abstract and guide |
 
-Lean 4.12.0 已验证[多项式主定理](../../R42/lean/Uniform42.lean#L70)。概率解释、一般投影引理和第 8 节的推广采用书面证明。本文由 AI 辅助完成，尚未经过独立同行评审，不主张原创优先权。
+Lean 4.12.0 已验证[多项式主定理](../../R42/lean/Uniform42.lean#L70)。概率解释、一般投影引理、第 8 节的推广和附录 A 采用书面证明。本文由 AI 辅助完成，尚未经过独立同行评审，不主张原创优先权。
 
-Lean 4.12.0 checks the polynomial theorem. The probability translation, the projection lemma for general parameters and the extensions in Section 8 are written arguments. This AI-assisted draft has not undergone independent peer review and makes no priority claim.
+Lean 4.12.0 checks the polynomial theorem. The probability translation, the projection lemma for general parameters, the extensions in Section 8 and Appendix A are written arguments. This AI-assisted draft has not undergone independent peer review and makes no priority claim.
 
 [证明基线 · r42](https://github.com/mh436/Green28-Research/tree/4ace019b75ff6ce06cdffac30e1b3c347ebf8947) · [公理审计 · Axiom log](../../R42/logs/audit.txt) · [复现 · Reproduction](../../R42/REPRODUCE.md) · [许可与署名 · Attribution](../../LICENSE.md)

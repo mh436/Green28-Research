@@ -1,0 +1,132 @@
+\clearpage
+\appendix
+\renewcommand{\running}{Beyond four probability values}
+\section{Cubic ratios with no bound on the second die}\label{beyond}
+What can be recovered from the first die alone? Suppose it takes two
+distinct positive probabilities, with ratio $a$ of the smaller to the
+larger. After the normalization in \sref{setting} we have
+\[
+ C=(U+aV)B,\qquad 0<a<1,\qquad V\ne0.
+\]
+Here $U,V$ are disjoint binary masks, $U_0=U_d=1$, $d=\deg U$,
+$0<\min\supp V\le\deg V<d$, $B$ is monic and nonnegative with $B_0=1$,
+and $C$ is binary. We put no bound on $\wt(B)$. The argument below is a
+written supplement to the paper. It uses neither of the two reductions in the proof of the main theorem.
+
+\begin{proposition}[The cubic ratio]\label{ratio}
+Under these assumptions, if $[\Q(a):\Q]=3$, then $a^3+a=1$.
+In particular the ratio is fixed, regardless of the number of labels
+carrying either probability.
+\end{proposition}
+
+We prove a slightly more general coefficient test. By the first part of
+\sref{degree}, $a$ is an algebraic integer and $\Q(a)$ has a nonreal
+embedding. Those arguments require no size bound on $B$. Write the
+minimal polynomial of $a$ as
+\[
+   f(Y)=Y^n-\tau Y^{n-1}+\sigma Y^{n-2}+\cdots,\qquad n\ge3 .
+\]
+Put $Z_i=1$ when $B_i=1$ and $Z_i=0$ otherwise. Write $p=\min\supp V$
+and $q=d-\deg V$. We will orient the labels so that $p<q$ and show
+\begin{equation}\label{two-coefficients}
+        \tau\in\bit,\qquad \sigma+\tau(VZ)_{2p}\in\bit .
+\end{equation}
+
+\subsection{Two different uses of reflection}
+Write $\mathcal R_m F=X^m F(X^{-1})$. If an integer polynomial $J$
+divides a binary polynomial $C$ in $\Z[X]$, replacing $J$ by its
+reflection preserves the sum and sum of squares of the coefficients.
+Indeed the product with the Laurent reciprocal is unchanged. The new
+coefficients $c$ are integers with $\sum c(c-1)=0$, so each is a bit.
+
+Factor $U=GI,\ V=GJ$ using the monic greatest common divisor $G$.
+It has integer coefficients and $G_0=1$, since $G_0=-1$ would force
+a positive real root of $U$. Reflect $G$ alone in $U,V,U+V,C$.
+All four results are binary. In particular the new masks are disjoint
+and the new factor $\widehat A=(\mathcal R_{\deg G}G)(I+aJ)$ still
+gives a binary product with the original nonnegative $B$.
+
+Put $m=\deg I$ and $\widetilde U=G\mathcal R_m I$,
+$\widetilde V=G\mathcal R_m J$. Thus
+$\widetilde U+a\widetilde V=\mathcal R_d\widehat A$ and
+$\ord\widetilde V=q$. For every $i$ with $0<B_i<1$ we have
+\begin{equation}\label{three-zeros}
+   (UZ)_i=(\widetilde U Z)_i=(\widetilde V Z)_i=0 .
+\end{equation}
+The first equality follows from $A_0B_i>0$. For the others, a nonzero
+term at $j$ of either reflected mask with $Z_{i-j}=1$ would have $j>0$.
+In row $d+i-j$ of $\widehat A B$, the unit pair $(d,i-j)$ would occur
+beside the positive pair $(d-j,i)$.
+
+\clearpage
+\subsection{Reading the first two multiples of the initial position}
+Division by the constant term gives $B_i\in\bit$ for $i<p$ and
+$B_p=1-a$. Thus \eqref{three-zeros} rules out $q=p$. Reflecting both
+original factors if necessary, take $p<q$ and use the construction above
+in this orientation. From $B=(C/U)(1+aV/U)^{-1}$ we obtain
+\[
+ B_{2p}=a^2+c_1a+c_0,\qquad c_0,c_1\in\Z .
+\]
+The coefficient of $a^2$ is one because $V_p=U_0=C_0=1$. Since
+$n\ge3$, this is neither zero nor one. Hence $C_p=C_{2p}=1$ and we
+can use \eqref{three-zeros} at both indices.
+
+Define $\mathcal N(L,H)=\prod_\alpha(L+\alpha H)$, over the conjugates
+of $a$. Each $I+\alpha J$ divides $C$ by conjugating
+$C=G(I+aJ)B$, since $B$ has coefficients in $\Z[a]$. They are pairwise
+coprime because $I,J$ are coprime. Their product is monic and integral,
+so it divides $C$ in $\Z[X]$. This time reflect that product alone.
+The resulting polynomial
+\[
+ C'=C\,\frac{\mathcal N(\widetilde U,\widetilde V)}
+                 {\mathcal N(U,V)}
+\]
+is binary. This step uses no sign assumption on the factors of $C'$.
+
+Below $p$, the first difference between $U$ and $\widetilde U$ would
+produce a difference of magnitude $n$ between the two binary products.
+At $p$ both masks vanish by \eqref{three-zeros}. Thus
+$\Delta=U-\widetilde U$ starts strictly after $p$ if nonzero.
+Comparing row $p$ now gives $1-C'_p=\tau$.
+
+Let $L=C U^{n-1}/\mathcal N(U,V)$, as a formal series. Its coefficients
+below $p$ agree with $Z$ and $L_p=1-\tau$, since $(C/U)_p=B_p+a=1$.
+To see exactly which terms enter the second comparison, set
+$\mathcal D=\mathcal N(U,V)-\mathcal N(\widetilde U,\widetilde V)$.
+Modulo $X^{2p+1}$ we have
+\[
+ \frac{\mathcal D}{U^{n-1}}\equiv
+     n\Delta+\tau(V-\widetilde V)+\sigma V^2/U .
+\]
+The binomial expansion has no other terms at this order, since
+$\ord\widetilde V>p$ and $U-\widetilde U$ vanishes through degree $p$.
+Using $C-C'=L\mathcal D/U^{n-1}$ gives
+\begin{align*}
+ 1-C'_{2p}
+ &= n(\Delta L)_{2p}
+       +\tau\big((V-\widetilde V)L\big)_{2p}+\sigma\\
+ &= \tau(VZ)_{2p}+\sigma .
+\end{align*}
+In the last line, $[X^{2p}]V^2 L/U=1$. The $\Delta$ term reads
+only $Z$ and vanishes by \eqref{three-zeros}.
+The $\widetilde V$ term vanishes for the same reason, and the correction
+from $V_p L_p$ is $\tau(1-\tau)=0$. This proves \eqref{two-coefficients}.
+
+\begin{proof}[Proof of \propref{ratio}]
+In degree three write $f(Y)=Y^3-\tau Y^2+\sigma Y-h$.
+The other two roots form a nonreal conjugate pair, so $h>0$ and
+$f(1)>0$. Integrality gives $\sigma\ge h+\tau$.
+But \eqref{two-coefficients} gives $\sigma\le1$. Thus $\tau=0$ and
+$\sigma=h=1$.
+\end{proof}
+
+\noindent
+For example, $Y^3+2Y-1$ has no rational root and has a root in $(0,1)$.
+Its trace is zero, but $\sigma=2$ violates \eqref{two-coefficients}.
+A die with two probabilities in this ratio cannot give a uniform sum
+with any independent finite integer-valued partner.
+The root of $Y^3+Y-1$ in $(0,1)$ is approximately $0.682328$.
+The test leaves its feasibility undecided.
+The \href{https://github.com/mh436/Green28-Research/tree/main/notes/cubic-ratio}{companion notes}
+examine the additional restrictions imposed by the positions of the
+smaller probability.

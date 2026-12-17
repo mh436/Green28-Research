@@ -35,7 +35,7 @@
 如果两枚骰子都公平，每一对点数出现的概率就相同。最小的和只能由两边最小的点数相加得到。因此，只要另一个和有两种拼法，它的概率就至少是最小和的两倍。难点在于倒过来的推理。尚未证明两枚骰子公平时，不同配对的概率可以不同，几项小概率相加，表面上完全可能抵得上一项大概率。
 
 \zhhead{这次向前走了多远}
-在相同的概率种数限制下，文献 \cite{four} 的定理还要求每个和最多有三种表示。本文去掉了这条限制。因此，如果一般猜想的某个反例中有一枚骰子只用了两种正概率，另一枚就至少要用五种。两枚各有三种的情形仍超出本文主定理的范围。各项结果的假设见\hyperref[compare]{第 \ref*{compare} 节对照表}。
+在相同的概率种数限制下，文献 \cite{four} 的定理还要求每个和最多有三种表示。本文去掉了这条限制。因此，如果一般猜想的某个反例中有一枚骰子只用了两种正概率，另一枚就至少要用五种。各项假设见\hyperref[compare]{第 \ref*{compare} 节对照表}。
 
 \clearpage
 \zhline{中文摘要与导读\qquad 2 / 2}
@@ -55,5 +55,8 @@
 为什么会矛盾？在\hyperref[norm]{引理 \ref*{norm}} 中，把一个辅助因子反读并取复共轭，所得乘积的每个非零系数都对应一个长度至少为一的向量。若刚构造的多项式是二值的，这些向量的长度之和就等于它们相加后的长度，而且每个向量长度都为一。它们只能完全相同，因子首尾位置的约束却排除了这种可能。
 
 \zhhead{如何核查}
-想先看核心证明，可从\hyperref[finish]{第 \ref*{finish} 节} 读起。想核查 $j$ 为什么一定出现，见\hyperref[prefix]{第 \ref*{prefix} 节} 和\hyperref[deviation]{第 \ref*{deviation} 节}。Lean 已验证\hyperref[poly]{定理 \ref*{poly}} 的多项式形式。概率解释、三个给定数的子集和推广与无挠交换群推论采用书面证明。\hyperref[verification]{第 \ref*{verification} 节} 可直接打开对应的源码和审计记录。
+想先看核心证明，可从\hyperref[finish]{第 \ref*{finish} 节} 读起。想核查 $j$ 为什么一定出现，见\hyperref[prefix]{第 \ref*{prefix} 节} 和\hyperref[deviation]{第 \ref*{deviation} 节}。Lean 已验证\hyperref[poly]{定理 \ref*{poly}} 的多项式形式。\hyperref[verification]{第 \ref*{verification} 节} 列出源码和审计记录。概率解释、推广与附录均为书面证明。
+
+\zhhead{去掉第二枚骰子的限制会怎样？}
+\hyperref[beyond]{附录 \ref*{beyond}} 证明，若第一枚恰有两种正概率，较小者与较大者的比值 $a$ 是三次代数数，那么和均匀必使 $a^3+a=1$。这个必要条件允许第二枚骰子有任意多种概率。该比值能否真正出现，仍未解决。
 \endgroup

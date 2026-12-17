@@ -17,7 +17,7 @@ def main():
         cmd.error(f"Install {args.engine} or choose --engine xelatex.")
     files = ["paper.tex", "intro.tex", "setting.tex", "projection.tex", "main-proof.tex",
              "degree.tex", "prefix.tex", "deviation.tex", "extensions.tex",
-             "verification.tex", "references.tex", "chinese.tex", "shift.pdf"]
+             "verification.tex", "references.tex", "beyond.tex", "chinese.tex", "shift.pdf"]
     with tempfile.TemporaryDirectory(prefix="typeset-", dir=here) as tmp:
         temp = Path(tmp)
         for name in files:
