@@ -1,0 +1,5 @@
+# Scope and relation to earlier work
+
+The comparison is with this project's previous results. R21 supplied the general totally real number field obstruction. R34 supplied the cubic coordinates and the lifting of a real product. R38 proved the integral inner product inequality and the coefficient criterion for $a^3+a^2=1$. R39 uses all three. The proof for $m\ge1$ uses two different binary squares. Positivity of the quadratic quotient puts every remaining nonreal cubic into the tested band or one of the two edge cases.
+
+The [public problem page](https://aixiv.online/problems/unfair-0-1-polynomial-conjecture) and the [cubic work noted during the review](https://hexagonmath.org/pdf/2612.01146v1) are relevant comparison points. The present report makes no claim of priority for algebraic coordinates, the correlation argument or the resulting theorem. The mathematical scope here is limited to one nonbinary value in the first factor and a binary linear coordinate in the second. No implication for unrestricted cofactor coordinates follows from the signed examples.

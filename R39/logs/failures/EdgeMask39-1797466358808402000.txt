@@ -1,0 +1,42 @@
+<R39>\lean\EdgeMask39.lean:50:9: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  coeff R (p + 0 + (p + 0))
+case intro
+U V W Q R : ZP
+a : ℝ
+pos : 0 < a
+lt : a < 1
+hi : 2 - a < 1 + a ^ 2
+u0 : coeff U 0 = 1
+v0 : coeff V 0 = 0
+w0 : coeff W 0 = 1
+q0 : coeff Q 0 = 0
+bu : BitsZ U
+bv : BitsZ V
+ex : ∃ i, coeff V i ≠ 0
+bq : BitsZ Q
+box :
+  ∀ (i : ℕ),
+    0 ≤ ↑(coeff W i) - a * ↑(coeff Q i) + a ^ 2 * ↑(coeff R i) ∧
+      ↑(coeff W i) - a * ↑(coeff Q i) + a ^ 2 * ↑(coeff R i) ≤ 1
+uq : U * Q = V * W
+ur : U * R = V * (Q + R + R)
+cap : ∀ (i : ℕ), coeff (U * W) i + 2 * coeff (V * R) i ≤ 1
+p : ℕ := Nat.find ex
+nz : coeff V p ≠ 0
+quiet : Low V p
+vp : coeff V p = 1
+lq : Low Q (p + 0)
+q : coeff Q (p + 0) = 1
+D : ZP := W - Q - Q
+d0 : coeff D 0 = 1
+eq : D * R = Q * Q
+hit : coeff R (p + 0 + (p + 0)) = 1
+np : ∀ (i : ℕ), coeff D i * coeff R i ≤ 0
+zero : ∀ (i : ℕ), coeff D i * coeff R i = 0
+spec : ∀ (i : ℕ), 0 ≤ coeff W i ∧ (coeff R i < 0 → coeff W i = 2)
+u : NN U
+v : NN V
+w : NN W
+r : NN R
+cell : 1 * coeff R (p + p) ≤ coeff (V * R) (p + (p + p))
+⊢ False

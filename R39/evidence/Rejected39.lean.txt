@@ -1,0 +1,7 @@
+import Correlation39
+
+-- Deliberately invalid implication at k=2.  A coordinate with weight
+-- 1-a has w=q=1, r=0 and d=-1 even though d*r=0.
+example : ∀ w q r d : ℤ, w=1 → q=1 → r=0 → d=w-2*q → d*r=0 → d=0 ∨ d=1 := by
+  intro w q r d hw hq hr hd h
+  omega

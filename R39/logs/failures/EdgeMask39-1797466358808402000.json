@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 14.266,
+  "key": "75ff3b0b86ef5c2c4a731ffaa9e146f090383d883f7754b92901523ac09419d2",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    45829984256,
+    40649633792
+  ],
+  "memory_before": [
+    68304142336,
+    45827895296,
+    40661127168
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    45827911680,
+    40661127168
+  ],
+  "module": "EdgeMask39",
+  "output": "d12bb072053028e896e9c4366349d520eaa7c358a48c7c2083a4438e2a726a89",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 230768640,
+  "source": "2b645f0a98500ab665c43414bf1c04e48ee987d933c464500d0db372f1eeac34"
+}

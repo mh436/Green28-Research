@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 26.516,
+  "key": "508781dbafa515fc19121f76563317e985fc3d75773608257ee6d931c2a24cf1",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    45779226624,
+    40562778112
+  ],
+  "memory_before": [
+    68304142336,
+    45800116224,
+    40638894080
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    45800132608,
+    40638894080
+  ],
+  "module": "Embedding39",
+  "output": "cceb0fe3b8e5b58a0f73f955b84705fe33830500800224a1a7f8482a0c0c4d05",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 316174336,
+  "source": "29aef65aa08b91cd5c3e7be018d2a0faad34ca0554f0074bf961d0efe1f9ac32"
+}
