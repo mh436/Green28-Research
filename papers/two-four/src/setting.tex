@@ -1,0 +1,94 @@
+\section{What a counterexample would look like}\label{setting}
+Suppose that the monic assertion of \thmref{poly} fails and write $C=AB$.
+For a polynomial $P$, write $P_i=[X^i]P$, with missing and negative
+coefficients read as zero. A \emph{row} at $n$ is the sum $\sum_{i+j=n}A_i B_j$.
+We say a row is saturated when specified nonnegative contributions already
+total one. All remaining contributions to that row must vanish.
+
+Pairing each coefficient with the leading term of the opposite factor gives
+$0\le A_i,B_i\le1$. Cancel the lowest powers of $X$ separately. The new
+constant coefficients multiply to one and hence both equal one. In particular
+\begin{equation}\label{endpoints}
+ A_i+B_i\le1\quad(i>0).
+\end{equation}
+If one factor were binary, division by that monic integral polynomial would
+give integral coefficients in the other, hence binary coefficients. Both
+factors therefore have a value in $(0,1)$. The bound $\wt(A)\le2$ gives
+\begin{equation}\label{A}
+ A=U+aV,\qquad 0<a<1,\qquad p=\min\supp V>0.
+\end{equation}
+Here $U,V$ are binary and have disjoint supports. We call such indicator
+polynomials \emph{masks}. With $d=\deg A$, we have $U_0=U_d=1$,
+$V_p=1$ and $\deg V<d$.
+
+\begin{proposition}[Degree reduction]\label{degreeprop}
+In a counterexample as above, $a$ is a cubic algebraic integer with a pair
+of nonreal conjugates. The polynomial $B$ has exactly three distinct
+coefficients in $(0,1)$.
+\end{proposition}
+
+We prove this in \sref{degree}. For now write the minimal polynomial as
+\[
+ \F(Y)=Y^3+kY^2+mY-L,\qquad N=\F(1)=1+k+m-L.
+\]
+Its quotient by $Y-a$ is the strictly positive quadratic
+$Y^2+(k+a)Y+m+ka+a^2$. The signs at $0,1$ of $\F$, the value of this
+quadratic at $-a$, and its discriminant give
+\begin{equation}\label{cubicbounds}
+ L,N\ge1,\qquad m\ge0,\qquad k+m\ge L,\qquad
+ 4m+2ka+3a^2-k^2>0 .
+\end{equation}
+Here $m+a^2>0$ implies $m\ge0$ by integrality.
+
+\subsection{Three integer coordinates}
+Since $A_0=1$, division at the constant term shows by induction that every
+coefficient of $B$ lies in $\Z[a]$. The monic cubic relation and independence
+of $1,a,a^2$ give unique integer polynomials $M,Q,R$ with
+\[
+ B=M-aQ+a^2 R.
+\]
+No sign constraint on these integer polynomials is understood. Expanding
+at an indeterminate $Y$ gives the exact identity
+\begin{equation}\label{lift}
+ (U+YV)(M-YQ+Y^2R)=C+\F(Y)VR .
+\end{equation}
+Indeed, after subtracting the right side, the remaining polynomial in $Y$
+has degree at most two and vanishes at $a$ in every coefficient of $X$.
+Thus
+\begin{align}
+ C&=UM+LVR, & UQ&=V\mathcal D, & UR&=V\mathcal T, \label{rows}\\
+ \mathcal D&=M-mR, & \mathcal T&=Q+kR, & D&=\mathcal D-kQ . \label{coords}
+\end{align}
+Define $G=U-kV$. The last two identities in \eqref{rows} imply
+\begin{equation}\label{square}
+ VD=GQ,\qquad GR=VQ,\qquad DR=Q^2.
+\end{equation}
+For the last identity multiply the first by $R$ and cancel $V$.
+As $\mathcal D_0=U_0=1$, the first terms of $Q,R$ are $X^p,X^{2p}$
+respectively. In particular $B_p=1-a$ and $B_{2p}=w-qa+a^2$
+for some integers $w,q$.
+
+A nonzero pair $(Q_i,R_i)$ determines a value in $(0,1)$. Indeed it
+cannot represent a rational value, and two possible values with that pair
+would differ by an integer. Conversely, equal coefficients have equal triples.
+Consequently there are exactly three nonzero pairs.
+
+\begin{proposition}[Forced deviation]\label{devprop}
+There are disjoint masks $Z,H,J,I$ and integers $w,q,e,f$ such that
+\begin{equation}\label{labels}
+ B=Z+hH+tJ+zI,\qquad
+ h=1-a,\quad t=w-qa+a^2,\quad z=e-fa+2a^2 .
+\end{equation}
+The masks $H,J,I$ first occur at $p,2p,s$ respectively, with $s>2p$.
+There is an index $j$ such that
+\begin{align}
+ &p<j<3p,\quad j\ne2p,\quad V_j=H_j=I_{p+j}=1, \label{dev}\\
+ &V_i=U_{i-p},\quad H_i=Z_{i-p}
+        \qquad(p<i<\min(j,2p)). \label{copy}
+\end{align}
+\end{proposition}
+
+Sections~\ref{prefix} and~\ref{deviation} prove this proposition.
+We use $I_{p+j}=1$ but need no equality between $s$ and $p+j$.
+Only the short interval in \eqref{copy} will be used to move pairs
+of labels between rows.

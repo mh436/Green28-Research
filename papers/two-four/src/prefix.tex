@@ -1,0 +1,166 @@
+\section{The quadratic coordinate cannot be binary}\label{prefix}
+We now prove the first part of \propref{devprop}. Keep \eqref{rows} and
+the three distinct nonzero pairs obtained in \sref{setting}. So far we
+know only two of them, namely $(1,0)$ and $(q,1)$. We show that the third
+pair must have second coordinate outside $\bit$.
+
+\subsection{An integral correlation inequality}
+For any integral Laurent polynomial $W$ put
+$\mathcal E(W)=\sum_i W_i(W_i-1)$. It is nonnegative even when $W$
+has negative coefficients.
+
+\begin{lemma}\label{defect}
+If $D,Q,R\in\Z[X]$ satisfy $DR=Q^2$, then for every integer $v$,
+\begin{equation}\label{defecteq}
+ \sum_i\left[
+ (D_i-2vQ_i+v^2 R_i)R_i+
+ (Q_i-vR_i)(Q_i-vR_i-1)\right]\ge0 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+It suffices to take $v=0$, since $(D-2vQ+v^2R)R=(Q-vR)^2$.
+The case $D=0$ is immediate. Otherwise split as in \lemref{split}
+and put $W=fh^*+sg^*$. Direct multiplication gives
+\[
+ WW^*=2QQ^*+DR^*+RD^*,\qquad W(1)=2Q(1).
+\]
+Hence $\mathcal E(W)=2\mathcal E(Q)+2\sum_i D_iR_i\ge0$.
+\end{proof}
+
+\subsection{Reading a coefficient and its delayed effect}
+The challenge in using rows $p,2p,3p,\ldots$ is that the supports
+can have arbitrary entries between them. We give the interval checks
+explicitly. If a polynomial $W$ agrees initially with the formal series $V/U$ and
+$E=V-UW$ vanishes below $n$, set $\delta=E_n$.
+Since
+\[
+ U(Q-W\mathcal D)=E \mathcal D,\qquad U(R-W\mathcal T)=E \mathcal T ,
+\]
+the first terms of $\mathcal D$ and $\mathcal T$ give
+\begin{equation}\label{delay}
+ Q_n=(W\mathcal D)_n+\delta,\qquad R_n=(W\mathcal T)_n,\qquad
+ R_{n+p}=(W\mathcal T)_{n+p}+\delta .
+\end{equation}
+In particular the delayed formula is valid without knowing $E$ between
+$n$ and $n+p$. Appending $\delta X^n$ to $W$ makes the new error zero
+through $n$.
+
+Assume for the rest of this section that $R$ is binary.
+We use lower-case $w_i,q_i,r_i$ for the entries of $M,Q,R$ in a
+specified progression of step $p$. The constraint
+$0\le w_i-aq_i+a^2r_i\le1$ gives
+\begin{center}
+\begin{tabular}{c*{5}{c}}
+\toprule
+$(q_i,r_i)$ & $(0,0)$ & $(1,0)$ & $(1,1)$ or $(2,1)$
+ & $(-1,0)$ & $(-1,1)$\\
+\midrule
+$w_i$ & $0$ or $1$ & $1$ & $1$ & $0$ & $\le0$\\
+\bottomrule
+\end{tabular}
+\end{center}
+In the first column, $w_i=1$ is impossible at a positive position of $V$,
+by \eqref{endpoints}.
+
+\subsection{The first two intervals}
+Put $z_0=X^p$. Start with $W=z_0$. If the first discrepancy after $p$
+is $n=p+d'$ with $0<d'<p$, write $w_i=M_{ip+d'}$ and similarly for
+$q_i,r_i$. We have $q_0=r_0=0$ and $w_0\in\bit$. By \eqref{delay},
+$r_2=2\delta+w_0$. A bit cannot differ from another bit by a nonzero
+even integer. Thus no such discrepancy exists.
+
+On the multiples of $p$ use instead $w_i=M_{ip}$ and likewise for $q_i,r_i$.
+With $x=V_{2p}$ the correction at $2p$ equals $x$, since $U_p=0$.
+Hence
+\begin{equation}\label{axis2}
+ r_2=1,\qquad q_2=1+x,\qquad w_2=1,\qquad r_3=1+2x+k.
+\end{equation}
+Use $W=z_0+xz_0^2$ on the next interval. At a first discrepancy
+$n=2p+d'$ return temporarily to the progression $ip+d'$.
+Then $r_1=0$, $q_1=w_0$ and
+\[
+ r_3=2\delta+w_1+(k+2x)w_0 .
+\]
+If $w_0=0$, $w_1$ is a bit. If $w_0=1$, then $w_1=1$ and the part
+after $2\delta$ is the bit $1+k+2x$ from \eqref{axis2}. Again there is
+no discrepancy.
+
+Back on multiples of $p$ put $y=V_{3p}$. Since $U_p=U_{2p}=0$, the
+correction at $3p$ is $y$. We obtain
+\begin{equation}\label{axis3}
+ q_3=y+1-m+x,\qquad r_4=y+q_3+kr_3+x(q_2+k).
+\end{equation}
+Only four bits $x,y,r_3,r_4$ remain. Substituting
+\[
+ k=r_3-1-2x,\qquad
+ m=2y+1+x+kr_3+x(1+x+k)-r_4
+\]
+and retaining $m\ge0$ and $m+k\ge1$ gives the following five rows.
+For example $x=1$ implies $m+k=2y-2-r_4$ for either value of $r_3$, so $x=0$ throughout.
+\begin{center}
+\begin{tabular}{cccccccl}
+\toprule
+Case & $k$ & $m$ & $y$ & $q_3$ & $r_3$ & $r_4$ & Test\\
+\midrule
+1 & $0$ & $1$ & $0$ & $0$ & $1$ & $0$ & Correlation\\
+2 & $0$ & $2$ & $1$ & $0$ & $1$ & $1$ & Correlation\\
+3 & $0$ & $3$ & $1$ & $-1$ & $1$ & $0$ & Fourth pair\\
+4 & $-1$ & $2$ & $1$ & $0$ & $0$ & $1$ & Row $5p$\\
+5 & $-1$ & $3$ & $1$ & $-1$ & $0$ & $0$ & Row $6p$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+In cases 1 and 2 the three pairs $(1,0),(1,1),(0,1)$ exhaust all
+strict values. Hence $Q$ is binary. For $(1,1)$ we have $D_i=1-m$,
+and for $(0,1)$ we have $D_i=-m$ since the corresponding weight is
+$a^2$. Thus $\sum_iD_iR_i<0$, contradicting \lemref{defect} at $v=0$.
+This argument uses only the three available pairs.
+
+\subsection{The two later intervals}
+The remaining cases have $W=z_0+z_0^3$ after row $3p$.
+For a first discrepancy at $3p+d'$, use the progression $ip+d'$ again.
+We have $r_2=w_0$, $q_2=w_1$ and
+\begin{equation}\label{gap3}
+ r_4=2\delta+w_2+(2-m)w_0+k(w_1+kw_0).
+\end{equation}
+If $w_0=0$, then $w_1,w_2$ are bits with $w_2\ge w_1$.
+Since $k\in\{-1,0\}$ the part after $2\delta$ is a bit.
+If $w_0=1$, then $w_1=w_2=1$ and this part equals $3-m$,
+also a bit. Thus the interval agrees.
+
+On the multiples of $p$ let $\delta_4$ be the correction at $4p$.
+In case 3, $w_3\le0$ and $q_4=\delta_4+w_3-3+1\le-1$,
+as $\delta_4\le1$. Since $r_4=0$, we have a fourth nonzero pair.
+In cases 4 and 5, $q_3=2-m$ and $w_3=0$. For $m=2$ the latter
+uses $V_{3p}=1$, and for $m=3$ it follows from $(-1,0)$.
+Now \eqref{delay} gives
+\[
+ q_4=\delta_4+1,\qquad r_5=2\delta_4+m-2.
+\]
+Hence $\delta_4=0$ and $q_4=w_4=1$.
+
+The prefix $W$ is unchanged. At a first discrepancy at $4p+d'$,
+the earlier positions of $ip+d'$ give
+$r_3=w_1-w_0$ and $q_3=w_2+(1-m)w_0$. Formula \eqref{delay} yields
+\[
+ r_5-2\delta=
+ \begin{cases}
+ w_3-w_2+w_1 & (m=2),\\
+ w_3-w_2+2w_0 & (m=3).
+ \end{cases}
+\]
+If $w_0=0$, then $w_1\le w_2$ are bits. When $w_2=0$, $w_3$ is a bit,
+and when $w_2=1$, $w_3=1$. If $w_0=1$, then $w_1=w_2=1$, $r_3=0$,
+and $w_3$ is a bit for $m=2$ and zero for $m=3$. Thus the right side
+is always a bit and the last interval agrees.
+
+Finally on the multiples of $p$ the correction at $5p$ is $v=V_{5p}$,
+since $U_{4p}=U_{2p}=0$. We obtain
+\[
+ q_5=v+2-mr_4-m,\qquad r_6=v+q_5-r_5+q_3 .
+\]
+For $m=3$ this gives $r_6=2v-3<0$. For $m=2$ we have
+$r_6=2v-2$, so $v=1$ and $(q_5,r_5)=(-1,0)$.
+But then $A_{5p}=B_{5p}=a$ whereas $2a=L+a^2(1-a)>1$.
+This contradicts \eqref{endpoints} and rules out binary $R$.

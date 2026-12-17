@@ -1,0 +1,126 @@
+\section{Three rows force a contradiction}\label{finish}
+We now prove \thmref{poly} using Propositions~\ref{degreeprop}
+and~\ref{devprop}. The letter $j$ always denotes the index in \eqref{dev}.
+In the notation of \eqref{labels},
+\begin{equation}\label{masks}
+ M=Z+H+wJ+eI,\qquad Q=H+qJ+fI,\qquad R=J+2I .
+\end{equation}
+The candidate for the projection in \lemref{norm} is
+\begin{equation}\label{testP}
+ P=M-Q+R=D+(k-1)Q+(m+1)R.
+\end{equation}
+Substituting $Y=1$ in \eqref{lift} gives
+\begin{equation}\label{evaluate}
+ (U+V)P=C+NVR .
+\end{equation}
+We must show both that $P$ is binary and that $4(m+1)>(k-1)^2$.
+
+\subsection{Two rows with exact counts}
+At $j$, the endpoint terms are $A_j B_0=a$ and $A_0 B_j=h=1-a$.
+Thus
+\begin{equation}\label{saturation}
+ A_i B_{j-i}=0 \qquad(0<i<j).
+\end{equation}
+This controls a second row, $p+j$, even though there is no bound on
+how many labels either die has.
+
+\begin{lemma}\label{counts}
+The convolutions $VH$, $VR$ and $UR$ have the following coefficients.
+\[
+\begin{array}{@{\quad}c@{\qquad}c@{\qquad}c@{\qquad}c@{\quad}}
+\toprule
+ n&(VH)_n&(VR)_n&(UR)_n\\
+\midrule
+ 2p&1&0&1\\
+ p+j&2&0&2\\
+\bottomrule
+\end{array}
+\]
+In both rows the term $U_0R_n$ accounts for all of $(UR)_n$.
+\end{lemma}
+\begin{proof}
+The first line follows from the first positions of $V,H,R$.
+For $(VH)_{p+j}$ the pairs $(p,j)$ and $(j,p)$ both occur.
+Suppose $V_iH_\ell=1$ for $i+\ell=p+j$ and $p<i<j$.
+If $i<2p$, then $U_{i-p}=1$ by \eqref{copy}. The pair $(i-p,\ell)$
+contradicts \eqref{saturation}. If $i\ge2p$, then
+$p<\ell<\min(j,2p)$, since $j<3p$. Thus $Z_{\ell-p}=1$ and
+$(i,\ell-p)$ gives the same contradiction.
+
+For a contribution to $(VR)_{p+j}$ we need
+$p\le i\le j-p<2p$, since $R$ starts at $2p$. At $i=p$ the term
+is zero because $H_j=1$ implies $R_j=0$. At any larger possible $i$,
+shift to $i-p$ as above and use \eqref{saturation}.
+Thus $(VR)_{p+j}=0$. As $R=J+2I$ is nonnegative, both $(VJ)_{p+j}$
+and $(VI)_{p+j}$ vanish. Equation \eqref{rows} now gives
+$(UR)_{p+j}=(VH)_{p+j}=2$, already supplied by $I_{p+j}=1$.
+\end{proof}
+
+\begin{center}
+\includegraphics[width=.98\linewidth]{shift.pdf}\par
+\smallskip
+\begin{minipage}{.96\linewidth}\small
+\textbf{Figure 1.} A possible interior pair in row $p+j$ would create
+a forbidden interior pair in row $j$. In each panel the upper pair has $i+\ell=p+j$.
+Shifting the indicated index by $-p$ preserves positivity by \eqref{copy}.
+\end{minipage}
+\end{center}
+
+There is no pair of two unit coefficients in either row of \lemref{counts},
+since each row already has a positive contribution from $VH$. Define
+\[
+ (u,v)=\big((UH)_{2p},(VZ)_{2p}\big),\qquad
+ (b,c)=\big((UH)_{p+j},(VZ)_{p+j}\big).
+\]
+The remaining contribution from $UJ$ or $UI$ is the single endpoint term.
+Hence the two rows give the equalities
+\begin{equation}\label{tz}
+ t=1-uh-va-ah,\qquad z=1-bh-ca-2ah .
+\end{equation}
+We have $uv=bc=0$ since $h+a=1$. Expanding \eqref{tz} yields
+\begin{equation}\label{integerfour}
+ w=1-u,\quad q=1-u+v,\qquad e=1-b,\quad f=2-b+c .
+\end{equation}
+
+\subsection{A third row controls the discriminant}
+Put $n=2p+j$ and write
+\[
+ \rho=(VR)_n,\qquad x=(UJ)_n,\qquad y=(UI)_n,\qquad K=\max(u,b).
+\]
+The term $V_pI_{p+j}=1$ shows $(VI)_n\ge1$ and $\rho\ge2$.
+By $C=UM+LVR$ and \eqref{integerfour},
+\begin{equation}\label{lower}
+ L\rho-1\le(u-1)x+(b-1)y.
+\end{equation}
+The left side is positive, so $K\ge2$. Positivity of $t,z$ in
+\eqref{tz} forces $2h<1$, or $a>1/2$. Consequently $v\le1$ and
+$c=0$, since $1-a-2ah=h(1-2a)<0$. It follows immediately that
+\begin{equation}\label{binaryP}
+ P=Z+(1-v)J+I
+\end{equation}
+is binary. At row $n$ of \eqref{evaluate}, $(VI)_n\ge1$ accounts
+for at least one unit on the left. Therefore
+\[
+ (1-v)x+y\le N\rho.
+\]
+Since $uv=0$ and $v$ is a bit, $u-1\le(1-v)(K-1)$.
+Combining with \eqref{lower} gives
+\[
+ L\rho-1\le(K-1)N\rho,\qquad L\le(K-1)N.
+\]
+The second inequality uses integrality and $\rho\ge2$.
+
+The two inequalities $t,z>0$ give $K<1/h-a$.
+Using $N=1+k+m-L$ and $\F(a)=0$ to eliminate $m$ gives
+\[
+ a\left(\frac{N}{h}-1-k-a\right)=L
+       \le (K-1)N < \frac{Na^2}{h}.
+\]
+Thus $k>N-1-a$. Since $0<a<1$ and $k,N$ are integers,
+$k\ge N-1\ge0$. The last inequality of \eqref{cubicbounds} now yields
+\[
+ 4(m+1)-(k-1)^2>2k(1-a)+3(1-a^2)>0 .
+\]
+Applying \lemref{norm} to \eqref{testP} contradicts \eqref{binaryP}.
+This completes the proof of the main theorem subject to the two
+reductions, which we now establish.\hfill$\square$

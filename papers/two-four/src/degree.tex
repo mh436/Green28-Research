@@ -1,0 +1,137 @@
+\section{Why the coefficient field is cubic}\label{degree}
+We return to the normalized counterexample in \eqref{A} and prove
+\propref{degreeprop} without assuming any cubic relation. Write
+$K=\Q(a)$ and let $q_B$ count the distinct coefficients of $B$ in $(0,1)$.
+
+\subsection{A reflection argument over totally real fields}
+Every coefficient of either monic factor is an algebraic integer.
+Indeed its roots are roots of the monic integer polynomial $C$, and the
+coefficients are signed elementary symmetric functions of these roots.
+Division using $A_0=1$ places all coefficients of $B$ in $\Z[a]$.
+
+For the totally real criterion see Long~\cite[\S2]{long} and
+twinheterodox~\cite[Theorem~1]{real}. We include the argument here.
+The reflection identity also occurs in the study of binary factors
+\cite[Lemma~1]{reflection}.
+
+\begin{lemma}\label{tr}
+The field $K$ admits a nonreal embedding.
+\end{lemma}
+\begin{proof}
+Suppose all embeddings are real. Reflect $A$ at $d=\deg A$ and put
+$H=X^d A^*B$. We have $HH^*=CC^*$ and $H(1)=C(1)$, hence
+\[
+ \sum_i H_i(H_i-1)=0.
+\]
+This is an identity in $K$ and holds in every embedding.
+For any algebraic integer $x=H_i$, the element $2x-1$ is nonzero,
+since $1/2$ is not an algebraic integer. Thus the product of the
+positive real numbers $(2\sigma(x)-1)^2$ over all embeddings $\sigma$
+is the square of a nonzero integer norm. Their average is at least one.
+Summing over the finite range $0\le i\le\deg H$ and using the displayed
+identity gives equality at every position. Equality of arithmetic and
+geometric means now forces each square to be one. In particular $H$ is binary.
+
+At row $d$ of $AB$ the term $A_d B_0$ saturates the row.
+Hence $X^d A^*$ and $B$ have no common positive index of support.
+They have constant coefficient one and binary product $H$. At each
+successive positive index, subtract the integral interior terms already
+known by induction. At most one endpoint term can be nonzero, so both
+are integral and therefore binary. Reflecting back contradicts $V\ne0$.
+\end{proof}
+
+The inclusion of $K$ into $\R$ and a nonreal embedding with its conjugate
+give $n=[K:\Q]\ge3$. On the other hand, the integer span $S_B$ of the
+coefficients of $B$ contains $1$ and is closed under multiplication by $a$.
+To see the latter, use \eqref{A} to expand row $p+i$ as follows.
+\begin{equation}\label{span}
+ aB_i=C_{p+i}-(UB)_{p+i}
+             -\sum_{p<j\le p+i} V_j\,aB_{p+i-j}.
+\end{equation}
+The right side belongs to $S_B$ by induction on $i$. Consequently
+$S_B=\Z[a]$ and $n\le q_B+1\le4$. We need the strict improvement
+$n\le q_B$. The only obstruction is that the positive values of $B$
+might form a basis of $K$ over $\Q$.
+
+\subsection{The last three first occurrences}
+Assume that those values form a basis. For each value let $i$ be its
+first index of occurrence and $T_i$ the mask of all its occurrences.
+For $i>0$, let $\phi_i$ be the rational coordinate functional selecting
+the basis element $B_i$. Since $B_0=1$, it annihilates $1$.
+Applying it to each coefficient of $AB=C$ gives
+\[
+ U T_i=V J_i,\qquad (J_i)_u=-\phi_i(a B_u).
+\]
+The first term on the left is $X^i$. Since $V$ starts at $p$ with a unit,
+$i\ge p$ and $J_i$ starts at $i-p$ with a unit. Its coefficients are
+constant on each class of equal $B$-values and vanish at zeros of $B$.
+Thus $i-p$ is itself a first occurrence. All first occurrences form an
+uninterrupted chain $0,p,2p,\ldots$.
+
+Let $l,j,k$ be the last three first occurrences in increasing order,
+so $j=l+p$ and $k=j+p$. Put $F=T_k$, $G=T_j$, $H=T_l$.
+The first-index description of $J_k,J_j$ gives some $u,v,w\in\Q$ with
+\begin{equation}\label{last}
+ UF=V(G+uF),\qquad UG=V(H+vG+wF).
+\end{equation}
+This includes $l=0$, since neither projection selects the unit class.
+Writing $z=X^p$, $F=X^kf$, $G=X^jg$, $H=X^lh$, eliminate $U$ and
+cancel the common factors to obtain
+\[
+ g^2-fh=-\eps zfg+wz^2 f^2,\qquad \eps=u-v .
+\]
+The masks $h,zg,z^2f$ have pairwise disjoint supports.
+
+\begin{lemma}[Three masks]\label{rigidity}
+Suppose $f,g,h$ are binary, with constant terms one, and $h,zg,z^2f$
+have disjoint supports, where $z=X^p$, $p>0$. If the displayed identity
+holds, then $g=(1-\eps z+\lambda z^2)f$ for some integer $\lambda$.
+\end{lemma}
+\begin{proof}
+For binary $L,M,N$ with constant terms one, if $M^2-LN$ vanishes below
+index $i$, then $L,M,N$ agree below $i$, and the coefficient of the
+difference at $i$ is $2M_i-L_i-N_i$. Indeed, at the next index after
+agreement the interior terms cancel, and $2M_i=L_i+N_i$ forces agreement
+there as well.
+
+Disjointness gives $g_p=h_p=h_{2p}=0$. The comparison at $p$ gives
+$\eps=f_p\in\bit$. Write $m=2p$, $t=X^m$ and set
+\[
+ P=g+\eps zf,\qquad W=h+\eps zg+f_m t f .
+\]
+Both are binary by disjointness. Also $W_m=f_m$ and
+$P^2-fW=(w+\eps^2-f_m)t f^2$. Comparing at $m$ shows that
+$P=f$ below $m$ and $w+\eps^2-f_m=2\lambda$, where
+$\lambda=P_m-f_m\in\{-1,0,1\}$.
+
+Let $E=P-f-\lambda t f$. This vanishes through index $m$ and satisfies
+\[
+ E^2=f(W-f-\lambda^2 t^2 f-2E-2\lambda tE).
+\]
+If $E$ first differs from zero at $d'>m$, the parenthesis vanishes
+below $2d'$ because $f_0=1$. In particular
+\[
+ 2E_{d'}=W_{d'}-f_{d'}-\lambda^2 f_{d'-2m}\in[-2,1].
+\]
+This nonzero even integer is $-2$, so $E_{d'}=-1$, $f_{d'}=1$
+and $\lambda^2=1$. Comparing again at $d'+m<2d'$ gives
+\[
+ 4\lambda
+ =2P_{d'+m}+f_{d'-m}-f_{d'+m}-W_{d'+m}\in[-2,3],
+\]
+impossible for either sign. Hence $E=0$, which proves the lemma.
+\end{proof}
+
+\begin{proof}[Conclusion of \propref{degreeprop}]
+Use \lemref{rigidity} in the first equation of \eqref{last} and cancel
+$X^j f$. We obtain
+\[
+ zU=V+(u-\eps)zV+\lambda z^2V.
+\]
+Read row $d+p$ with $d=\deg A$. The left side is one. On the right
+$V_{d+p}=V_d=0$. Also $B_p>0$ by the chain of first occurrences, so
+saturation at $d$ by $A_d B_0$ forces $A_{d-p}=0$, hence $V_{d-p}=0$.
+This is a contradiction. The positive values of $B$ span $K$ and are
+dependent. Thus $3\le n\le q_B\le3$. Lemma~\ref{tr} gives the asserted
+nonreal conjugates.
+\end{proof}

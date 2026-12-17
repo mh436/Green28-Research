@@ -1,0 +1,46 @@
+\section{Formal statements and verification}\label{verification}
+The proof uses standard algebra and does not require an external catalogue
+of possible weights. The Lean sources and logs are preserved at
+\rootrepo{revision \texttt{4ace019b75ff}} of Green28-Research~\cite{archive}.
+Each link opens the indicated declaration in \texttt{Green28R42}.
+
+\begin{center}\small
+\begin{tabular}{@{}p{.365\linewidth}p{.575\linewidth}@{}}
+\toprule
+Declaration & Scope of the checked statement\\
+\midrule
+\decl{Uniform42}{70}{uniform\_two\_four}
+ & Nonzero factors with nonnegative real coefficients, as in \thmref{poly}.\\[3pt]
+\decl{Weights42}{56}{binary\_two\_four}\newline
+\decl{Weights42}{61}{binary\_four\_two}
+ & Monic binary-product statements in the two orientations. Initial zero
+ coefficients are allowed.\\[3pt]
+\decl{Binary42}{58}{binary\_three}
+ & The first factor has values in $\{0,1,a\}$, $0<a<1$. The second has at most three distinct values in $(0,1)$.\\[3pt]
+\decl{Projection42}{11}{projection\_impossible}
+ & The projection contradiction at $T=k-1$ used in \sref{finish}.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent
+The archived Lean~4.12.0 run built eleven proof modules and one audit
+module, reusing 548 previously checked objects by digest. The
+\repo{R42/logs/audit.txt}{type and axiom log} covers 63 new statements
+and 16 earlier interfaces. The transitive axioms reported for the main
+theorems are \texttt{propext}, \texttt{Classical.choice} and
+\texttt{Quot.sound}. The \repo{R42/REPRODUCE.md}{reproduction notes}
+distinguish archive checks from compilation.
+
+The probability translation is a written consequence of the polynomial
+result. The exposition reorganizes the reductions, shortens the first
+two cases of \sref{prefix} and presents the integral norm argument in
+complex notation. The proof of \lemref{norm} for arbitrary $T$ and
+the further results in \sref{extensions} are written arguments.
+The theorem numbers refer to this draft. The code links refer to the fixed Git revision.
+
+\step{Provenance}
+This AI-assisted research draft adapts material by the Green28-Research
+contributors~\cite{archive}, with new exposition, a diagram and a
+Chinese guide. The project name is used for attribution. The draft has
+not undergone independent peer review and makes no priority claim.

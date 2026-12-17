@@ -1,0 +1,98 @@
+% Green28 Research | English article with a Chinese reader's guide
+% Compile with Tectonic or XeLaTeX. No shell escape or bibliography program.
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,amsfonts,amssymb,amsthm,mathtools}
+\usepackage{booktabs,geometry,fancyhdr,graphicx,xcolor,hyperref,fontspec}
+\geometry{a4paper,left=29mm,right=29mm,top=27mm,bottom=26mm,
+          headheight=15pt,headsep=8mm,footskip=12mm}
+\definecolor{ink}{HTML}{142E46}
+\definecolor{sea}{HTML}{00645D}
+\definecolor{slate}{HTML}{496073}
+\definecolor{mist}{HTML}{B3C9CA}
+\hypersetup{unicode=true,pdfencoding=auto,colorlinks=true,linkcolor=sea,
+ citecolor=sea,urlcolor=sea,bookmarksnumbered=true,bookmarksopen=true,bookmarksopenlevel=0,
+ pdftitle={Uniform sums of independent dice. At most two distinct probabilities on one die and at most four on the other},
+ pdfauthor={Green28 Research},
+ pdfsubject={A case of the unfair dice conjecture, with a guide in Chinese},
+ pdfkeywords={Letac, Green Problem 28, binary polynomial, convolution, Lean}}
+\newtheoremstyle{mainstyle}{9pt plus 3pt minus 2pt}{7pt plus 2pt minus 1pt}
+ {\itshape}{}{\color{ink}\bfseries}{.}{.45em}{}
+\theoremstyle{mainstyle}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{claim}[theorem]{Claim}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}%
+ {-3.3ex \@plus -1ex \@minus -.2ex}{1.6ex \@plus .2ex}%
+ {\normalfont\Large\bfseries\color{ink}}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}%
+ {-2.8ex \@plus -1ex \@minus -.2ex}{1.0ex \@plus .2ex}%
+ {\normalfont\large\bfseries\color{ink}}}
+\makeatother
+\setcounter{tocdepth}{2}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{0pt plus .5pt}
+\setlength{\emergencystretch}{1.8em}
+\renewcommand{\arraystretch}{1.14}
+\linespread{1.04}
+\raggedbottom
+\clubpenalty=8000 \widowpenalty=8000 \displaywidowpenalty=8000
+\predisplaypenalty=9000
+\setlength\abovedisplayskip{8pt plus 2pt minus 3pt}
+\setlength\belowdisplayskip{8pt plus 2pt minus 3pt}
+\pagestyle{fancy}\fancyhf{}
+\newcommand{\running}{Uniform sums of independent dice}
+\newcommand{\margintext}[1]{{\footnotesize\sffamily\color{slate}#1}}
+\fancyhead[L]{\margintext{\running}}
+\fancyhead[R]{\margintext{GREEN28 RESEARCH}}
+\fancyfoot[L]{\margintext{Research draft 2\enspace/\enspace 17 December 2026}}
+\fancyfoot[R]{\textcolor{ink}{\sffamily\thepage}}
+\renewcommand{\headrule}{{\color{mist}\hrule height .45pt width\headwidth}}
+\fancypagestyle{opening}{\fancyhead{}\renewcommand{\headrule}{}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\F}{\mathcal F}
+\newcommand{\bit}{\{0,1\}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\row}[2]{[#1]_{#2}}
+\newcommand{\pin}{4ace019b75ff6ce06cdffac30e1b3c347ebf8947}
+\newcommand{\repo}[2]{\href{https://github.com/mh436/Green28-Research/blob/\pin/#1}{#2}}
+\newcommand{\decl}[3]{\href{https://github.com/mh436/Green28-Research/blob/\pin/R42/lean/#1.lean\#L#2}{\texttt{#3}}}
+\newcommand{\rootrepo}[1]{\href{https://github.com/mh436/Green28-Research/tree/\pin}{#1}}
+\newcommand{\step}[1]{\par\smallskip\noindent\textbf{#1.}\enspace}
+\newcommand{\sref}[1]{Section~\ref{#1}}
+\newcommand{\propref}[1]{Proposition~\ref{#1}}
+\newcommand{\lemref}[1]{Lemma~\ref{#1}}
+\newcommand{\thmref}[1]{Theorem~\ref{#1}}
+\numberwithin{equation}{section}
+% Windows builds can stage Deng.ttf and Dengb.ttf alongside paper.tex.
+\IfFileExists{Deng.ttf}{%
+  \newfontfamily\zhfont[Path=./,BoldFont=Dengb.ttf]{Deng.ttf}%
+}{%
+  \IfFontExistsTF{Noto Sans CJK SC}{%
+    \newfontfamily\zhfont{Noto Sans CJK SC}%
+  }{%
+    \newfontfamily\zhfont[BoldFont=FandolHei-Bold.otf]{FandolHei-Regular.otf}%
+  }%
+}
+\begin{document}
+\input{intro}
+\input{setting}
+\input{projection}
+\input{main-proof}
+\input{degree}
+\input{prefix}
+\input{deviation}
+\input{extensions}
+\input{verification}
+\input{references}
+\input{chinese}
+\end{document}

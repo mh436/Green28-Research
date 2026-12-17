@@ -7,7 +7,7 @@
 
 The dice are independent, with finite sets of integer labels. Gaps are allowed. Combine the probabilities of repeated labels. A fair die gives each distinct label the same probability. The general case of [Green’s Problem 28](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#page=16), also known as **Letac’s dice conjecture**, remains open.
 
-[成果表 · Results](#results)　[与前作比较 · Related work](#weights)　[反例限制 · Constraints](#algebra)　[证明与复核 · Verification](#verify)
+[论文 · Paper](#paper)　[成果表 · Results](#results)　[与前作比较 · Related work](#weights)　[反例限制 · Constraints](#algebra)　[证明与复核 · Verification](#verify)
 
 ## 核心结果 · Main result
 
@@ -19,7 +19,18 @@ The dice are independent, with finite sets of integer labels. Gaps are allowed. 
 
 For example, a die with 100 labels can assign probability $1/160$ to 40 labels and $1/80$ to the other 60. It uses only two probabilities and is unfair. No independent partner using at most four positive probabilities can make the sum uniform.
 
-[证明 · Proof](R42/proofs/two-four.md) · [Lean 定理 · Theorem](R42/lean/Uniform42.lean#L70) · [公理审计 · Axioms](R42/logs/audit.txt) · [复现 · Reproduce](R42/REPRODUCE.md)
+<a name="paper"></a>
+
+### 研究论文 · Research paper
+
+**[Uniform sums of independent dice](papers/two-four/paper.pdf)** · 18 页 · Research draft 2
+
+[论文 PDF](papers/two-four/paper.pdf) · [中文导读](papers/two-four/README.md) · [LaTeX 源码 · Source](papers/two-four/src/) · [Lean 定理 · Theorem](R42/lean/Uniform42.lean#L70)
+
+第 2 页对照前作的假设，第 5 至 7 页给出核心证明，第 17 至 18 页是中文导读。<br>
+Page 2 compares hypotheses with earlier work. Pages 5–7 give the central argument. The Chinese guide is on pages 17–18.
+
+[证明 · Proof](R42/proofs/two-four.md) · [公理审计 · Axioms](R42/logs/audit.txt) · [复现 · Reproduce](R42/REPRODUCE.md)
 
 <a name="results"></a>
 

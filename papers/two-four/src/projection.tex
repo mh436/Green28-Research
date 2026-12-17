@@ -1,0 +1,89 @@
+\section{A binary projection and a quadratic norm}\label{projection}
+The following obstruction is independent of how the three values were
+located. It explains why replacing the real parameter $a$ by $1$ in the
+cofactor will be decisive. In this section $T,b$ are any two integers.
+
+\begin{lemma}[Integral splitting]\label{split}
+If $D,Q,R\in\Z[X]$ satisfy $DR=Q^2$ and $D\ne0$, there are
+$f,g,s,h\in\Z[X]$ such that
+\[
+ D=fg,\qquad Q=fh=sg,\qquad R=sh.
+\]
+\end{lemma}
+\begin{proof}
+Take $g$ to be a greatest common divisor of $D$ and $Q$, and write
+$D=fg$, $Q=sg$. Then $fR=s^2g$. Since $f$ and $s$ are coprime
+in the unique factorization domain $\Z[X]$, $f$ divides $g$.
+Taking $h=sg/f$ gives the assertion.
+\end{proof}
+
+For Laurent polynomials use $F^*(X)=F(X^{-1})$.
+The star reverses the exponents and leaves the coefficients unchanged.
+Complex conjugation is denoted by a bar.
+
+\begin{lemma}[Projection obstruction]\label{norm}
+Let $U,V$ be disjoint binary masks with $U_0=U_d=1$, $d=\deg U$,
+$V_0=0$, $V\ne0$ and $\deg V<d$. Take $k\in\Z$ and $G=U-kV$.
+Suppose $D,Q,R\in\Z[X]$ satisfy \eqref{square} and $R\ne0$.
+For integers $T,b$, if $D+TQ+bR$ is binary, then $4b\le T^2$.
+\end{lemma}
+
+\begin{proof}
+Suppose $4b>T^2$. As $G_0=1$, equations \eqref{square} give
+$Q\ne0$ and $D\ne0$. Apply \lemref{split}, using $f,g,s,h$
+as local names. The identity $GR=VQ$ gives
+\begin{equation}\label{splitG}
+ Vf=sG,\qquad Vg=hG.
+\end{equation}
+Let $\sigma$ be a nonreal root of $Y^2-TY+b$. Then
+\[
+ P=D+TQ+bR=(f+\sigma s)(g+\bar\sigma h).
+\]
+Reflect the second factor and conjugate it. The resulting Laurent polynomial
+is
+\begin{align*}
+ Z'&=(f+\sigma s)(g^*+\sigma h^*)=E+\sigma F,\\
+ E&=fg^*-bsh^*,\qquad F=fh^*+sg^*+Tsh^*.
+\end{align*}
+Regrouping the factors gives $Z'\overline{Z'}^{\,*}=PP^*$.
+Reading the constant coefficient compares the sums of squares. Evaluating
+at $1$ compares the absolute values of the sums. Thus, if $P$ is binary
+and $z_i=E_i+\sigma F_i$,
+\begin{equation}\label{normchain}
+ P(1)=\left|\sum_i z_i\right|
+       \le\sum_i |z_i|\le\sum_i |z_i|^2
+       =\sum_i P_i^2=P(1).
+\end{equation}
+The second inequality uses the integrality of
+$|x+\sigma y|^2=x^2+Txy+by^2$ for $x,y\in\Z$.
+Every nonzero coefficient therefore has modulus at least one.
+Equality throughout \eqref{normchain} makes all nonzero coefficients have
+modulus one and the same argument. They are identical.
+
+Since $s,h\ne0$ and $\sigma$ is nonreal, $Z'\ne0$. Choose the integer
+coordinates $(x,y)$ of any nonzero coefficient. We get $yE=xF$.
+Multiplying by $VV^*$, using \eqref{splitG}, and cancelling $sh^*$ yields
+\begin{equation}\label{rigidnorm}
+ y(GG^*-bVV^*)=x(GV^*+VG^*+TVV^*).
+\end{equation}
+At exponent $-d$, where $d=\deg U$, the two parentheses have coefficients
+$1$ and $0$. Hence $y=0$ and $x\ne0$. The second parenthesis would vanish.
+
+To see the contradiction, put $\widetilde V=X^d V^*$ and
+$\widetilde G=X^d G^*$. Both $G$ and $\widetilde G$ have constant
+coefficient one. Both $V$ and $\widetilde V$ have constant coefficient
+zero. At the least index $i$ occupied by either of the latter two masks,
+$G\widetilde V+V\widetilde G$ has coefficient $V_i+\widetilde V_i>0$
+whereas $V\widetilde V$ has coefficient zero. This contradicts
+\eqref{rigidnorm} after multiplication by $X^d$.
+\end{proof}
+
+\step{Why strict positivity matters}
+Take $k=-1$, $U=1+X^2$, $V=X$, and $\lambda=1-X^2+X^4$.
+With $G=U-kV$, put $D=\lambda G^2$, $Q=\lambda GV$, $R=\lambda V^2$.
+These satisfy \eqref{square}, yet
+\[
+ D-2Q+R=\lambda(1+X^2)^2=(1+X^2)(1+X^6).
+\]
+Here $T=-2$, $b=1$ and the quadratic form vanishes at $(1,1)$.
+This example concerns the projection lemma alone.
