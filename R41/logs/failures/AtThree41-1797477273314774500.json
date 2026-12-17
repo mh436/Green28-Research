@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 40.25,
+  "key": "d8c0d3395cc518c78cb47395f18df6717bcb003d8b36b3d79c7106d39093ac7a",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    31709368320,
+    12131319808
+  ],
+  "memory_before": [
+    68304142336,
+    32821411840,
+    19237621760
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    32821157888,
+    19236614144
+  ],
+  "module": "AtThree41",
+  "output": "a995c462678e27260d591c1ee8720ca5a207addb88bd6d4a2c0b37389e1f6af3",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 401031168,
+  "source": "2b31db28442c95d46ae5348c7022600afe0dbf886b643c49a08cfafe48b5d04a"
+}

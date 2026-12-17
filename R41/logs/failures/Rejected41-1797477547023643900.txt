@@ -1,0 +1,10 @@
+<R41>\.build\negative\Rejected41.lean:6:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ e ≤ 2
+  d ≥ 0
+  d - 3*e ≤ -1
+  d - 2*e ≤ -1
+  d - e ≥ 1
+where
+ d := ↑j
+ e := ↑p

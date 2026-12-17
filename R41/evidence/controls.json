@@ -1,0 +1,45 @@
+{
+  "gaps": 20,
+  "interpolation": 256,
+  "late_envelope": 6,
+  "local_jumps": 4,
+  "prefixes": 2082,
+  "rejected_threshold_example": {
+    "j": 3,
+    "p": 2
+  },
+  "script_sha256": {
+    "controls.py": "4460f916e286c7684bda1504f1282493a01cb53b03a2bc25965a6ea20f7b4a3f",
+    "exact.py": "78a563b4412eb6d73ea3aa47a70fc0d5083533c46c1c4a0734c6a865bdda0e21"
+  },
+  "survivors": [
+    [
+      -4,
+      5,
+      1,
+      2,
+      -1
+    ],
+    [
+      -4,
+      6,
+      2,
+      2,
+      -1
+    ],
+    [
+      -2,
+      5,
+      3,
+      1,
+      -1
+    ],
+    [
+      -2,
+      6,
+      4,
+      1,
+      -1
+    ]
+  ]
+}

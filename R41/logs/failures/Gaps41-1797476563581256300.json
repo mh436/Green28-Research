@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 41.688,
+  "key": "248a4c1d0afa38e017d4ea000f44703bd09b3b1f8b62cbd86cd5f3f394dc9609",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    43763421184,
+    37620289536
+  ],
+  "memory_before": [
+    68304142336,
+    43778510848,
+    38716964864
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    43707346944,
+    38805180416
+  ],
+  "module": "Gaps41",
+  "output": "a38a33d3733d0e14b0b0a78ce308974ec5a1e0c96004a858c0c655b12deb0855",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 803639296,
+  "source": "81a06975d0e7d8f80253ab314271adea6ed47787518301add9b769cd307b4145"
+}

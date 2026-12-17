@@ -1,0 +1,17 @@
+<R41>\lean\Prefix41.lean:63:9: error: application type mismatch
+  And.intro eq
+argument
+  eq
+has type
+  coeff b.b.V (x + b.p) - coeff (mask b.p [1] * b.b.U) (x + b.p) = (b.L (x + b.p)).v - (b.L x).u : Prop
+but is expected to have type
+  coeff (b.b.V - mask b.p [1] * b.b.U) (x + b.p) = (b.L (x + b.p)).v - (b.L x).u : Prop
+<R41>\lean\Prefix41.lean:63:18: error: application type mismatch
+  And.intro now.right
+argument
+  now.right
+has type
+  (b.L (x + b.p)).q = coeff b.b.V (x + b.p) - coeff (mask b.p [1] * b.b.U) (x + b.p) + (b.L x).w : Prop
+but is expected to have type
+  (b.L (x + b.p)).q = coeff (b.b.V - mask b.p [1] * b.b.U) (x + b.p) + (b.L x).w : Prop
+<R41>\lean\Prefix41.lean:63:27: error: dsimp made no progress

@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 39.093,
+  "key": "83eae1115eab8e07e1cb41ce5b3b3a0de9afabd3fb4ebf6e3112a53e8dc8cf87",
+  "limit_bytes": 8589934592,
+  "memory_after": [
+    68304142336,
+    36896292864,
+    20639272960
+  ],
+  "memory_before": [
+    68304142336,
+    37057650688,
+    20466921472
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    37057798144,
+    20466921472
+  ],
+  "module": "Late41",
+  "output": "35961318fc1380d37d9d9ff0044affe3b35268c8985077c0f7ae75ae938ddda1",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 581582848,
+  "source": "ec431982586081257eca3c09431306910a81ee0bcfbbc37991ed5e8a141922d8"
+}

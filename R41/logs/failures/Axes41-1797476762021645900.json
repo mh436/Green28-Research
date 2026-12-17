@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 0,
+  "elapsed_seconds": 34.281,
+  "key": "4d532ca2f523ca94664d8c20075c16eac1603b31bab55a1f043d5db42d3c9a2a",
+  "limit_bytes": 12884901888,
+  "memory_after": [
+    68304142336,
+    38232969216,
+    33468289024
+  ],
+  "memory_before": [
+    68304142336,
+    40382332928,
+    33248153600
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    40381263872,
+    33248153600
+  ],
+  "module": "Axes41",
+  "output": "2a6a679ac7156f4916d5d828ef14f569025358a758b3b922795f16669e01029c",
+  "reserve_bytes": 17179869184,
+  "slot_peak_commit_bytes": 338063360,
+  "source": "8e12ed9317558bfee3d12e90116daed0213d9ca048e788503d1f95abccf3c26e"
+}

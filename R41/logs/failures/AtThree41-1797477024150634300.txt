@@ -1,0 +1,40 @@
+<R41>\lean\AtThree41.lean:28:2: error: unsolved goals
+case inl.at2
+a : ℝ
+A B : Poly
+u : Input a A B
+v : Live u
+g : Shape u
+s : Quiet u.b
+e : (u.b.L (2 * u.b.p)).v = 1
+k : u.t.k = -4
+r : (u.b.L g.s).r = -1
+f : (u.b.L g.s).q = 3 - u.t.m
+w : (u.b.L g.s).w = 5 - u.t.m
+q : (u.b.L (2 * u.b.p)).q = 2
+spec :
+  ∀ (i : ℕ),
+    (u.b.L i).r = 0 ∧ (u.b.L i).q = 0 ∧ digit (u.b.L i).w ∨
+      (u.b.L i).r = 0 ∧ (u.b.L i).q = 1 ∧ (u.b.L i).w = 1 ∨
+        (u.b.L i).r = 1 ∧ (u.b.L i).q = 2 ∧ (u.b.L i).w = 1 ∨
+          (u.b.L i).r = -1 ∧ (u.b.L i).q = 3 - u.t.m ∧ (u.b.L i).w = 5 - u.t.m
+m : u.t.m = 5
+⊢ False
+<R41>\lean\AtThree41.lean:79:46: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a_1 ≤ 4
+  c - i - j - l ≥ 0
+  c - i - o + t ≤ 2
+  c - n ≤ 1
+  c ≥ -2
+  b ≥ 0
+where
+ b := ↑u.b.p
+ c := (u.b.L (4 * u.b.p)).w
+ i := (u.b.L (4 * u.b.p)).q
+ j := -(u.b.L (2 * u.b.p)).v * x
+ l := (u.t.m + u.t.l - (u.b.L (3 * u.b.p)).v - (u.b.L (2 * u.b.p)).v) * y
+ n := u.t.l * ((u.b.L g.s).r + (u.b.L (2 * u.b.p)).v)
+ o := (u.t.m + u.t.l) * (u.b.L g.s).r
+ t := (1 - (u.t.m + u.t.l)) * (u.b.L (2 * u.b.p)).v
+ a_1 := ?m.42242

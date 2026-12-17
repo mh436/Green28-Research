@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 32.109,
+  "key": "1bda95d46197a1a8bf1e5bfe73b7f01ed4a64145e1046ba6f4ce0cd2b79b1b21",
+  "limit_bytes": 4767571968,
+  "memory_after": [
+    68304142336,
+    32591327232,
+    12456275968
+  ],
+  "memory_before": [
+    68304142336,
+    32453582848,
+    13357506560
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    32453668864,
+    13357441024
+  ],
+  "module": "Rejected41",
+  "output": "16553ad43cdcec2207bbcc5e6a67fd30058c44014e07c63693bd0eeb32c6e40e",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 299950080,
+  "source": "7d820b6582d2d148b3a9082e48c11c48548a23a5d7fd32744d59fe0091cceb7f"
+}

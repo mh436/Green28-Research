@@ -1,0 +1,8 @@
+import Real41
+
+namespace Green28R41
+
+theorem false_gap (p j : ℕ) (a : p<j) (b : j<3*p) (c : j≠2*p) : 3≤p := by
+  omega
+
+end Green28R41

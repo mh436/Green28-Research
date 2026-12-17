@@ -1,0 +1,8 @@
+<R41>\lean\AtThree41.lean:38:30: warning: unused variable `c`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R41>\lean\AtThree41.lean:38:38: warning: unused variable `c`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R41>\lean\AtThree41.lean:44:28: warning: unused variable `c`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<R41>\lean\AtThree41.lean:44:36: warning: unused variable `c`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

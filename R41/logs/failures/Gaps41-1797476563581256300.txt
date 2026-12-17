@@ -1,0 +1,36 @@
+<R41>\lean\Gaps41.lean:23:21: error: linarith failed to find a contradiction
+case h1.h
+t : Row
+b : Book t
+x : ℕ
+h : x < b.p
+p : State b.b (mask b.p [1]) (2 * b.p)
+e : ℤ
+s : State b.b (mask b.p [1, e]) (x + 2 * b.p)
+r : (b.L x).r = 0
+q : (b.L x).q = 0
+right✝¹ : digit (b.L x).w
+left✝ : (b.L (x + b.p)).v = (b.L x).u
+yr : (b.L (x + b.p)).r = 0
+yq : (b.L (x + b.p)).q = (b.L x).w
+zr : (b.L (x + 2 * b.p)).r = (b.L x).w
+right✝ : digit (b.L (x + b.p)).w
+eq :
+  coeff b.b.V (x + 2 * b.p) - coeff (mask b.p [1, e] * b.b.U) (x + 2 * b.p) =
+    (b.L (x + 2 * b.p)).v - ((b.L (x + b.p)).u + e * (b.L x).u)
+now :
+  (b.L (x + 2 * b.p)).r = (b.L x).w ∧
+    (b.L (x + 2 * b.p)).q =
+      coeff b.b.V (x + 2 * b.p) - coeff (mask b.p [1, e] * b.b.U) (x + 2 * b.p) + ((b.L (x + b.p)).w + e * (b.L x).w)
+peek :
+  (b.L (x + 2 * b.p + b.p)).r =
+    coeff b.b.V (x + 2 * b.p) - coeff (mask b.p [1, e] * b.b.U) (x + 2 * b.p) +
+      (coeff b.b.V (x + 2 * b.p) - coeff (mask b.p [1, e] * b.b.U) (x + 2 * b.p) + ((b.L (x + b.p)).w + e * (b.L x).w) +
+          t.k * (b.L x).w +
+        e * (b.L x).w)
+a✝ :
+  (b.L (x + 2 * b.p + b.p)).r <
+    2 * (coeff b.b.V (x + 2 * b.p) - coeff (mask b.p [1, e] * b.b.U) (x + 2 * b.p)) + (b.L (x + b.p)).w +
+      (1 + 2 * e + t.k) * (b.L x).w
+⊢ False
+failed

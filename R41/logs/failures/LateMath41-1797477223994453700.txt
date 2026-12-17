@@ -1,0 +1,39 @@
+<R41>\lean\LateMath41.lean:62:29: error: linarith failed to find a contradiction
+case h
+a : ℝ
+h d y e f r : ℤ
+low : 1 / 2 < a
+high : a < 3 / 5
+ex : ¬(r = 0 ∨ r = 1)
+oh : 0 ≤ h
+od : 0 ≤ d
+oy : 0 ≤ y
+og : 0 ≤ y + r
+oc : e + y + h ≤ 1
+ofe : f = r + d - h
+hp : 0 < a
+ha : 0 < 1 - a
+t : 0 < a * (1 - a)
+h1 : a * (1 - a) < 1 - a
+h2 : a * (1 - a) < a
+p : 0 ≤ ↑d * a
+q : 0 ≤ ↑h * (1 - a)
+e1 : ↑e + ↑y + ↑h ≤ 1
+neg : r < 0
+y1 : y = 1
+r1 : r = -1
+cap : 1 + ↑h * (1 - a) + ↑d * a + -1 * (a * (1 - a)) < 1
+pos : 0 < ↑e - a * (-1 + ↑d - ↑h) + a ^ 2 * -1
+d0 : d = 0
+h0 : h = 0
+a✝ : -1 ≥ ↑e
+⊢ False
+failed
+<R41>\lean\LateMath41.lean:64:24: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≤ -1
+  b ≤ 0
+  b - c ≥ 1
+where
+ b := e
+ c := Int.negSucc 0
