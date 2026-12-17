@@ -10,6 +10,14 @@ Mathematical exploration, proof development, implementation, and internal verifi
 
 If independent integer-valued random variables with finite supports have a sum that is uniform on its support, must each variable be uniform on its own support? Gaps in all three supports are allowed. Equivalently, if a polynomial with coefficients in $\{0,1\}$ is a product of two monic polynomials with nonnegative **real** coefficients, must both factors have coefficients in $\{0,1\}$? We call a binary polynomial **fair** when all its factorizations of this kind have binary factors. The two formulations are equivalent by normalizing the probability generating polynomials at their leading coefficients. [Green's problem list, p. 16](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf) · [Proof of equivalence](proofs/equivalence.md)
 
+## R42 · Two and four distinct probability values
+
+Suppose two independent integer-valued dice with finite supports use at most **two and four distinct positive probabilities**, respectively. If every attainable sum is equally likely, both dice are uniform on their own supports. There is no bound on the number of labels or the number of representations per sum. This drops the latter restriction of [Theorem 1 of twinheterodox](https://hexagonmath.org/pdf/2612.01146v1#page=1) and settles the remaining cubic case described in [Long’s §3](https://github.com/octonion/unfair_dice/blob/30e4820264521cabf5d4cfea66468ea2688d92fb/research/arithmetic/coefficient_fields.md).
+
+The [real polynomial theorem](R42/R42_REPORT.md) has a Lean 4.12.0 proof in `Green28R42.binary_two_four`. [Positive weights](R42/lean/Weights42.lean) · [Unnormalized weights](R42/lean/Uniform42.lean) · [Statement and axioms](R42/logs/audit.txt) · [R27–R42 results, proof outline and 中文摘要](R27-R42.md) · [Reproduction](R42/REPRODUCE.md)
+
+Separately, fairness through [19 occupied positions](R33/R33_REPORT.md) is kernel-checked. The extension through [25 positions](R37/R37_REPORT.md) uses external exact coverage.
+
 ## R10 fourth-layer theorem in Lean
 
 For every $k\ge5$, let $V,W$ be binary polynomials of degree $2k-4$ with constant coefficients one. Suppose that at least one whole block is fair and both original windows are fair. The low window consists of positions $0$ through $k$ of $V$. The high window consists of positions $k-4$ through $2k-4$ of $W$, shifted to the origin. Its first coefficient may be zero. Then $V+x^{3k-8}W$ is fair for every monic nonnegative real factorization. The Lean theorem `Green28R10.fourth_two_blocks_k` takes precisely these hypotheses. [Kernel statement and axioms](R10/logs/audit.txt) · [Proof](R10/proofs/fourth-gap.md)
