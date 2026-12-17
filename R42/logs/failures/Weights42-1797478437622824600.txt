@@ -1,0 +1,8 @@
+<R42>\lean\Weights42.lean:52:39: error: application type mismatch
+  card_le_one.mp low (strict j z o)
+argument
+  strict j z o
+has type
+  coeff A j ∈ strictValues A : Prop
+but is expected to have type
+  ℝ : Type

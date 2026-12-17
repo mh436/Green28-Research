@@ -1,0 +1,12 @@
+import IntegerNorm42
+
+namespace Green28R42
+
+-- Replacing the strict discriminant inequality with a weak one would
+-- force a positive norm of (1,1) even at T=-2 and b=1.
+example (b : ℤ) (p : 0<b) (h : 4≤4*b) : 0<norm42 (-2) b 1 1 := by
+  unfold norm42
+  ring_nf
+  omega
+
+end Green28R42

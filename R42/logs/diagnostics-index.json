@@ -1,0 +1,22 @@
+{
+  "Contact42-1797478203565813600": {
+    "portable_sha256": "29d133d5ca1ed99076f805f33779c13a8706bfef7a28f0345eea81bf6ce62747",
+    "raw_bytes": 1132,
+    "raw_sha256": "633e343c6d0f935554ca4665f92f26ee1731ac474a9df7110544211325ee258e"
+  },
+  "Rejected42-1797478569512044900": {
+    "portable_sha256": "b7976bd8f54dada21be1d92dea7ab22e0bf60600b2ef7f22c25fd3cef15b3366",
+    "raw_bytes": 359,
+    "raw_sha256": "f21f6723fb0fb0bf3112390d99cc6cc7f2294a8c05f2097bcda4d3c3a50d5411"
+  },
+  "Uniform42-1797478542972060400": {
+    "portable_sha256": "2700c0a8c389908304475b715fec6fb28edbbcd38986bfe9fc980db3f9c34d9e",
+    "raw_bytes": 230,
+    "raw_sha256": "025576fcb1b5198462d4d92b8c8a59e50181a70b6ff5f72da48757b6f045b169"
+  },
+  "Weights42-1797478437622824600": {
+    "portable_sha256": "1d45519bdfa20b7125d99ba236b1b560fde68669d68c0343e31786babc655e79",
+    "raw_bytes": 276,
+    "raw_sha256": "7cdea6e3c218f159129e06bf9939f2cb6a7afd14efe96786a7ed5d3bd141b840"
+  }
+}

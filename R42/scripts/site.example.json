@@ -1,0 +1,16 @@
+{
+  "guard": "./Green28-tools/r17-adaptive/lean_guard.py",
+  "history": "./Green28-R41/.build/history.git",
+  "lean": "./Green28-Research/.tools/lean-4.12.0-windows/bin/lean.exe",
+  "library_overlay": [],
+  "object_roots": [
+    "./Green28-R41/.build/objects",
+    "./Green28-R40/.build/objects",
+    "./Green28-R39/.build/objects",
+    "./Green28-R38/.build/objects",
+    "./Green28-R32/.build/objects",
+    "./Green28-R34/.build/objects",
+    "./cache/initial-green28-objects"
+  ],
+  "packages": "./Green28-Research/lean/.lake/packages"
+}

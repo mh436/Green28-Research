@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 32.578,
+  "key": "1050180aa9c3606561bf63a93061d8ecb24fc1d14c7e375b3b6a9933b7cf6164",
+  "limit_bytes": 4923412480,
+  "memory_after": [
+    68304142336,
+    34238627840,
+    13848371200
+  ],
+  "memory_before": [
+    68304142336,
+    34137448448,
+    13569118208
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    34030985216,
+    13513347072
+  ],
+  "module": "Contact42",
+  "output": "633e343c6d0f935554ca4665f92f26ee1731ac474a9df7110544211325ee258e",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 318996480,
+  "source": "2d0a4f628fb5872558ddfd20ad392d6b1135db2e1dc3a75c3c711fcc55b0c821"
+}

@@ -1,0 +1,4 @@
+<R42>\lean\Uniform42.lean:24:75: error: function expected at
+  coeff_C_mul ?m.3687
+term has type
+  (C ?m.3684 * ?m.3687).coeff ?m.3685 = ?m.3684 * ?m.3687.coeff ?m.3685

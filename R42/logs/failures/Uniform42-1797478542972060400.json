@@ -1,0 +1,26 @@
+{
+  "compiler_exit": 1,
+  "elapsed_seconds": 36.829,
+  "key": "9d118469a461785eda84ceb7a889549d68a5dd1c9ea84d9c349c21364477d7b0",
+  "limit_bytes": 5053939712,
+  "memory_after": [
+    68304142336,
+    33834631168,
+    13497860096
+  ],
+  "memory_before": [
+    68304142336,
+    33814642688,
+    13644926976
+  ],
+  "memory_on_acquire": [
+    68304142336,
+    33814495232,
+    13643874304
+  ],
+  "module": "Uniform42",
+  "output": "025576fcb1b5198462d4d92b8c8a59e50181a70b6ff5f72da48757b6f045b169",
+  "reserve_bytes": 8589934592,
+  "slot_peak_commit_bytes": 300851200,
+  "source": "5e2b83ed88ec5eedf52213986d2fc478a220cd7aea8fb9cd30f14c0e5d18bd67"
+}
