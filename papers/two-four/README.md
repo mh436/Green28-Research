@@ -6,9 +6,13 @@ Green28 Research · 17 December 2026 · Research draft 3
 
 If two independent dice with finite integer supports have a uniform sum, must both dice be fair? This paper proves the implication when one die has at most two distinct positive probabilities and the other at most four. Every attainable sum then has a unique representation. The proof places no prior bound on the number of representations.
 
-**第三稿新增附录 A。** 去掉第二枚骰子的概率种数限制后，若第一枚恰有两种正概率，且其比值 $a$（小除以大）的代数次数为三，则和均匀要求 $a^3+a=1$。这是一条必要条件。恰好三个点数取小概率时，两种排列仍待解决。详见[配套研究笔记](../../notes/cubic-ratio/)。
+**第三稿新增附录 A。** 去掉第二枚骰子的概率种数限制后，若第一枚恰有两种正概率，且其比值 $a$（小除以大）的代数次数为三，则和均匀要求 $a^3+a=1$。这是一条必要条件。当时留下两种三点排列。详见[配套研究笔记](../../notes/cubic-ratio/)。
 
 **New in draft 3.** Appendix A proves a necessary condition with an unrestricted second die. If the first die uses exactly two positive probabilities whose ratio $a$ has degree three, a uniform sum forces $a^3+a=1$. The [companion notes](../../notes/cubic-ratio/) examine the locations of the smaller-probability labels. Theorem 1.1 is unchanged.
+
+**第三稿之后 · After draft 3**　恰好三个点数取小概率时，[后续研究笔记](../../notes/three-labels/)已用书面证明排除 II 型，I 型仍开放。此进展独立于原 PDF 和 Lean 主定理。
+
+For exactly three lighter labels in the cubic case, the [follow-up notes](../../notes/three-labels/) rule out case II by a written argument. Case I remains open. This result postdates the PDF and is separate from the Lean theorem.
 
 [上一稿 · Draft 2 (PDF)](https://github.com/mh436/Green28-Research/blob/263569c024f71568ddacd480aabfa6864c5a6495/papers/two-four/paper.pdf)
 

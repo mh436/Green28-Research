@@ -1,0 +1,6 @@
+S-unit implication, retained and rejected (local only) {'negative W': 5112, 'one': 2368, 'both': 2288}
+v<3S+b before, after, delete 1 condition 4 0 [0, 1, 1]
+v=u+S+d four values, completions 4 0
+Gap indices and literal division checks {'upper': 3175, 'lower': 114928}
+Cross-position forbidden cells {'cross high 0': 2154, 'cross high 1': 2265, 'correction in range': 452}
+Residue and crossing-S row checks {'passes residue tests 1': 918, 'passes residue tests 0': 983, 'wrap rows 0': 3014, 'drop residue': 1507, 'wrap rows 1': 3014}

@@ -1,0 +1,14 @@
+mod  6: S-branch   2 ->   0, narrow   0 ->   0
+mod  7: S-branch  12 ->  12, narrow   0 ->   0
+mod  8: S-branch  12 ->   8, narrow   0 ->   0
+mod  9: S-branch  36 ->  36, narrow   0 ->   0
+mod 10: S-branch  24 ->  20, narrow   0 ->   0
+mod 11: S-branch  60 ->  60, narrow  10 ->   0
+mod 12: S-branch  62 ->  60, narrow  12 ->   4
+mod 13: S-branch  96 ->  96, narrow  12 ->   0
+mod 14: S-branch  84 ->  84, narrow  42 ->  24
+literal x=12 after shifted count: all 4 pairs have 0 possible residues for eta
+x=14 section 4: 24 -> 18 pairs; earlier example excluded at 56,36: (1, 19, 14, 14, 141)
+{'shifted indices': 208517, 'shifted threshold': 73855, 'd-5r indices': 5695, 'continuation indices': 230351, 'count inequalities': 26180}
+ordered pair/triple local samples (repetition allowed) {'J': 5805, 'M6': 549, 'M7': 1366, 'M4': 210, 'M5': 37}
+second head and controls {'N rows': 2, 'w+b<S contradiction': 1, 'drop lower hole': 1, 'continuation forced': 1, 'drop high slot': 2643, 'endpoint W negative': 2594}

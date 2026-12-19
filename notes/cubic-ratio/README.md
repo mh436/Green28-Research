@@ -7,13 +7,13 @@
 
 **Scope.** Two independent dice have finite integer supports and a uniform sum on its support. The first die uses exactly two positive probabilities, with smaller-to-larger ratio $a$. The second die may use any number of probabilities. If $a$ has degree three over the rationals, it must satisfy $a^3+a=1$. The labels of smaller probability cannot be symmetric about the midpoint of their extremes.
 
-这排除了小概率只出现在一个或两个点数上，也排除了任意等差数列。**小概率恰好出现三次时，仍有两种排列没有排完。** 更高代数次数也未由这套论证解决。以下均为书面推导，尚未经 Lean 验证或独立同行评审。
+这排除了小概率只出现在一个或两个点数上，也排除了任意等差数列。**小概率恰好出现三次时，后续[三点排列证明](../three-labels/)排除了 II 型，I 型仍开放。** 更高代数次数也未由这套论证解决。以下均为书面推导，尚未经 Lean 验证或独立同行评审。
 
-This rules out one or two smaller-probability labels and every arithmetic progression in the cubic case. **Two arrangements remain open for exactly three such labels.** Higher degrees are outside this reduction. These are written arguments, without Lean certification or independent peer review. The [formal two-by-four theorem](../../R42/lean/Uniform42.lean#L70) has different hypotheses.
+This rules out one or two smaller-probability labels and every arithmetic progression in the cubic case. **For exactly three lighter labels, the [subsequent proof](../three-labels/) excludes II. Case I remains open.** Higher degrees are outside this reduction. These are written arguments, without Lean certification or independent peer review. The [formal two-by-four theorem](../../R42/lean/Uniform42.lean#L70) has different hypotheses.
 
 ## 如何读两端 · Reading both ends
 
-第一枚的点数平移到最小值为 0，最大值为 $D$。从左右两端到最近一个小概率点数的距离分别为 $p,q$，选择方向使 $p<q$。令 $r=q-p$，$b=2r$。恰有三个小概率点数时，记其中首尾的距离为 $S$，较短的相邻间距为 $d$。剩下的两种排列都可写成
+第一枚的点数平移到最小值为 0，最大值为 $D$。从左右两端到最近一个小概率点数的距离分别为 $p,q$，选择方向使 $p<q$。令 $r=q-p$，$b=2r$。恰有三个小概率点数时，记其中首尾的距离为 $S$，较短的相邻间距为 $d$。R46 给出的两种候选排列都可写成
 
 $$
 0\quad\cdots\quad p,\quad p+S-d,\quad p+S\quad\cdots\quad D=p+q+S .
@@ -21,10 +21,12 @@ $$
 
 Translate the first die to start at zero. Its span is $D$. Orient it so that the distances from the ends to the first smaller-probability labels are $p<q$. Write $r=q-p$ and $b=2r$. The three interior labels displayed above have span $S$ and shorter gap $d$. Their order and the following constraints come from the [reduction to two cases](proofs/r46/positive.md) and the [end comparisons](proofs/guide.md).
 
-| 排列 · Case | 相邻间距 · Successive gaps | 必要条件 · Necessary conditions |
+| 排列 · Case | 相邻间距 · Successive gaps | R47 时的必要条件 · Bounds at R47 |
 | --- | --- | --- |
 | I | $b+d,\ d$ | $S=b+2d$，$p\ge 2S-d$ |
 | II | $b,\ d$ | $S=b+d$，$0<d<r$，$p\ge 11r+2\min(2r,4d+3)+d$ |
+
+[后续进展 · Subsequent results](../three-labels/)　下文的跨度限制仍适用于 I 型。第二种排列现已排除。The bounds below still apply to I. The subsequent argument excludes II.
 
 **两端必须属于同一枚骰子。** 把第二枚中能与第一枚拼出同一个和的两个点数连边。每个连通分量内，最大和最小点数的差记作 $M$。两种排列都要求每个分量满足 **$M>2D$**。这是跨度限制，不能用点数的个数代替。
 
@@ -36,9 +38,9 @@ Translate the first die to start at zero. Its span is $D$. Orient it so that the
 
 In case II with $r=7,d=4$, the recurrence forces maximum weights at offsets $0,6,12,18$ from the long end of the second die. Two smaller-probability labels of the first die are 18 apart. Pairing them in reverse order with offsets 18 and 0 gives the same sum twice, contributing at least $2a>1$ after normalization.
 
-更一般地，把 $r:d$ 约成 $R:n$。必须有 $R-n\ge3$，差不能是 4，差为 3 时 $n$ 必须为奇数。$5:1$ 也被排除。$4:1$ 通过这项检验，尚无存在性结论。
+更一般地，把 $r:d$ 约成 $R:n$。必须有 $R-n\ge3$，差不能是 4，差为 3 时 $n$ 必须为奇数。$5:1$ 也被排除。$4:1$ 通过这项局部检验，随后由完整的 II 型论证排除。
 
-In lowest terms $r:d=R:n$, the difference $R-n$ must be at least three. Four is excluded, and three requires odd $n$. For instance, $5:1$ is ruled out. Passing this test, as $4:1$ does, gives no construction.
+In lowest terms $r:d=R:n$, the difference $R-n$ must be at least three. Four is excluded, and three requires odd $n$. For instance, $5:1$ is ruled out. The ratio $4:1$ passes this test but is ruled out by the full argument for II.
 
 [完整证明目录 · Full proof index](proofs/guide.md) · [比例禁位 · Forbidden ratios](proofs/ratios.md) · [为什么只看两端还不够 · Limits of prefix tests](proofs/limits.md)
 

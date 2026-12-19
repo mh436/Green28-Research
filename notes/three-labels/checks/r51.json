@@ -1,0 +1,235 @@
+{
+  "bounds": [
+    [
+      15,
+      8,
+      271,
+      271,
+      136,
+      303,
+      318,
+      659
+    ],
+    [
+      20,
+      3,
+      296,
+      346,
+      160,
+      346,
+      366,
+      755
+    ],
+    [
+      23,
+      12,
+      415,
+      415,
+      208,
+      463,
+      486,
+      1007
+    ],
+    [
+      32,
+      17,
+      578,
+      578,
+      289,
+      644,
+      676,
+      1401
+    ]
+  ],
+  "coordinates": {
+    "after_quadratic_projection": 1,
+    "early_rows": 8,
+    "possible_low_triples": 8
+  },
+  "cycles": {
+    "after_b_pairs": {
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 2,
+      "6": 2,
+      "7": 3
+    },
+    "forced_mutual": 0,
+    "orientations": [
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ]
+    ],
+    "without_column_capacity": [
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        0
+      ]
+    ]
+  },
+  "five": {
+    "before_collision": [
+      {
+        "a": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "h": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "a": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "h": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      }
+    ],
+    "raw": 59049,
+    "survivors": [
+      8,
+      8,
+      2,
+      1,
+      0
+    ]
+  },
+  "indices": {
+    "first_correction": 120,
+    "strict": 5560
+  },
+  "propagation": {
+    "omit_one": {
+      "W_second": {
+        "count": 6,
+        "first": [
+          0,
+          0,
+          -1,
+          0
+        ]
+      },
+      "W_third": {
+        "count": 1,
+        "first": [
+          -1,
+          0,
+          0,
+          0
+        ]
+      },
+      "capacity_at_2q+t-2d": {
+        "count": 3,
+        "first": [
+          0,
+          1,
+          -1,
+          0
+        ]
+      },
+      "capacity_at_2q+t-e": {
+        "count": 1,
+        "first": [
+          -1,
+          0,
+          -1,
+          1
+        ]
+      }
+    },
+    "survivors": [
+      27,
+      9,
+      3,
+      1,
+      0
+    ]
+  },
+  "series": {
+    "border_plus_two": 444,
+    "coefficients": 106920,
+    "first_E_squared_at_2u": 444
+  },
+  "spacing": {
+    "collision_checks": 61600,
+    "local_triples": [
+      [
+        1,
+        1,
+        1
+      ]
+    ]
+  },
+  "translations": {
+    "after_k": 13300,
+    "allowed_orderings": 3990,
+    "forced_third": [
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "near": 10200,
+    "triple_offsets": 25650,
+    "y_equals_2z": 1240
+  }
+}

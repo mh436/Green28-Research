@@ -1,0 +1,243 @@
+{
+  "block": {
+    "far": {
+      "both_zero": 1,
+      "overfull": 18
+    },
+    "strict": {
+      "last_G_contradiction": 1,
+      "overfull_at_2Q_plus_t_minus_e": 2,
+      "overfull_at_2Q_plus_t_plus_2d": 24,
+      "row1": 324
+    }
+  },
+  "bounds": {
+    "counts": {
+      "H": 6170,
+      "also_at_least_3u": 273,
+      "endpoint_outside_H": 1309,
+      "long_extra_2d_coordinate": 3552,
+      "long_table_slots": 19272,
+      "obsolete_bound_fails": 1622,
+      "overlap": 3354,
+      "second_order_window": 858,
+      "table_endpoint": 1122,
+      "two_unit_interval": 30287
+    },
+    "obsolete_strict_bound_counterexample": {
+      "A_minus_b": 56,
+      "d": 4,
+      "old": 56,
+      "p": 49,
+      "r": 1,
+      "u": 23
+    }
+  },
+  "controls": {
+    "U_S_one_cubic_correction_at_3S": -2,
+    "formal_only_not_a_factorization": {
+      "L_nonzero": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          48,
+          -1
+        ]
+      ],
+      "W_p": 0,
+      "W_p_plus_e": -1,
+      "Z": [
+        0,
+        4,
+        8
+      ],
+      "d": 5,
+      "p": 41,
+      "r": 1,
+      "u": 16
+    },
+    "gap_controls": {
+      "arithmetic_only_0": 34467,
+      "arithmetic_only_1": 32173
+    },
+    "local_long_square_only": {
+      "W": 1,
+      "Z": [
+        0,
+        14
+      ],
+      "k": 38,
+      "square": 0
+    }
+  },
+  "formal": {
+    "coefficient_pairs": 11410,
+    "cross_condition_missing_plus_three": 8,
+    "early_norm_rows": 11140,
+    "shifted_cubic_row": 62,
+    "square_identity": 90,
+    "wrong_early_rule_rejected": 62
+  },
+  "method": "integer arithmetic and finite local checks only",
+  "progressions": {
+    "S_unit_test": 1026,
+    "mod_four": 2,
+    "words_and_shifts": 77
+  },
+  "second_order": {
+    "direct_window": 77130,
+    "quadratic_correction": 10080
+  },
+  "six_slots": {
+    "choices": 729,
+    "profiles": [
+      [
+        0,
+        [
+          -1,
+          1,
+          1
+        ],
+        1
+      ],
+      [
+        0,
+        [
+          0,
+          0,
+          0
+        ],
+        1
+      ],
+      [
+        0,
+        [
+          0,
+          0,
+          1
+        ],
+        2
+      ],
+      [
+        0,
+        [
+          1,
+          0,
+          0
+        ],
+        2
+      ],
+      [
+        0,
+        [
+          1,
+          1,
+          -1
+        ],
+        1
+      ],
+      [
+        1,
+        [
+          1,
+          -1,
+          1
+        ],
+        1
+      ],
+      [
+        2,
+        [
+          1,
+          -1,
+          1
+        ],
+        1
+      ]
+    ],
+    "relaxed_conflict_profiles_for_one_two_three_shifts": [
+      0,
+      0,
+      12
+    ],
+    "survive": 9,
+    "three_shift_example": [
+      [
+        1,
+        [
+          1,
+          -1,
+          1
+        ]
+      ],
+      [
+        0,
+        [
+          1,
+          1,
+          -1
+        ]
+      ],
+      [
+        0,
+        [
+          -1,
+          1,
+          1
+        ]
+      ]
+    ]
+  },
+  "tables": {
+    "indicator_assignments": 128,
+    "local_symmetric_before_last_rows": [
+      [
+        [
+          "A",
+          "D2"
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          "A",
+          "D3"
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    ],
+    "profiles": {
+      "a": 3,
+      "empty": 1,
+      "hD": 1,
+      "hP": 1,
+      "zeroD": 3
+    }
+  }
+}

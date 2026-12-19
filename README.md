@@ -36,9 +36,15 @@ Page 2 compares hypotheses with earlier work. Pages 5–7 give the central argum
 
 ### 不限制第二枚骰子，能推出什么？ · What if the second die is unrestricted?
 
-第一枚骰子恰有两种正概率，记小概率与大概率之比为 $a$。如果和均匀，且 $a$ 是三次代数数，那么 **$a^3+a=1$**，小概率点数集合也不能关于自身首尾的中点对称。这就排除了小概率只出现一次、两次或等间距出现的情形。恰好出现三次时，还有两种排列待排除。
+第一枚骰子恰有两种正概率，记小概率与大概率之比为 $a$。如果和均匀，且 $a$ 是三次代数数，那么 **$a^3+a=1$**，小概率点数集合也不能关于自身首尾的中点对称。这就排除了小概率只出现一次、两次或等间距出现的情形。
 
-Suppose the first die uses exactly two positive probabilities with smaller-to-larger ratio $a$. If the sum is uniform and $a$ has degree three, **$a^3+a=1$** and the smaller-probability labels cannot form a reflection-symmetric set. This rules out one label, two labels and arithmetic progressions. Two arrangements remain open for three such labels.
+Suppose the first die uses exactly two positive probabilities with smaller-to-larger ratio $a$. If the sum is uniform and $a$ has degree three, **$a^3+a=1$** and the smaller-probability labels cannot form a reflection-symmetric set. This rules out one label, two labels and arithmetic progressions.
+
+**小概率恰好出现三次时，只剩 I 型。** 从两端到最近一个小概率点数的距离记为 $p<q$。从 q 端读，若第一段内距为 d，三个小概率点数的跨度必须是 $2(q-p)+2d$。另一种跨度 $2(q-p)+d$ 已由书面反证排除，间距不限。I 型是否可行仍开放。
+
+**Exactly three lighter labels leave only case I.** Let $p<q$ be the distances from the two ends to the nearest lighter label. Reading from the q end, let d be the first internal gap. The span of the three labels must be $2(q-p)+2d$. The written proof rules out the alternative span $2(q-p)+d$ for every spacing. Existence in case I remains open.
+
+**[三个小概率点数 · Three lighter labels](notes/three-labels/)** · [II 型反证 · Exclusion of II](notes/three-labels/proofs/README.md) · [I 型整条链的规律 · One change along a chain](notes/three-labels/proofs/switch.md) · [整数复算 · Replay](notes/three-labels/README.md#checks)
 
 **[R43–R47 研究笔记 · Research notes](notes/cubic-ratio/)** · [两端的跨度限制 · Span bound](notes/cubic-ratio/proofs/common.md) · [手算例子 · Why 7:4 fails](notes/cubic-ratio/proofs/ratios.md) · [复算 · Checks](notes/cubic-ratio/README.md#checks)
 
@@ -55,7 +61,7 @@ Each row gives a separate result under the uniform-sum hypothesis.
 | 已知条件 · Given | 结论 · Conclusion | 证据 · Evidence |
 | --- | --- | --- |
 | [正概率种数 · Probability values](#weights) | 至多 2 种和 4 种，两枚都公平。<br>At most 2 and 4 distinct values imply fairness. | [Lean](R42/lean/Weights42.lean#L56) |
-| [第一枚有两种概率，比值是三次代数数 · Two values with a cubic ratio](#cubic) | 第二枚不限。比值满足 $a^3+a=1$，小概率点数不对称。<br>Unrestricted partner. The ratio and label positions obey the constraints above. | [书面证明 · Written proofs](notes/cubic-ratio/proofs/guide.md) |
+| [第一枚有两种概率，比值是三次代数数 · Two values with a cubic ratio](#cubic) | 第二枚不限。比值满足 $a^3+a=1$，小概率点数不对称。<br>Unrestricted partner. The ratio and label positions obey the constraints above. | [比值 · Ratio](notes/cubic-ratio/proofs/guide.md) · [三点排列 · Three labels](notes/three-labels/) |
 | [和的个数 · Distinct sums](#sums) | 至多 19 个，两枚都公平。恰好 19 个时，至少一枚只有一个点数。<br>Up to 19 sums imply fairness. At exactly 19, one die is constant. | [Lean](R33/lean/Nineteen33.lean#L63) |
 | [更多的和 · Larger sum sets](#sums) | 20 至 25 个和也能推出公平。<br>Fairness extends to 20–25 sums. | [Lean + 外部枚举 · Enumeration](R37/R37_REPORT.md) |
 | [概率的代数性质 · Number fields](#algebra) | 只要一枚的所有概率都属于同一个全实数域，两枚就都公平。<br>Both are fair if one die's probabilities lie in a single totally real number field. | [Lean](R21/lean/StandardReal21.lean#L48) |
@@ -198,7 +204,7 @@ The separately archived R07 reports a Lean proof through degree 24. Its proof fi
 ## 证明与复核 · Proofs and verification
 
 - **主定理 · Main theorem**　[概率权重 · Probability weights](R42/lean/Uniform42.lean#L70) · [首一分解 · Monic factors](R42/lean/Weights42.lean#L56) · [逐步推导 · Derivation](R42/proofs/two-four.md) · [Lean 4.12.0](R42/LEAN_VERIFICATION.md)
-- **书面补充 · Paper proofs**　[三数子集和与无挠阿贝尔群 · Subset sums and torsion-free abelian groups](R27-R42.md) · [投影定量下界 · Quantitative projection bound](projection-defect.md) · [三次比值与两端比较 · Cubic ratios and endpoint constraints](notes/cubic-ratio/)
+- **书面补充 · Paper proofs**　[三数子集和与无挠阿贝尔群 · Subset sums and torsion-free abelian groups](R27-R42.md) · [投影定量下界 · Quantitative projection bound](projection-defect.md) · [三次比值与两端比较 · Cubic ratios and endpoint constraints](notes/cubic-ratio/) · [三点排列 · Three labels](notes/three-labels/)
 - **英文文稿 · English papers**　[R02 有限次数转移 · Degree transfer](R02/paper/green28-r02.pdf) · [R03 不等次区块 · Unequal blocks](R03/paper/green28-r03.pdf) · [R04 第二层 · Second layer](R04/paper/green28-r04.pdf)
 - **复现 · Reproduction**　[项目基础 · Foundations](VERIFY.md) · [21 次 · Degree 21](REPRODUCE_R06.md) · [19 个和 · 19 sums](R33/REPRODUCE.md) · [25 个和 · 25 sums](R37/REPRODUCE.md) · [两种对四种 · Two against four](R42/REPRODUCE.md)
 

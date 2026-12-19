@@ -1,0 +1,307 @@
+{
+  "closure": {
+    "alpha": {
+      "branches": 48,
+      "contradictions": {
+        "M mass": 4,
+        "N slots": 10,
+        "coordinate": 16,
+        "same ray": 8,
+        "series": 8,
+        "upper W": 2
+      },
+      "relations": 331,
+      "undecided_after_removal": {
+        "R51 boundary": 2,
+        "corrected W": 1,
+        "side d": 1,
+        "upper W": 2
+      },
+      "variables": 263
+    },
+    "beta": {
+      "branches": 24,
+      "contradictions": {
+        "N slots": 8,
+        "coordinate": 8,
+        "series": 8
+      },
+      "relations": 351,
+      "undecided_after_removal": {
+        "predecessor": 2,
+        "translated v": 2
+      },
+      "variables": 281
+    },
+    "equal": {
+      "branches": 24,
+      "contradictions": {
+        "M mass": 4,
+        "N slots": 4,
+        "coordinate": 8,
+        "series": 8
+      },
+      "relations": 215,
+      "undecided_after_removal": {
+        "M mass": 4
+      },
+      "variables": 147
+    }
+  },
+  "corrections": {
+    "counts": {
+      "mismatch_equality": 74,
+      "mismatch_strict": 425,
+      "series": 1354
+    },
+    "formal_counterexamples": {
+      "equality": {
+        "Z": [
+          0,
+          9,
+          12
+        ],
+        "b": 30,
+        "d": 9,
+        "m": 9,
+        "naive": 0,
+        "true": -1
+      },
+      "strict": {
+        "Z": [
+          0,
+          5,
+          9,
+          12
+        ],
+        "b": 30,
+        "d": 14,
+        "m": 9,
+        "naive": 1,
+        "true": 0
+      }
+    }
+  },
+  "local": {
+    "b": 26,
+    "both_orders": {
+      "24": [
+        [
+          0,
+          "F",
+          [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          "G",
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0
+          ]
+        ],
+        [
+          20,
+          "F",
+          [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          22,
+          "G",
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            -1,
+            -1,
+            0
+          ]
+        ]
+      ],
+      "4": [
+        [
+          0,
+          "F",
+          [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          "G",
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0
+          ]
+        ],
+        [
+          20,
+          "F",
+          [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          22,
+          "G",
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            -1,
+            -1,
+            0
+          ]
+        ]
+      ]
+    },
+    "d": 3,
+    "m": 2,
+    "reverse": [
+      0,
+      2,
+      10,
+      20,
+      22,
+      40,
+      42
+    ],
+    "z": [
+      0,
+      2,
+      20,
+      22,
+      32,
+      40,
+      42
+    ]
+  },
+  "mass": {
+    "carried_1": 6,
+    "carried_2": 6,
+    "carried_3": 2,
+    "seed_1": 12,
+    "seed_2": 6,
+    "seed_3": 2
+  },
+  "offsets": {
+    "equal": 231,
+    "geometries": 13461,
+    "n_above_u": 4242,
+    "n_at_u": 483,
+    "n_below_u": 2121
+  },
+  "rows": {
+    "four_value_rows": 8,
+    "second_row": [
+      [
+        2,
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        0,
+        0
+      ]
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+Lengths 1..8, exactly n+1 words or n with a high head
+{'in range': 289044, 'late indices': 52122, 'possible v indices': 488376}
+A late change needs a further positive contribution

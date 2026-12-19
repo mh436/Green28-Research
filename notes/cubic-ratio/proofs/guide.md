@@ -65,4 +65,6 @@ For $G\ne1$, set $g=\gcd(b,d)$. The [full argument](common.md) shows $G$ divides
 
 Write $r:d=R:n$ in lowest terms and $m=R-n$. The earlier restriction is $m\ge3$. Divisibility by $\delta$ at the two targets reduces to $2m$ dividing $3n$ or $3m+4n$, respectively. Coprimality rules out $m=3$ with even $n$, and all of $m=4$.
 
-**What remains.** Compatible finite prefixes can be realized at the two ends of a single integer polynomial while producing invalid coefficients in the middle. The [negative controls and open step](limits.md) explain why the length bound alone does not close either case.
+**Limits at R47.** Compatible finite prefixes can be realized at the two ends of a single integer polynomial while producing invalid coefficients in the middle. The [negative controls and open step](limits.md) explain why the length bound alone does not close either case.
+
+**后续进展 · Subsequent work.** [三点排列与反射表](../../three-labels/)利用同一枚骰子上不同位置的约束，排除了 II 型。The [later argument](../../three-labels/proofs/README.md) uses reflected tables to exclude II. Case I remains open.
