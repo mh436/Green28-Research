@@ -2,6 +2,14 @@
 
 Run the commands from a clone of this public repository. Use Python 3.12 for the recorded run and Lean 4.12.0 for the pinned Lean project. New outputs can be written in a separate scratch directory.
 
+## Research notes through R100
+
+[Replay the R55–R100 integer checks](notes/type-i/REPRODUCE.md) and read the [proof index](notes/type-i/INDEX.md). These arguments include written reductions. The [paper source](papers/two-four/src/README.md) describes separate algebra and example checks.
+
+## R07
+
+[Regenerate the archived degree-24 sources and check the evidence](R07/). The default replay does not start Lean. Instructions for a separate clean build are given with the generator.
+
 ## R05 and R06
 
 [Rebuild the finite result through 21 and the third-layer criterion from a clean Windows x64 checkout](REPRODUCE_R06.md).

@@ -2,19 +2,15 @@
 
 **[论文全文 · Read the paper](paper.pdf)** · [LaTeX 源码 · Source](src/) · [Lean 定理 · Theorem](../../R42/lean/Uniform42.lean#L70) · [项目首页 · Project](../../README.md)
 
-Green28 Research · 17 December 2026 · Research draft 3
+Green28 Research · 20 December 2026 · Research draft 4
 
 If two independent dice with finite integer supports have a uniform sum, must both dice be fair? This paper proves the implication when one die has at most two distinct positive probabilities and the other at most four. Every attainable sum then has a unique representation. The proof places no prior bound on the number of representations.
 
-**第三稿新增附录 A。** 去掉第二枚骰子的概率种数限制后，若第一枚恰有两种正概率，且其比值 $a$（小除以大）的代数次数为三，则和均匀要求 $a^3+a=1$。这是一条必要条件。当时留下两种三点排列。详见[配套研究笔记](../../notes/cubic-ratio/)。
+**第四稿新增附录 B。** 附录 A 给出三次比值的必要条件 $a^3+a=1$。若恰有三个点数取小概率，附录 B 从[两种排列的归约](../../notes/cubic-ratio/)和[II 型的排除](../../notes/three-labels/)出发，解释同一枚骰子的两端如何限制另一个位置的概率，并给出 [I 型的间距界](../../notes/type-i/)。第二枚骰子的概率种数在这两篇附录里不受限。I 型的存在性与一般猜想仍开放。主定理 1.1 保持原有假设。
 
-**New in draft 3.** Appendix A proves a necessary condition with an unrestricted second die. If the first die uses exactly two positive probabilities whose ratio $a$ has degree three, a uniform sum forces $a^3+a=1$. The [companion notes](../../notes/cubic-ratio/) examine the locations of the smaller-probability labels. Theorem 1.1 is unchanged.
+**New in draft 4.** Appendix B follows the cubic-ratio test of Appendix A. For exactly three lighter labels it gives the surviving arrangement, proves a lemma on a unique later contribution and derives the spacing bound using the linked written arguments and finite checks. Theorem 1.1 and its Lean scope are unchanged. [Proof index](../../notes/type-i/INDEX.md) · [Check the tables](../../notes/type-i/REPRODUCE.md)
 
-**第三稿之后 · After draft 3**　恰好三个点数取小概率时，[后续研究笔记](../../notes/three-labels/)已用书面证明排除 II 型，I 型仍开放。此进展独立于原 PDF 和 Lean 主定理。
-
-For exactly three lighter labels in the cubic case, the [follow-up notes](../../notes/three-labels/) rule out case II by a written argument. Case I remains open. This result postdates the PDF and is separate from the Lean theorem.
-
-[上一稿 · Draft 2 (PDF)](https://github.com/mh436/Green28-Research/blob/263569c024f71568ddacd480aabfa6864c5a6495/papers/two-four/paper.pdf)
+[第三稿 · Draft 3 (PDF)](https://github.com/mh436/Green28-Research/blob/65d4f6dee6747b95d806e4ea1cf5d0422d2e1f1f/papers/two-four/paper.pdf) · [第二稿 · Draft 2 (PDF)](https://github.com/mh436/Green28-Research/blob/263569c024f71568ddacd480aabfa6864c5a6495/papers/two-four/paper.pdf)
 
 ## 中文导读
 
@@ -61,10 +57,11 @@ For exactly three lighter labels in the cubic case, the [follow-up notes](../../
 | 7–14 | 为什么只剩三次域，为什么一定出现位置 $j$ · Proofs of the two reductions |
 | 14–16 | 推论、适用范围、Lean 声明与文献 · Extensions, scope, formal statements and references |
 | 17–18 | 附录 A，三次比值的必要条件 · Appendix A, a necessary condition on cubic ratios |
-| 19–20 | 中文摘要与导读 · Chinese abstract and guide |
+| 19–21 | 附录 B，三点排列、唯一补量和间距界 · Appendix B, three lighter labels and the gap bound |
+| 22–24 | 中文摘要与导读 · Chinese abstract and guide |
 
-Lean 4.12.0 已验证[多项式主定理](../../R42/lean/Uniform42.lean#L70)。概率解释、一般投影引理、第 8 节的推广和附录 A 采用书面证明。本文由 AI 辅助完成，尚未经过独立同行评审，不主张原创优先权。
+Lean 4.12.0 已验证[多项式主定理](../../R42/lean/Uniform42.lean#L70)。概率解释、一般投影引理、第 8 节的推广和附录 A 采用书面证明。附录 B 还使用了外部整数检查。本文由 AI 辅助完成，尚未经过独立同行评审，不主张原创优先权。
 
-Lean 4.12.0 checks the polynomial theorem. The probability translation, the projection lemma for general parameters, the extensions in Section 8 and Appendix A are written arguments. This AI-assisted draft has not undergone independent peer review and makes no priority claim.
+Lean 4.12.0 checks the polynomial theorem. The probability translation, the projection lemma for general parameters, the extensions in Section 8 and Appendix A are written arguments. Appendix B draws on written proofs and finite checks at [the pinned notes revision](https://github.com/mh436/Green28-Research/tree/5ec3f7e5fa25c7fb6926a49cacb514ed91117359/notes/type-i). This AI-assisted draft has not undergone independent peer review and makes no priority claim.
 
 [证明基线 · r42](https://github.com/mh436/Green28-Research/tree/4ace019b75ff6ce06cdffac30e1b3c347ebf8947) · [公理审计 · Axiom log](../../R42/logs/audit.txt) · [复现 · Reproduction](../../R42/REPRODUCE.md) · [许可与署名 · Attribution](../../LICENSE.md)

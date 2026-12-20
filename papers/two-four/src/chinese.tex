@@ -11,7 +11,7 @@
 \newcommand{\zhhead}[1]{\par\medskip{\color{ink}\bfseries\large #1}\par\nobreak}
 \newcommand{\zhline}[1]{{\color{sea}\bfseries #1}\par\nobreak}
 \zhfont\fontsize{11.3}{18.3}\selectfont
-\zhline{中文摘要与导读\qquad 1 / 2}
+\zhline{中文摘要与导读\qquad 1 / 3}
 {\fontsize{19}{25}\selectfont\bfseries\color{ink}两枚骰子的点数和均匀，每枚骰子也公平吗？\par}
 {\color{slate}一枚骰子各点数的概率至多有两种，另一枚至多有四种。此时答案是肯定的。}\par
 {\color{mist}\rule{\linewidth}{.7pt}}\par
@@ -38,7 +38,7 @@
 在相同的概率种数限制下，文献 \cite{four} 的定理还要求每个和最多有三种表示。本文去掉了这条限制。因此，如果一般猜想的某个反例中有一枚骰子只用了两种正概率，另一枚就至少要用五种。各项假设见\hyperref[compare]{第 \ref*{compare} 节对照表}。
 
 \clearpage
-\zhline{中文摘要与导读\qquad 2 / 2}
+\zhline{中文摘要与导读\qquad 2 / 3}
 {\fontsize{19}{25}\selectfont\bfseries\color{ink}证明里最关键的三行\par}
 {\color{slate}读懂配对怎样移动，就能看懂最后的矛盾从哪里来。}\par
 {\color{mist}\rule{\linewidth}{.7pt}}\par
@@ -59,4 +59,30 @@
 
 \zhhead{去掉第二枚骰子的限制会怎样？}
 \hyperref[beyond]{附录 \ref*{beyond}} 证明，若第一枚恰有两种正概率，较小者与较大者的比值 $a$ 是三次代数数，那么和均匀必使 $a^3+a=1$。这个必要条件允许第二枚骰子有任意多种概率。该比值能否真正出现，仍未解决。
+\clearpage
+\zhline{中文摘要与导读\qquad 3 / 3}
+\zhhead{第二枚骰子不设限，第一枚恰有三个小概率点数}
+
+\hyperref[spacing]{附录 B} 研究一个更窄的问题。设第一枚骰子只有两种正概率，小与大之比 $a$ 是三次代数数，恰好三个点数具有较小概率。第二枚可以有任意多种概率。如果所有可能的和等概率，附录 A 已经给出 $a^3+a=1$。接下来要看这些点数排在什么地方。
+
+\zhhead{先确定朝向，再量间距}
+平移后，第一枚最小点数为 0，最大点数为 $D$。从两端到最近的小概率点数的距离分别为 $p$ 和 $p+r$，其中 $r>0$。以较近的一端为起点。前作已排除两种排列中的 II 型，余下的 I 型必须满足
+\[
+p,\quad p+e,\quad p+S,\qquad e=2r+d,\quad S=e+d.
+\]
+这里列出的三个数是小概率点数，$S$ 是它们的首尾跨度。第一枚的前三个大概率点数记作 $0,g,v$，两段间距就是 $g$ 和 $v-g$。\hyperref[spacing-result]{命题 \ref*{spacing-result}} 给出
+\[
+g\ge4S+2d-2\min(2r,d)\quad\Longrightarrow\quad
+                    v-g\ge \lceil 3g/2\rceil .
+\]
+因此当 $d\le2r$ 时，只要第一段达到 $4S$，第二段就至少是第一段的 1.5 倍。
+
+\zhhead{为什么同一枚骰子的两端都能提供信息}
+每枚的概率除以它的最大值，每个可达的和都必须恰好凑成 1。在\hyperref[late]{引理 \ref*{late-fill}} 的条件下，连续读出 $1-a,a,1-a$。第一枚的大概率位置关于中点对称，反向读两次，$a$ 和 $1-a$ 恰好占满了两行。这使另一枚在两个指定位置的系数必须为零。回到原方向，下一行已有 $a$，剩下的 $1-a$ 只能由一个更晚的大概率位置补足。整个过程没有要求第二枚也对称。
+
+\zhhead{一个代入与还没解决的问题}
+取 $r=2,d=3,g=100$。两个方向分别要求 $v\ge280$ 和 $v\ge265$。只能确定其中一个方向成立，故取较小值 265。没有构造出达到该界的骰子。能否排除整个 I 型仍是开放问题。
+
+附录 B 合并了配套研究笔记中的书面证明和有限整数核查，链接固定在 \noteref{type-i/README.md}{本次研究归档}。主定理的 Lean 验证范围保持不变。
+
 \endgroup

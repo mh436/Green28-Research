@@ -7,7 +7,9 @@
 
 The dice are independent, with finite sets of integer labels. Gaps are allowed. Combine the probabilities of repeated labels. A fair die gives each distinct label the same probability. The general case of [Green’s Problem 28](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#page=16), also known as **Letac’s dice conjecture**, remains open.
 
-[论文 · Paper](#paper)　[三次比值 · Cubic ratios](#cubic)　[成果表 · Results](#results)　[与前作比较 · Related work](#weights)　[反例限制 · Constraints](#algebra)　[证明与复核 · Verification](#verify)
+[论文 · Paper](#paper)　[I 型间距 · Spacing](notes/type-i/)　[三次比值 · Cubic ratios](#cubic)　[成果表 · Results](#results)　[与前作比较 · Related work](#weights)　[反例限制 · Constraints](#algebra)　[证明与复核 · Verification](#verify)
+
+**研究暂存于 R100 · Research checkpoint**　[三点间距与算例 · Spacing bounds](notes/type-i/) · [按主题找证明 · Proof index](notes/type-i/INDEX.md) · [24 次 Lean 证明 · Degree 24](R07/) · [第四稿 · Draft 4](papers/two-four/paper.pdf)
 
 ## 核心结果 · Main result
 
@@ -23,12 +25,12 @@ For example, a die with 100 labels can assign probability $1/160$ to 40 labels a
 
 ### 研究论文 · Research paper
 
-**[Uniform sums of independent dice](papers/two-four/paper.pdf)** · 20 页 · Research draft 3
+**[Uniform sums of independent dice](papers/two-four/paper.pdf)** · 24 页 · Research draft 4
 
 [论文 PDF](papers/two-four/paper.pdf) · [中文导读](papers/two-four/README.md) · [LaTeX 源码 · Source](papers/two-four/src/) · [Lean 定理 · Theorem](R42/lean/Uniform42.lean#L70)
 
-第 2 页对照前作的假设，第 5 至 7 页给出核心证明，第 17 至 18 页是新增的三次比值附录，第 19 至 20 页是中文导读。<br>
-Page 2 compares hypotheses with earlier work. Pages 5–7 give the central argument. Appendix A on cubic ratios is on pages 17–18, followed by the Chinese guide on pages 19–20.
+第 2 页对照前作的假设，第 5 至 7 页给出核心证明，第 17 至 18 页讨论三次比值，第 19 至 21 页新增三点排列和间距界，第 22 至 24 页是中文导读。<br>
+Page 2 compares hypotheses with earlier work. Pages 5–7 give the central argument. Appendix A treats cubic ratios on pages 17–18. Appendix B covers three lighter labels and the spacing bounds on pages 19–21. The Chinese guide is on pages 22–24.
 
 [证明 · Proof](R42/proofs/two-four.md) · [公理审计 · Axioms](R42/logs/audit.txt) · [复现 · Reproduce](R42/REPRODUCE.md)
 
@@ -43,6 +45,12 @@ Suppose the first die uses exactly two positive probabilities with smaller-to-la
 **小概率恰好出现三次时，只剩 I 型。** 从两端到最近一个小概率点数的距离记为 $p<q$。从 q 端读，若第一段内距为 d，三个小概率点数的跨度必须是 $2(q-p)+2d$。另一种跨度 $2(q-p)+d$ 已由书面反证排除，间距不限。I 型是否可行仍开放。
 
 **Exactly three lighter labels leave only case I.** Let $p<q$ be the distances from the two ends to the nearest lighter label. Reading from the q end, let d be the first internal gap. The span of the three labels must be $2(q-p)+2d$. The written proof rules out the alternative span $2(q-p)+d$ for every spacing. Existence in case I remains open.
+
+**I 型的间距界。** 从离小概率点数较近的一端读，前三个最大概率点数记为 $0,g,v$。设 $S=2(q-p)+2d$ 为三个小概率点数的跨度。若 $g\ge4S+2d-2\min(2(q-p),d)$，则第二段 $v-g$ 至少是第一段的 **1.5 倍**。一般也有 $v\ge2g+7$。这是本分支的必要条件，采用书面证明和外部精确检查。
+
+**Case I spacing.** Read from the nearer end, with $0,g,v$ the first three labels of maximum probability. If the displayed threshold holds, the second gap is **at least 1.5 times the first**. The bound $v\ge2g+7$ holds throughout case I. These are necessary conditions established by written arguments and exact finite checks. The Lean theorem above retains both probability bounds.
+
+[间距公式与算例 · Bounds and examples](notes/type-i/) · [R55–R100 证明索引 · Proof index](notes/type-i/INDEX.md) · [检查说明 · Reproduction](notes/type-i/REPRODUCE.md)
 
 **[三个小概率点数 · Three lighter labels](notes/three-labels/)** · [II 型反证 · Exclusion of II](notes/three-labels/proofs/README.md) · [I 型整条链的规律 · One change along a chain](notes/three-labels/proofs/switch.md) · [整数复算 · Replay](notes/three-labels/README.md#checks)
 
@@ -67,7 +75,8 @@ Each row gives a separate result under the uniform-sum hypothesis.
 | [概率的代数性质 · Number fields](#algebra) | 只要一枚的所有概率都属于同一个全实数域，两枚就都公平。<br>Both are fair if one die's probabilities lie in a single totally real number field. | [Lean](R21/lean/StandardReal21.lean#L48) |
 | [只有一个低概率点数 · One less likely label](#algebra) | 若一枚恰有一个点数的概率低于其最大值，另一枚至少有 11 种正概率，和至少有 26 个。<br>One label below the maximum on one die forces at least 11 positive probability values on the other and at least 26 sums. | [Lean](R29/lean/Strict29.lean#L20) |
 | [和的取值分成两段 · Two blocks of sums](#blocks) | 已知局部公平性时，五层间距判据可处理任意大的次数。<br>Five criteria use local fairness to handle arbitrarily large degrees. | [Lean](R15/lean/FifthPositive.lean#L31) |
-| [最大和与最小和之差 · Span of sums](#degree) | 跨度至多 32 时两枚都公平，至多 21 的部分已在本仓库形式化。<br>Fair through span 32, with a public Lean proof through 21. | [21 · Lean](R06/lean/Final.lean#L9) / [32 · 精确证书 · Certificate](R02/proofs/finite-certification.md) |
+| [小概率占三个点数 · Three lighter labels](notes/type-i/) | 在上述三次情形，只剩 I 型，且 $v\ge2g+7$。<br>For a cubic ratio only case I survives, with a strict spacing bound. | [II 型排除 · Case II](notes/three-labels/proofs/README.md) · [间距 · Gaps](notes/type-i/Green28-R100/inputs/current/band.md) |
+| [最大和与最小和之差 · Span of sums](#degree) | 跨度至多 32 时两枚都公平，至多 24 的部分有 Lean 证明。<br>Fair through span 32, with a public Lean proof through 24. | [24 · Lean](R07/lean/Through24.lean) / [32 · 精确证书 · Certificate](R02/proofs/finite-certification.md) |
 
 **怎样看证据**　Lean 表示相应的实多项式定理已经通过内核检查。独立性使和的概率等于两列概率的卷积，恰好对应多项式乘法。概率表述由此得到。标明外部枚举或证书的结论还依赖独立程序。
 
@@ -193,11 +202,9 @@ For equal degrees, Hasanbegović and Cairn C-64 give the respective shifts $L\ge
 After translating the least sum to zero, the product degree is the largest sum minus the smallest.
 
 - **21 · Lean**　[R06](R06/logs/final-theorems.txt) 对所有次数至多 21 的二值多项式给出内核证明。<br>The proof covers all binary polynomials through degree 21.
+- **24 · Lean**　[R07](R07/) 公开了手写证明、生成器、45 份源码摘要和历史公理输出。发布时重生成源码逐字节核对，未重编 Lean。<br>The degree-24 proof extends R06. The publication check reproduced all generated source files against the archived hashes. Kernel acceptance is from the historical build.
 - **32 · 精确证书 · Exact certificate**　[R02](R02/proofs/finite-certification.md) 以外部程序核对全部 256 种正因子次数对。<br>The external verifier covers all 256 positive degree splits through degree 32.
 - **66 · 外部报告 · External report**　[David Zhang](https://mathoverflow.net/questions/339137) 报告了至 66 次的计算。本项目借鉴了其[计算方法](https://github.com/dzhang314/ZeroOnePolynomials)，独立核验至 32 次。<br>Zhang reported a computation through degree 66. This project adapted the method and independently checked through 32.
-
-[单独归档的 R07](R08/R08_REPORT.md) 报告了至 24 次的 Lean 验证。公开仓库没有收录该轮的证明文件，因此首页采用可以直接查验的 21 次结论。<br>
-The separately archived R07 reports a Lean proof through degree 24. Its proof files are outside this public tree, so the table uses the public degree-21 result.
 
 <a name="verify"></a>
 
@@ -206,7 +213,7 @@ The separately archived R07 reports a Lean proof through degree 24. Its proof fi
 - **主定理 · Main theorem**　[概率权重 · Probability weights](R42/lean/Uniform42.lean#L70) · [首一分解 · Monic factors](R42/lean/Weights42.lean#L56) · [逐步推导 · Derivation](R42/proofs/two-four.md) · [Lean 4.12.0](R42/LEAN_VERIFICATION.md)
 - **书面补充 · Paper proofs**　[三数子集和与无挠阿贝尔群 · Subset sums and torsion-free abelian groups](R27-R42.md) · [投影定量下界 · Quantitative projection bound](projection-defect.md) · [三次比值与两端比较 · Cubic ratios and endpoint constraints](notes/cubic-ratio/) · [三点排列 · Three labels](notes/three-labels/)
 - **英文文稿 · English papers**　[R02 有限次数转移 · Degree transfer](R02/paper/green28-r02.pdf) · [R03 不等次区块 · Unequal blocks](R03/paper/green28-r03.pdf) · [R04 第二层 · Second layer](R04/paper/green28-r04.pdf)
-- **复现 · Reproduction**　[项目基础 · Foundations](VERIFY.md) · [21 次 · Degree 21](REPRODUCE_R06.md) · [19 个和 · 19 sums](R33/REPRODUCE.md) · [25 个和 · 25 sums](R37/REPRODUCE.md) · [两种对四种 · Two against four](R42/REPRODUCE.md)
+- **复现 · Reproduction**　[项目基础 · Foundations](VERIFY.md) · [21 次 · Degree 21](REPRODUCE_R06.md) · [24 次 · Degree 24](R07/) · [19 个和 · 19 sums](R33/REPRODUCE.md) · [25 个和 · 25 sums](R37/REPRODUCE.md) · [两种对四种 · Two against four](R42/REPRODUCE.md)
 
 从仓库根目录可用 Python 标准库核验 32 次证书。<br>
 To check the degree-32 certificate with the Python standard library, run this from the repository root.

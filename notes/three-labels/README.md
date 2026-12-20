@@ -9,6 +9,11 @@
 **结论。** [先前的归约](../cubic-ratio/proofs/guide.md)给出 $a^3+a=1$ 和两种排列。下文的书面证明排除了所有间距的 II 型。I 型仍未解决。<br>
 **Result.** The earlier reduction forces $a^3+a=1$ and two possible arrangements. The written argument below excludes case II for arbitrary integer spacings. Case I remains open.
 
+**后续结论 · Later work**　[I 型间距界与算例 · Case I spacing](../type-i/) · [R55–R100 证明索引 · Proof index](../type-i/INDEX.md) · [论文附录 B · Appendix B](../../papers/two-four/)
+
+以下保留 R48–R54 的证明及当时的限制。后续工作排除了部分早期候选。
+These notes preserve the earlier argument. The linked continuation excludes some of the local candidates below.
+
 ## 两种排列差在哪里 · Reading the three labels
 
 第一枚从两端读到首个小概率点数的距离分别为 $p<q$。令 $r=q-p$，$b=2r$，$d$ 为三个小概率点数之间较短的相邻间距。下表统一从距离为 q 的一端读。<br>

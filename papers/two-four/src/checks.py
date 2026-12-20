@@ -133,3 +133,19 @@ def norm_reads(n,p,t,s):
 for n,p,t,s in product(range(3,7),range(1,7),(-1,0,1,2),(-2,1)):
     norm_reads(n,p,t,s)
 print("PASS  Appendix A, 192 signed norm expansions before saturation")
+
+# Appendix B. Numerical checks of the deductions from the written inputs.
+def gap_bounds(r, d, g):
+    e = 2*r+d
+    span = e+d
+    shift = min(2*r, d) if g > 2*span+d else 1
+    return g-2*span-d+shift, (g+4*e+2)//2
+assert gap_bounds(2,3,100) == (80,65)
+assert gap_bounds(2,3,40) == (20,35)
+for r,d in product(range(1,13),repeat=2):
+    if r==d:continue
+    span = 2*(r+d)
+    g0 = 4*span+2*d-2*min(2*r,d)
+    for g in (g0, g0+1, 2*g0, 10*g0):
+        assert 2*min(gap_bounds(r,d,g)) >= g
+print("PASS  Appendix B, two examples and 528 threshold checks")

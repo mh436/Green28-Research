@@ -1,0 +1,209 @@
+\clearpage
+\renewcommand{\running}{Three lighter labels}
+\section{Three lighter labels and the spacing of the others}\label{spacing}
+\newcommand{\noteref}[2]{\href{https://github.com/mh436/Green28-Research/blob/5ec3f7e5fa25c7fb6926a49cacb514ed91117359/notes/#1}{#2}}
+\newcommand{\gapref}[2]{\noteref{type-i/Green28-R#1}{#2}}
+Suppose that the smaller of the two positive probabilities on the first
+die occurs at exactly three labels, and that the probability ratio has
+degree three. Can the sum be uniform if the second die is unrestricted?
+Proposition~\ref{ratio} gives $a^3+a=1$. We now ask where the labels
+of \emph{larger} probability could be. This appendix derives a gap
+bound from the linked research notes. It is independent of the proof
+of Theorem~\ref{dice}.
+
+\subsection{The two orientations}
+Translate the first support to have endpoints $0,D$. Let $p\le q$ be the
+distances from the two ends to the nearest lighter label. The
+\noteref{cubic-ratio/proofs/guide.md}{cubic-ratio reduction} gives
+$p<q$. Put $r=q-p$. Reading from the end with distance $q$, the three
+lighter labels must have one of the following lists of offsets, for
+some positive integer $d$:
+\[
+\begin{array}{c|ccc}
+ &\text{first}&\text{second}&\text{third}\\ \hline
+\mathrm{I}&q&q+d&q+2r+2d\\
+\mathrm{II}&q&q+d&q+2r+d
+\end{array}
+\]
+The \noteref{three-labels/proofs/README.md}{case II argument} derives
+incompatible orientations for a cycle of three positions. It applies
+without a bound on the spacing. We use that exclusion as an input.
+
+Read case I from the other end for the rest of this appendix. Write
+\[
+ b=2r,\quad e=b+d,\quad S=e+d,\quad D=2p+r+S.
+\]
+Here $S$ denotes the span of the three lighter labels, and $d$ is a
+gap. The first die has normalized polynomial
+$U+aX^p(1+X^e+X^S)$, with lighter labels $p,p+e,p+S$. Its first
+three labels of weight one are $0,g,v$. The
+\gapref{59/BASELINE.md}{initial reduction} gives $r\ne d$ and
+$U_j=U_{D-j}$. No symmetry of the second die is used.
+
+\begin{proposition}[Spacing bound from the companion notes]\label{spacing-result}
+Under the preceding hypotheses, if the sum is uniform on its support,
+then $g>S$, $p\ge 6S+37$ and $v\ge 2g+7$. Moreover, for
+$m=\min(2r,d)$,
+\[
+                 g\ge4S+2d-2m
+        \quad\Longrightarrow\quad v-g\ge\lceil 3g/2\rceil.
+\]
+\end{proposition}
+Thus for $d\le 2r$, a first gap at least four times the span $S$
+forces the second gap to be at least half as long again. These
+inequalities give no example attaining equality.
+
+\begin{center}
+\setlength{\unitlength}{1pt}
+\begin{picture}(365,69)
+\put(12,35){\color{slate}\rule{126pt}{1.4pt}}
+\put(138,35){\color{sea}\rule{189pt}{1.4pt}}
+\put(12,31){\color{ink}\rule{1pt}{10pt}}
+\put(138,31){\color{ink}\rule{1pt}{10pt}}
+\put(327,31){\color{sea}\rule{1pt}{10pt}}
+\put(75,51){\makebox(0,0){\color{slate}first gap $g$}}
+\put(232,51){\makebox(0,0){\color{sea}second gap at least $3g/2$}}
+\put(12,19){\makebox(0,0){$0$}}
+\put(138,19){\makebox(0,0){$g$}}
+\put(327,19){\makebox(0,0){$5g/2$}}
+\end{picture}
+
+\begin{minipage}{.93\linewidth}
+\textbf{Figure 2.} Once the hypothesis on $g$ holds, the third
+unit position $v$ lies at or to the right of the last tick. All
+positions are integers, so an odd $g$ gives the next integer as
+the lower bound.
+\end{minipage}
+\end{center}
+
+\clearpage
+\subsection{How a later label can fill a missing contribution}\label{late-section}
+Put $\delta=v-2g$. For $v\ge3g$ the asserted gap estimates are
+immediate since $g>S\ge6$. Consider $0<\delta<g$.
+By the \gapref{91/proofs/four.md}{fourth-position bound}, $p>4g$ and
+the only unit positions of $U$ below $4g$ are $0,g,v$.
+For the second normalized die $B$ put
+\[
+ Z_j=[B_j=1],\quad T=(1+X^e+X^S)Z,\quad
+ c_j=B_{p+j},\quad h=1-a.
+\]
+Coefficients outside a support are zero. In particular, $c_j$ need
+not vanish for $j<0$. Below $p$, the coefficients of $B$ are binary
+by successive comparison with the binary product. In a row $p+i$
+with $i<p$ the three light terms therefore contribute $aT_i$. Since
+$a>2/3$, the sum of these terms permits only $T_i=0$ or $1$.
+
+\begin{lemma}[A unique later contribution]\label{late-fill}
+Let $0\le t<g$ and $n=g+v+t<p$. Suppose
+\[
+                   T_t=1,\qquad T_{g+t}=T_{t-\delta}=0.
+\]
+Then exactly one unit position $s\in[4g,n]$ has $T_{n-s}=1$.
+It contributes $h$ to row $p+n$. In particular $n\ge4g$.
+\end{lemma}
+
+\begin{proof}
+For $0\le j<g$, all positive unit positions read integral entries
+in row $p+j$. Thus $T_j=1$ forces $c_j=h$, while $T_j=0$ makes
+$c_j$ integral. Row $p+t$ gives $c_t=h$. In row $p+g+t$ the shift by
+$g$ already contributes $h$. The light terms vanish and the other
+positive shifts read integers, so $c_{g+t}=a$. Now in row $p+2g+t$,
+the shift by $g$ contributes $a$ and that by $v$ reads $c_{t-\delta}$,
+an integer even if $t-\delta<0$. The light terms cannot add a second
+$a$. Hence $c_{2g+t}=h$.
+
+Reflect the unit positions of the first die. In the two rows
+$p+D+t$ and $p+D+g+t$, the shifts $D,D-g$ contribute $h+a$ and
+$a+h$, respectively. Both rows are full. In particular the shift
+$D-v$ forces $c_{v+t}=c_n=0$.
+
+In row $p+n$ the shifts $0,g$ now give zero, and $v$ gives $a$.
+The light terms must vanish. Each later unit position $s$ reads an
+entry $c_{n-s}$ with $n-s\le n-4g=t+\delta-g<g$. Its only possible
+nonintegral contribution is $h$. The row needs exactly $h$, so one
+and only one of these entries supplies it.
+\end{proof}
+
+\noindent
+The two full rows and the resulting restriction can be read together:
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Row & Known contributions & Consequence\\
+\midrule
+$p+D+t$ & $c_t+c_{g+t}=h+a$ & $c_{v+t}=0$\\
+$p+D+g+t$ & $c_{g+t}+c_{2g+t}=a+h$ & $c_n=0$\\
+$p+n$ & $c_n+c_{v+t}+c_{g+t}=a$ & One later unit must supply $h$\\
+\bottomrule
+\end{tabular}
+\end{center}
+If $t+\delta<g$, then $n<4g$, leaving no possible later unit.
+Consequently $T_t\le T_{g+t}+T_{t-\delta}$ throughout that range.
+At $t+\delta=g$ the same argument leaves exactly one possible index
+$s=4g$. Excluding it requires the additional first-failure argument
+in the \gapref{100/proofs/transfer.md}{companion proof}.
+
+\clearpage
+\subsection{Combining the two alternatives}\label{gap-proof}
+We give the deduction of Proposition~\ref{spacing-result}, indicating
+where the longer arguments and finite checks enter. All links in this
+appendix refer to \noteref{type-i/README.md}{revision
+\texttt{5ec3f7e5fa25}}. The bounds $g>S$ and $p\ge6S+37$ are from
+\gapref{86/R86_REPORT.md}{the span argument and its finite check}.
+The \gapref{89/R89_REPORT.md}{strict gap inequality} gives $v>2g$,
+and \gapref{94/proofs/stride.md}{the progression argument} raises
+$\delta$ to at least seven.
+
+Assume again $v<3g$. The \gapref{91/proofs/beyond.md}{three-column
+argument} gives exactly one of $Z_{g-S}=1$ and $Z_{g-2S}=1$.
+In the latter case the \gapref{99/proofs/return.md}{first-failure
+argument} gives $2\delta\ge g+4e+1$. In the former, the
+\gapref{100/inputs/current/extend.md}{interior} and
+\gapref{100/inputs/current/edge.md}{endpoint} checks give
+$k:=\delta+2S+d-g\ge1$. We explain how to improve this to
+$k\ge m$ when $g>2S+d$.
+
+Suppose $0<k<m$. Take $i=2S+d$ and $n=g+v+i=4g+k$.
+Then $i<g$ and $n<5g-S-e\le p$ by the
+\gapref{91/proofs/four.md}{bound on $p$}. We claim that
+\begin{equation}\label{new-row}
+                  T_i+Z_{g+d}\le 1+T_{g+i}+T_{i-\delta}.
+\end{equation}
+A violation would give the hypotheses of Lemma~\ref{late-fill} with
+$t=i$, together with $Z_{g+d}=1$. In the range $0<k<b$, the
+\gapref{100/proofs/transfer.md}{first-window refinement} of that
+lemma gives $Z_{g+i}+Z_{g+i-S}+Z_{g+i-2S}=0$.
+Its last summand is $Z_{g+d}$, a contradiction.
+The \gapref{100/inputs/current/band.md}{interval check} combines
+\eqref{new-row} with the earlier constraints. It uses 164 finite
+relations on 263 variables, with positive coordinates
+$k,d-k,b-k,\delta-k$. Two orders of propagation close the same
+relaxation. The reduction to these relations is a written argument.
+
+\step{What the finite check certifies}
+The four positive coordinates above recover the parameters by
+addition. For instance $g=2S+d+(\delta-k)$. A comparison is imposed
+only when it holds for every choice of the positive coordinates.
+If two different symbolic indices happen to agree for some parameters,
+keeping two variables for them enlarges the allowable set. Thus an
+empty table after exhaustive propagation and branching excludes the
+whole region. The \gapref{100/inputs/current/band.py}{first check}
+and the \gapref{100/inputs/current/reroute.py}{reordered check}
+use the same index set and visit 1,265 and 1,579 nodes, respectively.
+
+Taking the weaker of the two alternatives, with $c=m$ for $g>2S+d$
+and $c=1$ otherwise, gives
+\[
+ \delta\ge\max\left\{7,\min\left(g-2S-d+c,
+                   \left\lceil (g+4e+1)/2\right\rceil\right)\right\}.
+\]
+For $g\ge4S+2d-2m$ both entries in the minimum are at least $g/2$.
+This proves the stated consequence of the companion results.
+
+\step{Example and limit}
+For $r=2,d=3,g=100$ the alternatives give $\delta\ge80$ and
+$\delta\ge65$, hence $v\ge265$. For $g=40$ with the same $r,d$, they give
+$\delta\ge20$ and $\delta\ge35$. The \gapref{95/proofs/ends.md}{forbidden
+value} $\delta=2S<g$ removes 20, so $v\ge101$.
+Neither the interval argument nor the unique contribution in Lemma~\ref{late-fill} rules out all larger
+values. The existence of a pair in case I remains open.
