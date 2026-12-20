@@ -1,0 +1,56 @@
+{
+  "basis": [
+    "p",
+    "r",
+    "d",
+    "x"
+  ],
+  "positive_B_indices": [
+    [
+      2,
+      4,
+      3,
+      0
+    ],
+    [
+      2,
+      6,
+      5,
+      1
+    ]
+  ],
+  "sum_index": [
+    2,
+    6,
+    5,
+    1
+  ],
+  "local_Z_pairs": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "coefficients_of_one_and_a": [
+    [
+      0,
+      1
+    ]
+  ],
+  "quadratic_at_first": 2,
+  "quadratic_at_second_at_most": -1,
+  "root_interval": [
+    "6823/10000",
+    "853/1250"
+  ],
+  "cubic_at_endpoints": [
+    "-66636233/1000000000000",
+    "337977/1953125000"
+  ],
+  "smaller_ratio_strictly_below": "3446671/100000000",
+  "note": "Conditional symbolic checks only. No candidate dice constructed."
+}

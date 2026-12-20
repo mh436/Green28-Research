@@ -1,0 +1,95 @@
+{
+  "AP": {
+    "counts": {
+      "no_neighbor_at_t": 5,
+      "no_positive_step_at_alpha": 2,
+      "row_overload": 5,
+      "thirds_integers": 90402
+    },
+    "necessary_bits": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ]
+  },
+  "cross": {
+    "new_block_positions": 3960,
+    "new_index_cases": 51480,
+    "over_S_divisions": 7860,
+    "past_S": 45870
+  },
+  "pair": {
+    "multi_cycle": 8331,
+    "partial_cross_match": 1815,
+    "three_rows": 10177
+  },
+  "relaxation": {
+    "U": [
+      0,
+      30,
+      120,
+      140,
+      160
+    ],
+    "Z": [
+      0,
+      10,
+      48,
+      58
+    ],
+    "broken_J80": 0,
+    "triangles": {
+      "0": [
+        [
+          -1,
+          1,
+          0
+        ],
+        [
+          0,
+          -1,
+          1
+        ],
+        [
+          1,
+          0,
+          -1
+        ]
+      ],
+      "10": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          -1,
+          0
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ]
+    }
+  },
+  "stop": {
+    "forced_minus_ten": 5,
+    "pattern_011": 624,
+    "pattern_110": 317
+  },
+  "walks": {
+    "cycles": 4148,
+    "injective_prefixes": 17362,
+    "multiple_period_window": 754
+  }
+}

@@ -1,0 +1,2 @@
+Green28R07.fair_through_twenty_three : Green28R02.FairThrough 23
+'Green28R07.fair_through_twenty_three' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,59 @@
+{
+  "a_interval_numerator": [
+    68232,
+    68233
+  ],
+  "after_forbidden_difference": [],
+  "baseline_words": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      12,
+      0,
+      34,
+      1
+    ],
+    [
+      1,
+      0,
+      34,
+      0,
+      12,
+      1
+    ],
+    [
+      1,
+      1,
+      4,
+      4,
+      34,
+      16
+    ]
+  ],
+  "denominator": 100000,
+  "edge_integer_controls": 21407,
+  "slot_2e": [
+    [
+      1,
+      0,
+      34,
+      0,
+      12,
+      1
+    ]
+  ],
+  "tag_counts": [
+    3,
+    3,
+    4
+  ],
+  "three_deficits_without_a_lower_bound": true
+}

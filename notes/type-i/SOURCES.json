@@ -1,0 +1,74 @@
+{
+  "baseline": "65d4f6dee6747b95d806e4ea1cf5d0422d2e1f1f",
+  "original_archives": [
+    {
+      "batch": "R55–R59",
+      "sha256": "54682479be9766cdfce1fc380ebeb8248a77c063c239a72635be40e7bcb07e42",
+      "files": 177
+    },
+    {
+      "batch": "R60–R62",
+      "sha256": "52198076c37b2c4177b20bba7af1e677a08d771fa6d144fd616622ea21aa1b57",
+      "files": 158
+    },
+    {
+      "batch": "R63–R65",
+      "sha256": "d1a0f8cac64026db18950fcec30084e784c4dea048a7d20ed1c5705f29c50f14",
+      "files": 48
+    },
+    {
+      "batch": "R66–R68",
+      "sha256": "fecc7761b3867a0316ef35693f3aa56e69ca4ac89f1e1bc044190fa9f0108dc5",
+      "files": 80
+    },
+    {
+      "batch": "R69–R71",
+      "sha256": "edbc6741da44558d0250fb3018777c09be51689d1ecebf39d7299fb7e29150b2",
+      "files": 93
+    },
+    {
+      "batch": "R72–R74",
+      "sha256": "1fcd322e43c4a18e54b5375a154753e363bed803a3fafadf9c08237fa4bb6e0d",
+      "files": 119
+    },
+    {
+      "batch": "R75–R77",
+      "sha256": "57770d1f2112ee0f27b8cd4069c06a3275a3408609cebb404d828143db2b4450",
+      "files": 138
+    },
+    {
+      "batch": "R78–R80",
+      "sha256": "2e942cf47661d4db220dfd599958873b588003d325195d29b99d3b2a6cfa7d63",
+      "files": 163
+    },
+    {
+      "batch": "R81–R83",
+      "sha256": "c1a6b025d72fdf9ee85c05f8067588e0009f9dd27c7cf0247c515a77b555b54a",
+      "files": 191
+    },
+    {
+      "batch": "R84–R86",
+      "sha256": "5f9dc6c6423f6a737ffc1cfaadde8b3df22e64ce8e4f4258397ef1038e783c93",
+      "files": 209
+    },
+    {
+      "batch": "R87–R89",
+      "sha256": "efa55c8ad149f321e1440a1ae93f609cca0fc6dca29752c56a50eced021b76e5",
+      "files": 223
+    },
+    {
+      "batch": "R90–R92",
+      "sha256": "270766a8e8b4396c20324fc3ba122863accca3d8cb9a7f435d45b3dbc0b33874",
+      "files": 247
+    },
+    {
+      "batch": "R93–R100",
+      "sha256": "abc3abf915c67ef27d7417cd41189f369e3cc1d0f000d804e69c97b37d56e177",
+      "files": 293
+    }
+  ],
+  "supplement": [
+    "R100 independent band and depth checks"
+  ],
+  "layout": "R55 to R100. Prior excerpts and unchanged review duplicates linked in place. Markdown edited for public navigation. Use SHA256SUMS for this edition."
+}

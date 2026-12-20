@@ -1,0 +1,7 @@
+{
+  "late_required": 2,
+  "late_slots": 1,
+  "without_uniqueness_model": "L_n=L_(n-b)=-2 with two repeated late hits",
+  "index_tests": 1452,
+  "box_size": 384
+}

@@ -1,0 +1,50 @@
+{
+  "controls": {
+    "first_omitted": [
+      2,
+      7,
+      2,
+      13
+    ],
+    "separate_slot": [
+      72,
+      77,
+      73
+    ]
+  },
+  "formal": {
+    "paired_equations": 4032,
+    "signed_boundary": 1008
+  },
+  "indices": {
+    "blocker_boundary": 1980,
+    "new_offsets": 44880,
+    "not_forbidden_e": 37290,
+    "previous_also_new": 4185,
+    "second_correction": 285,
+    "slot_at_q": 1650,
+    "u_slot_beyond_d": 37290
+  },
+  "linear": {
+    "final": [
+      [
+        2,
+        0,
+        1,
+        2
+      ]
+    ],
+    "ordinary": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        3,
+        0,
+        0
+      ]
+    ]
+  }
+}

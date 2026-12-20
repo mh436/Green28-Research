@@ -1,0 +1,100 @@
+{
+  "abstract_grid": [
+    [
+      -4,
+      -4,
+      0
+    ],
+    [
+      6,
+      3,
+      2
+    ]
+  ],
+  "six_words": [
+    [
+      [
+        1,
+        0,
+        4,
+        0,
+        32,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        0,
+        4,
+        0,
+        32,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        0,
+        4,
+        0,
+        32,
+        0
+      ]
+    ]
+  ],
+  "drop_empty_row": [
+    154,
+    1155,
+    1155
+  ],
+  "limit": 18,
+  "narrow": {
+    "counts": {
+      "cross_2d": 6226,
+      "delta_6": 4600,
+      "delta_7": 6079,
+      "edge_exclusions": 5832,
+      "indices": 20520,
+      "prior_clash": 18697,
+      "z_at_least_2d": 1716
+    },
+    "controls": {
+      "true_vs_omit_u": [
+        4,
+        12,
+        17,
+        2,
+        7,
+        6
+      ],
+      "nonnegative_last_index": [
+        6,
+        5,
+        14,
+        1,
+        15,
+        5
+      ]
+    }
+  },
+  "large": {
+    "counts": {
+      "endpoint_needs_separate_argument": 1311,
+      "entrance_replayed": 12839,
+      "global_contradiction_range": 4782,
+      "lambda_one": 18,
+      "wider_range": 14421
+    },
+    "controls": {
+      "nu_not_below_S": [
+        1,
+        3,
+        0,
+        1,
+        8,
+        8
+      ]
+    }
+  }
+}

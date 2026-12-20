@@ -1,0 +1,34 @@
+{
+  "bit_shifts": [
+    "0",
+    "e",
+    "S",
+    "2e",
+    "S+e",
+    "2S"
+  ],
+  "blocks": 14,
+  "order": [
+    "mu",
+    "mu-g",
+    "mu-v",
+    "mu-2g",
+    "mu-g-v",
+    "mu-3g"
+  ],
+  "possible": [
+    [
+      0,
+      32,
+      0,
+      4,
+      0,
+      1
+    ]
+  ],
+  "stages": {
+    "after_Y_L_and_disjointness": 57,
+    "after_early_W": 2,
+    "after_first_coordinate": 4
+  }
+}

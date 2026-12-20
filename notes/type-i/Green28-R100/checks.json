@@ -1,0 +1,32 @@
+{
+  "boundary": {
+    "new_search_nodes": 3,
+    "tables": 73,
+    "variables": 122
+  },
+  "first": {
+    "new_search_nodes": 385,
+    "tables": 183,
+    "variables": 278
+  },
+  "second": {
+    "new_search_nodes": 19,
+    "tables": 130,
+    "variables": 190
+  },
+  "transfer": {
+    "late_hit_count": 1,
+    "offset_e_exception": {
+      "G_n": 1,
+      "G_t": 0,
+      "T_t": 1
+    },
+    "required_mass": [
+      [
+        1,
+        1,
+        0
+      ]
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "controls": [
+    {
+      "J": [
+        1,
+        1,
+        0,
+        -1,
+        -1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "isolated": [
+        9
+      ],
+      "positions": [
+        0,
+        1,
+        9,
+        14,
+        15
+      ],
+      "x_over_z": 13
+    },
+    {
+      "J": [
+        1,
+        1,
+        0,
+        -1,
+        -1,
+        0,
+        1,
+        1,
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -1,
+        1,
+        1,
+        1
+      ],
+      "isolated": [
+        10
+      ],
+      "positions": [
+        0,
+        1,
+        10,
+        16,
+        17
+      ],
+      "x_over_z": 16
+    }
+  ],
+  "graph": {
+    "edges": 165,
+    "forced_minus_ten": 5,
+    "states": 135,
+    "states_entered_011": 1,
+    "states_entered_110": 1,
+    "through_31_011": 624,
+    "through_31_110": 317
+  },
+  "short_011": {
+    "isolated_0": 1,
+    "isolated_1": 1,
+    "isolated_2": 1,
+    "isolated_3": 1,
+    "isolated_4": 1
+  },
+  "short_110": {
+    "isolated_0": 1,
+    "isolated_1": 1,
+    "isolated_2": 1,
+    "isolated_3": 1,
+    "isolated_4": 1
+  }
+}

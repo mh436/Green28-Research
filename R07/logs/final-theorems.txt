@@ -1,0 +1,19 @@
+Green28R07.pilot_seven_fifteen : Green28R06.Solves 7 15
+def Green28R02.FairThrough : ℕ → Prop :=
+fun K => ∀ (F : Poly), Binary F → natDegree F ≤ K → Fair F
+def Green28.Fair : Poly → Prop :=
+fun F => ∀ (A B : Poly), Monic A → Monic B → Nonneg A → Nonneg B → A * B = F → Binary A ∧ Binary B
+def Green28.Binary : Poly → Prop :=
+fun F => ∀ (n : ℕ), coeff F n = 0 ∨ coeff F n = 1
+def Green28.Nonneg : Poly → Prop :=
+fun F => ∀ (n : ℕ), 0 ≤ coeff F n
+Green28R07.fair_through_twenty_three : Green28R02.FairThrough 23
+Green28R07.fair_through_twenty_four : Green28R02.FairThrough 24
+Green28R07.fair_gap_45_66 (V W : Poly) (dv : natDegree V = 45) (dw : natDegree W = 45) (bv : Binary V) (bw : Binary W)
+  (v0 : coeff V 0 = 1) (w0 : coeff W 0 = 1) (one : Fair V ∨ Fair W) : Fair (V + X ^ 66 * W)
+Green28R07.gap_45_66_degree (V W : Poly) (dv : natDegree V = 45) (dw : natDegree W = 45) (bv : Binary V) (bw : Binary W)
+  (v0 : coeff V 0 = 1) (w0 : coeff W 0 = 1) : natDegree (V + X ^ 66 * W) = 111
+'Green28R07.fair_through_twenty_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R07.fair_through_twenty_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R07.fair_gap_45_66' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Green28R07.gap_45_66_degree' depends on axioms: [propext, Classical.choice, Quot.sound]

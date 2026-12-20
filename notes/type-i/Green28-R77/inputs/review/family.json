@@ -1,0 +1,518 @@
+{
+  "checks": [
+    {
+      "D": 10080,
+      "blocks": 6,
+      "first_shortfall": 5117,
+      "full_unit_rows": 120,
+      "matrix_cells": 288,
+      "overfill_on_single_repair": 7118,
+      "p": 5018,
+      "prefix_only": {
+        "J": 0,
+        "forcing_pair": [
+          5117,
+          7043
+        ],
+        "overflow": 7118,
+        "third_required": 7043
+      },
+      "products": 474,
+      "q": 5022,
+      "span_B": 50400,
+      "units": 12
+    },
+    {
+      "D": 14082,
+      "blocks": 8,
+      "first_shortfall": 7118,
+      "full_unit_rows": 152,
+      "matrix_cells": 512,
+      "overfill_on_single_repair": 9119,
+      "p": 7019,
+      "prefix_only": {
+        "J": 0,
+        "forcing_pair": [
+          7118,
+          9044
+        ],
+        "overflow": 9119,
+        "third_required": 9044
+      },
+      "products": 590,
+      "q": 7023,
+      "span_B": 70410,
+      "units": 16
+    },
+    {
+      "D": 18084,
+      "blocks": 10,
+      "first_shortfall": 9119,
+      "full_unit_rows": 184,
+      "matrix_cells": 800,
+      "overfill_on_single_repair": 11120,
+      "p": 9020,
+      "prefix_only": {
+        "J": 0,
+        "forcing_pair": [
+          9119,
+          11045
+        ],
+        "overflow": 11120,
+        "third_required": 11045
+      },
+      "products": 706,
+      "q": 9024,
+      "span_B": 90420,
+      "units": 20
+    },
+    {
+      "D": 22086,
+      "blocks": 12,
+      "first_shortfall": 11120,
+      "full_unit_rows": 216,
+      "matrix_cells": 1152,
+      "overfill_on_single_repair": 13121,
+      "p": 11021,
+      "prefix_only": {
+        "J": 0,
+        "forcing_pair": [
+          11120,
+          13046
+        ],
+        "overflow": 13121,
+        "third_required": 13046
+      },
+      "products": 822,
+      "q": 11025,
+      "span_B": 110430,
+      "units": 24
+    },
+    {
+      "D": 26088,
+      "blocks": 14,
+      "first_shortfall": 13121,
+      "full_unit_rows": 248,
+      "matrix_cells": 1568,
+      "overfill_on_single_repair": 15122,
+      "p": 13022,
+      "prefix_only": {
+        "J": 0,
+        "forcing_pair": [
+          13121,
+          15047
+        ],
+        "overflow": 15122,
+        "third_required": 15047
+      },
+      "products": 938,
+      "q": 13026,
+      "span_B": 130440,
+      "units": 28
+    },
+    {
+      "D": 30090,
+      "blocks": 16,
+      "first_shortfall": 15122,
+      "full_unit_rows": 280,
+      "matrix_cells": 2048,
+      "overfill_on_single_repair": 17123,
+      "p": 15023,
+      "prefix_only": {
+        "J": 0,
+        "forcing_pair": [
+          15122,
+          17048
+        ],
+        "overflow": 17123,
+        "third_required": 17048
+      },
+      "products": 1054,
+      "q": 15027,
+      "span_B": 150450,
+      "units": 32
+    },
+    {
+      "D": 46098,
+      "blocks": 24,
+      "first_shortfall": 23126,
+      "full_unit_rows": 408,
+      "matrix_cells": 4608,
+      "overfill_on_single_repair": 25127,
+      "p": 23027,
+      "prefix_only": {
+        "J": 0,
+        "forcing_pair": [
+          23126,
+          25052
+        ],
+        "overflow": 25127,
+        "third_required": 25052
+      },
+      "products": 1518,
+      "q": 23031,
+      "span_B": 230490,
+      "units": 48
+    },
+    {
+      "D": 78114,
+      "blocks": 40,
+      "first_shortfall": 39134,
+      "full_unit_rows": 664,
+      "matrix_cells": 12800,
+      "overfill_on_single_repair": 41135,
+      "p": 39035,
+      "prefix_only": {
+        "J": 0,
+        "forcing_pair": [
+          39134,
+          41060
+        ],
+        "overflow": 41135,
+        "third_required": 41060
+      },
+      "products": 2446,
+      "q": 39039,
+      "span_B": 390570,
+      "units": 80
+    },
+    {
+      "D": 126138,
+      "blocks": 64,
+      "first_shortfall": 63146,
+      "full_unit_rows": 1048,
+      "matrix_cells": 32768,
+      "overfill_on_single_repair": 65147,
+      "p": 63047,
+      "prefix_only": {
+        "J": 0,
+        "forcing_pair": [
+          63146,
+          65072
+        ],
+        "overflow": 65147,
+        "third_required": 65072
+      },
+      "products": 3838,
+      "q": 63051,
+      "span_B": 630690,
+      "units": 128
+    },
+    {
+      "D": 198174,
+      "blocks": 100,
+      "first_shortfall": 99164,
+      "full_unit_rows": 1624,
+      "matrix_cells": 80000,
+      "overfill_on_single_repair": 101165,
+      "p": 99065,
+      "prefix_only": {
+        "J": 0,
+        "forcing_pair": [
+          99164,
+          101090
+        ],
+        "overflow": 101165,
+        "third_required": 101090
+      },
+      "products": 5926,
+      "q": 99069,
+      "span_B": 990870,
+      "units": 200
+    },
+    {
+      "D": 398274,
+      "blocks": 200,
+      "first_shortfall": 199214,
+      "full_unit_rows": 3224,
+      "matrix_cells": 320000,
+      "overfill_on_single_repair": 201215,
+      "p": 199115,
+      "prefix_only": {
+        "J": 0,
+        "forcing_pair": [
+          199214,
+          201140
+        ],
+        "overflow": 201215,
+        "third_required": 201140
+      },
+      "products": 11726,
+      "q": 199119,
+      "span_B": 1991370,
+      "units": 400
+    }
+  ],
+  "minus": {
+    "J": [
+      0,
+      16,
+      32,
+      35,
+      40,
+      48,
+      51,
+      72
+    ],
+    "T": [
+      0,
+      16,
+      32,
+      35,
+      40,
+      48,
+      51,
+      72,
+      75
+    ],
+    "small_products": [
+      [
+        39,
+        1
+      ],
+      [
+        55,
+        2
+      ],
+      [
+        71,
+        2
+      ],
+      [
+        74,
+        1
+      ],
+      [
+        79,
+        2
+      ],
+      [
+        87,
+        2
+      ],
+      [
+        90,
+        2
+      ],
+      [
+        95,
+        2
+      ],
+      [
+        103,
+        1
+      ],
+      [
+        106,
+        1
+      ],
+      [
+        111,
+        2
+      ],
+      [
+        114,
+        1
+      ],
+      [
+        119,
+        1
+      ],
+      [
+        127,
+        2
+      ],
+      [
+        130,
+        1
+      ],
+      [
+        151,
+        1
+      ]
+    ],
+    "unfilled": [
+      91,
+      107,
+      110,
+      115,
+      123,
+      126,
+      147
+    ],
+    "unit_sums": [
+      0,
+      32,
+      35,
+      75,
+      107,
+      110
+    ]
+  },
+  "plus": {
+    "J": [
+      0,
+      24,
+      30,
+      35,
+      40,
+      48,
+      54,
+      59,
+      70,
+      72,
+      83,
+      88,
+      107
+    ],
+    "T": [
+      0,
+      24,
+      30,
+      35,
+      40,
+      48,
+      54,
+      59,
+      70,
+      72,
+      75,
+      83,
+      88,
+      107,
+      123
+    ],
+    "small_products": [
+      [
+        31,
+        1
+      ],
+      [
+        55,
+        2
+      ],
+      [
+        61,
+        1
+      ],
+      [
+        66,
+        1
+      ],
+      [
+        71,
+        2
+      ],
+      [
+        79,
+        2
+      ],
+      [
+        85,
+        2
+      ],
+      [
+        90,
+        2
+      ],
+      [
+        95,
+        2
+      ],
+      [
+        101,
+        2
+      ],
+      [
+        103,
+        2
+      ],
+      [
+        106,
+        1
+      ],
+      [
+        109,
+        1
+      ],
+      [
+        111,
+        1
+      ],
+      [
+        114,
+        2
+      ],
+      [
+        119,
+        2
+      ],
+      [
+        125,
+        2
+      ],
+      [
+        127,
+        1
+      ],
+      [
+        130,
+        1
+      ],
+      [
+        138,
+        2
+      ],
+      [
+        141,
+        1
+      ],
+      [
+        143,
+        2
+      ],
+      [
+        154,
+        1
+      ],
+      [
+        159,
+        1
+      ],
+      [
+        162,
+        1
+      ],
+      [
+        178,
+        1
+      ]
+    ],
+    "unfilled": [
+      99,
+      105,
+      110,
+      115,
+      129,
+      134,
+      145,
+      147,
+      158,
+      163,
+      182
+    ],
+    "unit_sums": [
+      0,
+      30,
+      35,
+      48,
+      75,
+      83,
+      105,
+      110,
+      123,
+      158
+    ]
+  },
+  "scope": "Relaxation only. Fixed prefix cannot extend to uniformity. See repair.md."
+}

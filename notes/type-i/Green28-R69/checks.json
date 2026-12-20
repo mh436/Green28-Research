@@ -1,0 +1,60 @@
+{
+  "limit": 32,
+  "indices": {
+    "indices": 66560,
+    "J_at_2S": 528,
+    "positive_inner_z": 189968,
+    "nonnegative_3e": 15376
+  },
+  "boundary": {
+    "cannot_drop_3e": [
+      2,
+      2,
+      6,
+      1,
+      7
+    ]
+  },
+  "relaxed_terminal_words": [
+    [
+      [
+        1,
+        0,
+        4,
+        0,
+        32,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        0,
+        4,
+        0,
+        32,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        0,
+        4,
+        0,
+        32,
+        0
+      ]
+    ]
+  ],
+  "without_unit_difference": [
+    [
+      1,
+      0,
+      1,
+      1,
+      1
+    ]
+  ],
+  "with_unit_difference": []
+}

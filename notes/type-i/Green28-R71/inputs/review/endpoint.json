@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "boundary": 85281,
+    "extended_second_step": 720657,
+    "interior": 2031120,
+    "negative_read": 180048,
+    "nonnegative_read": 540609,
+    "old_equality": 22289,
+    "old_plus_1": 23281,
+    "original_second_step": 1395744,
+    "zero_read": 11439
+  },
+  "max_d": 64,
+  "max_r": 64,
+  "scope": "Identities at the shifted row, not realizability of any dice."
+}

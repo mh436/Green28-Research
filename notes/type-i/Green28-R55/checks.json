@@ -1,0 +1,30 @@
+{
+  "arithmetic": {
+    "head2_ge_d": 37775,
+    "index_samples": 51447,
+    "lambda_at_d": 1411,
+    "lambda_past_d": 28255
+  },
+  "local": [
+    {
+      "has_extra_unit": 0,
+      "margin": -1,
+      "next_high": 0
+    },
+    {
+      "has_extra_unit": 1,
+      "margin": 0,
+      "next_high": 0
+    },
+    {
+      "has_extra_unit": 0,
+      "margin": -1,
+      "next_high": 1
+    },
+    {
+      "has_extra_unit": 1,
+      "margin": 0,
+      "next_high": 1
+    }
+  ]
+}

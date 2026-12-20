@@ -1,0 +1,11 @@
+{
+  "family": {
+    "checked_starts": 7259,
+    "forced_external_rows": 7021,
+    "impossible_at_v": 119
+  },
+  "patterns": {
+    "long_h": 2,
+    "short_ordinary": 10
+  }
+}

@@ -1,0 +1,5 @@
+8x16 word 0, first positive weight doubled
+<stdin>:80:2: error: unsolved goals
+
+7x15, all four profile-blocking clauses omitted
+<stdin>:5:98: error: The rfl tactic failed. Possible reasons:

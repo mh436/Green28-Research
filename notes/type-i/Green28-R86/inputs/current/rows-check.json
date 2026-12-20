@@ -1,0 +1,14 @@
+{
+  "positions": {
+    "domain_bounds": true,
+    "test": "exact affine forms in independent nonnegative increments",
+    "three_slots": true,
+    "two_reflections": true
+  },
+  "weights": {
+    "drop_one_h": "a+h=1",
+    "full_rows": 0,
+    "single_unrestricted_slot": "1-2h",
+    "tight_rows": "m=0, c=h, Z=0"
+  }
+}

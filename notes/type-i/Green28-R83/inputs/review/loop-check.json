@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "at_zero": 216,
+    "possible_pair_indices": 2160,
+    "signed_positions": 8208,
+    "too_late": 1944
+  },
+  "excluded_prefix": {
+    "S": 26,
+    "d": 9,
+    "r": 4,
+    "stop": 130,
+    "u": 104,
+    "v": 125
+  },
+  "predecessor": [
+    [
+      0,
+      1
+    ]
+  ]
+}

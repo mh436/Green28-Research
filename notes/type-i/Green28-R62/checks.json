@@ -1,0 +1,30 @@
+{
+  "five": {
+    "final_negative": 0,
+    "final_nonnegative": 6,
+    "prefix_0": 8,
+    "prefix_1": 64,
+    "prefix_2": 23,
+    "prefix_3": 7,
+    "prefix_4": 6
+  },
+  "ladder": {
+    "four_S_guard": 270,
+    "internal_transitions": 55,
+    "negative_from_-1": 4,
+    "negative_from_0": 2,
+    "series_terms": 14040,
+    "terminal": 0,
+    "without_propagation": 2
+  },
+  "large": {
+    "eta_ge_S": 11700,
+    "indices": 43736,
+    "past_three_u": 1170,
+    "strict_guard": 3456,
+    "wrap": 16887
+  },
+  "low": {
+    "delta_seven": 145
+  }
+}

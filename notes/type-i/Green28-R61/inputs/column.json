@@ -1,0 +1,52 @@
+{
+  "one": {
+    "alphabet": 14,
+    "new_states_by_index": [
+      13,
+      72,
+      118,
+      170,
+      404,
+      1240,
+      2685,
+      5358
+    ],
+    "earliest_relaxed_failure": 7,
+    "relaxed_word": [
+      8,
+      1,
+      4,
+      32,
+      16,
+      8,
+      1,
+      0
+    ]
+  },
+  "two": {
+    "alphabet": 33,
+    "new_states_by_index": [
+      24,
+      141,
+      196,
+      279,
+      627,
+      1564,
+      3458,
+      5637,
+      10628
+    ],
+    "earliest_relaxed_failure": 8,
+    "relaxed_word": [
+      64,
+      8,
+      129,
+      4,
+      32,
+      16,
+      8,
+      65,
+      128
+    ]
+  }
+}

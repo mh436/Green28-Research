@@ -1,0 +1,55 @@
+{
+  "counts": {
+    "even_nonzero_possible": 54,
+    "paired_indices": 526,
+    "series_indices": 2470,
+    "z_at_least_2e": 83,
+    "z_at_least_S": 498
+  },
+  "formal_controls": {
+    "EG_minus_EZ_at_3u_S": 1,
+    "S": 8,
+    "U": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "Z": [
+      0
+    ],
+    "at_4u": [
+      1,
+      0
+    ],
+    "u": 10
+  },
+  "scalar": {
+    "feasible_local_F_G_upper": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "without_W_z": [
+      [
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ]
+  }
+}

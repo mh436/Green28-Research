@@ -1,0 +1,29 @@
+{
+  "case": "direction 1, 0 < delta + 2S + d - g < min(b, d, delta)",
+  "cuts": {
+    "G": 356,
+    "T": 113,
+    "active": 4,
+    "baseL": 36,
+    "columns": 124
+  },
+  "excluded": true,
+  "nodes": 1265,
+  "rules": {
+    "G": 37,
+    "R100": 1,
+    "R95": 3,
+    "T": 31,
+    "UH": 17,
+    "UL": 22,
+    "active": 7,
+    "baseH": 6,
+    "baseL": 6,
+    "columns": 15,
+    "gap": 17,
+    "next": 1,
+    "response": 1
+  },
+  "tables": 164,
+  "variables": 263
+}

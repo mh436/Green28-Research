@@ -1,0 +1,54 @@
+{
+  "1": {
+    "cuts": {
+      "G": 60,
+      "T": 10,
+      "UL": 1,
+      "active": 4,
+      "baseL": 4,
+      "columns": 1
+    },
+    "excluded": true,
+    "nodes": 159,
+    "row_count": 31,
+    "rules": {
+      "G": 34,
+      "T": 27,
+      "UH": 17,
+      "UL": 21,
+      "active": 7,
+      "baseH": 5,
+      "baseL": 9,
+      "columns": 11,
+      "gap": 19,
+      "response": 2
+    },
+    "tables": 152,
+    "variables": 246
+  },
+  "2": {
+    "cuts": {
+      "G": 1,
+      "active": 3,
+      "columns": 4,
+      "gap": 6
+    },
+    "excluded": true,
+    "nodes": 27,
+    "row_count": 18,
+    "rules": {
+      "G": 31,
+      "T": 15,
+      "UH": 10,
+      "UL": 11,
+      "active": 5,
+      "baseH": 2,
+      "baseL": 10,
+      "columns": 15,
+      "gap": 30,
+      "response": 1
+    },
+    "tables": 130,
+    "variables": 184
+  }
+}

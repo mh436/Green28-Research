@@ -1,0 +1,8 @@
+{
+  "index_tests": 22272,
+  "permutation_count": 6,
+  "cuts": [
+    "2delta=g+S",
+    "2delta=g+S+2e"
+  ]
+}

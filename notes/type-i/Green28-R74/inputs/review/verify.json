@@ -1,0 +1,213 @@
+{
+  "boundary": {
+    "counts": {
+      "above_e": 401169,
+      "equality_b": 1726272,
+      "equality_b_above": 855366,
+      "equality_x": 1190808,
+      "extended_height_indices": 704865,
+      "low_windows": 1409730,
+      "merged_sizes": 1296,
+      "spacings": 94608,
+      "terminal_after_2S": 1002996,
+      "terminal_indices": 2917080
+    },
+    "limit": 36
+  },
+  "drop_early": 3,
+  "drop_early_and_2S": 4,
+  "heights": {
+    "bracket": [
+      "8529/12500",
+      "68233/100000"
+    ],
+    "coarse_root_tuples": [
+      [
+        -4,
+        -4,
+        0
+      ],
+      [
+        6,
+        3,
+        2
+      ]
+    ],
+    "contradiction_in_second_case": [
+      "13087/12500",
+      "104699/100000"
+    ],
+    "extra_complements": [],
+    "z11": [
+      -2
+    ],
+    "z12": [
+      0,
+      1
+    ]
+  },
+  "negative": [
+    [
+      [
+        1,
+        0,
+        4,
+        0,
+        32,
+        0
+      ],
+      1,
+      0,
+      -1
+    ]
+  ],
+  "review_edge": {
+    "after_diff": [],
+    "force_2e": [
+      [
+        1,
+        0,
+        34,
+        0,
+        12,
+        1
+      ]
+    ]
+  },
+  "scope": "Exact local comparisons and index identities. The unbounded conclusions require the written arguments.",
+  "transfer": {
+    "forbidden": [],
+    "without_vector_equation": [
+      [
+        1,
+        40,
+        0
+      ],
+      [
+        1,
+        40,
+        16
+      ],
+      [
+        1,
+        40,
+        2
+      ],
+      [
+        1,
+        4,
+        0
+      ],
+      [
+        1,
+        4,
+        16
+      ],
+      [
+        1,
+        4,
+        8
+      ],
+      [
+        1,
+        4,
+        2
+      ]
+    ]
+  },
+  "zero_all": [
+    [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      0,
+      0,
+      0
+    ],
+    [
+      [
+        1,
+        0,
+        12,
+        0,
+        34,
+        1
+      ],
+      1,
+      0,
+      0
+    ],
+    [
+      [
+        1,
+        0,
+        34,
+        0,
+        12,
+        1
+      ],
+      1,
+      0,
+      0
+    ],
+    [
+      [
+        1,
+        1,
+        4,
+        4,
+        34,
+        16
+      ],
+      0,
+      0,
+      0
+    ]
+  ],
+  "zero_short": [
+    [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      0,
+      0,
+      0
+    ],
+    [
+      [
+        1,
+        0,
+        12,
+        0,
+        34,
+        1
+      ],
+      1,
+      0,
+      0
+    ],
+    [
+      [
+        1,
+        1,
+        4,
+        4,
+        34,
+        16
+      ],
+      0,
+      0,
+      0
+    ]
+  ]
+}

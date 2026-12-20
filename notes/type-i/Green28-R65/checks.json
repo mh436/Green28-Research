@@ -1,0 +1,47 @@
+{
+  "local": {
+    "mass_solution": [
+      [
+        [
+          0,
+          0
+        ],
+        0,
+        0,
+        1
+      ]
+    ],
+    "projected_models_both_drop_left_drop_right": [
+      0,
+      2,
+      1
+    ]
+  },
+  "sweep": {
+    "limit": 16,
+    "counts": {
+      "boundary_2S": 2968,
+      "delta_6": 5508,
+      "delta_7": 5624,
+      "indices_in_translation": 587264,
+      "parameters": 8448,
+      "positive_J_minus_3e": 1288,
+      "second_predecessor_nonnegative": 13056
+    },
+    "controls": {
+      "lost_u_correction": [
+        1,
+        5,
+        8,
+        7,
+        6
+      ],
+      "positive_J_minus_3e": [
+        2,
+        3,
+        9,
+        2
+      ]
+    }
+  }
+}

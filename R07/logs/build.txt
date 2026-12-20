@@ -1,0 +1,55 @@
+Lean (version 4.12.0, x86_64-w64-windows-gnu, commit dc2533473114, Release)
+R01–R06 rebuilt into an initially empty object directory: 161 modules, 112 generated sources, four matching audits.
+R07 object directory starts empty. Fixed R02 archive 26cb1e329c15771a84f6f80a8003b973c3f445afa7eb80ef1c4231b35d000ad4
+Compiled R07Identity
+Compiled Words07x15
+Compiled Pair07x15
+Compiled R07Pilot
+Verified Green28R07.pilot_seven_fifteen
+Compiled Pair01x21
+Compiled Pair01x22
+Compiled Pair02x20
+Compiled Pair02x21
+Compiled Pair03x19
+Compiled Pair03x20
+Compiled Pair04x18
+Compiled Pair04x19
+Compiled Pair05x17
+Compiled Pair05x18
+Compiled Pair06x16
+Compiled Pair06x17
+Compiled Pair07x16
+Compiled Pair08x14
+Compiled Pair08x15
+Compiled Pair09x13
+Compiled Pair09x14
+Compiled Pair10x12
+Compiled Pair11x11
+Compiled Words07x16
+Compiled Pair10x13
+Compiled Words08x14
+Compiled Total22
+Compiled Pair11x12
+Compiled Total23
+Compiled Through23
+Verified Green28R07.fair_through_twenty_three
+Compiled Pair01x23
+Compiled Pair02x22
+Compiled Pair03x21
+Compiled Pair04x20
+Compiled Pair05x19
+Compiled Pair06x18
+Compiled Pair07x17
+Compiled Pair08x16
+Compiled Pair09x15
+Compiled Pair10x14
+Compiled Pair12x12
+Compiled Words05x19
+Compiled Pair11x13
+Compiled Words08x16
+Compiled Words07x17
+Compiled Words09x15
+Compiled Words11x13
+Compiled Total24
+Compiled Through24
+49 R07 modules; 34 new splits; 12914 additions; 155 public and 28071 private theorem audits.

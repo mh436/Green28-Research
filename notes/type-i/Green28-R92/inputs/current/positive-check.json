@@ -1,0 +1,73 @@
+{
+  "end": {
+    "j_and_u": [
+      [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    ],
+    "sign_checks": 54
+  },
+  "starts": {
+    "bit_shifts": [
+      "0",
+      "e",
+      "S",
+      "2e",
+      "S+e",
+      "2S"
+    ],
+    "blocks": 14,
+    "order": [
+      "N",
+      "N-g",
+      "N-v",
+      "N-2g",
+      "N-g-v",
+      "N-3g"
+    ],
+    "possible": [
+      [
+        0,
+        32,
+        0,
+        4,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        4,
+        0,
+        32
+      ]
+    ],
+    "stages": {
+      "after_Y_L_and_disjointness": 88,
+      "after_early_W": 2,
+      "after_first_coordinate": 4
+    }
+  },
+  "step": [
+    [
+      1,
+      4,
+      32
+    ],
+    [
+      32,
+      4,
+      1
+    ]
+  ]
+}

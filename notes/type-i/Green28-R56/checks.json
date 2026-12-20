@@ -1,0 +1,29 @@
+{
+  "end": {
+    "coordinates": 2345,
+    "series": 29305,
+    "third_shift_nonnegative": 229
+  },
+  "low": {
+    "counts": {
+      "above_d": 99,
+      "head": 79,
+      "switch": 58
+    },
+    "drop_u": {
+      "Z": [
+        0,
+        8,
+        10,
+        16,
+        18
+      ],
+      "actual": 7,
+      "d": 11,
+      "k": 8,
+      "no_u": 6,
+      "r": 1,
+      "x": 8
+    }
+  }
+}

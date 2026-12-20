@@ -1,0 +1,30 @@
+{
+  "rotation": {
+    "counts": {
+      "all_translates": 985,
+      "cycles_at_min_zero": 232,
+      "nonuniform_cycles": 110,
+      "signed_slices": 1798
+    },
+    "examples": {
+      "not_progression": {
+        "path": [
+          0,
+          2,
+          4,
+          6,
+          3
+        ],
+        "y": 3,
+        "z": 2
+      }
+    }
+  },
+  "window": {
+    "four_sets": 840834,
+    "last_position": 1539,
+    "negative": 8721,
+    "only_chain": 1,
+    "placements": 26325
+  }
+}

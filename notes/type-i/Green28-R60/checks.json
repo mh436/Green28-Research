@@ -1,0 +1,30 @@
+{
+  "control": {
+    "B_p_is_one_minus_a": true,
+    "sum_3u_read_at_t_zero": "a + (1-a) = 1",
+    "unchanged_cutoff_at_t_x": false
+  },
+  "counts": {
+    "beyond_head_M": 2255,
+    "endpoint": 2409,
+    "head_requiring_extra_term": 4510,
+    "local_cubic_crossings": 102,
+    "missing_prefix_control": 84,
+    "positive_offset": 21780,
+    "second_row_passes_S": 11825
+  },
+  "without_forced_Zx": {
+    "3": [
+      2,
+      5,
+      6,
+      11
+    ],
+    "7": [
+      4,
+      5,
+      7,
+      11
+    ]
+  }
+}

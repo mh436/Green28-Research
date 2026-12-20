@@ -1,0 +1,29 @@
+{
+  "allow_third": [
+    [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "boundary": {
+    "G_(e+S)": 0,
+    "T_e": 1,
+    "j-g": "e",
+    "low_Z": [
+      0
+    ]
+  },
+  "interval_controls": 2700,
+  "j_positions": 44550,
+  "parameter_pairs": 90,
+  "projected_supports": {
+    "high_bare": 324,
+    "high_comp": 35,
+    "low": 628
+  },
+  "two_positions": []
+}

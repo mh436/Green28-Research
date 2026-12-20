@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "comp": 1251,
+    "high": 580,
+    "leaves": 903,
+    "low": 62,
+    "row": 776
+  },
+  "negative_controls_rejected": 2,
+  "nodes": 2669,
+  "offset": 37,
+  "parameters": 701,
+  "unresolved": 0
+}

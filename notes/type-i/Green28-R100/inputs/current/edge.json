@@ -1,0 +1,23 @@
+{
+  "case": "direction 1, g = delta + 2S + d",
+  "cuts": {
+    "G": 1,
+    "T": 1
+  },
+  "excluded": true,
+  "nodes": 3,
+  "rules": {
+    "G": 18,
+    "R95": 2,
+    "T": 12,
+    "UH": 10,
+    "UL": 7,
+    "baseH": 1,
+    "baseL": 2,
+    "columns": 9,
+    "gap": 11,
+    "response": 1
+  },
+  "tables": 73,
+  "variables": 122
+}

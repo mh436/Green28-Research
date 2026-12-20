@@ -1,0 +1,359 @@
+{
+  "baseline": "de51ed1e6f27ccba2ecca66b8fd4416e82176f73",
+  "r05_tree": "7b941ef7a42c657a678326c0993934f9d9a20ddb",
+  "r06_tree": "50679380a58621ebe0aab4a0203b7e4cc75d8f2c",
+  "r02_sha256": "26cb1e329c15771a84f6f80a8003b973c3f445afa7eb80ef1c4231b35d000ad4",
+  "version": "Lean (version 4.12.0, x86_64-w64-windows-gnu, commit dc2533473114, Release)",
+  "r06_modules": 161,
+  "r07_modules": 49,
+  "degree_pairs": 34,
+  "rup_additions": 12914,
+  "algebraic_profiles": 34,
+  "generated_lean_sources": 45,
+  "public_theorems": 155,
+  "private_rup_and_base_theorems": 28071,
+  "public_axioms_sha256": "1d5fb2372203df75c0a8146efe6e57221d4f4e2983064676dc9c45b699dd14a3",
+  "types_and_axioms_sha256": "a77e1a9db075738847b04f14253f6f6f95f35808b74979cde55befa6655dbf23",
+  "pairs": [
+    {
+      "m": 1,
+      "n": 21,
+      "rup_additions": 7,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 18,
+      "query_log_sha256": "6f888b7c5bee3d1ed85e84b167f92aa1dcb3b45bf403a10823649bb8b24914e4"
+    },
+    {
+      "m": 2,
+      "n": 20,
+      "rup_additions": 22,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 47,
+      "query_log_sha256": "b3ed5b7cf0221b8e4f021c16362820123167254112ba2c1cfb5dc40dbf892acf"
+    },
+    {
+      "m": 3,
+      "n": 19,
+      "rup_additions": 219,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 441,
+      "query_log_sha256": "bf8c6c3df1e56b922a143aa6dc149f5f838cb32bc54f89bc00471c4134ed4f5d"
+    },
+    {
+      "m": 4,
+      "n": 18,
+      "rup_additions": 263,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 543,
+      "query_log_sha256": "30dd395fdd8f8bb1330e631c0e53370b7f8d2ce80a49d025211bb175f4a821a4"
+    },
+    {
+      "m": 5,
+      "n": 17,
+      "rup_additions": 358,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 788,
+      "query_log_sha256": "d672d2b2dab22beb50ee8b85cfeb380c408840775c344010157e719991496864"
+    },
+    {
+      "m": 6,
+      "n": 16,
+      "rup_additions": 405,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 877,
+      "query_log_sha256": "b5c05ce4acccab5c4d258a36383074bb2cf90cdeb0425e37e57dbe3fb65b64f3"
+    },
+    {
+      "m": 7,
+      "n": 15,
+      "rup_additions": 493,
+      "profiles": 4,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 1105,
+      "query_log_sha256": "d3bf0014945f6d45809c8133f7cf4b0c901c98865d63783fc9f65d7917751a2b"
+    },
+    {
+      "m": 8,
+      "n": 14,
+      "rup_additions": 558,
+      "profiles": 2,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 1234,
+      "query_log_sha256": "04265e465205a1e8f0ac1ae1fc0ff83044b6d597e040eda01249bb52b6bc57f8"
+    },
+    {
+      "m": 9,
+      "n": 13,
+      "rup_additions": 596,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 1292,
+      "query_log_sha256": "d9eb77611430785c461800c351c73db911ffb13040d52201adced71c21d6065d"
+    },
+    {
+      "m": 10,
+      "n": 12,
+      "rup_additions": 581,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 1251,
+      "query_log_sha256": "8cc82c4eac7be46b000d175a3d4a815e8449dc3234c1109257357d88756b66bb"
+    },
+    {
+      "m": 11,
+      "n": 11,
+      "rup_additions": 151,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 306,
+      "query_log_sha256": "6346a4cf87f8971ff5a4e92804d95aa6ddde98e608b40b2174903dd5e7032bc4"
+    },
+    {
+      "m": 1,
+      "n": 22,
+      "rup_additions": 7,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 18,
+      "query_log_sha256": "1ff3ce43ca4ac4ee95849596b9fc97d2d5c963bf5bba483a3958f3f498f0dd19"
+    },
+    {
+      "m": 2,
+      "n": 21,
+      "rup_additions": 22,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 47,
+      "query_log_sha256": "72776a23fef721ff65966f3fa05b29ca13e9e411fb717d71079891bcacefc37a"
+    },
+    {
+      "m": 3,
+      "n": 20,
+      "rup_additions": 228,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 459,
+      "query_log_sha256": "977835ec463e2b4e98a462d6ebc59f291b90c2bfe6de39664712a3fc12cd4c9b"
+    },
+    {
+      "m": 4,
+      "n": 19,
+      "rup_additions": 273,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 563,
+      "query_log_sha256": "8f32b666ee1d8d2d8f267735519c28943511848b9f6a762c0470c5d66e5a05df"
+    },
+    {
+      "m": 5,
+      "n": 18,
+      "rup_additions": 373,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 815,
+      "query_log_sha256": "24b1bad252772b691c8c94f99ec9c29cfbb4134d481b286acbd7b28b45a23ce8"
+    },
+    {
+      "m": 6,
+      "n": 17,
+      "rup_additions": 419,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 906,
+      "query_log_sha256": "2a8ad9ac846f4bbea45024c67d6bde7fc3a73923696b252ff9a3c4a3e4930b75"
+    },
+    {
+      "m": 7,
+      "n": 16,
+      "rup_additions": 539,
+      "profiles": 6,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 1215,
+      "query_log_sha256": "599e080e11f54896e80f8eeaa473b4fbb1676c9f2bc5aeee89c41e75669e2bf4"
+    },
+    {
+      "m": 8,
+      "n": 15,
+      "rup_additions": 603,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 1321,
+      "query_log_sha256": "1e324d6b43287ebf1fff1faa26293c6ec60a0c61ec55e468d56a903d0e1fa3e3"
+    },
+    {
+      "m": 9,
+      "n": 14,
+      "rup_additions": 610,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 1348,
+      "query_log_sha256": "a6127ea9538b4f324e2f09070c5373ac0cbee8303cd0a7fcde63c98dcc4c3e60"
+    },
+    {
+      "m": 10,
+      "n": 13,
+      "rup_additions": 650,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 1422,
+      "query_log_sha256": "7933de959d10bb87e019a94b96d8db4d5d6e43d7d29e0c66d290d76fdda4fc65"
+    },
+    {
+      "m": 11,
+      "n": 12,
+      "rup_additions": 635,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 1366,
+      "query_log_sha256": "ec1499b250298dbf183d23a3fc309f4bcf80b337153b3758aedf8e926d95188b"
+    },
+    {
+      "m": 1,
+      "n": 23,
+      "rup_additions": 7,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 18,
+      "query_log_sha256": "96253e07dd16d7e7703916c74790227f9c5b7a7d5661869e7f22b957dc6f1a90"
+    },
+    {
+      "m": 2,
+      "n": 22,
+      "rup_additions": 22,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 47,
+      "query_log_sha256": "194928ffd76f9e843a8de378054b4e5c10615e8fbd61602ffc9b6d59563606dc"
+    },
+    {
+      "m": 3,
+      "n": 21,
+      "rup_additions": 237,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 477,
+      "query_log_sha256": "552ce68e339216653b1bb92288c5a5c46d833f5227e71ff9e3604d3be6adb695"
+    },
+    {
+      "m": 4,
+      "n": 20,
+      "rup_additions": 283,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 583,
+      "query_log_sha256": "1fb3fadca45aa4ea6324657ff6140c89848a497c9d27a4ac0a94f2b31da3946e"
+    },
+    {
+      "m": 5,
+      "n": 19,
+      "rup_additions": 390,
+      "profiles": 2,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 861,
+      "query_log_sha256": "29e28415acc0d2e0afaa160fdb4cf02a5eaeb6be92c58c6ba00db46d50bd4de8"
+    },
+    {
+      "m": 6,
+      "n": 18,
+      "rup_additions": 454,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 951,
+      "query_log_sha256": "20d4f6f5d042ffc91637912ee132d9dba16cb255b5a9d517dfe974f2997db6f1"
+    },
+    {
+      "m": 7,
+      "n": 17,
+      "rup_additions": 593,
+      "profiles": 8,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 1327,
+      "query_log_sha256": "4e0b036524aa7bdf860a20cb65d591bad023e49a6ca03157c174453c57e679de"
+    },
+    {
+      "m": 8,
+      "n": 16,
+      "rup_additions": 637,
+      "profiles": 4,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 1440,
+      "query_log_sha256": "3e0e7dc487ceafcff9d800c3f51cb0de951750b3d0877a2d45fce1b51d837d80"
+    },
+    {
+      "m": 9,
+      "n": 15,
+      "rup_additions": 708,
+      "profiles": 4,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 1554,
+      "query_log_sha256": "4f97a547395a3f238f4a4aa5e379276d5b63a0fd7cab27036e476dba43a8785b"
+    },
+    {
+      "m": 10,
+      "n": 14,
+      "rup_additions": 671,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 1510,
+      "query_log_sha256": "8cd8a9ac5bcef781ad1209acba2f39dd073d075f73d8a73df65c5a7d66a63c23"
+    },
+    {
+      "m": 11,
+      "n": 13,
+      "rup_additions": 724,
+      "profiles": 4,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 1565,
+      "query_log_sha256": "68d101d8d159f40f305e129f91222d6bd0c341f31b4face9f98d3a155365998b"
+    },
+    {
+      "m": 12,
+      "n": 12,
+      "rup_additions": 176,
+      "profiles": 0,
+      "decoded": "rfl",
+      "kernel_checked": true,
+      "private_theorems": 356,
+      "query_log_sha256": "840e799150ebd567ab698611eaaf5c26e6a822308dd5a23dec6630b0ea09d0a1"
+    }
+  ]
+}

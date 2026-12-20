@@ -1,0 +1,58 @@
+[
+  {
+    "D": 660,
+    "K": 7,
+    "first_failure": 332,
+    "nonunit": 12,
+    "occupied": 33,
+    "p": 308
+  },
+  {
+    "D": 770,
+    "K": 8,
+    "first_failure": 387,
+    "nonunit": 12,
+    "occupied": 36,
+    "p": 363
+  },
+  {
+    "D": 880,
+    "K": 9,
+    "first_failure": 442,
+    "nonunit": 12,
+    "occupied": 39,
+    "p": 418
+  },
+  {
+    "D": 1210,
+    "K": 12,
+    "first_failure": 607,
+    "nonunit": 12,
+    "occupied": 48,
+    "p": 583
+  },
+  {
+    "D": 3300,
+    "K": 31,
+    "first_failure": 1652,
+    "nonunit": 12,
+    "occupied": 105,
+    "p": 1628
+  },
+  {
+    "D": 6930,
+    "K": 64,
+    "first_failure": 3467,
+    "nonunit": 12,
+    "occupied": 204,
+    "p": 3443
+  },
+  {
+    "D": 13860,
+    "K": 127,
+    "first_failure": 6932,
+    "nonunit": 12,
+    "occupied": 393,
+    "p": 6908
+  }
+]

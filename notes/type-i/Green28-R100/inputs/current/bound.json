@@ -1,0 +1,54 @@
+{
+  "1": {
+    "cuts": {
+      "G": 14,
+      "R95plus": 1,
+      "columns": 21
+    },
+    "excluded": true,
+    "nodes": 71,
+    "row_count": 31,
+    "rules": {
+      "G": 40,
+      "R95": 4,
+      "R95plus": 1,
+      "T": 31,
+      "UH": 17,
+      "UL": 23,
+      "active": 7,
+      "baseH": 6,
+      "baseL": 8,
+      "columns": 16,
+      "gap": 27,
+      "next": 1,
+      "response": 2
+    },
+    "tables": 183,
+    "variables": 278
+  },
+  "2": {
+    "cuts": {
+      "G": 1,
+      "active": 9,
+      "columns": 3,
+      "gap": 13
+    },
+    "excluded": true,
+    "nodes": 51,
+    "row_count": 18,
+    "rules": {
+      "G": 31,
+      "T": 15,
+      "UH": 10,
+      "UL": 14,
+      "active": 5,
+      "baseH": 2,
+      "baseL": 8,
+      "columns": 14,
+      "gap": 30,
+      "response": 1
+    },
+    "tables": 130,
+    "variables": 190
+  }
+}

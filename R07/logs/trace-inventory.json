@@ -1,0 +1,206 @@
+[
+  {
+    "m": 1,
+    "n": 21,
+    "ordered_additions": 7,
+    "ordered_hint_references": 15
+  },
+  {
+    "m": 2,
+    "n": 20,
+    "ordered_additions": 22,
+    "ordered_hint_references": 55
+  },
+  {
+    "m": 3,
+    "n": 19,
+    "ordered_additions": 219,
+    "ordered_hint_references": 479
+  },
+  {
+    "m": 4,
+    "n": 18,
+    "ordered_additions": 263,
+    "ordered_hint_references": 612
+  },
+  {
+    "m": 5,
+    "n": 17,
+    "ordered_additions": 358,
+    "ordered_hint_references": 1086
+  },
+  {
+    "m": 6,
+    "n": 16,
+    "ordered_additions": 405,
+    "ordered_hint_references": 1393
+  },
+  {
+    "m": 7,
+    "n": 15,
+    "ordered_additions": 493,
+    "ordered_hint_references": 2325
+  },
+  {
+    "m": 8,
+    "n": 14,
+    "ordered_additions": 558,
+    "ordered_hint_references": 3043
+  },
+  {
+    "m": 9,
+    "n": 13,
+    "ordered_additions": 596,
+    "ordered_hint_references": 3282
+  },
+  {
+    "m": 10,
+    "n": 12,
+    "ordered_additions": 581,
+    "ordered_hint_references": 2416
+  },
+  {
+    "m": 11,
+    "n": 11,
+    "ordered_additions": 151,
+    "ordered_hint_references": 318
+  },
+  {
+    "m": 1,
+    "n": 22,
+    "ordered_additions": 7,
+    "ordered_hint_references": 15
+  },
+  {
+    "m": 2,
+    "n": 21,
+    "ordered_additions": 22,
+    "ordered_hint_references": 55
+  },
+  {
+    "m": 3,
+    "n": 20,
+    "ordered_additions": 228,
+    "ordered_hint_references": 497
+  },
+  {
+    "m": 4,
+    "n": 19,
+    "ordered_additions": 273,
+    "ordered_hint_references": 632
+  },
+  {
+    "m": 5,
+    "n": 18,
+    "ordered_additions": 373,
+    "ordered_hint_references": 1132
+  },
+  {
+    "m": 6,
+    "n": 17,
+    "ordered_additions": 419,
+    "ordered_hint_references": 1411
+  },
+  {
+    "m": 7,
+    "n": 16,
+    "ordered_additions": 539,
+    "ordered_hint_references": 2719
+  },
+  {
+    "m": 8,
+    "n": 15,
+    "ordered_additions": 603,
+    "ordered_hint_references": 3308
+  },
+  {
+    "m": 9,
+    "n": 14,
+    "ordered_additions": 610,
+    "ordered_hint_references": 2964
+  },
+  {
+    "m": 10,
+    "n": 13,
+    "ordered_additions": 650,
+    "ordered_hint_references": 3854
+  },
+  {
+    "m": 11,
+    "n": 12,
+    "ordered_additions": 635,
+    "ordered_hint_references": 3653
+  },
+  {
+    "m": 1,
+    "n": 23,
+    "ordered_additions": 7,
+    "ordered_hint_references": 15
+  },
+  {
+    "m": 2,
+    "n": 22,
+    "ordered_additions": 22,
+    "ordered_hint_references": 55
+  },
+  {
+    "m": 3,
+    "n": 21,
+    "ordered_additions": 237,
+    "ordered_hint_references": 515
+  },
+  {
+    "m": 4,
+    "n": 20,
+    "ordered_additions": 283,
+    "ordered_hint_references": 652
+  },
+  {
+    "m": 5,
+    "n": 19,
+    "ordered_additions": 390,
+    "ordered_hint_references": 1221
+  },
+  {
+    "m": 6,
+    "n": 18,
+    "ordered_additions": 454,
+    "ordered_hint_references": 1401
+  },
+  {
+    "m": 7,
+    "n": 17,
+    "ordered_additions": 593,
+    "ordered_hint_references": 3373
+  },
+  {
+    "m": 8,
+    "n": 16,
+    "ordered_additions": 637,
+    "ordered_hint_references": 4190
+  },
+  {
+    "m": 9,
+    "n": 15,
+    "ordered_additions": 708,
+    "ordered_hint_references": 5016
+  },
+  {
+    "m": 10,
+    "n": 14,
+    "ordered_additions": 671,
+    "ordered_hint_references": 4542
+  },
+  {
+    "m": 11,
+    "n": 13,
+    "ordered_additions": 724,
+    "ordered_hint_references": 5029
+  },
+  {
+    "m": 12,
+    "n": 12,
+    "ordered_additions": 176,
+    "ordered_hint_references": 369
+  }
+]

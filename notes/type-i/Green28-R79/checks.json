@@ -1,0 +1,24 @@
+{
+  "control": {
+    "Z": [
+      0,
+      20,
+      3
+    ],
+    "b": 4,
+    "d": 5,
+    "exact": -1,
+    "naive": -2,
+    "t": 3,
+    "w": 6
+  },
+  "counts": {
+    "alpha": 5,
+    "beta": 16,
+    "first_signed": 901,
+    "formal_rows": 15724,
+    "inductive_models": 2,
+    "late_possible": 6383,
+    "seed_indices": 4660
+  }
+}

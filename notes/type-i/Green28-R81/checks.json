@@ -1,0 +1,66 @@
+{
+  "audit": {
+    "counts": {
+      "at_zero": 216,
+      "possible_pair_indices": 2160,
+      "signed_positions": 8208,
+      "too_late": 1944
+    },
+    "excluded_prefix": {
+      "S": 26,
+      "d": 9,
+      "r": 4,
+      "stop": 130,
+      "u": 104,
+      "v": 125
+    },
+    "predecessor": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  "counts": {
+    "alternative_indices": 2160,
+    "formal_linear_maps": 8208,
+    "last_slot_at_q": 4104,
+    "late_intervals": 69120,
+    "negative_mark": 22896
+  },
+  "endpoint_relaxation": {
+    "Z": [
+      0
+    ],
+    "c_S_plus_e": "a",
+    "c_e": "h"
+  },
+  "fits": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      2,
+      0
+    ]
+  ],
+  "internal": [
+    [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  ]
+}

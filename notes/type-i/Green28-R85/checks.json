@@ -1,0 +1,48 @@
+{
+  "index_controls": {
+    "k_zero": 8721,
+    "l_zero": 8721,
+    "marked_tests": 107559,
+    "no_mark_tests": 33048,
+    "wrong_subscripts_detected": 49419
+  },
+  "row_controls": {
+    "below_one": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "negative_c_minus_d": [
+      0,
+      1
+    ],
+    "short": [
+      1,
+      1
+    ],
+    "two_row_fits": [
+      [
+        0,
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    ],
+    "unconstrained_column": [
+      1,
+      -2
+    ]
+  }
+}

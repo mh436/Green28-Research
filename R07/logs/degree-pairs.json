@@ -1,0 +1,1486 @@
+[
+  {
+    "module": "Pair01x21",
+    "m": 1,
+    "n": 21,
+    "clauses": 297,
+    "rup_additions": 7,
+    "profiles": 0,
+    "lrat_sha256": "018e11c0b237578e78c9c765ff3d07a94ef0142fa9d4f803fb271ca79be0e3e7",
+    "source_sha256": "4a55e94f79da9b2f74d9e355dafd842f8473c73c79c731f0c8ed6da53e96df82",
+    "private_theorems": 18,
+    "leaves": [],
+    "total": 22
+  },
+  {
+    "module": "Pair02x20",
+    "m": 2,
+    "n": 20,
+    "clauses": 471,
+    "rup_additions": 22,
+    "profiles": 0,
+    "lrat_sha256": "94ef28fdbde94ce73e3607b9764b05f39e165512e7f590de97b04af2e5d07ca4",
+    "source_sha256": "17b722109c4a346da1ac3f61bb59dfe6f643ccb24f52e9b556b03def1c199c6c",
+    "private_theorems": 47,
+    "leaves": [],
+    "total": 22
+  },
+  {
+    "module": "Pair03x19",
+    "m": 3,
+    "n": 19,
+    "clauses": 661,
+    "rup_additions": 219,
+    "profiles": 0,
+    "lrat_sha256": "91769a3db36a9821bb2d876772da219c44b3eacbbfc4119c90f5295688ab737a",
+    "source_sha256": "b61c8bb0b33883268d8bb618afb151770bdcf8ea4bc9ab49b7f5844f09dd4399",
+    "private_theorems": 441,
+    "leaves": [],
+    "total": 22
+  },
+  {
+    "module": "Pair04x18",
+    "m": 4,
+    "n": 18,
+    "clauses": 859,
+    "rup_additions": 263,
+    "profiles": 0,
+    "lrat_sha256": "337b6d1b3d23a1f29fa3ba922d448f496887954fb6e6dff50c669a3ae50a07ec",
+    "source_sha256": "16c258b3efce77802e14c24cb716cdd280f9a2f6431749e11a47fc6bf5dd4bf6",
+    "private_theorems": 543,
+    "leaves": [],
+    "total": 22
+  },
+  {
+    "module": "Pair05x17",
+    "m": 5,
+    "n": 17,
+    "clauses": 1057,
+    "rup_additions": 358,
+    "profiles": 0,
+    "lrat_sha256": "b93a7ac6a4cfb8277d1a1cfd08f8609387610002c87dc78598aeeafe6cfbd74c",
+    "source_sha256": "dd89b1b855a7323763fa6ec836f84797fa371ca3de4784672dcc3247df878ce1",
+    "private_theorems": 788,
+    "leaves": [],
+    "total": 22
+  },
+  {
+    "module": "Pair06x16",
+    "m": 6,
+    "n": 16,
+    "clauses": 1247,
+    "rup_additions": 405,
+    "profiles": 0,
+    "lrat_sha256": "63b1c735b04b5cb2ad9f3a8e230645cf5972ec4cf557f28c32cdc910015ba526",
+    "source_sha256": "7b9822605b08771a69e271c66436ed87b94065bdcbce7fc97480aaa247bea4dd",
+    "private_theorems": 877,
+    "leaves": [],
+    "total": 22
+  },
+  {
+    "module": "Pair07x15",
+    "m": 7,
+    "n": 15,
+    "clauses": 1425,
+    "rup_additions": 493,
+    "profiles": 4,
+    "lrat_sha256": "c2dca2d8fa8a31f8037be167c38be02fd76d441343fbc7b925a40bc48730e600",
+    "source_sha256": "f8221ad980922f3512f9bff8a240abcbdbc9b00a088272acb5378e176696501c",
+    "private_theorems": 1105,
+    "leaves": [
+      {
+        "index": 0,
+        "words": [
+          "100f0f01",
+          "100f0ff00f0f0f01"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          3,
+          8
+        ]
+      },
+      {
+        "index": 1,
+        "words": [
+          "100f0ff1",
+          "100f0ff0000f0ff1"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          3,
+          8
+        ]
+      },
+      {
+        "index": 2,
+        "words": [
+          "10f0f001",
+          "10f0f0f00ff0f001"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          17,
+          14
+        ]
+      },
+      {
+        "index": 3,
+        "words": [
+          "1ff0f001",
+          "1ff0f0000ff0f001"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          1,
+          3
+        ]
+      }
+    ],
+    "total": 22
+  },
+  {
+    "module": "Pair08x14",
+    "m": 8,
+    "n": 14,
+    "clauses": 1573,
+    "rup_additions": 558,
+    "profiles": 2,
+    "lrat_sha256": "fb6859535b5ce6153ed7e06c10b9f431d0981dedb5b06e5468b4ab44c435ff37",
+    "source_sha256": "c9720803adc87655400256f8cd005b9307bde98ceca75a90f6696fbe59db7876",
+    "private_theorems": 1234,
+    "leaves": [
+      {
+        "index": 0,
+        "words": [
+          "10000ff01",
+          "11000f0f00fff01"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          6,
+          16
+        ]
+      },
+      {
+        "index": 1,
+        "words": [
+          "10ff00001",
+          "10fff00f0f00011"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          2,
+          5
+        ]
+      }
+    ],
+    "total": 22
+  },
+  {
+    "module": "Pair09x13",
+    "m": 9,
+    "n": 13,
+    "clauses": 1689,
+    "rup_additions": 596,
+    "profiles": 0,
+    "lrat_sha256": "29c17d527d9d39378023df560683de17cc1371c26a0cc51f86153bfab350251b",
+    "source_sha256": "562c790f98fa3157fbfce9817edb00d77ad79970d3524341997d7654da93fb34",
+    "private_theorems": 1292,
+    "leaves": [],
+    "total": 22
+  },
+  {
+    "module": "Pair10x12",
+    "m": 10,
+    "n": 12,
+    "clauses": 1767,
+    "rup_additions": 581,
+    "profiles": 0,
+    "lrat_sha256": "47b4d1216dcc53b49f99aca201219bbd744cf767ee6528941ea0c2916ef14e26",
+    "source_sha256": "8b578393013469191e3b9f4de38a03219e02ef30604ab157739e94555711dd4d",
+    "private_theorems": 1251,
+    "leaves": [],
+    "total": 22
+  },
+  {
+    "module": "Pair11x11",
+    "m": 11,
+    "n": 11,
+    "clauses": 1797,
+    "rup_additions": 151,
+    "profiles": 0,
+    "lrat_sha256": "66260f71e5b4c8cb5c40208d680f942032ee610c483b22c508cddd7143411358",
+    "source_sha256": "2eaccc41d772afa2f6c0d3b1dd5db0c8c893551b2e40101cdb8df6b8a3a6122a",
+    "private_theorems": 306,
+    "leaves": [],
+    "total": 22
+  },
+  {
+    "module": "Pair01x22",
+    "m": 1,
+    "n": 22,
+    "clauses": 310,
+    "rup_additions": 7,
+    "profiles": 0,
+    "lrat_sha256": "0ef001b9fe915dc26bae742660f5644b251b22bb89cbd954bd42b7a1ece3616b",
+    "source_sha256": "77df9decb7b214643b76bce9d6ba1620e768df5d6cd63596253f6caf63f8c895",
+    "private_theorems": 18,
+    "leaves": [],
+    "total": 23
+  },
+  {
+    "module": "Pair02x21",
+    "m": 2,
+    "n": 21,
+    "clauses": 493,
+    "rup_additions": 22,
+    "profiles": 0,
+    "lrat_sha256": "2072d75e1e6fc798dca91b53d79627731d201ebdaae6a19e3157dd542883f066",
+    "source_sha256": "dd7a988448f966f89130040dd787acbec80bc691f1beb4460ff7e2d6465a8d51",
+    "private_theorems": 47,
+    "leaves": [],
+    "total": 23
+  },
+  {
+    "module": "Pair03x20",
+    "m": 3,
+    "n": 20,
+    "clauses": 694,
+    "rup_additions": 228,
+    "profiles": 0,
+    "lrat_sha256": "2bd12418d708e8092da38470469cd1fe884b864d79fd8f90d3b4a354b1792ea3",
+    "source_sha256": "f14cc93d984fa836cdee5655af60b08cb8cd1c17a265a8b57caa9ddc1ca8f089",
+    "private_theorems": 459,
+    "leaves": [],
+    "total": 23
+  },
+  {
+    "module": "Pair04x19",
+    "m": 4,
+    "n": 19,
+    "clauses": 905,
+    "rup_additions": 273,
+    "profiles": 0,
+    "lrat_sha256": "68ec95dbecb765ad0d75c255246b17216b23d797e2095b14cb0909cdc7cbcea5",
+    "source_sha256": "f79f6780b4d02e6aa7c1e209351237948449a7541931903d26fae36ab74c2b43",
+    "private_theorems": 563,
+    "leaves": [],
+    "total": 23
+  },
+  {
+    "module": "Pair05x18",
+    "m": 5,
+    "n": 18,
+    "clauses": 1118,
+    "rup_additions": 373,
+    "profiles": 0,
+    "lrat_sha256": "c652ae9baac8e56156c8317df1dec66d432a0f74fe532aa5b2cef7a77b4c85ec",
+    "source_sha256": "4d5889dd072dc30784e4b15ccb9b9b060aa494722343bd394dc71125535adaab",
+    "private_theorems": 815,
+    "leaves": [],
+    "total": 23
+  },
+  {
+    "module": "Pair06x17",
+    "m": 6,
+    "n": 17,
+    "clauses": 1325,
+    "rup_additions": 419,
+    "profiles": 0,
+    "lrat_sha256": "bfb68cef340b5e5ebb212a33fb60281391382ded63339196ea98705cab803115",
+    "source_sha256": "5ee16b2688966d5445b0891e9f6bdbe7524d03ff0c87c5ccf6d6081b65a92f83",
+    "private_theorems": 906,
+    "leaves": [],
+    "total": 23
+  },
+  {
+    "module": "Pair07x16",
+    "m": 7,
+    "n": 16,
+    "clauses": 1524,
+    "rup_additions": 539,
+    "profiles": 6,
+    "lrat_sha256": "c20f3e2bcdee9b725cde8518fd5dfbee39b0ddf310476f98bde2925388649041",
+    "source_sha256": "9df51b071b51ed2c4c541aa5020d4769502182cfa71ddad04250ebe3fe747665",
+    "private_theorems": 1215,
+    "leaves": [
+      {
+        "index": 0,
+        "words": [
+          "1000f0f1",
+          "1000f0f0f00f0fff1"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          4,
+          10
+        ]
+      },
+      {
+        "index": 1,
+        "words": [
+          "1000f0f1",
+          "1010f0f0f00f0fff1"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          4,
+          10
+        ]
+      },
+      {
+        "index": 2,
+        "words": [
+          "100f0ff1",
+          "100f0ff0f000f0ff1"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          3,
+          9
+        ]
+      },
+      {
+        "index": 3,
+        "words": [
+          "1f0f0001",
+          "1fff0f00f0f0f0001"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          1,
+          4
+        ]
+      },
+      {
+        "index": 4,
+        "words": [
+          "1f0f0001",
+          "1fff0f00f0f0f0101"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          1,
+          4
+        ]
+      },
+      {
+        "index": 5,
+        "words": [
+          "1ff0f001",
+          "1ff0f000f0ff0f001"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          1,
+          3
+        ]
+      }
+    ],
+    "total": 23
+  },
+  {
+    "module": "Pair08x15",
+    "m": 8,
+    "n": 15,
+    "clauses": 1689,
+    "rup_additions": 603,
+    "profiles": 0,
+    "lrat_sha256": "14cdbb74f4af10ed410e2f7395bea3debdffc924c067b72c1a61cd3b22c9eaca",
+    "source_sha256": "8aa7b633e908a9ae4cb6eebfcb396326b261673844c362b64dbe24505e7776fe",
+    "private_theorems": 1321,
+    "leaves": [],
+    "total": 23
+  },
+  {
+    "module": "Pair09x14",
+    "m": 9,
+    "n": 14,
+    "clauses": 1830,
+    "rup_additions": 610,
+    "profiles": 0,
+    "lrat_sha256": "02b9f45a7fdf6006ace2a8d6ef859175bc1c52ed47d918c1d4fac25007a3a4e2",
+    "source_sha256": "13548bab412af8e1a9668bb571f7de60053ca02881125a3aa7c4fa29f016bacb",
+    "private_theorems": 1348,
+    "leaves": [],
+    "total": 23
+  },
+  {
+    "module": "Pair10x13",
+    "m": 10,
+    "n": 13,
+    "clauses": 1933,
+    "rup_additions": 650,
+    "profiles": 0,
+    "lrat_sha256": "906573313b3d9d7a824f1a5b4f526cd6eac7f7c5452536249618edfc55ed4751",
+    "source_sha256": "acfc53450398209222ce6365fc90230df4cfd082ddee2d5da53e2d372c489a81",
+    "private_theorems": 1422,
+    "leaves": [],
+    "total": 23
+  },
+  {
+    "module": "Pair11x12",
+    "m": 11,
+    "n": 12,
+    "clauses": 1990,
+    "rup_additions": 635,
+    "profiles": 0,
+    "lrat_sha256": "41acfc5f35d5176ed37389752fe81d975707ce69b9b4a3187448fcccf81c5060",
+    "source_sha256": "613eab34951903610f956eb0c8c20e9bc894d2db0d330b17a45dee0566ffca77",
+    "private_theorems": 1366,
+    "leaves": [],
+    "total": 23
+  },
+  {
+    "module": "Pair01x23",
+    "m": 1,
+    "n": 23,
+    "clauses": 323,
+    "rup_additions": 7,
+    "profiles": 0,
+    "lrat_sha256": "c00ab353aa5d2613ded74870a32b5fbb62941da80c47d0cc20c94ae1744733ff",
+    "source_sha256": "dade6665155f7d77ab69d617aecfae3cca44d6fe2cfdba965eb35feb63c405a4",
+    "private_theorems": 18,
+    "leaves": [],
+    "total": 24
+  },
+  {
+    "module": "Pair02x22",
+    "m": 2,
+    "n": 22,
+    "clauses": 515,
+    "rup_additions": 22,
+    "profiles": 0,
+    "lrat_sha256": "c57935eac7a709b47c43ddf71faa1208a21e6fd99aac4c12aebe4bffe1df4d5d",
+    "source_sha256": "db3374541dd80951140b46f771d14c3184905468db15dc2dd6e018706a71e35f",
+    "private_theorems": 47,
+    "leaves": [],
+    "total": 24
+  },
+  {
+    "module": "Pair03x21",
+    "m": 3,
+    "n": 21,
+    "clauses": 727,
+    "rup_additions": 237,
+    "profiles": 0,
+    "lrat_sha256": "8c648667710174f7d3cea977ffab11a43e824f363902d6a71e8ca1a558ff1b9f",
+    "source_sha256": "f13a960aa62a31cf4fc79cb882d6a876c8f55ff9aa4bc1a0f746879db75d6579",
+    "private_theorems": 477,
+    "leaves": [],
+    "total": 24
+  },
+  {
+    "module": "Pair04x20",
+    "m": 4,
+    "n": 20,
+    "clauses": 951,
+    "rup_additions": 283,
+    "profiles": 0,
+    "lrat_sha256": "76f6639a6adbd13b86b476260b3f6e82a929dc34e2aa1202243c711cdfc22124",
+    "source_sha256": "47496a29eb103f01e8b09e1348077712a49875657f41f56d3dc5afb49871d89a",
+    "private_theorems": 583,
+    "leaves": [],
+    "total": 24
+  },
+  {
+    "module": "Pair05x19",
+    "m": 5,
+    "n": 19,
+    "clauses": 1181,
+    "rup_additions": 390,
+    "profiles": 2,
+    "lrat_sha256": "e4b821376110ae2e0c1819436c01f72ae21d769b868656f4a6c2d154c076062f",
+    "source_sha256": "f1c4fa796f47e49931dc89218e71147f81a223490dfc8bff7a16786f34b27644",
+    "private_theorems": 861,
+    "leaves": [
+      {
+        "index": 0,
+        "words": [
+          "100f01",
+          "100f00f0ff0fff0f0f01"
+        ],
+        "method": "four diagonals",
+        "degrees": [
+          3,
+          8,
+          13,
+          18
+        ]
+      },
+      {
+        "index": 1,
+        "words": [
+          "10f001",
+          "10f0f0fff0ff0f00f001"
+        ],
+        "method": "four diagonals",
+        "degrees": [
+          21,
+          16,
+          11,
+          6
+        ]
+      }
+    ],
+    "total": 24
+  },
+  {
+    "module": "Pair06x18",
+    "m": 6,
+    "n": 18,
+    "clauses": 1403,
+    "rup_additions": 454,
+    "profiles": 0,
+    "lrat_sha256": "ce2a3ed4c110711106cfefa6a46a66cbce38261f295b34244cd46ec974bab04b",
+    "source_sha256": "f978294358f4235f387483a100453cf79c39e7a0cfefdf344e5f9d3f15c33778",
+    "private_theorems": 951,
+    "leaves": [],
+    "total": 24
+  },
+  {
+    "module": "Pair07x17",
+    "m": 7,
+    "n": 17,
+    "clauses": 1623,
+    "rup_additions": 593,
+    "profiles": 8,
+    "lrat_sha256": "86faa3fcf1e8f0ca41153aaa7afb24d125a562dbca30935c056e2e28bb83e28a",
+    "source_sha256": "1fe887a8278e6c6d1950796b96e27823afde25aa9d4874c9a4d1931aef9c8a46",
+    "private_theorems": 1327,
+    "leaves": [
+      {
+        "index": 0,
+        "words": [
+          "100f0f01",
+          "100f0ff0ff0f000f01"
+        ],
+        "method": "level-0 rational identity",
+        "template": "d9b3716efaca3ed50dcf0644d10fd570ea05727204fe69cefcd51e6013752d72",
+        "variables": [
+          "A3",
+          "A5",
+          "B3",
+          "B5",
+          "B6",
+          "B8",
+          "B9",
+          "B11",
+          "B15"
+        ],
+        "denominator": 3,
+        "weights": [
+          [
+            1,
+            "-1/3"
+          ],
+          [
+            7,
+            "1/3"
+          ],
+          [
+            9,
+            "-1/3"
+          ],
+          [
+            11,
+            "1/3"
+          ],
+          [
+            45,
+            "1/3"
+          ],
+          [
+            66,
+            "1/3"
+          ],
+          [
+            71,
+            "1/3"
+          ]
+        ],
+        "signed_equation_degrees": [
+          [
+            -1,
+            3
+          ],
+          [
+            1,
+            14
+          ],
+          [
+            -1,
+            5
+          ],
+          [
+            1,
+            10
+          ]
+        ],
+        "positive_products": [
+          [
+            1,
+            [
+              [
+                "A3",
+                false
+              ],
+              [
+                "B11",
+                true
+              ]
+            ]
+          ],
+          [
+            1,
+            [
+              [
+                "A5",
+                false
+              ],
+              [
+                "B9",
+                true
+              ]
+            ]
+          ],
+          [
+            1,
+            [
+              [
+                "A5",
+                true
+              ],
+              [
+                "B5",
+                false
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "words": [
+          "100f0f01",
+          "100f0ff0ff0f0f0f01"
+        ],
+        "method": "level-0 rational identity",
+        "template": "b6328a85b5a5d8d0c99bb8e759ee39c2c0da59a13fd4e059695316d3c8b5cb03",
+        "variables": [
+          "A3",
+          "A5",
+          "B3",
+          "B5",
+          "B6",
+          "B8",
+          "B9",
+          "B11",
+          "B13",
+          "B15"
+        ],
+        "denominator": 2,
+        "weights": [
+          [
+            1,
+            "-1/2"
+          ],
+          [
+            6,
+            "1/2"
+          ],
+          [
+            10,
+            "-1/2"
+          ],
+          [
+            12,
+            "1/2"
+          ],
+          [
+            47,
+            "1/2"
+          ],
+          [
+            69,
+            "1/2"
+          ]
+        ],
+        "signed_equation_degrees": [
+          [
+            -1,
+            3
+          ],
+          [
+            1,
+            12
+          ],
+          [
+            -1,
+            5
+          ],
+          [
+            1,
+            10
+          ]
+        ],
+        "positive_products": [
+          [
+            1,
+            [
+              [
+                "A3",
+                false
+              ],
+              [
+                "B9",
+                true
+              ]
+            ]
+          ],
+          [
+            1,
+            [
+              [
+                "A5",
+                false
+              ],
+              [
+                "B5",
+                true
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "index": 2,
+        "words": [
+          "100f0ff1",
+          "100f0f00ff000f0ff1"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          23,
+          19
+        ]
+      },
+      {
+        "index": 3,
+        "words": [
+          "100f0ff1",
+          "100f0ff0ff000f0ff1"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          23,
+          19
+        ]
+      },
+      {
+        "index": 4,
+        "words": [
+          "10f0f001",
+          "10f000f0ff0ff0f001"
+        ],
+        "method": "level-0 rational identity",
+        "template": "d9b3716efaca3ed50dcf0644d10fd570ea05727204fe69cefcd51e6013752d72",
+        "variables": [
+          "A4",
+          "A2",
+          "B14",
+          "B12",
+          "B11",
+          "B9",
+          "B8",
+          "B6",
+          "B2"
+        ],
+        "denominator": 3,
+        "weights": [
+          [
+            1,
+            "-1/3"
+          ],
+          [
+            7,
+            "1/3"
+          ],
+          [
+            9,
+            "-1/3"
+          ],
+          [
+            11,
+            "1/3"
+          ],
+          [
+            45,
+            "1/3"
+          ],
+          [
+            66,
+            "1/3"
+          ],
+          [
+            71,
+            "1/3"
+          ]
+        ],
+        "signed_equation_degrees": [
+          [
+            -1,
+            21
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            -1,
+            19
+          ],
+          [
+            1,
+            14
+          ]
+        ],
+        "positive_products": [
+          [
+            1,
+            [
+              [
+                "A4",
+                false
+              ],
+              [
+                "B6",
+                true
+              ]
+            ]
+          ],
+          [
+            1,
+            [
+              [
+                "A2",
+                false
+              ],
+              [
+                "B8",
+                true
+              ]
+            ]
+          ],
+          [
+            1,
+            [
+              [
+                "A2",
+                true
+              ],
+              [
+                "B12",
+                false
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "index": 5,
+        "words": [
+          "10f0f001",
+          "10f0f0f0ff0ff0f001"
+        ],
+        "method": "level-0 rational identity",
+        "template": "b6328a85b5a5d8d0c99bb8e759ee39c2c0da59a13fd4e059695316d3c8b5cb03",
+        "variables": [
+          "A4",
+          "A2",
+          "B14",
+          "B12",
+          "B11",
+          "B9",
+          "B8",
+          "B6",
+          "B4",
+          "B2"
+        ],
+        "denominator": 2,
+        "weights": [
+          [
+            1,
+            "-1/2"
+          ],
+          [
+            6,
+            "1/2"
+          ],
+          [
+            10,
+            "-1/2"
+          ],
+          [
+            12,
+            "1/2"
+          ],
+          [
+            47,
+            "1/2"
+          ],
+          [
+            69,
+            "1/2"
+          ]
+        ],
+        "signed_equation_degrees": [
+          [
+            -1,
+            21
+          ],
+          [
+            1,
+            12
+          ],
+          [
+            -1,
+            19
+          ],
+          [
+            1,
+            14
+          ]
+        ],
+        "positive_products": [
+          [
+            1,
+            [
+              [
+                "A4",
+                false
+              ],
+              [
+                "B8",
+                true
+              ]
+            ]
+          ],
+          [
+            1,
+            [
+              [
+                "A2",
+                false
+              ],
+              [
+                "B12",
+                true
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "index": 6,
+        "words": [
+          "1ff0f001",
+          "1ff0f000ff00f0f001"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          1,
+          3
+        ]
+      },
+      {
+        "index": 7,
+        "words": [
+          "1ff0f001",
+          "1ff0f000ff0ff0f001"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          1,
+          3
+        ]
+      }
+    ],
+    "total": 24
+  },
+  {
+    "module": "Pair08x16",
+    "m": 8,
+    "n": 16,
+    "clauses": 1811,
+    "rup_additions": 637,
+    "profiles": 4,
+    "lrat_sha256": "d968bc90fcc954d3a568563118ad208de73384b0a3465a5682aad94bf56fffc1",
+    "source_sha256": "ee7fca79869447f51e487892e25c42409006807554900b76b820ef6cde0d498d",
+    "private_theorems": 1440,
+    "leaves": [
+      {
+        "index": 0,
+        "words": [
+          "10000f0f1",
+          "10000f0f00f0ffff1"
+        ],
+        "method": "level-0 rational identity",
+        "template": "03a3b38153032fafc2e957e90d7e43ad191afa11472c1bd139966d5d0e5a350d",
+        "variables": [
+          "A5",
+          "A7",
+          "B5",
+          "B7",
+          "B10",
+          "B12",
+          "B13",
+          "B14",
+          "B15"
+        ],
+        "denominator": 6,
+        "weights": [
+          [
+            0,
+            "-1/6"
+          ],
+          [
+            1,
+            "-1/6"
+          ],
+          [
+            7,
+            "1/3"
+          ],
+          [
+            10,
+            "-1/6"
+          ],
+          [
+            12,
+            "1/6"
+          ],
+          [
+            13,
+            "1/6"
+          ],
+          [
+            29,
+            "1/6"
+          ],
+          [
+            44,
+            "1/3"
+          ],
+          [
+            64,
+            "1/3"
+          ],
+          [
+            80,
+            "1/6"
+          ]
+        ],
+        "signed_equation_degrees": [
+          [
+            -1,
+            21
+          ],
+          [
+            -1,
+            5
+          ],
+          [
+            2,
+            19
+          ],
+          [
+            -1,
+            23
+          ],
+          [
+            1,
+            22
+          ],
+          [
+            1,
+            13
+          ]
+        ],
+        "positive_products": [
+          [
+            1,
+            [
+              [
+                "A7",
+                true
+              ],
+              [
+                "B14",
+                true
+              ]
+            ]
+          ],
+          [
+            2,
+            [
+              [
+                "A5",
+                false
+              ],
+              [
+                "B14",
+                true
+              ]
+            ]
+          ],
+          [
+            2,
+            [
+              [
+                "A7",
+                false
+              ],
+              [
+                "B12",
+                true
+              ]
+            ]
+          ],
+          [
+            1,
+            [
+              [
+                "A7",
+                true
+              ],
+              [
+                "B15",
+                false
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "words": [
+          "100f00ff1",
+          "100f00ff000ff0ff1"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          3,
+          9
+        ]
+      },
+      {
+        "index": 2,
+        "words": [
+          "1f0f00001",
+          "1ffff0f00f0f00001"
+        ],
+        "method": "level-0 rational identity",
+        "template": "03a3b38153032fafc2e957e90d7e43ad191afa11472c1bd139966d5d0e5a350d",
+        "variables": [
+          "A3",
+          "A1",
+          "B11",
+          "B9",
+          "B6",
+          "B4",
+          "B3",
+          "B2",
+          "B1"
+        ],
+        "denominator": 6,
+        "weights": [
+          [
+            0,
+            "-1/6"
+          ],
+          [
+            1,
+            "-1/6"
+          ],
+          [
+            7,
+            "1/3"
+          ],
+          [
+            10,
+            "-1/6"
+          ],
+          [
+            12,
+            "1/6"
+          ],
+          [
+            13,
+            "1/6"
+          ],
+          [
+            29,
+            "1/6"
+          ],
+          [
+            44,
+            "1/3"
+          ],
+          [
+            64,
+            "1/3"
+          ],
+          [
+            80,
+            "1/6"
+          ]
+        ],
+        "signed_equation_degrees": [
+          [
+            -1,
+            3
+          ],
+          [
+            -1,
+            19
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            11
+          ]
+        ],
+        "positive_products": [
+          [
+            1,
+            [
+              [
+                "A1",
+                true
+              ],
+              [
+                "B2",
+                true
+              ]
+            ]
+          ],
+          [
+            2,
+            [
+              [
+                "A3",
+                false
+              ],
+              [
+                "B2",
+                true
+              ]
+            ]
+          ],
+          [
+            2,
+            [
+              [
+                "A1",
+                false
+              ],
+              [
+                "B4",
+                true
+              ]
+            ]
+          ],
+          [
+            1,
+            [
+              [
+                "A1",
+                true
+              ],
+              [
+                "B1",
+                false
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "index": 3,
+        "words": [
+          "1ff00f001",
+          "1ff0ff000ff00f001"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          1,
+          3
+        ]
+      }
+    ],
+    "total": 24
+  },
+  {
+    "module": "Pair09x15",
+    "m": 9,
+    "n": 15,
+    "clauses": 1975,
+    "rup_additions": 708,
+    "profiles": 4,
+    "lrat_sha256": "70741a6a2c48ef3c9f1e32db2c716a7d3bd843ac7ea433ea40ec1de9e5048a86",
+    "source_sha256": "9672f439efc1e1111f247b6ea9f24c5ea624cac4619ea2290f0cf8edea4883c2",
+    "private_theorems": 1554,
+    "leaves": [
+      {
+        "index": 0,
+        "words": [
+          "1000f0f0f1",
+          "1010f000f000fff1"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          6,
+          18
+        ]
+      },
+      {
+        "index": 1,
+        "words": [
+          "1000f0f0f1",
+          "1010f000f0f0fff1"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          23,
+          20
+        ]
+      },
+      {
+        "index": 2,
+        "words": [
+          "1f0f0f0001",
+          "1fff000f000f0101"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          1,
+          4
+        ]
+      },
+      {
+        "index": 3,
+        "words": [
+          "1f0f0f0001",
+          "1fff0f0f000f0101"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          1,
+          4
+        ]
+      }
+    ],
+    "total": 24
+  },
+  {
+    "module": "Pair10x14",
+    "m": 10,
+    "n": 14,
+    "clauses": 2099,
+    "rup_additions": 671,
+    "profiles": 0,
+    "lrat_sha256": "3951ffa34da1bb8aa4bcca58008e067943f63e6fd23f631183616be4433d9ad5",
+    "source_sha256": "66dc100542027e684d268b25c0765d0d36acb734e335f0e5133d972f361716da",
+    "private_theorems": 1510,
+    "leaves": [],
+    "total": 24
+  },
+  {
+    "module": "Pair11x13",
+    "m": 11,
+    "n": 13,
+    "clauses": 2187,
+    "rup_additions": 724,
+    "profiles": 4,
+    "lrat_sha256": "b63f4360a0d21063e619a403a9b4bfeb8e35fc0295fd0878a1202833ecf9cb8e",
+    "source_sha256": "80bc505cbfdc6c22ad520d4c36c3975af6edacd6cec0f64411129326a9d18bdd",
+    "private_theorems": 1565,
+    "leaves": [
+      {
+        "index": 0,
+        "words": [
+          "100000f0fff1",
+          "100000f0fff0f1"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          6,
+          14
+        ]
+      },
+      {
+        "index": 1,
+        "words": [
+          "10000f0f0ff1",
+          "10000f0f0ff0f1"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          5,
+          15
+        ]
+      },
+      {
+        "index": 2,
+        "words": [
+          "1ff0f0f00001",
+          "1f0ff0f0f00001"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          19,
+          9
+        ]
+      },
+      {
+        "index": 3,
+        "words": [
+          "1fff0f000001",
+          "1f0fff0f000001"
+        ],
+        "method": "two diagonals",
+        "degrees": [
+          15,
+          9
+        ]
+      }
+    ],
+    "total": 24
+  },
+  {
+    "module": "Pair12x12",
+    "m": 12,
+    "n": 12,
+    "clauses": 2215,
+    "rup_additions": 176,
+    "profiles": 0,
+    "lrat_sha256": "3e38e3b0c17357341bd9a4e68119951dfb6f639ae23c48b33a855f7e93f2fe1d",
+    "source_sha256": "78bd6c33e33e67063d3818088a51274841145baf76fbe0b7408c6b1bd132b1bd",
+    "private_theorems": 356,
+    "leaves": [],
+    "total": 24
+  }
+]
