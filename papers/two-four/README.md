@@ -4,6 +4,12 @@
 
 Green28 Research · 26 December 2026 · Research draft 5
 
+**第五稿后的进展 · After draft 5**　[六页图解 · Illustrated note](../../notes/span/span.pdf) · [R104–R112 定理 · Statements](../../notes/span/) · [全部文稿 · Papers](../)
+
+第 19 页起的推论 B.2 在第五稿中借助早期纸面分类。R106 现已[从三次比值条件直接在 Lean 中推出该结论](../../notes/span/lean/Actual106R.lean#L38)。R112 的十点及四轻跨度定理见[后续证明](../../notes/span/proof.md)。第五稿与其 LaTeX 源码保持原样。
+
+Draft 5 derives Corollary B.2 using the earlier written classification. R106 now gives a formal route from the degree-three input to the conclusion. See the [English proof guide](../../notes/span/english.md) for the subsequent span bounds at ten labels or four light labels. The dated PDF and source remain unchanged.
+
 ## 两个可以分开读的定理 · Two independent results
 
 | 从这里读 · Start here | 结论 · Result | 证明入口 · Formal proof |
@@ -72,9 +78,9 @@ Green28 Research · 26 December 2026 · Research draft 5
 | 22–24 | 总分矛盾、证书范围、如何核验无界变量 · Cancellation, certificate ranges and unbounded variables |
 | 25–28 | 中文摘要与导读 · Chinese abstract and guide |
 
-Lean 4.12.0 已分别验证 [R42 的多项式形式](../../R42/logs/audit.txt)与 [R103 的有限整数卷积形式](../../notes/reflection/logs/key-theorems.txt)。附录 B 的九份矩阵均由 Lean 核验。将概率翻译为卷积、一般投影引理、第 8 节的推广、附录 A 和推论 B.2 所引用的早期分类保留为书面论证。[复算方法](../../notes/reflection/README.md#verification) · [文献与假设比较](../../README.md#weights)
+Lean 4.12.0 已分别验证 [R42 的多项式形式](../../R42/logs/audit.txt)与 [R103 的有限整数卷积形式](../../notes/reflection/logs/key-theorems.txt)。附录 B 的九份矩阵均由 Lean 核验。在第五稿中，将概率翻译为卷积、一般投影引理、第 8 节的推广、附录 A 和推论 B.2 所引用的早期分类保留为书面论证。[复算方法](../../notes/reflection/README.md#verification) · [文献与假设比较](../../RESULTS.md#weights)
 
-Lean checks the two-by-four polynomial theorem and the reflection theorem on finite convolution, including all nine matrices. The translation from independence, general projection lemma, extensions in Section 8, Appendix A and the classification used by Corollary B.2 are written mathematics.
+Lean checks the two-by-four polynomial theorem and the reflection theorem on finite convolution, including all nine matrices. In draft 5, the translation from independence, general projection lemma, extensions in Section 8, Appendix A and the classification used by Corollary B.2 are written mathematics.
 
 AI 辅助研究稿，尚未经过独立同行评审，不主张原创优先权。一般猜想仍开放。<br>
 This AI-assisted draft has not undergone independent peer review and makes no priority claim. The general conjecture remains open.

@@ -3,13 +3,17 @@
 
 [项目首页 · Project](../../README.md) · [论文附录 A · Appendix A, pp. 17–18](../../papers/two-four/paper.pdf#page=17) · [证明导航 · Proof guide](proofs/guide.md) · [复算 · Checks](#checks)
 
+**后续证明 · Later proof**　[三次比值的定理](../span/lean/Actual106R.lean#L38)已在 Lean 中从原始卷积推出指定根和至少四个轻位，无需读者另证重位对称。本页保留 R43–R47 的分类方法。
+
+The [formal argument](../span/ratio.md) now proves the root equation and at least four light labels directly from the cubic input. This page preserves the earlier classification. [All stages](../) · [Span bounds](../span/)
+
 **结论的范围。** 两枚独立骰子各有有限个整数点数，所有可能的和等概率。第一枚恰有两种正概率，小的除以大的记为 $a$。第二枚可以有任意多种正概率。若 $a$ 的代数次数为三，唯一候选是 $a^3+a=1$ 在 $(0,1)$ 内的根，约为 $0.682328$。取得小概率的点数集合不能关于自身首尾的中点对称。
 
 **Scope.** Two independent dice have finite integer supports and a uniform sum on its support. The first die uses exactly two positive probabilities, with smaller-to-larger ratio $a$. The second die may use any number of probabilities. If $a$ has degree three over the rationals, it must satisfy $a^3+a=1$. The labels of smaller probability cannot be symmetric about the midpoint of their extremes.
 
 这排除了小概率只出现在一个或两个点数上，也排除了任意等差数列。**恰有三个小概率点数时，两种排列也都已排除。** 前作纸证给出两种排列和共同的重标签对称性，[R103 反射定理](../reflection/)从指定正根和这项对称性推出矛盾。更高代数次数不在这套归约的范围内。
 
-This rules out one or two light labels and every arithmetic progression in the cubic case. **With three light labels both arrangements are now excluded.** The earlier written classification gives symmetry of the heavy labels. The [reflection theorem](../reflection/lean/Dice103.lean) takes that symmetry and the specified root as inputs. The classification is not part of the Lean proof. The [two-by-four theorem](../../R42/lean/Uniform42.lean#L70) has different hypotheses.
+This rules out one or two light labels and every arithmetic progression in the cubic case. **With three light labels both arrangements are now excluded.** The earlier written classification gives symmetry of the heavy labels. The [reflection theorem](../reflection/lean/Dice103.lean) takes that symmetry and the specified root as inputs. That classification is separate from the R103 Lean proof. The [two-by-four theorem](../../R42/lean/Uniform42.lean#L70) has different hypotheses.
 
 ## 如何读两端 · Reading both ends
 

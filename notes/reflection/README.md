@@ -2,6 +2,10 @@
 
 [项目首页 · Project](../../README.md) · [中文证明](proof.md) · [English paper](https://github.com/mh436/Green28-Research/tree/main/papers/two-four) · [Lean statements](logs/key-theorems.txt) · [复核 · Verification](#verification)
 
+**后续进展 · Follow-up**　R106 已从实际卷积证明[三次比值至少需要四个轻位](../span/lean/Actual106R.lean#L38)。R112 进一步证明[十个点数以内及恰有四轻的跨度界](../span/)。这里的 R103 反射定理仍可单独使用。
+
+The [cubic theorem](../span/logs/highlights-106.txt) now reaches the three-light exclusion without a written classification as input. The [later proof guide](../span/english.md) explains how the argument leads to span bounds. [Research path](../)
+
 **R101–R103 · 26 December 2026.** R100 留下的 I 型已排除，所有间距统一处理。下述独立定理已在 Lean 4.12.0 中证明。一般 Green–28 猜想仍开放。
 
 **Case I is excluded for all spacings.** The following theorem has a Lean proof starting from finite convolution on integer labels. The general conjecture remains open.
@@ -37,9 +41,9 @@ No bound is placed on the second die's number of probability levels, its span, o
 | I 型 · Case I | 旧证明给出必要间距，新证明直接排除 · The old bounds are superseded by an exclusion | [R55–R100](../type-i/INDEX.md) · [G103.type_I](lean/TypeI103.lean) · Lean |
 | 两种排列共有的对称性和指定正根 · Common symmetry and specified root | 两型同时排除，还覆盖部分 $k\ge4$ · Both excluded, with a range beyond three labels | [G103.integer_labels](lean/Dice103.lean) · [G103.no_binary_product](lean/Final103.lean) · Lean |
 
-**合并推论。** 比值的代数次数为三、较小概率恰出现三次时，即使不给第二枚设上限，也不可能有均匀和。此处使用前作的纸面分类。直接从指定正根和对称性出发的定理无需这项分类。尚未统一处理任意不对称重位置、其余代数次数，或 $k\ge4$ 且 $3m<4k$ 的范围。
+**合并推论。** 比值的代数次数为三、较小概率恰出现三次时，即使不给第二枚设上限，也不可能有均匀和。R103 的这条推论使用前作的纸面分类。直接从指定正根和对称性出发的定理无需这项分类。尚未统一处理任意不对称重位置、其余代数次数，或 $k\ge4$ 且 $3m<4k$ 的范围。
 
-**Combined corollary.** Three lighter labels and a ratio of algebraic degree three are incompatible with a uniform sum. This deduction uses the earlier written classification. The formal theorem starts at the specified root and symmetry. The proof does not settle arbitrary asymmetric heavy sets, other degrees, or the entire range $k\ge4$ with $3m<4k$.
+**Combined corollary.** Three lighter labels and a ratio of algebraic degree three are incompatible with a uniform sum. The deduction here at R103 uses the earlier written classification. The formal theorem starts at the specified root and symmetry. The proof does not settle arbitrary asymmetric heavy sets, other degrees, or the entire range $k\ge4$ with $3m<4k$.
 
 ## 为什么要保留行号？ · Why row indices matter
 

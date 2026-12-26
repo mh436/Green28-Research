@@ -2,11 +2,15 @@
 
 [项目首页 · Project](../../README.md) · [前置归约 · Cubic ratios](../cubic-ratio/) · [证明地图 · Proof map](proofs/README.md) · [复算 · Checks](#checks)
 
+**后续证明 · Later proof**　[R106 的 Lean 定理](../span/lean/Sums106R.lean#L11)已从两种实际概率和比值的代数次数直接推出两个可达和的概率不同。下文保留分别处理两型的早期路线。
+
+R106 now excludes three light labels from the actual weights and degree-three hypothesis, independently of the written classification used below. [Theorem and proof](../span/) · [Research path](../)
+
 **问题。** 两枚独立骰子都取有限个整数值，允许跳号。假设每个可能的和等概率。第一枚恰有两种正概率，小概率出现三次，小与大之比 $a$ 的代数次数为三。第二枚可以有任意多个点数和任意多种概率。这样的骰子能存在吗？
 
 **Question.** Suppose two independent dice with finite integer supports have a uniform sum on its support. The first has two distinct positive probabilities. Exactly three labels carry the smaller one, and the ratio $a$ of the smaller to the larger has degree three over the rationals. The partner is unrestricted. Can such a pair exist?
 
-**结论。两种排列都不可能。** [先前的归约](../cubic-ratio/proofs/guide.md)给出 $a^3+a=1$ 和两种排列，最大概率的位置在两种排列中都对称。下文保留了 R48–R54 对 II 型的独立反证。[R103 的反射定理](../reflection/)直接排除了两种排列。由三次比值走到对称性仍需用前作纸证。
+**结论。两种排列都不可能。** [先前的归约](../cubic-ratio/proofs/guide.md)给出 $a^3+a=1$ 和两种排列，最大概率的位置在两种排列中都对称。下文保留了 R48–R54 对 II 型的独立反证。[R103 的反射定理](../reflection/)直接排除了两种排列。沿这条历史路线，由三次比值走到对称性用的是前作纸证。
 
 **Neither arrangement can occur.** The earlier written classification gives $a^3+a=1$ and symmetric heavy labels in both cases. These notes preserve the R48–R54 proof for II. The [reflection theorem](../reflection/lean/Dice103.lean) excludes both arrangements once the root and symmetry are given.
 

@@ -2,6 +2,10 @@
 
 [项目首页 · Project](../../README.md) · [论文 · Paper](../../papers/two-four/) · [两种排列 · Two arrangements](../three-labels/) · [证明索引 · Index](INDEX.md) · [复算 · Reproduce](REPRODUCE.md)
 
+**直接结论 · Direct result**　若第一枚有两种正概率且比值为三次代数数，[R106](../span/lean/Actual106R.lean#L38) 已证明至少需要四个轻位。以下间距档案中的三轻位假设因而无法实现。
+
+The [formal exclusion of three light labels](../span/ratio.md) now starts at the degree-three hypothesis. For the geometry of larger light sets, see the [span theorems](../span/). [Research path](../)
+
 **I 型已由 [R103 的反射定理](../reflection/)排除。** 本目录保留 R55–R100 的研究记录。在当时的假设下，第一段间距 $g$ 相对于三个轻标签的跨度足够大时，第二段至少是第一段的 **1.5 倍**。新证明对全部间距同时成立。
 
 **[R103 excludes case I](../reflection/lean/TypeI103.lean) for every spacing.** This archive preserves the earlier proof that the second gap is at least 1.5 times the first, once the first gap is sufficiently large relative to the span of the three light labels. The reflection proof does not use this bound.
