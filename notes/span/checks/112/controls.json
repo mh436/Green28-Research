@@ -1,0 +1,107 @@
+{
+ "boundary": {
+  "d": 8,
+  "degree": 36,
+  "i": 9,
+  "j": 12,
+  "omitted_square": 1,
+  "p": 8,
+  "q": 10
+ },
+ "bounds": {
+  "first_possible_at_upper_bound": [
+   [
+    1,
+    0,
+    -1,
+    0,
+    1
+   ],
+   [
+    1,
+    1,
+    -1,
+    0,
+    0
+   ]
+  ],
+  "omit_forced_cubic_term": 1,
+  "second_upper_bound": -2
+ },
+ "projection": {
+  "D": 674,
+  "below_p": [
+   0,
+   2,
+   9,
+   11,
+   196,
+   224,
+   280
+  ],
+  "c": 325,
+  "cross_conflict": 672,
+  "d": 12,
+  "first_bad_row": 612,
+  "first_coeff": [
+   0,
+   1,
+   -1
+  ],
+  "fractional": [
+   306,
+   308,
+   315,
+   317,
+   320,
+   322,
+   329,
+   331,
+   355,
+   357,
+   364,
+   366,
+   367,
+   369,
+   376,
+   378,
+   502,
+   516,
+   530,
+   544,
+   551,
+   563,
+   579,
+   586,
+   591,
+   600
+  ],
+  "i": 14,
+  "j": 49,
+  "p": 306,
+  "q": 307,
+  "units": [
+   0,
+   2,
+   9,
+   11,
+   196,
+   224,
+   280,
+   332,
+   353
+  ]
+ },
+ "rows": {
+  "counts": {
+   "coincident_exponents": 35,
+   "d_eq_r": 40,
+   "d_less_r_just_algebra": 80,
+   "direct_rows": 1640,
+   "l_eq_i": 12,
+   "square": 280,
+   "two_cubic_expansions": 280
+  },
+  "digest": "ca4425c016365ed397a7ad08948e6a72482c33c826e95212201745332a6f4bd8"
+ }
+}

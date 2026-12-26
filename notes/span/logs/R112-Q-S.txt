@@ -1,0 +1,1235 @@
+--- Readout112R.lean ---
+G112Audit.witness_Q {U V W : ZP} {p n : ℕ} (f : Side U V U W) (hs : First p V) (lo : Low (n + 1) (err p U V))
+  (hit : coeff (U * f.b.Q) n ≠ 0) : coeff f.F (n + p) = 1
+'G112Audit.witness_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.row_int {U V W : ZP} {p n : ℕ} (f : Side U V U W) (hs : First p V) (lo : Low (n + 1) (err p U V))
+  (np : 2 * p ≤ n) : (liftR V * f.B).coeff n = f.money (n - p) + ↑((err p U V * f.b.A).coeff (n + p))
+'G112Audit.row_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.row_cap {U V W : ZP} {p n : ℕ} (f : Side U V U W) (hs : First p V) (lo : Low (n + 1) (err p U V))
+  (np : 2 * p ≤ n) :
+  (err p U V * f.b.A).coeff (n + p) ≤ 1 ∧ (f.a ^ 2 < f.money (n - p) → (err p U V * f.b.A).coeff (n + p) ≤ 0)
+'G112Audit.row_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- ReverseLimit112R.lean ---
+G112Audit.long_cost {U V W : ZP} {p q n d i j S : ℕ} (b : Bridge U V U W) (h : Data U V W p q n d i j S) (dq : d < q)
+  (gap : Low (q + 1) (U - 1)) : coeff b.h.K (n + q) ≤ -5
+'G112Audit.long_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.restrict_delay {U V W : ZP} {p q n d i j S : ℕ} (b : Bridge U V U W) (h : Data U V W p q n d i j S)
+  (alpha : (err p U V).coeff n = 0) (small : natDegree U < 4 * q + 5) (delay : Low (n + (q - p) + 1) (err p U V)) :
+  ¬Low (q + 1) (U - 1)
+'G112Audit.restrict_delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Shade112R.lean ---
+G112Audit.shifted_zero {U V W : ZP} {i y : ℕ} (b : Bridge U V U W) (l : coeff W i = 1) (one : coeff b.f.B y = 1) :
+  b.f.money (i + y) = 0
+'G112Audit.shifted_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.bank_zero {U V W : ZP} {k : ℕ} (f : Side U V U W) (e : f.money k = 0) : coeff f.K k = 0
+'G112Audit.bank_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.kernel_zero {U V W : ZP} {i y : ℕ} (b : Bridge U V U W) (l : coeff W i = 1) (one : coeff b.f.B y = 1) :
+  coeff b.f.K (i + y) = 0
+'G112Audit.kernel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- ShortBank112R.lean ---
+G112Audit.positiveB {U V W : ZP} {s k : ℕ} (f : Side U V U W) (uk : coeff U k = 1) (bs : 0 < coeff f.B s) :
+  coeff f.F (s + k) = 1
+'G112Audit.positiveB' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.count_reflected {U V W : ZP} {s : ℕ} (f : Side U V U W) (sym : U = reflect (natDegree U) U)
+  (pos : 0 < coeff f.B s) : coeff (U * (f.H - f.K)) (s + natDegree U) ≤ coeff (U * (f.F - f.K)) (s + natDegree U)
+'G112Audit.count_reflected' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.true_ledger {U V W : ZP} (f : Side U V U W) : U * (f.F - f.K) = V ^ 2 * f.b.A + V * (U * f.b.Q)
+'G112Audit.true_ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.limitA {U V W : ZP} {t i : ℕ} (f : Side U V U W) (u : coeff U t = 1) (v : coeff V i = 1) (l : i ≤ t) :
+  coeff f.b.A (t - i) = 0
+'G112Audit.limitA' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- SFrame112R.lean ---
+[addendum]\lean\SFrame112R.lean:49:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SFrame112R.lean:49:28: warning: unused variable `zp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SFrame112R.lean:49:55: warning: unused variable `ne`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SFrame112R.lean:49:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SFrame112R.lean:49:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SFrame112R.lean:50:7: warning: unused variable `ij`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.param_s {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) :
+  0 < d ∧
+    0 < l ∧
+      i < c ∧
+        c < q ∧
+          0 < r ∧
+            0 < y ∧
+              0 < z ∧
+                q = p + r ∧
+                  2 * r ≤ p ∧
+                    p + x = d + 2 * r ∧
+                      i = p + x + y ∧
+                        c = i + z ∧
+                          j = i + l ∧
+                            x + y + z ≤ d ∧
+                              S = j + d ∧
+                                n = 2 * q + d ∧
+                                  n = 3 * p + x ∧ 2 * m = p + q + S ∧ natDegree U = 2 * m ∧ 2 * m ≤ 4 * q + 4
+'G112Audit.param_s' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.lite_s {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) :
+  coeff V p = 1 ∧
+    coeff V (p + i) = 1 ∧
+      coeff V (p + j) = 1 ∧
+        coeff V (p + S) = 1 ∧ coeff W q = 1 ∧ coeff W (q + d) = 1 ∧ coeff W (q + (d + l)) = 1 ∧ coeff W (q + S) = 1
+'G112Audit.lite_s' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- SCommon112R.lean ---
+[addendum]\lean\SCommon112R.lean:15:19: warning: unused variable `cq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:15:28: warning: unused variable `zp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:15:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:15:49: warning: unused variable `hd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:15:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:15:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:15:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:35:16: warning: unused variable `ic`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:35:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:35:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:35:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:39:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:53:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:53:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:53:28: warning: unused variable `zp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:53:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:53:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:53:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:53:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:55:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:56:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:57:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:65:19: warning: unused variable `cq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:65:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:65:28: warning: unused variable `zp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:65:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:65:55: warning: unused variable `ne`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:65:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:65:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCommon112R.lean:65:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.s_pair {U V W : ZP} {p q n r t d i j S y z l m c x : ℕ} {Y A : ZP} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (eq : U ^ 2 * Y = W ^ 2 * (U * A) + W ^ 3 * A) (tm : t < m)
+  (tq : t < q + d) (tt : t < d + l + S) :
+  coeff Y (2 * q + t) + G105.read (2 * q + t) c Y =
+    coeff A t + 2 * G105.read t d A + 2 * G105.read t (d + l) A + 2 * G105.read t S A + G105.read t (2 * d) A +
+            2 * G105.read t (2 * d + l) A +
+          2 * G105.read t (d + S) A +
+        G105.read t (2 * d + 2 * l) A +
+      G105.read t q A
+'G112Audit.s_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_mid {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (dc0 : d + l < c) (lp0 : l < p) :
+  2 ≤ coeff (G112Audit.gain b.f) (n + l)
+'G112Audit.s_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_x {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (xc : x < p) : coeff b.f.B x = 1
+'G112Audit.s_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_low {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) : Low (p + i) (dev p U V)
+'G112Audit.s_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- SRead112R.lean ---
+[addendum]\lean\SRead112R.lean:12:16: warning: unused variable `ic`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:12:19: warning: unused variable `cq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:12:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:12:28: warning: unused variable `zp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:12:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:12:49: warning: unused variable `hd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:12:55: warning: unused variable `ne`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:12:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:12:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:12:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:29:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:29:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:29:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:29:55: warning: unused variable `ne`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:29:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:29:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:29:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:31:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:32:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:33:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:49:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:49:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:49:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:49:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:49:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:49:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:51:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:52:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SRead112R.lean:53:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.s_error {U V W : ZP} {p q n r t d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (A : ZP) (bd : t < 2 * m - c) :
+  (err p U V * A).coeff (2 * p + t) =
+    G105.read t i A + G105.read t j A + G105.read t S A - G105.read t c A - G105.read t m A
+'G112Audit.s_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_short {U V W : ZP} {p q n r t d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (pt : p ≤ t) (tm : t < m) (ti : t < p + i) :
+  coeff (G112Audit.eqpay b.f) (2 * p + t) =
+    coeff b.f.K t + coeff b.f.K (t - p) +
+      2 * (G105.read t i b.f.b.A + G105.read t j b.f.b.A + G105.read t S b.f.b.A - G105.read t c b.f.b.A)
+'G112Audit.s_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_other {U V W : ZP} {p q n r t d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (pt : p ≤ t) (tm : t < m) (ti : t < p + i) :
+  coeff (G112Audit.gain b.h) (2 * p + t) =
+    coeff b.h.K t + coeff b.h.K (t - p) +
+      2 * (G105.read t i b.h.b.A + G105.read t j b.h.b.A + G105.read t S b.h.b.A - G105.read t c b.h.b.A)
+'G112Audit.s_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- SInitial112R.lean ---
+[addendum]\lean\SInitial112R.lean:12:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SInitial112R.lean:12:28: warning: unused variable `zp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SInitial112R.lean:12:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SInitial112R.lean:12:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SInitial112R.lean:12:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SInitial112R.lean:12:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SInitial112R.lean:25:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SInitial112R.lean:25:28: warning: unused variable `zp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SInitial112R.lean:25:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SInitial112R.lean:25:55: warning: unused variable `ne`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SInitial112R.lean:25:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SInitial112R.lean:25:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SInitial112R.lean:25:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SInitial112R.lean:27:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SInitial112R.lean:28:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SInitial112R.lean:29:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SInitial112R.lean:37:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SInitial112R.lean:37:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SInitial112R.lean:37:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SInitial112R.lean:39:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SInitial112R.lean:41:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.s_start {U V W : ZP} {p q n r t d i j S y z l m c x : ℕ} {Y A : ZP} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (hty : t ≤ y + z)
+  (eq : U ^ 2 * Y = W ^ 2 * (U * A) + W ^ 3 * A) :
+  coeff Y (n + t) = coeff A (d + t) + 2 * coeff A t + 2 * G105.read t l A + G105.read t d A
+'G112Audit.s_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_h {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) :
+  coeff b.f.B (c - p) = 0 ∧ coeff b.f.b.A (c - p) = 0 ∧ coeff b.f.K (c - p) = 0
+'G112Audit.s_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_light {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) :
+  1 ≤ coeff b.f.b.A (d + y) + 2 * coeff b.f.b.A y + 2 * G105.read y l b.f.b.A
+'G112Audit.s_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- SMark112R.lean ---
+[addendum]\lean\SMark112R.lean:22:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMark112R.lean:22:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMark112R.lean:22:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMark112R.lean:24:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMark112R.lean:26:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMark112R.lean:27:10: warning: unused variable `vp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMark112R.lean:27:19: warning: unused variable `vs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMark112R.lean:27:22: warning: unused variable `wq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMark112R.lean:27:25: warning: unused variable `wd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMark112R.lean:27:28: warning: unused variable `wl`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMark112R.lean:27:31: warning: unused variable `ws`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMark112R.lean:39:7: warning: unused variable `hi`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.s_nonneg {U V W : ZP} {t : ℕ} (f : Side U V U W) (nn : 0 ≤ coeff (G112Audit.gain f) t) :
+  0 ≤ coeff (G112Audit.eqpay f) t
+'G112Audit.s_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_marker {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) : G105.read c i b.f.b.A + G105.read c j b.f.b.A = 1
+'G112Audit.s_marker' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- SZero112R.lean ---
+[addendum]\lean\SZero112R.lean:11:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:11:19: warning: unused variable `cq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:11:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:11:28: warning: unused variable `zp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:11:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:11:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:11:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:11:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:12:10: warning: unused variable `vp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:12:13: warning: unused variable `vi`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:12:16: warning: unused variable `vj`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:12:19: warning: unused variable `vs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:12:22: warning: unused variable `wq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:12:25: warning: unused variable `wd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:12:28: warning: unused variable `wl`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:21:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:21:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:21:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:21:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:21:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:23:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:24:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:25:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:26:10: warning: unused variable `vp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:26:13: warning: unused variable `vi`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:26:16: warning: unused variable `vj`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:26:19: warning: unused variable `vs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:26:25: warning: unused variable `wd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:26:28: warning: unused variable `wl`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SZero112R.lean:33:17: warning: unused variable `ua`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.s_qj {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) : G105.read q j b.f.b.A = 0
+'G112Audit.s_qj' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_qi {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) : G105.read q i b.f.b.A = 0
+'G112Audit.s_qi' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- SUnit112R.lean ---
+[addendum]\lean\SUnit112R.lean:14:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:14:16: warning: unused variable `ic`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:14:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:14:55: warning: unused variable `ne`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:14:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:14:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:20:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:20:13: warning: unused variable `lp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:20:16: warning: unused variable `ic`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:20:19: warning: unused variable `cq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:20:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:20:28: warning: unused variable `zp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:20:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:20:43: warning: unused variable `ci`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:20:46: warning: unused variable `cl`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:20:49: warning: unused variable `hd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:20:55: warning: unused variable `ne`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:20:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:20:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:20:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:22:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:23:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:24:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:41:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:41:28: warning: unused variable `zp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:41:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:41:55: warning: unused variable `ne`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:41:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:41:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:41:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:43:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:44:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SUnit112R.lean:45:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.s_big {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (big : p + q ≤ m) :
+  r < l ∧
+    q < j ∧
+      p + x + c < p + m ∧
+        p + x + c < 2 * m - c ∧
+          c + x < j ∧ c + x < m ∧ d + c < m ∧ d + c < 2 * p ∧ x + c < 2 * p ∧ x + z < p ∧ x < c - p ∧ 2 * p + x < p + c
+'G112Audit.s_big' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_fraction {U V W : ZP} {p q n r t d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (lt : t < p) (unit : coeff b.f.B t = 1) :
+  coeff b.f.B (p + t) = 1 - b.f.a ∧ coeff b.f.b.A (p + t) = 1
+'G112Audit.s_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_second {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) : coeff b.f.B (2 * p + x) = 1 - b.f.a * (1 - b.f.a)
+'G112Audit.s_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- SLift112R.lean ---
+[addendum]\lean\SLift112R.lean:11:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:11:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:11:25: warning: unused variable `yp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:11:28: warning: unused variable `zp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:11:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:11:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:11:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:11:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:13:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:14:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:15:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:26:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:26:28: warning: unused variable `zp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:26:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:26:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:26:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:28:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:30:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:45:16: warning: unused variable `ic`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:45:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:45:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:45:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:45:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:45:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:47:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:48:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:49:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:50:13: warning: unused variable `x2`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:50:25: warning: unused variable `x6`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:50:28: warning: unused variable `x7`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:50:31: warning: unused variable `x8`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:50:40: warning: unused variable `xb`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLift112R.lean:50:43: warning: unused variable `xc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.s_bound {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) : coeff b.f.B (p + x + c) ≤ 1 - b.f.a
+'G112Audit.s_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_less {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) : b.f.money (p + x + c) < 1
+'G112Audit.s_less' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_tag {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (big : p + q ≤ m) : coeff b.f.B (x + z) = 1
+'G112Audit.s_tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- SCost112R.lean ---
+[addendum]\lean\SCost112R.lean:12:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:12:16: warning: unused variable `ic`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:12:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:12:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:12:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:12:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:12:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:14:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:16:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:17:10: warning: unused variable `vp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:17:16: warning: unused variable `vj`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:17:19: warning: unused variable `vs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:17:22: warning: unused variable `wq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:17:25: warning: unused variable `wd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:17:28: warning: unused variable `wl`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:17:31: warning: unused variable `ws`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:18:13: warning: unused variable `x2`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:18:22: warning: unused variable `x5`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:18:25: warning: unused variable `x6`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:18:28: warning: unused variable `x7`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:18:40: warning: unused variable `xb`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:39:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:39:13: warning: unused variable `lp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:39:16: warning: unused variable `ic`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:39:19: warning: unused variable `cq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:39:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:39:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:39:46: warning: unused variable `cl`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:39:49: warning: unused variable `hd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:39:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:39:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:39:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:41:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:42:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:43:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:44:10: warning: unused variable `x1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:44:13: warning: unused variable `x2`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:44:25: warning: unused variable `x6`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:44:28: warning: unused variable `x7`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:44:31: warning: unused variable `x8`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCost112R.lean:44:40: warning: unused variable `xb`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.s_paid {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (big : p + q ≤ m) :
+  coeff b.f.K (p + x + c) = 1 ∧ coeff b.f.K (x + c) = 1 ∧ G105.read (p + x + c) m b.f.b.A = 0
+'G112Audit.s_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_errors {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (big : p + q ≤ m) :
+  0 ≤ (err p U V * b.f.b.A).coeff (n + c) ∧ G105.read (n + c) p (err p U V * b.f.b.A) = 0
+'G112Audit.s_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- SHigher112R.lean ---
+[addendum]\lean\SHigher112R.lean:12:16: warning: unused variable `ic`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:12:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:12:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:12:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:12:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:14:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:15:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:16:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:17:16: warning: unused variable `x3`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:17:25: warning: unused variable `x6`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:17:28: warning: unused variable `x7`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:17:31: warning: unused variable `x8`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:17:37: warning: unused variable `xa`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:17:40: warning: unused variable `xb`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:17:43: warning: unused variable `xc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:38:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:38:13: warning: unused variable `lp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:38:16: warning: unused variable `ic`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:38:19: warning: unused variable `cq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:38:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:38:46: warning: unused variable `cl`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:38:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:38:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:38:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:40:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:41:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SHigher112R.lean:42:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.s_positive_square {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (big : p + q ≤ m) :
+  0 ≤ coeff (dev p U V * dev p U V * b.f.b.A) (n + c)
+'G112Audit.s_positive_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_total {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (big : p + q ≤ m) : 2 ≤ coeff (G112Audit.eqpay b.f) (n + c)
+'G112Audit.s_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- SLength112R.lean ---
+[addendum]\lean\SLength112R.lean:12:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:12:13: warning: unused variable `lp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:12:16: warning: unused variable `ic`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:12:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:12:46: warning: unused variable `cl`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:12:49: warning: unused variable `hd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:12:55: warning: unused variable `ne`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:12:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:12:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:12:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:14:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:15:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:16:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:17:10: warning: unused variable `x1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:17:13: warning: unused variable `x2`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:17:16: warning: unused variable `x3`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:17:19: warning: unused variable `x4`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:17:22: warning: unused variable `x5`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:17:25: warning: unused variable `x6`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:17:28: warning: unused variable `x7`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:17:34: warning: unused variable `x9`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:17:37: warning: unused variable `xa`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:17:40: warning: unused variable `xb`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:17:43: warning: unused variable `xc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:18:10: warning: unused variable `vp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:18:13: warning: unused variable `vi`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:18:16: warning: unused variable `vj`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:18:19: warning: unused variable `vs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:18:25: warning: unused variable `wd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:18:28: warning: unused variable `wl`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:18:31: warning: unused variable `ws`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:37:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:37:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:37:46: warning: unused variable `cl`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:37:49: warning: unused variable `hd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:37:55: warning: unused variable `ne`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:37:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:37:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:37:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:39:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:40:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:41:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:42:10: warning: unused variable `vp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:42:13: warning: unused variable `vi`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:42:22: warning: unused variable `wq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:42:25: warning: unused variable `wd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:42:28: warning: unused variable `wl`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:42:31: warning: unused variable `ws`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:50:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:50:13: warning: unused variable `lp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:50:16: warning: unused variable `ic`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:50:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:50:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:50:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:50:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:50:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:52:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:53:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:54:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:55:10: warning: unused variable `vp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:55:13: warning: unused variable `vi`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:55:16: warning: unused variable `vj`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:55:19: warning: unused variable `vs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:55:22: warning: unused variable `wq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:55:25: warning: unused variable `wd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:55:28: warning: unused variable `wl`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:55:31: warning: unused variable `ws`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:56:16: warning: unused variable `x3`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:56:22: warning: unused variable `x5`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:56:25: warning: unused variable `x6`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SLength112R.lean:56:40: warning: unused variable `xb`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.s_price {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (big : p + q ≤ m) :
+  coeff b.f.b.A (d + c) + G105.read (d + c) q b.f.b.A ≤ 1
+'G112Audit.s_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_gain_n {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) : coeff (G112Audit.gain b.f) n = 2
+'G112Audit.s_gain_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_length {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (big : p + q ≤ m) : l ≤ c
+'G112Audit.s_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- SCube112R.lean ---
+G112Audit.s_monomial (i : ℕ) (A : ZP) (t : ℕ) (nn : ∀ j ≤ t, 0 ≤ coeff A j) : 0 ≤ G105.read t i A
+'G112Audit.s_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_cube_lower (d l S y : ℕ) (A : ZP) (nn : ∀ j ≤ 2 * d + y + l, 0 ≤ coeff A j) :
+  3 * (coeff A (d + y) + 2 * coeff A y + G105.read y l A) ≤
+    ((1 + (X ^ d + X ^ (d + l) + X ^ S)) ^ 3 * A).coeff (2 * d + y + l)
+'G112Audit.s_cube_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- SSquare112R.lean ---
+[addendum]\lean\SSquare112R.lean:40:19: warning: unused variable `cq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SSquare112R.lean:40:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SSquare112R.lean:40:28: warning: unused variable `zp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SSquare112R.lean:40:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SSquare112R.lean:40:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SSquare112R.lean:40:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.s_square_base (d l S t : ℕ) (A : ZP) (endp : d + l < S)
+  (nn : ∀ (j : ℕ), 2 * d + j ≤ t ∨ d + l + j ≤ t → 0 ≤ coeff A j) :
+  coeff A t + 2 * G105.read t d A ≤ ((1 + (X ^ d + X ^ (d + l) + X ^ S)) ^ 2 * A).coeff t
+'G112Audit.s_square_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_shape {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) : W = X ^ q * (1 + (X ^ d + X ^ (d + l) + X ^ S))
+'G112Audit.s_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- SBill112R.lean ---
+[addendum]\lean\SBill112R.lean:14:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:14:13: warning: unused variable `lp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:14:16: warning: unused variable `ic`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:14:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:14:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:14:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:14:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:16:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:18:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:30:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:30:16: warning: unused variable `ic`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:30:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:30:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:30:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:30:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:30:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:32:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:34:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:50:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:50:13: warning: unused variable `lp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:50:16: warning: unused variable `ic`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:50:19: warning: unused variable `cq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:50:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:50:25: warning: unused variable `yp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:50:28: warning: unused variable `zp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:50:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:50:43: warning: unused variable `ci`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:50:49: warning: unused variable `hd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:50:55: warning: unused variable `ne`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:50:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:50:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:50:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:59:16: warning: unused variable `ic`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:59:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:59:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:59:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:61:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SBill112R.lean:63:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.s_cube {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (high : 2 * d + y + l < 3 * p) (hm : 2 * d + y + l < p + m) :
+  3 * (coeff b.f.b.A (d + y) + 2 * coeff b.f.b.A y + G105.read y l b.f.b.A) ≤ coeff (W ^ 3 * b.f.b.A) (p + 2 * m)
+'G112Audit.s_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_square {U V W : ZP} {p q n r t d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (et : p + 2 * m = 2 * q + t)
+  (bd : t < 3 * p + min (2 * d) (d + l)) : coeff b.f.K t + 2 * coeff b.f.K (t - d) ≤ coeff (W ^ 2 * b.f.K) (p + 2 * m)
+'G112Audit.s_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_bill {U V W : ZP} {p q n r t d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (et : p + 2 * m = 2 * q + t)
+  (bd : t < 3 * p + min (2 * d) (d + l)) (high : t < q + 3 * p) (hm : t < p + m + q) :
+  coeff b.f.K t + 2 * coeff b.f.K (t - d) + 3 * (coeff b.f.b.A (d + y) + 2 * coeff b.f.b.A y + G105.read y l b.f.b.A) ≤
+    coeff (U ^ 2 * (b.f.H - b.f.K)) (p + 2 * m)
+'G112Audit.s_bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_near {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (early : m < p + q) :
+  3 ≤ coeff (U ^ 2 * (b.f.H - b.f.K)) (p + 2 * m)
+'G112Audit.s_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- SWidth112R.lean ---
+[addendum]\lean\SWidth112R.lean:15:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:15:13: warning: unused variable `lp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:15:16: warning: unused variable `ic`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:15:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:15:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:15:55: warning: unused variable `ne`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:15:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:15:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:22:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:22:13: warning: unused variable `lp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:22:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:22:46: warning: unused variable `cl`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:22:55: warning: unused variable `ne`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:22:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:22:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:22:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:30:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:30:13: warning: unused variable `lp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:30:16: warning: unused variable `ic`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:30:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:30:46: warning: unused variable `cl`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:30:55: warning: unused variable `ne`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:30:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:30:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:32:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:33:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SWidth112R.lean:34:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.s_width {U V W : ZP} {p q n r d i j S y z l m c u x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (big : p + q ≤ m) (eu : 2 * m = 2 * p + 2 * q + u) :
+  0 < x ∧
+    c + y < q ∧
+      u < l ∧
+        u < d + x ∧
+          u < p ∧
+            u < 2 * d ∧
+              u ≤ 2 * r + 4 ∧
+                q + (d + l) < i + c + p ∧ p + m < 2 * q + c ∧ u < d + l ∧ 3 * p + u < p + m + q ∧ p + u < j
+'G112Audit.s_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_z {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (big : p + q ≤ m) : coeff b.f.B z = 1
+'G112Audit.s_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_five {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (big : p + q ≤ m) (no : coeff b.f.b.A y = 0) : p + 5 ≤ c
+'G112Audit.s_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- SMinus112R.lean ---
+[addendum]\lean\SMinus112R.lean:11:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:11:13: warning: unused variable `lp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:11:16: warning: unused variable `ic`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:11:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:11:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:11:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:11:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:11:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:13:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:15:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:16:19: warning: unused variable `ux`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:16:22: warning: unused variable `up`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:16:28: warning: unused variable `um`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:16:34: warning: unused variable `tm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:16:41: warning: unused variable `ms`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:33:16: warning: unused variable `ic`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:33:34: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:33:55: warning: unused variable `ne`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:33:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:33:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:34:7: warning: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:36:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:37:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:48:16: warning: unused variable `ic`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:48:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:48:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:48:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SMinus112R.lean:52:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.s_minus {U V W : ZP} {p q n r d i j S y z l m c u x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (big : p + q ≤ m) (eu : 2 * m = 2 * p + 2 * q + u) :
+  -3 ≤ coeff b.f.K (3 * p + u)
+'G112Audit.s_minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_small_gain {U V W : ZP} {p q n r t d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (lt : t < d) :
+  coeff (G112Audit.gain b.f) (2 * q + t) = coeff b.f.b.A t
+'G112Audit.s_small_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_gain_twice {U V W : ZP} {p q n r t d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (lt : t < d) (tl : t < l) (tc : d + t < c) :
+  2 * coeff b.f.b.A t ≤ coeff (G112Audit.gain b.f) (2 * q + (d + t))
+'G112Audit.s_gain_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- SCap112R.lean ---
+[addendum]\lean\SCap112R.lean:20:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:20:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:20:28: warning: unused variable `zp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:20:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:20:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:22:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:24:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:25:13: warning: unused variable `ky`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:25:22: warning: unused variable `up`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:25:25: warning: unused variable `ud`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:25:28: warning: unused variable `um`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:25:37: warning: unused variable `gd2`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:25:41: warning: unused variable `ms`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:25:44: warning: unused variable `cu`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:27:81: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+[addendum]\lean\SCap112R.lean:37:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:37:13: warning: unused variable `lp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:37:16: warning: unused variable `ic`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:37:55: warning: unused variable `ne`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:37:58: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:37:64: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:37:68: warning: unused variable `sh`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:39:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:40:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:41:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:42:10: warning: unused variable `vp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:42:13: warning: unused variable `vi`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:42:16: warning: unused variable `vj`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:42:19: warning: unused variable `vs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:42:22: warning: unused variable `wq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:42:25: warning: unused variable `wd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:42:31: warning: unused variable `ws`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:45:22: warning: unused variable `up`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:45:25: warning: unused variable `ud`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:45:28: warning: unused variable `um`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\SCap112R.lean:45:44: warning: unused variable `cu`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.s_safe {U V W : ZP} {p q n r d i j S y z l m c u x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (big : p + q ≤ m) (eu : 2 * m = 2 * p + 2 * q + u)
+  (off : coeff b.f.b.A y = 0) (zero : coeff b.f.K (3 * p + u) = 0) : 0 ≤ coeff b.f.K (3 * p + u - d)
+'G112Audit.s_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.s_far {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (big : p + q ≤ m) :
+  3 ≤ coeff (U ^ 2 * (b.f.H - b.f.K)) (p + 2 * m)
+'G112Audit.s_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- SpanTen112R.lean ---
+def G108.Endpoints : Finset ℤ → ℤ → ℤ → Prop :=
+fun S l r => l ∈ S ∧ r ∈ S ∧ ∀ x ∈ S, l ≤ x ∧ x ≤ r
+def G108.Bounds : ℕ → ℕ → ℕ → ℕ → Prop :=
+fun D S p q => 0 < p ∧ p < q ∧ 2 * q ≤ 3 * p ∧ D = p + q + S ∧ 4 * q + 5 ≤ D ∧ D + 7 ≤ 2 * S
+def G108.Conclusion : Finset ℤ → Finset ℤ → Finset ℤ → Prop :=
+fun S H L =>
+  ∀ (l r i j : ℤ),
+    Endpoints S l r →
+      Endpoints L i j → l ∈ H ∧ r ∈ H ∧ Bounds (off l r) (off i j) (min (off l i) (off j r)) (max (off l i) (off j r))
+G112Audit.span_ten {S T : Finset ℤ} {z c a : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (size : S.card ≤ 10) : Conclusion S (weightSet S f z) (weightSet S f (z * a))
+'G112Audit.span_ten' depends on axioms: [propext, Classical.choice, Quot.sound]

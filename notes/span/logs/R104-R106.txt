@@ -1,0 +1,1260 @@
+--- Start104.lean ---
+[home]\Green28-R104\lean\Start104.lean:17:7: warning: unused variable `h2`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'G104.force_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Mass104.lean ---
+[home]\Green28-R104\lean\Mass104.lean:77:52: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+[home]\Green28-R104\lean\Mass104.lean:98:52: warning: unused variable `hi`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+
+--- Reverse104.lean ---
+[home]\Green28-R104\lean\Reverse104.lean:56:10: warning: unused variable `d`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+
+--- Root104.lean ---
+G104.ratio {a : ℝ} {U V : ZP} {B : RP} (c : G104.Input a U V B) (deg : (minpoly ℚ a).natDegree = 3) : a ^ 3 + a = 1
+'G104.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Pay105.lean ---
+[home]\Green28-R105\lean\Pay105.lean:84:52: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+--- Next105.lean ---
+[home]\Green28-R105\lean\Next105.lean:75:34: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+
+--- Arrival105.lean ---
+G105.Bridge.arrives {U V R W : ZP} {s t n : ℕ} (d : G105.Bridge U V R W) (c : G105.Cut s t U V R W n) :
+  (G105.err t R W).coeff n ≠ 0
+'G105.Bridge.arrives' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.distinguish {U V R W : ZP} {s t : ℕ} (d : G105.Bridge U V R W) (hs : G105.First s V) (ht : G105.First t W)
+  (st : s < t) :
+  ∃ k,
+    0 < k ∧
+      k + 2 * t ≤ 5 * s ∧
+        coeff V (s + k) ≠ coeff W (t + k) ∧
+          coeff V (s + k) = coeff U k ∧ Low (2 * t + k + 1) (R - U) ∧ ∀ j < k, coeff V (s + j) = coeff W (t + j)
+'G105.Bridge.distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Span105.lean ---
+[home]\Green28-R105\lean\Span105.lean:66:7: warning: unused variable `e`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+
+--- Three105.lean ---
+[home]\Green28-R105\lean\Three105.lean:23:7: warning: unused variable `d`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[home]\Green28-R105\lean\Three105.lean:56:35: warning: unused variable `e`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G105.minimum {U V : ZP} {a : ℝ} {B : RP} (c : Input a U V B) (deg : (minpoly ℚ a).natDegree = 3) : 3 ≤ (support V).card
+'G105.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.turn {U V R W : ZP} {s t : ℕ} (d : G105.Bridge U V R W) (hs : G105.First s V) (ht : G105.First t W)
+  (st : s < t) (c : (support V).card = 3) : W = reflect (natDegree U) V ∧ R = reflect (natDegree U) U
+'G105.Bridge.turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Digit106.lean ---
+[home]\Green28-R106\lean\Digit106.lean:69:50: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+[home]\Green28-R106\lean\Digit106.lean:74:50: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+--- Peak106.lean ---
+[home]\Green28-R106\lean\Peak106.lean:78:80: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+--- Ends106.lean ---
+[home]\Green28-R106\lean\Ends106.lean:12:0: warning: automatically included section variable(s) unused in theorem 'G105.Neg.gapB':
+  c
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit c in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+
+--- Closed106.lean ---
+G106.no_three {a : ℝ} {U V : ZP} {B : RP} (actual : Input a U V B) (degree : (minpoly ℚ a).natDegree = 3)
+  (three : (support V).card = 3) : False
+'G106.no_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106.four_or_more {a : ℝ} {U V : ZP} {B : RP} (actual : Input a U V B) (degree : (minpoly ℚ a).natDegree = 3) :
+  4 ≤ (support V).card
+'G106.four_or_more' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Real106.lean ---
+G106.no_three_light {a : ℝ} {A B : RP} (pa : 0 < a) (la : a < 1)
+  (vals : ∀ (i : ℕ), coeff A i = 0 ∨ coeff A i = 1 ∨ coeff A i = a) (heavy : ∃ i, coeff A i = 1)
+  (three : (filter (fun i => coeff A i = a) (support A)).card = 3) (nb : B ≠ 0) (pos : ∀ (i : ℕ), 0 ≤ coeff B i)
+  (degree : (minpoly ℚ a).natDegree = 3) : ¬∀ (i : ℕ), coeff (A * B) i = 0 ∨ coeff (A * B) i = 1
+'G106.no_three_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106.actual {a : ℝ} {A B : RP} (pa : 0 < a) (la : a < 1)
+  (vals : ∀ (i : ℕ), coeff A i = 0 ∨ coeff A i = 1 ∨ coeff A i = a) (heavy : ∃ i, coeff A i = 1)
+  (minor : (G106.places A a).Nonempty) (nb : B ≠ 0) (pos : ∀ (i : ℕ), 0 ≤ coeff B i)
+  (prod : ∀ (i : ℕ), coeff (A * B) i = 0 ∨ coeff (A * B) i = 1) (degree : (minpoly ℚ a).natDegree = 3) :
+  a ^ 3 + a = 1 ∧ 4 ≤ (G106.places A a).card
+'G106.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Audit106.lean ---
+structure G104.Input : ℝ → G103.Poly.ZP → G103.Poly.ZP → G103.Poly.RP → Prop
+number of parameters: 4
+constructor:
+G104.Input.mk : ∀ {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP},
+  0 < a →
+    a < 1 →
+      G103.Poly.Bits U →
+        G103.Poly.Bits V →
+          V ≠ 0 →
+            Polynomial.natDegree V < Polynomial.natDegree U →
+              Polynomial.coeff U 0 = 1 →
+                Polynomial.coeff V 0 = 0 →
+                  G104.NN B → Polynomial.coeff B 0 = 1 → G104.Bin (G104.act a U V * B) → G104.Input a U V B
+fields:
+pos : 0 < a
+lt : a < 1
+hu : G103.Poly.Bits U
+hv : G103.Poly.Bits V
+nv : V ≠ 0
+dv : Polynomial.natDegree V < Polynomial.natDegree U
+u : Polynomial.coeff U 0 = 1
+v : Polynomial.coeff V 0 = 0
+hb : G104.NN B
+b : Polynomial.coeff B 0 = 1
+bin : G104.Bin (G104.act a U V * B)
+def G103.Poly.Bits : G103.Poly.ZP → Prop :=
+fun P => ∀ (i : ℕ), Polynomial.coeff P i = 0 ∨ Polynomial.coeff P i = 1
+def G104.act : ℝ → G103.Poly.ZP → G103.Poly.ZP → Polynomial ℝ :=
+fun a U V => G103.Poly.liftR U + Polynomial.C a * G103.Poly.liftR V
+def G104.Bin : G103.Poly.RP → Prop :=
+fun P => ∀ (i : ℕ), Polynomial.coeff P i = 0 ∨ Polynomial.coeff P i = 1
+def G104.NN : G103.Poly.RP → Prop :=
+fun A => ∀ (i : ℕ), 0 ≤ Polynomial.coeff A i
+def G106.places : G103.Poly.RP → ℝ → Finset ℕ :=
+fun A a => Finset.filter (fun i => Polynomial.coeff A i = a) (Polynomial.support A)
+structure G105.Bridge : G103.Poly.ZP → G103.Poly.ZP → G103.Poly.ZP → G103.Poly.ZP → Type
+number of parameters: 4
+constructor:
+G105.Bridge.mk : {U V R W : G103.Poly.ZP} →
+  G105.Side U V R W →
+    G105.Side R W U V →
+      Polynomial.natDegree R = Polynomial.natDegree U →
+        W * Polynomial.reflect (Polynomial.natDegree U) W = V * Polynomial.reflect (Polynomial.natDegree U) V →
+          (W = Polynomial.reflect (Polynomial.natDegree U) V → R = Polynomial.reflect (Polynomial.natDegree U) U) →
+            G105.Bridge U V R W
+fields:
+f : G105.Side U V R W
+h : G105.Side R W U V
+deg : Polynomial.natDegree R = Polynomial.natDegree U
+corr : W * Polynomial.reflect (Polynomial.natDegree U) W = V * Polynomial.reflect (Polynomial.natDegree U) V
+transfer : W = Polynomial.reflect (Polynomial.natDegree U) V → R = Polynomial.reflect (Polynomial.natDegree U) U
+structure G105.Cut : ℕ → ℕ → G103.Poly.ZP → G103.Poly.ZP → G103.Poly.ZP → G103.Poly.ZP → ℕ → Prop
+number of parameters: 7
+constructor:
+G105.Cut.mk : ∀ {s t : ℕ} {U V R W : G103.Poly.ZP} {n : ℕ},
+  G105.First s V →
+    G105.First t W →
+      s < t →
+        G104.Low n (G105.err s U V) →
+          G104.Low n (G105.err t R W) →
+            n ≤ 5 * s → n = 5 * s ∨ (G105.err s U V).coeff n ≠ 0 ∨ (G105.err t R W).coeff n ≠ 0 → G105.Cut s t U V R W n
+fields:
+hs : G105.First s V
+ht : G105.First t W
+st : s < t
+f : G104.Low n (G105.err s U V)
+g : G104.Low n (G105.err t R W)
+five : n ≤ 5 * s
+stop : n = 5 * s ∨ (G105.err s U V).coeff n ≠ 0 ∨ (G105.err t R W).coeff n ≠ 0
+G104.cap {A : G103.Poly.RP} (h : G104.Bin A) (i : ℕ) : Polynomial.coeff A i ≤ 1
+'G104.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.pair_le {A B : G103.Poly.RP} (ha : G104.NN A) (hb : G104.NN B) (i j : ℕ) :
+  Polynomial.coeff A i * Polynomial.coeff B j ≤ Polynomial.coeff (A * B) (i + j)
+'G104.pair_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.saturated {A B : G103.Poly.RP} (ha : G104.NN A) (hb : G104.NN B) (bin : G104.Bin (A * B)) {x y s r : ℕ}
+  (eq : x + y = s + r) (ne : x ≠ s) (hx : Polynomial.coeff A x = 1) (hy : Polynomial.coeff B y = 1)
+  (hs : 0 < Polynomial.coeff A s) (hr : 0 < Polynomial.coeff B r) : False
+'G104.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.bitNN {U : G103.Poly.ZP} (hu : G103.Poly.Bits U) : G104.NN (G103.Poly.liftR U)
+'G104.bitNN' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.realAct (a : ℝ) (U V : G103.Poly.ZP) (i : ℕ) :
+  (G104.act a U V).coeff i = ↑(Polynomial.coeff U i) + a * ↑(Polynomial.coeff V i)
+'G104.realAct' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.actNN {a : ℝ} {U V : G103.Poly.ZP} (pa : 0 < a) (hu : G103.Poly.Bits U) (hv : G103.Poly.Bits V) :
+  G104.NN (G104.act a U V)
+'G104.actNN' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.actPos {a : ℝ} {U V : G103.Poly.ZP} {i : ℕ} (pa : 0 < a) (hu : G103.Poly.Bits U) (hv : G103.Poly.Bits V)
+  (e : Polynomial.coeff U i ≠ 0 ∨ Polynomial.coeff V i ≠ 0) : 0 < (G104.act a U V).coeff i
+'G104.actPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.Input.am {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} (c : G104.Input a U V B) : G104.NN (G104.act a U V)
+'G104.Input.am' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.Input.a0 {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} (c : G104.Input a U V B) : (G104.act a U V).coeff 0 = 1
+'G104.Input.a0' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.Input.bound {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} (c : G104.Input a U V B) (i : ℕ) :
+  Polynomial.coeff B i ≤ 1
+'G104.Input.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.Input.block {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} {i n : ℕ} (c : G104.Input a U V B)
+  (h : 0 < Polynomial.coeff B n) (ij : i ≤ n) (ip : 0 < i) (e : Polynomial.coeff B (n - i) = 1) :
+  Polynomial.coeff U i = 0
+'G104.Input.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.Input.opposite {a : ℝ} {t m l : ℤ} {U V F : G103.Poly.ZP} {B : G103.Poly.RP} {p i n : ℕ} (c : G104.Input a U V B)
+  (d : G104.Twin t m l a U V F B p) (h : 0 < Polynomial.coeff B n) (ij : i ≤ n) (ip : 0 < i)
+  (e : Polynomial.coeff B (n - i) = 1) : Polynomial.coeff d.R i = 0 ∧ Polynomial.coeff d.W i = 0
+'G104.Input.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.Input.front {a : ℝ} {t m l : ℤ} {U V F : G103.Poly.ZP} {B : G103.Poly.RP} {p : ℕ} (c : G104.Input a U V B)
+  (d : G104.Twin t m l a U V F B p) (i : ℕ) (hi : i ≤ Polynomial.natDegree U) (e : 0 < Polynomial.coeff B i)
+  (pos : 0 < i) : Polynomial.coeff d.R i = 0 ∧ Polynomial.coeff d.W i = 0
+'G104.Input.front' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.split_dvd {a : ℝ} {H P Q R : G103.Poly.ZP} (ind : G104.Indep a) (mon : Polynomial.Monic H)
+  (dvd :
+    G103.Poly.liftR H ∣
+      G103.Poly.liftR P + Polynomial.C a * G103.Poly.liftR Q + Polynomial.C (a ^ 2) * G103.Poly.liftR R) :
+  H ∣ P ∧ H ∣ Q ∧ H ∣ R
+'G104.split_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.nm_monic {U V : G103.Poly.ZP} (t m l : ℤ) (hu : Polynomial.Monic U)
+  (dv : Polynomial.natDegree V < Polynomial.natDegree U) : Polynomial.Monic (G104.nm t m l U V)
+'G104.nm_monic' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.norm_relation {a : ℝ} {t m l : ℤ} {U V F : G103.Poly.ZP} {B : G103.Poly.RP}
+  (rel : a ^ 3 - ↑t * a ^ 2 + ↑m * a + ↑l = 0)
+  (eq : (G103.Poly.liftR U + Polynomial.C a * G103.Poly.liftR V) * B = G103.Poly.liftR F) :
+  G103.Poly.liftR (G104.nm t m l U V) * B =
+    G103.Poly.liftR (F * U ^ 2 + Polynomial.C t * (F * (U * V)) + Polynomial.C m * (F * V ^ 2)) +
+        Polynomial.C a * G103.Poly.liftR (-(F * (U * V)) - Polynomial.C t * (F * V ^ 2)) +
+      Polynomial.C (a ^ 2) * G103.Poly.liftR (F * V ^ 2)
+'G104.norm_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.norm_pair {a : ℝ} {t m l : ℤ} {U V F : G103.Poly.ZP} {B : G103.Poly.RP}
+  (rel : a ^ 3 - ↑t * a ^ 2 + ↑m * a + ↑l = 0) (ind : G104.Indep a) (hu : Polynomial.Monic U)
+  (dv : Polynomial.natDegree V < Polynomial.natDegree U)
+  (eq : (G103.Poly.liftR U + Polynomial.C a * G103.Poly.liftR V) * B = G103.Poly.liftR F) :
+  G104.nm t m l U V ∣ F * U ^ 2 ∧ G104.nm t m l U V ∣ F * V ^ 2
+'G104.norm_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.split_norm {t m l : ℤ} {F G L T : G103.Poly.ZP} (ng : G ≠ 0) (co : IsRelPrime L T)
+  (h : G104.nm t m l (G * L) (G * T) ∣ F * (G * L) ^ 2 ∧ G104.nm t m l (G * L) (G * T) ∣ F * (G * T) ^ 2) :
+  G * G104.nm t m l L T ∣ F
+'G104.split_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.Low.mono {R : Type} [CommRing R] {P : Polynomial R} {i j : ℕ} (h : G104.Low i P) (e : j ≤ i) : G104.Low j P
+'G104.Low.mono' depends on axioms: [propext, Quot.sound]
+G104.Low.plus {R : Type} [CommRing R] {P Q : Polynomial R} {i : ℕ} (h : G104.Low i P) (e : G104.Low i Q) :
+  G104.Low i (P + Q)
+'G104.Low.plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.Low.minus {R : Type} [CommRing R] {P Q : Polynomial R} {i : ℕ} (h : G104.Low i P) (e : G104.Low i Q) :
+  G104.Low i (P - Q)
+'G104.Low.minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.Low.prod {R : Type} [CommRing R] {P Q : Polynomial R} {i j : ℕ} (h : G104.Low i P) (e : G104.Low j Q) :
+  G104.Low (i + j) (P * Q)
+'G104.Low.prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.Low.right {R : Type} [CommRing R] {P : Polynomial R} {i : ℕ} (h : G104.Low i P) (Q : Polynomial R) :
+  G104.Low i (P * Q)
+'G104.Low.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.Low.left {R : Type} [CommRing R] {P : Polynomial R} {i : ℕ} (h : G104.Low i P) (Q : Polynomial R) :
+  G104.Low i (Q * P)
+'G104.Low.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.Low.leading {R : Type} [CommRing R] {P Q : Polynomial R} {i j : ℕ} (h : G104.Low i P) (e : G104.Low j Q) :
+  (P * Q).coeff (i + j) = P.coeff i * Q.coeff j
+'G104.Low.leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.Low.head {R : Type} [CommRing R] {P : Polynomial R} {i : ℕ} (h : G104.Low i P) (Q : Polynomial R) :
+  (P * Q).coeff i = P.coeff i * Q.coeff 0
+'G104.Low.head' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.Low.strip {R : Type} [CommRing R] {P Q : Polynomial R} {i : ℕ} (h : G104.Low i (P * Q)) (e : Q.coeff 0 = 1) :
+  G104.Low i P
+'G104.Low.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.Low.ext {R : Type} [CommRing R] {P : Polynomial R} {i : ℕ} (h : G104.Low i P) (e : P.coeff i = 0) :
+  G104.Low (i + 1) P
+'G104.Low.ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.Low.mul_zero {R : Type} [CommRing R] {P Q : Polynomial R} {i j : ℕ} (h : G104.Low i P)
+  (e : ∀ (k : ℕ), i ≤ k → k ≤ j → P.coeff k ≠ 0 → Q.coeff (j - k) = 0) : (P * Q).coeff j = 0
+'G104.Low.mul_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.low_lift {i : ℕ} {U : G103.Poly.ZP} (h : G104.Low i U) : G104.Low i (G103.Poly.liftR U)
+'G104.low_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.np {a : ℝ} {t m l : ℤ} {U V F : G103.Poly.ZP} {B : G103.Poly.RP} {p : ℕ} (b : G104.Table t m l a U V F B)
+  (c : G104.Input a U V B) (f : Polynomial.coeff F 0 = 1) (vp : Polynomial.coeff V p = 1) (lo : G104.Low p V)
+  (hp : 0 < p) : G104.Low p (B - G103.Poly.liftR b.A) ∧ Polynomial.coeff b.A p + t = 1 ∧ Polynomial.coeff B p = 1 - a
+'G104.np' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.two_pos {a : ℝ} {t m l : ℤ} {U V F : G103.Poly.ZP} {B : G103.Poly.RP} {p : ℕ} (b : G104.Table t m l a U V F B)
+  (c : G104.Input a U V B) (ind : G104.Indep a) (f : Polynomial.coeff F 0 = 1) (vp : Polynomial.coeff V p = 1)
+  (lo : G104.Low p V) : 0 < Polynomial.coeff B (p + p)
+'G104.two_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.occupied {a : ℝ} {U V F : G103.Poly.ZP} {B : G103.Poly.RP} {i : ℕ} (c : G104.Input a U V B)
+  (eq : G104.act a U V * B = G103.Poly.liftR F) (hf : G103.Poly.Bits F) (pos : 0 < Polynomial.coeff B i) :
+  Polynomial.coeff F i = 1
+'G104.occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.shadow {a : ℝ} {t m l : ℤ} {U V F : G103.Poly.ZP} {B : G103.Poly.RP} {p : ℕ} (b : G104.Table t m l a U V F B)
+  (c : G104.Input a U V B) (d : G104.Twin t m l a U V F B p) (h : 0 < Polynomial.coeff B (p + p))
+  (dd : G104.Low (p + 1) (U - d.R)) (lw : G104.Low (p + 1) d.W) (low : G104.Low p (B - G103.Poly.liftR b.A)) :
+  Polynomial.coeff ((U - d.R) * b.A) (p + p) = 0 ∧ Polynomial.coeff (d.W * b.A) (p + p) = 0
+'G104.shadow' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.pay {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} {p : ℕ} (c : G104.Input a U V B)
+  (vp : Polynomial.coeff V p = 1) (lo : G104.Low p V) (A : G103.Poly.ZP) (low : G104.Low p (B - G103.Poly.liftR A))
+  (bp : Polynomial.coeff B p = 1 - a) (ap : Polynomial.coeff A p = 0) :
+  0 ≤ Polynomial.coeff (V * A) (p + p) ∧ a * ↑(Polynomial.coeff (V * A) (p + p)) + a * (1 - a) ≤ 1
+'G104.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.oriented {a : ℝ} {t m l : ℤ} {U V F : G103.Poly.ZP} {B : G103.Poly.RP} {p : ℕ} (c : G104.Input a U V B)
+  (rel : a ^ 3 - ↑t * a ^ 2 + ↑m * a + ↑l = 0) (ind : G104.Indep a) (eq : G104.act a U V * B = G103.Poly.liftR F)
+  (hf : G103.Poly.Bits F) (vp : Polynomial.coeff V p = 1) (lo : G104.Low p V)
+  (rp : G104.Low p (Polynomial.reflect (Polynomial.natDegree U) V)) : a ^ 3 + a = 1
+'G104.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.mkTable {a : ℝ} {t m l : ℤ} {U V F : G103.Poly.ZP} {B : G103.Poly.RP} (rel : a ^ 3 - ↑t * a ^ 2 + ↑m * a + ↑l = 0)
+  (ind : G104.Indep a) (hu : Polynomial.Monic U) (dv : Polynomial.natDegree V < Polynomial.natDegree U)
+  (eq : (G103.Poly.liftR U + Polynomial.C a * G103.Poly.liftR V) * B = G103.Poly.liftR F) :
+  Nonempty (G104.Table t m l a U V F B)
+'G104.mkTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.Table.entry {a : ℝ} {t m l : ℤ} {U V F : G103.Poly.ZP} {B : G103.Poly.RP} (b : G104.Table t m l a U V F B)
+  (i : ℕ) :
+  Polynomial.coeff B i =
+    ↑(Polynomial.coeff b.A i) + (↑t - a) * ↑(Polynomial.coeff b.P i) + (↑m - ↑t * a + a ^ 2) * ↑(Polynomial.coeff b.Q i)
+'G104.Table.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.coeff_mul_zero {R : Type} [CommRing R] (P Q : Polynomial R) : (P * Q).coeff 0 = P.coeff 0 * Q.coeff 0
+'G104.coeff_mul_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.n0 {U V : G103.Poly.ZP} (t m l : ℤ) (u : Polynomial.coeff U 0 = 1) (v : Polynomial.coeff V 0 = 0) :
+  Polynomial.coeff (G104.nm t m l U V) 0 = 1
+'G104.n0' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.table_order {a : ℝ} {t m l : ℤ} {U V F : G103.Poly.ZP} {B : G103.Poly.RP} {p : ℕ} (b : G104.Table t m l a U V F B)
+  (u : Polynomial.coeff U 0 = 1) (v : Polynomial.coeff V 0 = 0) (f : Polynomial.coeff F 0 = 1)
+  (vp : Polynomial.coeff V p = 1) (lo : G104.Low p V) :
+  G104.Low p b.P ∧
+    Polynomial.coeff b.P p = 1 ∧ G104.Low (p + p) b.Q ∧ Polynomial.coeff b.Q (p + p) = 1 ∧ Polynomial.coeff b.A 0 = 1
+'G104.table_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.mul3 {D : ℕ} {L T J : G103.Poly.ZP} (d : Polynomial.natDegree L ≤ D) (e : Polynomial.natDegree T ≤ D)
+  (f : Polynomial.natDegree J ≤ D) :
+  Polynomial.reflect (3 * D) (L * T * J) = Polynomial.reflect D L * Polynomial.reflect D T * Polynomial.reflect D J
+'G104.mul3' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.nm_flip {U V : G103.Poly.ZP} {D : ℕ} (t m l : ℤ) (d : Polynomial.natDegree U ≤ D)
+  (e : Polynomial.natDegree V ≤ D) :
+  Polynomial.reflect (3 * D) (G104.nm t m l U V) = G104.nm t m l (Polynomial.reflect D U) (Polynomial.reflect D V)
+'G104.nm_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.nm_le {U V : G103.Poly.ZP} {D : ℕ} (t m l : ℤ) (d : Polynomial.natDegree U ≤ D) (e : Polynomial.natDegree V ≤ D) :
+  Polynomial.natDegree (G104.nm t m l U V) ≤ 3 * D
+'G104.nm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.mono_of_bit {U : G103.Poly.ZP} (hu : G103.Poly.Bits U) (nz : U ≠ 0) : Polynomial.Monic U
+'G104.mono_of_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.lownz {p : ℕ} {P Q : G103.Poly.ZP} (h : G104.Low p (P * Q)) (e : Polynomial.coeff Q 0 ≠ 0) : G104.Low p P
+'G104.lownz' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.twin {a : ℝ} {t m l : ℤ} {U V F : G103.Poly.ZP} {B : G103.Poly.RP} {p : ℕ}
+  (rel : a ^ 3 - ↑t * a ^ 2 + ↑m * a + ↑l = 0) (ind : G104.Indep a) (hu : G103.Poly.Bits U) (hv : G103.Poly.Bits V)
+  (hf : G103.Poly.Bits F) (u : Polynomial.coeff U 0 = 1) (nv : V ≠ 0)
+  (dv : Polynomial.natDegree V < Polynomial.natDegree U) (eq : G104.act a U V * B = G103.Poly.liftR F) (hp : 0 < p)
+  (rp : G104.Low p (Polynomial.reflect (Polynomial.natDegree U) V)) : Nonempty (G104.Twin t m l a U V F B p)
+'G104.twin' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.nz0 {R : Type} [CommRing R] [Nontrivial R] {A : Polynomial R} (h : A.coeff 0 = 1) : A ≠ 0
+'G104.nz0' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.act_degree {U V : G103.Poly.ZP} (a : ℝ) (u : G103.Poly.Bits U) (u0 : Polynomial.coeff U 0 = 1)
+  (dv : Polynomial.natDegree V < Polynomial.natDegree U) :
+  (G104.act a U V).natDegree = Polynomial.natDegree U ∧ (G104.act a U V).Monic
+'G104.act_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.flip_act (a : ℝ) (D : ℕ) (U V : G103.Poly.ZP) :
+  G104.act a (Polynomial.reflect D U) (Polynomial.reflect D V) = Polynomial.reflect D (G104.act a U V)
+'G104.flip_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.nonzero_reverse {V : G103.Poly.ZP} (nv : V ≠ 0) (D : ℕ) : Polynomial.reflect D V ≠ 0
+'G104.nonzero_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.ends {U V : G103.Poly.ZP} (u : G103.Poly.Bits U) (u0 : Polynomial.coeff U 0 = 1)
+  (dv : Polynomial.natDegree V < Polynomial.natDegree U) (v0 : Polynomial.coeff V 0 = 0) :
+  (Polynomial.reflect (Polynomial.natDegree U) U).natDegree = Polynomial.natDegree U ∧
+    (Polynomial.reflect (Polynomial.natDegree U) U).coeff 0 = 1 ∧
+      (Polynomial.reflect (Polynomial.natDegree U) V).coeff 0 = 0 ∧
+        (Polynomial.reflect (Polynomial.natDegree U) V).natDegree <
+          (Polynomial.reflect (Polynomial.natDegree U) U).natDegree
+'G104.ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.Input.reverse {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} (c : G104.Input a U V B) :
+  G104.Input a (Polynomial.reflect (Polynomial.natDegree U) U) (Polynomial.reflect (Polynomial.natDegree U) V)
+    (Polynomial.reverse B)
+'G104.Input.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.first_one {V : G103.Poly.ZP} (b : G103.Poly.Bits V) (nv : V ≠ 0) : ∃ p, Polynomial.coeff V p = 1 ∧ G104.Low p V
+'G104.first_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.from_relation {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} (c : G104.Input a U V B) {t m l : ℤ}
+  (rel : a ^ 3 - ↑t * a ^ 2 + ↑m * a + ↑l = 0) (ind : G104.Indep a) : a ^ 3 + a = 1
+'G104.from_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.Input.integral {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} (c : G104.Input a U V B) : IsIntegral ℤ a
+'G104.Input.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.indep {a : ℝ} (ia : IsIntegral ℤ a) (deg : (minpoly ℤ a).natDegree = 3) : G104.Indep a
+'G104.indep' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.relation {a : ℝ} (ia : IsIntegral ℤ a) (deg : (minpoly ℤ a).natDegree = 3) :
+  ∃ t m l, a ^ 3 - ↑t * a ^ 2 + ↑m * a + ↑l = 0
+'G104.relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.Input.degree {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) : (minpoly ℤ a).natDegree = 3
+'G104.Input.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.ratio {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) : a ^ 3 + a = 1
+'G104.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.force_root {a : ℝ} {t m l n : ℤ} (pos : 0 < a) (lt : a < 1) (rel : a ^ 3 - ↑t * a ^ 2 + ↑m * a + ↑l = 0)
+  (ind : G104.Indep a) (trace : t = 0 ∨ t = 1) (bits : m + t * n = 0 ∨ m + t * n = 1) (hn : 0 ≤ n)
+  (mass : a * ↑n + a * (1 - a) ≤ 1) : a ^ 3 + a = 1
+'G104.force_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.agree {t m l : ℤ} {U V F R W H : G103.Poly.ZP} {p : ℕ} (u : Polynomial.coeff U 0 = 1)
+  (r : Polynomial.coeff R 0 = 1) (f : Polynomial.coeff F 0 = 1) (bf : G103.Poly.Bits F) (bh : G103.Poly.Bits H)
+  (low : G104.Low p V) (low' : G104.Low p W) (eq : G104.nm t m l U V * H = F * G104.nm t m l R W) : G104.Low p (U - R)
+'G104.agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+G104.expanded {a : ℝ} {t m l : ℤ} {U V F R W H : G103.Poly.ZP} {B : G103.Poly.RP} {p : ℕ}
+  (b : G104.Table t m l a U V F B) (u : Polynomial.coeff U 0 = 1) (hp : 0 < p) (lo : G104.Low p V)
+  (lw : G104.Low (p + 1) W) (dd : G104.Low (p + 1) (U - R)) (eq : G104.nm t m l U V * H = F * G104.nm t m l R W) (i : ℕ)
+  (hi : i ≤ p + p) :
+  Polynomial.coeff F i - Polynomial.coeff H i =
+    3 * Polynomial.coeff ((U - R) * b.A) i + t * Polynomial.coeff ((V - W) * b.A) i + m * Polynomial.coeff (V * b.P) i
+'G104.expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.read_at {k n : ℕ} (P : G103.Poly.ZP) (h : k ≤ n) : G105.read n k P = Polynomial.coeff P (n - k)
+'G105.read_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.read_lt {k n : ℕ} (P : G103.Poly.ZP) (h : n < k) : G105.read n k P = 0
+'G105.read_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.lowX (s : ℕ) : G104.Low s (Polynomial.X ^ s)
+'G105.lowX' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.lows {U V : G103.Poly.ZP} {s i : ℕ} (h : G104.Low i (G105.err s U V)) : G104.Low (i - s) (G105.dev s U V)
+'G105.lows' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.errLow {U V : G103.Poly.ZP} {s : ℕ} (h : G104.Low s V) (u : Polynomial.coeff U 0 = 1)
+  (v : Polynomial.coeff V s = 1) : G104.Low (s + s + 1) (G105.err s U V)
+'G105.errLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.approx {U R W H A : G103.Poly.ZP} {s j k n : ℕ} (id : H * U ^ 2 = G105.norm R W * A) (u : Polynomial.coeff U 0 = 1)
+  (d : G104.Low j (G105.dev s R W)) (e : G104.Low k (R - U)) (lw : G104.Low s W) (jk : j ≤ s + k) (dd : n < j + j)
+  (ee : n < k + k) (es : n < k + 2 * s) : G104.Low (n + 1) (H - G105.ans s U R W A)
+'G105.approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.arrives {U V R W : G103.Poly.ZP} {s t n : ℕ} (d : G105.Bridge U V R W) (c : G105.Cut s t U V R W n) :
+  (G105.err t R W).coeff n ≠ 0
+'G105.Bridge.arrives' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.distinguish {U V R W : G103.Poly.ZP} {s t : ℕ} (d : G105.Bridge U V R W) (hs : G105.First s V)
+  (ht : G105.First t W) (st : s < t) :
+  ∃ k,
+    0 < k ∧
+      k + 2 * t ≤ 5 * s ∧
+        Polynomial.coeff V (s + k) ≠ Polynomial.coeff W (t + k) ∧
+          Polynomial.coeff V (s + k) = Polynomial.coeff U k ∧
+            G104.Low (2 * t + k + 1) (R - U) ∧ ∀ j < k, Polynomial.coeff V (s + j) = Polynomial.coeff W (t + j)
+'G105.Bridge.distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.skipRow {A : G103.Poly.ZP} {s n : ℕ} (z : G104.Low n A) (h : 0 < s) : G105.read n s A = 0
+'G105.skipRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.dlow {U V : G103.Poly.ZP} {s n : ℕ} (u : Polynomial.coeff U 0 = 1) (hs : G105.First s V)
+  (f : G104.Low n (G105.err s U V)) : G104.Low (max (s + 1) (n - s)) (G105.dev s U V)
+'G105.dlow' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.base {U V R W : G103.Poly.ZP} {s n : ℕ} (d : G105.Side U V R W) (hs : G105.First s V)
+  (f : G104.Low n (G105.err s U V)) :
+  Polynomial.coeff (U * d.b.Q) n = G105.read n (2 * s) d.K + 2 * (G105.err s U V).coeff n ∧
+    Polynomial.coeff d.F n =
+      Polynomial.coeff d.K n + G105.read n (2 * s) d.K + G105.read n (3 * s) d.K + 2 * (G105.err s U V).coeff n
+'G105.Side.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.changeRow {U V R W : G103.Poly.ZP} {t n : ℕ} (d : G105.Side U V R W) (b : G105.Side R W U V)
+  (ht : G105.First t W) (f : G104.Low n (G105.err t R W)) (eq : G104.Low n (R - U)) (pos : 0 < n) :
+  Polynomial.coeff d.H n =
+    Polynomial.coeff d.K n + G105.read n (2 * t) d.K + G105.read n (3 * t) d.K + 2 * (G105.err t R W).coeff n +
+      3 * (Polynomial.coeff R n - Polynomial.coeff U n)
+'G105.Side.changeRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.pre {U V R W : G103.Poly.ZP} {s i n : ℕ} (d : G105.Side U V R W) (hs : G105.First s V)
+  (f : G104.Low i (G105.err s U V)) (l : n < i) :
+  Polynomial.coeff (U * d.b.Q) n = G105.read n (2 * s) d.K ∧
+    Polynomial.coeff d.F n = Polynomial.coeff d.K n + G105.read n (2 * s) d.K + G105.read n (3 * s) d.K
+'G105.Side.pre' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.k2 {U V R W : G103.Poly.ZP} {s i n : ℕ} (d : G105.Side U V R W) (hs : G105.First s V)
+  (f : G104.Low i (G105.err s U V)) (l : n < i) (r : n < 2 * s) : Polynomial.coeff d.K n = Polynomial.coeff d.F n
+'G105.Side.k2' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.k3 {U V R W : G103.Poly.ZP} {s i n : ℕ} (d : G105.Side U V R W) (hs : G105.First s V)
+  (f : G104.Low i (G105.err s U V)) (l : n < i) (r : n < 3 * s) :
+  Polynomial.coeff d.K n = 0 ∨ Polynomial.coeff d.K n = 1
+'G105.Side.k3' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.rd {U V R W : G103.Poly.ZP} {s k n : ℕ} (d : G105.Side U V R W) (hs : G105.First s V)
+  (f : G104.Low n (G105.err s U V)) (j : 0 < k) (r : n < 3 * s + k) : G105.read n k d.K = 0 ∨ G105.read n k d.K = 1
+'G105.Side.rd' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.k5 {U V R W : G103.Poly.ZP} {s i n : ℕ} (d : G105.Side U V R W) (hs : G105.First s V)
+  (f : G104.Low i (G105.err s U V)) (l : n < i) (r : n < 5 * s) :
+  -1 ≤ Polynomial.coeff d.K n ∧ Polynomial.coeff d.K n ≤ 1
+'G105.Side.k5' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.clear {U V R W : G103.Poly.ZP} {s k n : ℕ} (d : G105.Bridge U V R W) (hs : G105.First s V)
+  (z : Polynomial.coeff (U * d.f.b.Q) n ≠ 0) (eq : G104.Low k (R - U)) (le : n ≤ k + s - 1) :
+  Polynomial.coeff U n = 0 ∧ Polynomial.coeff R n = 0 ∧ Polynomial.coeff ((R - U) * d.f.b.A) n = 0
+'G105.Bridge.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.before {U V R W : G103.Poly.ZP} {s t i : ℕ} (d : G105.Bridge U V R W) (hs : G105.First s V)
+  (ht : G105.First t W) (f : G104.Low i (G105.err s U V)) (g : G104.Low i (G105.err t R W)) (ss : i ≤ 5 * s)
+  (tt : i ≤ 5 * t) : G104.Low i (R - U)
+'G105.Bridge.before' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.build {a : ℝ} {U V F : G103.Poly.ZP} {B : G103.Poly.RP} (c : G104.Input a U V B) (ind : G104.Indep a)
+  (root : a ^ 3 + a = 1) (bf : G103.Poly.Bits F) (eq : G104.act a U V * B = G103.Poly.liftR F) :
+  ∃ R W, Nonempty (G105.Bridge U V R W)
+'G105.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.make {a : ℝ} {U V R W F H : G103.Poly.ZP} {B : G103.Poly.RP} (c : G104.Input a U V B) (ind : G104.Indep a)
+  (root : a ^ 3 + a = 1) (bf : G103.Poly.Bits F) (bh : G103.Poly.Bits H) (eq : G104.act a U V * B = G103.Poly.liftR F)
+  (sw : G105.norm U V * H = F * G105.norm R W)
+  (flip :
+    G104.Bin
+      (G104.act a (Polynomial.reflect (Polynomial.natDegree U) R) (Polynomial.reflect (Polynomial.natDegree U) W) *
+        B)) :
+  Nonempty (G105.Side U V R W)
+'G105.make' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.revbits {F : G103.Poly.ZP} (h : G103.Poly.Bits F) (n : ℕ) : G103.Poly.Bits (Polynomial.reflect n F)
+'G105.revbits' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.revin {a : ℝ} {U V R W : G103.Poly.ZP} {B : G103.Poly.RP} (c : G104.Input a U V B) (br : G103.Poly.Bits R)
+  (bw : G103.Poly.Bits W) (nr : Polynomial.natDegree R = Polynomial.natDegree U) (r0 : Polynomial.coeff R 0 = 1)
+  (w0 : Polynomial.coeff W 0 = 0) (nw : W ≠ 0) (dw : Polynomial.natDegree W < Polynomial.natDegree R)
+  (flip :
+    G104.Bin
+      (G104.act a (Polynomial.reflect (Polynomial.natDegree U) R) (Polynomial.reflect (Polynomial.natDegree U) W) *
+        B)) :
+  G104.Input a R W (Polynomial.reverse B)
+'G105.revin' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.underlying {a : ℝ} {U V F : G103.Poly.ZP} {B : G103.Poly.RP} (c : G104.Input a U V B)
+  (f : G104.act a U V * B = G103.Poly.liftR F) :
+  G104.act a (Polynomial.reflect (Polynomial.natDegree U) U) (Polynomial.reflect (Polynomial.natDegree U) V) *
+      Polynomial.reverse B =
+    G103.Poly.liftR (Polynomial.reflect (Polynomial.natDegree U + Polynomial.natDegree B) F)
+'G105.underlying' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.errSign {U V : G103.Poly.ZP} {s n : ℕ} (hs : G105.First s V) (hu : G103.Poly.Bits U) (hv : G103.Poly.Bits V)
+  (u : Polynomial.coeff U 0 = 1) (nz : (G105.err s U V).coeff n ≠ 0) :
+  2 * s < n ∧
+    ((G105.err s U V).coeff n = 1 ∧ Polynomial.coeff V (n - s) = 1 ∧ Polynomial.coeff U (n - 2 * s) = 0 ∨
+      (G105.err s U V).coeff n = -1 ∧ Polynomial.coeff V (n - s) = 0 ∧ Polynomial.coeff U (n - 2 * s) = 1)
+'G105.errSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.cut {U V R W : G103.Poly.ZP} {s t : ℕ} (hs : G105.First s V) (ht : G105.First t W) (st : s < t) :
+  ∃ n, G105.Cut s t U V R W n
+'G105.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.trigger {U V R W : G103.Poly.ZP} {s n : ℕ} (d : G105.Side U V R W) (hs : G105.First s V)
+  (f : G104.Low n (G105.err s U V)) (five : n ≤ 5 * s) (nz : n = 5 * s ∨ (G105.err s U V).coeff n ≠ 0) :
+  Polynomial.coeff (U * d.b.Q) n ≠ 0
+'G105.Side.trigger' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.crest {U V R W : G103.Poly.ZP} {s n : ℕ} (d : G105.Side U V R W) (hs : G105.First s V)
+  (f : G104.Low n (G105.err s U V)) (five : n ≤ 5 * s) (nz : n = 5 * s ∨ (G105.err s U V).coeff n ≠ 0)
+  (neg : (G105.err s U V).coeff n ≤ 0) : 2 ≤ Polynomial.coeff d.K n
+'G105.Side.crest' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.exactAt {U V R W : G103.Poly.ZP} {s t n : ℕ} (d : G105.Bridge U V R W) (c : G105.Cut s t U V R W n) :
+  0 < n ∧ Polynomial.coeff U n = 0 ∧ Polynomial.coeff R n = 0 ∧ G104.Low (n + 1) (R - U)
+'G105.Bridge.exactAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.solo {U V R W : G103.Poly.ZP} {s t n : ℕ} (d : G105.Bridge U V R W) (c : G105.Cut s t U V R W n)
+  (none : (G105.err t R W).coeff n = 0) : (G105.err s U V).coeff n = 1 ∧ 3 * t ≤ n
+'G105.Bridge.solo' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.subtotal {U V R W : G103.Poly.ZP} {s n : ℕ} (d : G105.Side U V R W) (hs : G105.First s V)
+  (f : G104.Low n (G105.err s U V)) (gt : 3 * s ≤ n) (lt : n < 5 * s) (plus : (G105.err s U V).coeff n = 1) :
+  1 ≤ Polynomial.coeff d.K (n - s) + Polynomial.coeff d.K (n - 2 * s)
+'G105.Side.subtotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.readMax {U V R W : G103.Poly.ZP} {s i k n : ℕ} (d : G105.Side U V R W) (hs : G105.First s V)
+  (f : G104.Low n (G105.err s U V)) (r : i < k + n) (l : i < k + 5 * s) : G105.read i k d.K ≤ 1
+'G105.Side.readMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.apex {U V R W : G103.Poly.ZP} {s t n : ℕ} (d : G105.Bridge U V R W) (c : G105.Cut s t U V R W n)
+  (h : n = 5 * s) (plus : (G105.err s U V).coeff n = 1) :
+  Polynomial.coeff d.f.K (n - s) = 0 ∧ Polynomial.coeff d.f.K (n - 2 * s) = -1 ∧ G105.read (n + s) (2 * t) d.f.K ≤ -1
+'G105.Bridge.apex' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.light (a : ℝ) (ha : 0 < a) (r : a ^ 3 + a = 1) : 1 < 2 * a
+'G105.light' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.liftX (s : ℕ) (U : G103.Poly.ZP) : G103.Poly.liftR (Polynomial.X ^ s * U) = Polynomial.X ^ s * G103.Poly.liftR U
+'G105.liftX' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.errat {s n : ℕ} (h : 2 * s ≤ n) (U V : G103.Poly.ZP) :
+  (G105.err s U V).coeff n = Polynomial.coeff V (n - s) - Polynomial.coeff U (n - 2 * s)
+'G105.errat' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.act_hit {U V R W : G103.Poly.ZP} {i : ℕ} (d : G105.Side U V R W) (vi : Polynomial.coeff V i = 1) :
+  Polynomial.coeff d.F i = 1 ∧ d.money i ≤ 1 - d.a
+'G105.Side.act_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.flow {U V R W : G103.Poly.ZP} {s n : ℕ} (d : G105.Side U V R W) (lo : G104.Low (n - s) (G105.dev s U V))
+  (h : 2 * s ≤ n) :
+  ↑(Polynomial.coeff d.F (n - s)) = d.money (n - s) + d.a * (d.money (n - 2 * s) + ↑((G105.err s U V).coeff n))
+'G105.Side.flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.drift {U V R W : G103.Poly.ZP} {s i n : ℕ} (d : G105.Side U V R W) (f : G104.Low n (G105.err s U V))
+  (hj : s ≤ i) (lt : i + s < n) : ↑(Polynomial.coeff d.F i) = d.money i + d.a * d.money (i - s)
+'G105.Side.drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.push {U V R W : G103.Poly.ZP} {s i n : ℕ} (d : G105.Side U V R W) (f : G104.Low n (G105.err s U V))
+  (hj : s ≤ i) (lt : i + s < n) (h : Polynomial.coeff d.F (i - s) = 1) (hs : G105.First s V) :
+  Polynomial.coeff d.F i = 1 ∧ d.money i < 1
+'G105.Side.push' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.top {U V R W : G103.Poly.ZP} {s n : ℕ} (d : G105.Side U V R W) (hs : G105.First s V)
+  (f : G104.Low n (G105.err s U V)) (g : 5 * s ≤ n) :
+  Polynomial.coeff d.K (2 * s) = 0 ∧ Polynomial.coeff d.K (3 * s) = -1
+'G105.Side.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.endBits {U V R W : G103.Poly.ZP} {s n : ℕ} (d : G105.Side U V R W) (hs : G105.First s V)
+  (f : G104.Low n (G105.err s U V)) (p : n ≤ 5 * s) :
+  (G105.read n (2 * s) d.K = 0 ∨ G105.read n (2 * s) d.K = 1 ∨ n = 5 * s ∧ G105.read n (2 * s) d.K = -1) ∧
+    (G105.read n (3 * s) d.K = 0 ∨ G105.read n (3 * s) d.K = 1)
+'G105.Side.endBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.twoCells {P B : G103.Poly.RP} (a : G104.NN P) (b : G104.NN B) (c : G104.Bin (P * B)) {w x y z : ℕ}
+  (e : w + x = y + z) (ne : w ≠ y) :
+  Polynomial.coeff P w * Polynomial.coeff B x + Polynomial.coeff P y * Polynomial.coeff B z ≤ 1
+'G105.twoCells' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.lowBit {U V R W : G103.Poly.ZP} {s j : ℕ} (d : G105.Side U V R W) (hs : G105.First s V) (lt : j < s) :
+  Polynomial.coeff d.b.A j = 0 ∨ Polynomial.coeff d.b.A j = 1 ∧ Polynomial.coeff d.B j = 1
+'G105.Side.lowBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.income {U V R W : G103.Poly.ZP} {s n : ℕ} (d : G105.Side U V R W) (hs : G105.First s V)
+  (f : G104.Low n (G105.err s U V)) (e : (G105.err s U V).coeff n = 1) (nz : 2 * s < n) :
+  1 ≤ (G105.err s U V * d.b.A).coeff (n + s)
+'G105.Side.income' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.clash {U V R W : G103.Poly.ZP} {i j n : ℕ} (d : G105.Bridge U V R W) (h : Polynomial.coeff W i = 1)
+  (r : Polynomial.coeff W j = 1) (bi : Polynomial.coeff d.f.B (n - i) = 1) (bj : Polynomial.coeff d.f.B (n - j) = 1)
+  (il : i ≤ n) (jl : j ≤ n) : i = j
+'G105.Bridge.clash' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.expense {U V R W : G103.Poly.ZP} {s t n : ℕ} (d : G105.Bridge U V R W) (hs : G105.First s V)
+  (ht : G105.First t W) (st : s < t) (nt : 3 * t ≤ n) (g : G104.Low (n + 1) (G105.err t R W)) :
+  (G105.err t R W * d.f.b.A).coeff (n + s) ≤ 1
+'G105.Bridge.expense' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.gap {U V : G103.Poly.ZP} {k : ℕ} (h : G104.Low k (U - V)) : G104.Low k (V - U)
+'G105.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.mass {U V R W : G103.Poly.ZP} (d : G105.Side U V R W) (n : ℕ) :
+  d.money n + d.a * (G103.Poly.liftR V * d.B).coeff n = ↑(Polynomial.coeff d.F n)
+'G105.Side.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.cost {U V R W : G103.Poly.ZP} (d : G105.Side U V R W) (n : ℕ) :
+  0 ≤ d.money n ∧ d.money n ≤ ↑(Polynomial.coeff d.F n) ∧ ↑(Polynomial.coeff d.F n) ≤ 1
+'G105.Side.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.notInt {U V R W : G103.Poly.ZP} (d : G105.Side U V R W) (n : ℕ) (z : Polynomial.coeff (U * d.b.Q) n ≠ 0)
+  (m : ℤ) : d.money n ≠ ↑m
+'G105.Side.notInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.hit {U V R W : G103.Poly.ZP} {n : ℕ} (d : G105.Side U V R W) (z : Polynomial.coeff (U * d.b.Q) n ≠ 0) :
+  Polynomial.coeff d.F n = 1 ∧ 0 < d.money n ∧ d.money n < 1
+'G105.Side.hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.part {U V R W : G103.Poly.ZP} {i n : ℕ} (d : G105.Side U V R W) (h : Polynomial.coeff U i = 1) (le : i ≤ n) :
+  Polynomial.coeff d.B (n - i) ≤ d.money n
+'G105.Side.part' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.noFull {U V R W : G103.Poly.ZP} {i n : ℕ} (d : G105.Side U V R W) (z : d.money n < 1)
+  (h : Polynomial.coeff d.B (n - i) = 1) (le : i ≤ n) : Polynomial.coeff U i = 0
+'G105.Side.noFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.witness {U V R W : G103.Poly.ZP} {n : ℕ} (d : G105.Side U V R W) (pos : 0 < d.money n) :
+  ∃ j ≤ n, Polynomial.coeff U j = 1 ∧ 0 < Polynomial.coeff d.B (n - j)
+'G105.Side.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.below {U V R W : G103.Poly.ZP} {s j : ℕ} (d : G105.Side U V R W) (hs : G105.First s V) (lt : j < s) :
+  (Polynomial.coeff d.B j = 0 ∨ Polynomial.coeff d.B j = 1) ∧ ↑(Polynomial.coeff d.b.A j) = Polynomial.coeff d.B j
+'G105.Side.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.cross {U V R W : G103.Poly.ZP} {i j n : ℕ} (d : G105.Side U V R W) (c : G105.Side R W U V)
+  (deg : Polynomial.natDegree R = Polynomial.natDegree U) (h : Polynomial.coeff R j = 1)
+  (pp : 0 < Polynomial.coeff d.B (n - j)) (g : j < n) (bn : Polynomial.coeff d.B (n - j) ≠ 1)
+  (eq : Polynomial.coeff d.B (n - i) = 1) (ih : i ≤ n) : Polynomial.coeff R i = 0
+'G105.Side.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.head {U V R W : G103.Poly.ZP} (d : G105.Side U V R W) : Polynomial.coeff d.F 0 = 1
+'G105.Side.head' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.a0 {U V R W : G103.Poly.ZP} (d : G105.Side U V R W) : Polynomial.coeff d.b.A 0 = 1
+'G105.Side.a0' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.k0 {U V R W : G103.Poly.ZP} (d : G105.Side U V R W) : Polynomial.coeff d.K 0 = 1
+'G105.Side.k0' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.b0 {U V R W : G103.Poly.ZP} {s : ℕ} (d : G105.Side U V R W) (hs : G105.First s V) :
+  G104.Low s (d.B - G103.Poly.liftR d.b.A) ∧ Polynomial.coeff d.b.A s = 1 ∧ Polynomial.coeff d.B s = 1 - d.a
+'G105.Side.b0' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.swap' {U V R W : G103.Poly.ZP} (d : G105.Side U V R W) : d.H * U ^ 2 = G105.norm R W * d.b.A
+'G105.Side.swap'' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.qeq {U V R W : G103.Poly.ZP} (d : G105.Side U V R W) : U * (U * d.b.Q) = V ^ 2 * d.b.A
+'G105.Side.qeq' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.qrow {U V R W : G103.Poly.ZP} {s j n : ℕ} (d : G105.Side U V R W) (h : G104.Low j (G105.dev s U V))
+  (e : n < j + j) : Polynomial.coeff (U * d.b.Q) n = G105.read n (2 * s) d.K + 2 * (G105.err s U V * d.b.A).coeff n
+'G105.Side.qrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.frow {U V R W : G103.Poly.ZP} {s j n : ℕ} (d : G105.Side U V R W) (hs : G105.First s V)
+  (h : G104.Low j (G105.dev s U V)) (e : n < j + j) (jn : j ≤ s + n + 1) :
+  Polynomial.coeff d.F n =
+    Polynomial.coeff d.K n + G105.read n (2 * s) d.K + G105.read n (3 * s) d.K + 2 * (G105.err s U V * d.b.A).coeff n +
+      3 * G105.read n s (G105.err s U V * d.b.A)
+'G105.Side.frow' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.hrow {U V R W : G103.Poly.ZP} {t j k n : ℕ} (d : G105.Side U V R W) (ht : G105.First t W)
+  (h : G104.Low j (G105.dev t R W)) (a : G104.Low k (R - U)) (jk : j ≤ t + k) (dd : n < j + j) (ee : n < k + k)
+  (es : n < k + 2 * t) :
+  Polynomial.coeff d.H n =
+    Polynomial.coeff d.K n + G105.read n (2 * t) d.K + G105.read n (3 * t) d.K + 2 * (G105.err t R W * d.b.A).coeff n +
+        3 * G105.read n t (G105.err t R W * d.b.A) +
+      3 * Polynomial.coeff ((R - U) * d.b.A) n
+'G105.Side.hrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.existsFirst {V : G103.Poly.ZP} (b : G103.Poly.Bits V) (v : Polynomial.coeff V 0 = 0) (nv : V ≠ 0) :
+  ∃ s, G105.First s V
+'G105.existsFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.gapTop {V : G103.Poly.ZP} {t D : ℕ} (v : G103.Poly.Bits V) (nv : V ≠ 0) (le : Polynomial.natDegree V ≤ D)
+  (e : G105.First t (Polynomial.reflect D V)) : Polynomial.natDegree V + t = D
+'G105.gapTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.unique {U V R W : G103.Poly.ZP} {s t : ℕ} {a : ℝ} {B : G103.Poly.RP} (c : G104.Input a U V B)
+  (h : G104.Input a R W B) (ind : G104.Indep a) (root : a ^ 3 + a = 1) (hs : G105.First s V) (ht : G105.First t W) :
+  s = t
+'G105.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.width {U V R W : G103.Poly.ZP} {t : ℕ} (d : G105.Bridge U V R W) (ht : G105.First t W) :
+  Polynomial.natDegree V + t = Polynomial.natDegree U
+'G105.Bridge.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.size {U V R W : G103.Poly.ZP} (d : G105.Bridge U V R W) :
+  (Polynomial.support W).card = (Polynomial.support V).card
+'G105.Bridge.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.different {U V R W : G103.Poly.ZP} {s t : ℕ} (d : G105.Bridge U V R W) (hs : G105.First s V)
+  (ht : G105.First t W) : s ≠ t
+'G105.Bridge.different' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.rooted {U V R W : G103.Poly.ZP} {s t : ℕ} (d : G105.Bridge U V R W) (hs : G105.First s V)
+  (ht : G105.First t W) (st : s < t) :
+  ∃ k,
+    0 < k ∧
+      k + 2 * t ≤ 5 * s ∧
+        Polynomial.coeff V (s + k) ≠ Polynomial.coeff W (t + k) ∧
+          s + k < Polynomial.natDegree V ∧
+            t + k < Polynomial.natDegree W ∧
+              Polynomial.coeff V (s + k) = Polynomial.coeff U k ∧ G104.Low (2 * t + k + 1) (R - U)
+'G105.Bridge.rooted' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.orient {U V : G103.Poly.ZP} {a : ℝ} {B : G103.Poly.RP} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) :
+  ∃ X Y R W s t,
+    Nonempty (G105.Bridge X Y R W) ∧
+      G105.First s Y ∧ G105.First t W ∧ s < t ∧ (Polynomial.support Y).card = (Polynomial.support V).card
+'G105.orient' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.mems {V : G103.Poly.ZP} {s i : ℕ} (hs : G105.First s V) (h : Polynomial.coeff V i = 1) (l : s < i)
+  (r : i < Polynomial.natDegree V) : {s, i, Polynomial.natDegree V} ⊆ Polynomial.support V
+'G105.mems' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.threePos {V : G103.Poly.ZP} {s : ℕ} (hs : G105.First s V) (bits : G103.Poly.Bits V)
+  (c : (Polynomial.support V).card = 3) :
+  ∃ i,
+    s < i ∧ i < Polynomial.natDegree V ∧ V = Polynomial.X ^ s + Polynomial.X ^ i + Polynomial.X ^ Polynomial.natDegree V
+'G105.threePos' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.monoRef {i D : ℕ} (le : i ≤ D) : Polynomial.reflect D (Polynomial.X ^ i) = Polynomial.X ^ (D - i)
+'G105.monoRef' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.prod3 {V : G103.Poly.ZP} {s t i D : ℕ} (h : s + t ≤ D) (e : s ≤ i) (r : i ≤ D - t)
+  (eq : V = Polynomial.X ^ s + Polynomial.X ^ i + Polynomial.X ^ (D - t)) :
+  V * Polynomial.reflect D V =
+    Polynomial.X ^ (s + t) + Polynomial.X ^ D + Polynomial.X ^ (D + (D - t - s)) + Polynomial.X ^ D + Polynomial.X ^ D +
+      (1 + Polynomial.X ^ (D - t - s)) * (Polynomial.X ^ (i + t) + Polynomial.X ^ (s + (D - i)))
+'G105.prod3' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.small {U V R W : G103.Poly.ZP} {s t : ℕ} (d : G105.Bridge U V R W) (hs : G105.First s V)
+  (ht : G105.First t W) (st : s < t) : 3 ≤ (Polynomial.support V).card
+'G105.Bridge.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.turn {U V R W : G103.Poly.ZP} {s t : ℕ} (d : G105.Bridge U V R W) (hs : G105.First s V)
+  (ht : G105.First t W) (st : s < t) (c : (Polynomial.support V).card = 3) :
+  W = Polynomial.reflect (Polynomial.natDegree U) V ∧ R = Polynomial.reflect (Polynomial.natDegree U) U
+'G105.Bridge.turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.minimum {U V : G103.Poly.ZP} {a : ℝ} {B : G103.Poly.RP} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) : 3 ≤ (Polynomial.support V).card
+'G105.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.deg_norm {L T : G103.Poly.ZP} (dv : Polynomial.natDegree T < Polynomial.natDegree L) :
+  Polynomial.natDegree (G105.norm L T) = 3 * Polynomial.natDegree L
+'G105.deg_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.refl_mul_deg {U G L T : G103.Poly.ZP} (d : Polynomial.natDegree T ≤ Polynomial.natDegree L) (el : U = G * L)
+  (u : Polynomial.coeff U 0 = 1) (v : Polynomial.coeff (G * T) 0 = 0) (nv : G * T ≠ 0) :
+  Polynomial.natDegree (G * Polynomial.reflect (Polynomial.natDegree L) L) = Polynomial.natDegree U ∧
+    Polynomial.natDegree (G * Polynomial.reflect (Polynomial.natDegree L) T) < Polynomial.natDegree U
+'G105.refl_mul_deg' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.flip_eqns {U V G L T F E : G103.Poly.ZP} {B : G103.Poly.RP} {a : ℝ} (c : G104.Input a U V B)
+  (eq : G104.act a U V * B = G103.Poly.liftR F) (ng : G ≠ 0) (el : U = G * L) (et : V = G * T)
+  (dt : Polynomial.natDegree T < Polynomial.natDegree L) (ef : F = G * G105.norm L T * E) :
+  G104.act a (Polynomial.reflect (Polynomial.natDegree U) (G * Polynomial.reflect (Polynomial.natDegree L) L))
+          (Polynomial.reflect (Polynomial.natDegree U) (G * Polynomial.reflect (Polynomial.natDegree L) T)) *
+        B =
+      G103.Poly.liftR (Polynomial.reflect (Polynomial.natDegree G) G * (G105.norm L T * E)) ∧
+    G104.act a (G * Polynomial.reflect (Polynomial.natDegree L) L) (G * Polynomial.reflect (Polynomial.natDegree L) T) *
+        Polynomial.reverse B =
+      G103.Poly.liftR
+        (G * G105.norm (Polynomial.reflect (Polynomial.natDegree L) L) (Polynomial.reflect (Polynomial.natDegree L) T) *
+          Polynomial.reverse E)
+'G105.flip_eqns' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.mod_at (k b : ℕ) (A : G103.Poly.ZP) (i : ℕ) :
+  Polynomial.coeff (G105.modl k b * A) i = Polynomial.coeff A i + G105.read i k A - G105.read i b A
+'G105.mod_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.bitStep {U V R W : G103.Poly.ZP} {s i : ℕ} (d : G105.Side U V R W) (hs : G105.First s V) (ij : i < s)
+  (k : ℕ) : G105.read i k d.b.A = 0 ∨ G105.read i k d.b.A = 1
+'G105.Side.bitStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.ban {U V R W : G103.Poly.ZP} {s i k : ℕ} (d : G105.Side U V R W) (hs : G105.First s V) (ij : i < s)
+  (u : Polynomial.coeff U k = 1) (c : Polynomial.coeff U i = 1) (ki : k < i) : G105.read i k d.b.A = 0
+'G105.Side.ban' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.level {U V R W : G103.Poly.ZP} {s i k : ℕ} (d : G105.Side U V R W) (hs : G105.First s V) (ij : i < s)
+  (u : Polynomial.coeff U k = 1) (kp : 0 < k) (b : ℕ) :
+  -1 ≤ Polynomial.coeff (G105.modl k b * d.b.A) i ∧ Polynomial.coeff (G105.modl k b * d.b.A) i ≤ 1
+'G105.Side.level' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Neg.boundary {U V R W : G103.Poly.ZP} {s t k l b e : ℕ} {d : G105.Bridge U V R W} (c : G105.Neg d s t k l b e)
+  (lt : k < b) (g : s = e + k) : False
+'G105.Neg.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Neg.impossible {U V R W : G103.Poly.ZP} {s t k l b e : ℕ} {d : G105.Bridge U V R W} (c : G105.Neg d s t k l b e) :
+  False
+'G105.Neg.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.three {U V R W : G103.Poly.ZP} {s t : ℕ} (d : G105.Bridge U V R W) (hs : G105.First s V)
+  (ht : G105.First t W) (st : s < t) (three : (Polynomial.support V).card = 3) : False
+'G105.Bridge.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106.no_three {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} (actual : G104.Input a U V B)
+  (degree : (minpoly ℚ a).natDegree = 3) (three : (Polynomial.support V).card = 3) : False
+'G106.no_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106.four_or_more {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} (actual : G104.Input a U V B)
+  (degree : (minpoly ℚ a).natDegree = 3) : 4 ≤ (Polynomial.support V).card
+'G106.four_or_more' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.delta {U : G103.Poly.ZP} {i k b e : ℕ} (g : G104.Low i (U - G105.core k e)) (h : e = k + b) (p : 0 < k) (q : 0 < b)
+  (le : b = k ∨ i ≤ e + b ∧ i ≤ e + k) :
+  G105.Jet i ((1 + Polynomial.X ^ k) ^ 2 - Polynomial.X ^ b - U * G105.modl k b)
+    (G105.residue i b k e - Polynomial.coeff (U - G105.core k e) i)
+'G105.delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.trimSq {U V : G103.Poly.ZP} {i : ℕ} (h : G104.Low i (U - V)) : G104.Low i (U ^ 2 - V ^ 2)
+'G105.trimSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Neg.square {U V R W : G103.Poly.ZP} {s t i k l b e : ℕ} {d : G105.Bridge U V R W} (c : G105.Neg d s t k l b e)
+  {M : G103.Poly.ZP} (g : G104.Low i (M - G105.core k e)) (ii : i ≤ s) (le : b = k ∨ i ≤ e + b ∧ i ≤ e + k) :
+  G105.Jet (2 * s + i) (V ^ 2 - W ^ 2 - Polynomial.X ^ (2 * s) * M * G105.modl k b)
+    (G105.residue i b k e - Polynomial.coeff (M - G105.core k e) i)
+'G105.Neg.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Neg.cube {U V R W : G103.Poly.ZP} {s t i k l b e : ℕ} {d : G105.Bridge U V R W} (c : G105.Neg d s t k l b e)
+  (ii : i ≤ s) : G105.Jet (2 * s + i) (V ^ 3 - W ^ 3) (if i = s then 1 else 0)
+'G105.Neg.cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Neg.row {U V R W : G103.Poly.ZP} {s t i k l b e : ℕ} {d : G105.Bridge U V R W} (c : G105.Neg d s t k l b e)
+  (g : G104.Low i (U - G105.core k e)) (ii : i ≤ s) (le : b = k ∨ i ≤ e + b ∧ i ≤ e + k)
+  (a : G104.Low (2 * s + i) (U - R)) :
+  Polynomial.coeff d.f.F (2 * s + i) - Polynomial.coeff d.f.H (2 * s + i) =
+    3 * (Polynomial.coeff U (2 * s + i) - Polynomial.coeff R (2 * s + i)) +
+          Polynomial.coeff (G105.modl k b * d.f.b.A) i +
+        (G105.residue i b k e - Polynomial.coeff (U - G105.core k e) i) +
+      if i = s then 1 else 0
+'G105.Neg.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Neg.back {U V R W : G103.Poly.ZP} {s t i k l b e : ℕ} {d : G105.Bridge U V R W} (c : G105.Neg d s t k l b e)
+  (g : G104.Low i (R - G105.core k e)) (ii : i < s) (le : b = k ∨ i ≤ e + b ∧ i ≤ e + k)
+  (a : G104.Low (2 * s + i) (R - U)) :
+  Polynomial.coeff d.h.H (2 * s + i) - Polynomial.coeff d.h.F (2 * s + i) =
+    3 * (Polynomial.coeff U (2 * s + i) - Polynomial.coeff R (2 * s + i)) +
+        Polynomial.coeff (G105.modl k b * d.h.b.A) i +
+      (G105.residue i b k e - Polynomial.coeff (R - G105.core k e) i)
+'G105.Neg.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.digits {U V R W : G103.Poly.ZP} {s i : ℕ} (d : G105.Side U V R W) (g : G104.Low i (G105.dev s U V))
+  (si : s ≤ i) :
+  ∃ z, Polynomial.coeff d.B i + d.a * (Polynomial.coeff d.B (i - s) + ↑(Polynomial.coeff (G105.dev s U V) i)) = ↑z
+'G105.Side.digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.sameDigit {U V R W : G103.Poly.ZP} {s i j : ℕ} (d : G105.Side U V R W) (g : G104.Low j (G105.dev s U V))
+  (si : s ≤ i) (ij : i < j) (zero : Polynomial.coeff d.B (i - s) = 0) :
+  Polynomial.coeff d.B i = 0 ∨ Polynomial.coeff d.B i = 1
+'G105.Side.sameDigit' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.beforeDigit {U V R W : G103.Poly.ZP} {s i j : ℕ} (d : G105.Side U V R W) (g : G104.Low j (G105.dev s U V))
+  (si : s ≤ i) (ij : i < j) (nz : 0 < Polynomial.coeff d.B (i - s)) :
+  Polynomial.coeff d.B i = 1 - d.a * Polynomial.coeff d.B (i - s)
+'G105.Side.beforeDigit' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.unit {U V R W : G103.Poly.ZP} {i : ℕ} (d : G105.Side U V R W) (u : Polynomial.coeff U i = 1) :
+  (G104.act d.a U V).coeff i = 1
+'G105.Side.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.minor {U V R W : G103.Poly.ZP} {i : ℕ} (d : G105.Side U V R W) (v : Polynomial.coeff V i = 1) :
+  (G104.act d.a U V).coeff i = d.a
+'G105.Side.minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.free {U V R W : G103.Poly.ZP} {i : ℕ} (d : G105.Side U V R W) (u : Polynomial.coeff U i = 1) (ip : 0 < i) :
+  Polynomial.coeff d.B i = 0
+'G105.Side.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.lost {U V R W : G103.Poly.ZP} {s i : ℕ} (d : G105.Side U V R W) (hs : G105.First s V)
+  (g : G104.Low i (G105.dev s U V)) (si : s < i) (diff : Polynomial.coeff (G105.dev s U V) i = -1) :
+  Polynomial.coeff U (i - s) = 1 ∧ Polynomial.coeff d.B i = d.a ∧ i < 2 * s
+'G105.Side.lost' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Neg.gapB {U V R W : G103.Poly.ZP} {s t i j k l b e : ℕ} {d : G105.Bridge U V R W} (c : G105.Neg d s t k l b e)
+  (r : Polynomial.coeff U i = 1) (z : Polynomial.coeff U j = 1) (lt : j < i) : Polynomial.coeff d.f.B (i - j) = 0
+'G105.Neg.gapB' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Neg.shortNo {U V R W : G103.Poly.ZP} {s t i k l b e : ℕ} {d : G105.Bridge U V R W} (c : G105.Neg d s t k l b e)
+  (er : e < i) (le : i < e + k) (fi : Polynomial.coeff R i = Polynomial.coeff U i) : Polynomial.coeff U i = 0
+'G105.Neg.shortNo' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Neg.small_b {U V R W : G103.Poly.ZP} {s t k l b e : ℕ} {d : G105.Bridge U V R W} (c : G105.Neg d s t k l b e) :
+  ¬b < k
+'G105.Neg.small_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Neg.big_b {U V R W : G103.Poly.ZP} {s t k l b e : ℕ} {d : G105.Bridge U V R W} (c : G105.Neg d s t k l b e)
+  (lt : k < b) : ¬e + k < s
+'G105.Neg.big_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.triple_at (s i m j : ℕ) :
+  Polynomial.coeff (G105.triple s i m) (s + j) =
+    ((if j = 0 then 1 else 0) + if i = j then 1 else 0) + if m = j then 1 else 0
+'G105.triple_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.devat (U V : G103.Poly.ZP) (s j : ℕ) :
+  Polynomial.coeff (G105.dev s U V) (s + j) = Polynomial.coeff V (s + j) - Polynomial.coeff U j
+'G105.devat' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.value (U V : G103.Poly.ZP) (s j : ℕ) :
+  (G105.err s U V).coeff (2 * s + j) = Polynomial.coeff V (s + j) - Polynomial.coeff U j
+'G105.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.whenLow {U V : G103.Poly.ZP} {s i j : ℕ} (f : G104.Low (2 * s + i) (G105.err s U V)) (h : j < i) :
+  Polynomial.coeff U j = Polynomial.coeff V (s + j)
+'G105.whenLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.far_pre {U V R W : G103.Poly.ZP} {s t k l : ℕ} (f : G105.Far s t k l U V R W) (j : ℕ) (h : j < 2 * t + k - 2 * s) :
+  Polynomial.coeff U j = Polynomial.coeff V (s + j)
+'G105.far_pre' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.half {U V R W : G103.Poly.ZP} {s t n : ℕ} (d : G105.Bridge U V R W) (c : G105.Cut s t U V R W n)
+  (r : Polynomial.reflect (Polynomial.natDegree U) U = R) (small : Polynomial.natDegree U ≤ 2 * n)
+  (three : (Polynomial.support V).card = 3) : False
+'G105.Bridge.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.fork {U V R W : G103.Poly.ZP} {s t : ℕ} (d : G105.Bridge U V R W) (hs : G105.First s V)
+  (ht : G105.First t W) (st : s < t) (three : (Polynomial.support V).card = 3) :
+  ∃ k l,
+    G105.Far s t k l U V R W ∧
+      (V = G105.triple s l (k + l) ∧ W = G105.triple t k (k + l) ∨
+        V = G105.triple s k (k + l) ∧ W = G105.triple t l (k + l))
+'G105.Bridge.fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Jet.zero {U : G103.Poly.ZP} {i n : ℕ} (h : G104.Low i U) (l : n < i) : G105.Jet n U 0
+'G105.Jet.zero' depends on axioms: [propext, Quot.sound]
+G105.Jet.ofLow {U : G103.Poly.ZP} {n : ℕ} (h : G104.Low n U) : G105.Jet n U (Polynomial.coeff U n)
+'G105.Jet.ofLow' depends on axioms: [propext, Quot.sound]
+G105.Jet.add {U V : G103.Poly.ZP} {n : ℕ} {x y : ℤ} (h : G105.Jet n U x) (g : G105.Jet n V y) :
+  G105.Jet n (U + V) (x + y)
+'G105.Jet.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Jet.sub {U V : G103.Poly.ZP} {n : ℕ} {x y : ℤ} (h : G105.Jet n U x) (g : G105.Jet n V y) :
+  G105.Jet n (U - V) (x - y)
+'G105.Jet.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Jet.mul {U V : G103.Poly.ZP} {i j : ℕ} {x y : ℤ} (h : G105.Jet i U x) (g : G105.Jet j V y) :
+  G105.Jet (i + j) (U * V) (x * y)
+'G105.Jet.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Jet.times {U : G103.Poly.ZP} {i : ℕ} {x : ℤ} (h : G105.Jet i U x) (P : G103.Poly.ZP) :
+  G105.Jet i (U * P) (x * Polynomial.coeff P 0)
+'G105.Jet.times' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Jet.ofShift {U : G103.Poly.ZP} {i : ℕ} {x : ℤ} (h : G105.Jet i U x) (s : ℕ) :
+  G105.Jet (s + i) (Polynomial.X ^ s * U) x
+'G105.Jet.ofShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Jet.power {i j : ℕ} (l : i ≤ j) : G105.Jet i (Polynomial.X ^ j) (if i = j then 1 else 0)
+'G105.Jet.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Jet.strip {U : G103.Poly.ZP} {i : ℕ} {x : ℤ} {P : G103.Poly.ZP} (h : G105.Jet i (U * P) x)
+  (hP : Polynomial.coeff P 0 = 1) : G105.Jet i U x
+'G105.Jet.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.jump {U V R W : G103.Poly.ZP} {s t k n b : ℕ} (d : G105.Side U V R W) {x y : ℤ} (a : G104.Low n (U - R))
+  (w : G104.Low t W) (t0 : 0 < t) (h : n < 2 * n)
+  (p0 : G105.Jet n (V ^ 2 - W ^ 2 - Polynomial.X ^ (2 * s) * U * G105.modl k b) x) (p1 : G105.Jet n (V ^ 3 - W ^ 3) y) :
+  Polynomial.coeff d.F n - Polynomial.coeff d.H n =
+    3 * (Polynomial.coeff U n - Polynomial.coeff R n) + (Polynomial.X ^ (2 * s) * (G105.modl k b * d.b.A)).coeff n + x +
+      y
+'G105.Side.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.jumpRev {U V R W : G103.Poly.ZP} {s k n b : ℕ} (d : G105.Side U V R W) {x : ℤ} (a : G104.Low n (U - R))
+  (w : G104.Low s W) (s0 : 0 < s) (h : n < 2 * n)
+  (p0 : G105.Jet n (W ^ 2 - V ^ 2 - Polynomial.X ^ (2 * s) * U * G105.modl k b) x) (p1 : G105.Jet n (W ^ 3 - V ^ 3) 0) :
+  Polynomial.coeff d.H n - Polynomial.coeff d.F n =
+    3 * (Polynomial.coeff R n - Polynomial.coeff U n) + (Polynomial.X ^ (2 * s) * (G105.modl k b * d.b.A)).coeff n + x
+'G105.Side.jumpRev' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.bitsNN {U : G103.Poly.ZP} (b : G103.Poly.Bits U) (i : ℕ) : 0 ≤ Polynomial.coeff U i
+'G105.bitsNN' depends on axioms: [propext, Quot.sound]
+G105.mix {U V : G103.Poly.ZP} (a : ∀ (i : ℕ), 0 ≤ Polynomial.coeff U i) (b : ∀ (i : ℕ), 0 ≤ Polynomial.coeff V i)
+  (i : ℕ) : 0 ≤ Polynomial.coeff (U * V) i
+'G105.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.crop {U A : G103.Poly.ZP} {i n : ℕ} (l : G104.Low i U) (z : ∀ (j : ℕ), 0 ≤ Polynomial.coeff U j)
+  (k : ∀ (j : ℕ), i + j ≤ n → 0 ≤ Polynomial.coeff A j) : 0 ≤ Polynomial.coeff (U * A) n
+'G105.crop' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.late {U V R W : G103.Poly.ZP} {s : ℕ} (d : G105.Side U V R W) (hu : G104.Low (3 * s + 1) (U - 1))
+  (hr : G104.Low (3 * s + 1) (R - 1)) (hw : G104.Low s W) :
+  Polynomial.coeff d.H (5 * s) =
+    Polynomial.coeff d.K (5 * s) + 3 * Polynomial.coeff ((R - 1) * d.b.A) (5 * s) -
+        3 * Polynomial.coeff ((U - 1) * d.b.A) (5 * s) +
+      Polynomial.coeff ((W ^ 2 + W ^ 3) * d.b.A) (5 * s)
+'G105.Side.late' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.earlyA {U V R W : G103.Poly.ZP} {i j : ℕ} (d : G105.Side U V R W) (hu : G104.Low i (U - 1)) (e : j < i) :
+  Polynomial.coeff d.b.A j = Polynomial.coeff d.K j
+'G105.Side.earlyA' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.late_mask {U V R W : G103.Poly.ZP} {s : ℕ} (d : G105.Side U V R W) (hs : G105.First s V)
+  (h : G104.Low (4 * s + 1) (V - Polynomial.X ^ s)) (early : G104.Low s (U - 1)) : G104.Low (3 * s + 1) (U - 1)
+'G105.Side.late_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.coreAt (k e i : ℕ) :
+  Polynomial.coeff (G105.core k e) i = ((if i = 0 then 1 else 0) + if k = i then 1 else 0) + if e = i then 1 else 0
+'G105.coreAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.chooseNeg {U V R W : G103.Poly.ZP} {s t k l : ℕ} (d : G105.Bridge U V R W) (f : G105.Far s t k l U V R W)
+  (v : V = G105.triple s k (k + l)) (w : W = G105.triple t l (k + l)) : ∃ b e, G105.Neg d s t k l b e
+'G105.Bridge.chooseNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Neg.facts {U V R W : G103.Poly.ZP} {s t k l b e : ℕ} {d : G105.Bridge U V R W} (c : G105.Neg d s t k l b e) :
+  0 < s ∧ s < t ∧ 0 < k ∧ 0 < b ∧ e = k + b ∧ 2 * t = 2 * s + b ∧ e < s ∧ 2 * t + k < l
+'G105.Neg.facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Neg.front {U V R W : G103.Poly.ZP} {s t k l b e : ℕ} {d : G105.Bridge U V R W} (c : G105.Neg d s t k l b e) :
+  G104.Low (e + 1) (U - G105.core k e)
+'G105.Neg.front' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Neg.base {U V R W : G103.Poly.ZP} {s t k l b e : ℕ} {d : G105.Bridge U V R W} (c : G105.Neg d s t k l b e) :
+  Polynomial.coeff U k = 1 ∧ Polynomial.coeff R k = 1 ∧ Polynomial.coeff R e = 1
+'G105.Neg.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Neg.before {U V R W : G103.Poly.ZP} {s t k l b e : ℕ} {d : G105.Bridge U V R W} (c : G105.Neg d s t k l b e)
+  (j : ℕ) (hi : j < e) (jp : 0 < j) (uj : Polynomial.coeff U j = 1) : j = k
+'G105.Neg.before' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Neg.noB {U V R W : G103.Poly.ZP} {s t k l b e : ℕ} {d : G105.Bridge U V R W} (c : G105.Neg d s t k l b e) (j : ℕ)
+  (hi : j ≤ s) (jp : 0 < j) (uj : Polynomial.coeff U j = 1) : Polynomial.coeff d.f.B (s - j) = 0
+'G105.Neg.noB' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Neg.lightSum {U V R W : G103.Poly.ZP} {s t i k l b e : ℕ} {d : G105.Bridge U V R W} (c : G105.Neg d s t k l b e)
+  (hi : k ≤ i) (il : i ≤ s) :
+  (G103.Poly.liftR V * d.f.B).coeff (s + i) = Polynomial.coeff d.f.B i + Polynomial.coeff d.f.B (i - k)
+'G105.Neg.lightSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Neg.ordinary {U V R W : G103.Poly.ZP} {s t i k l b e : ℕ} {d : G105.Bridge U V R W} (c : G105.Neg d s t k l b e)
+  (le : s ≤ i) (lt : i < s + e) (eq : Polynomial.coeff d.f.B (i - s) = 0) :
+  Polynomial.coeff d.f.B i = 0 ∨ Polynomial.coeff d.f.B i = 1
+'G105.Neg.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Neg.distance {U V R W : G103.Poly.ZP} {s t k l b e : ℕ} {d : G105.Bridge U V R W} (c : G105.Neg d s t k l b e) :
+  e + k ≤ s
+'G105.Neg.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.cutThird {P B : G103.Poly.RP} (h : G104.NN P) (b : G104.NN B) (bin : G104.Bin (P * B)) {x y z n : ℕ} (l : x ≤ n)
+  (r : y ≤ n) (s : z ≤ n) (d : x ≠ y) (a : z ≠ x) (e : z ≠ y)
+  (m : Polynomial.coeff P x * Polynomial.coeff B (n - x) + Polynomial.coeff P y * Polynomial.coeff B (n - y) = 1)
+  (p : 0 < Polynomial.coeff P z) : Polynomial.coeff B (n - z) = 0
+'G105.cutThird' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.only {U V R W : G103.Poly.ZP} {i n : ℕ} (d : G105.Side U V R W) (a : Polynomial.coeff U i = 1) (l : i ≤ n)
+  (v : 0 < Polynomial.coeff d.B (n - i))
+  (empty :
+    ∀ j ≤ n, Polynomial.coeff U j = 1 → j ≠ i → Polynomial.coeff d.B (n - j) = 0 ∨ Polynomial.coeff d.B (n - j) = 1) :
+  d.money n = Polynomial.coeff d.B (n - i)
+'G105.Side.only' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.belowPair {U V R W : G103.Poly.ZP} {s k e : ℕ} (d : G105.Side U V R W) (hs : G105.First s V) (k0 : 0 < k)
+  (z : Polynomial.coeff U k = 1) (l : k ≤ e) (lt : e < s) :
+  Polynomial.coeff d.B e = 0 ∨ Polynomial.coeff d.B (e - k) = 0
+'G105.Side.belowPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.fire {U V R W : G103.Poly.ZP} {i n : ℕ} (d : G105.Side U V R W) (a : 0 < (G104.act d.a U V).coeff i)
+  (l : i ≤ n) (v : 0 < Polynomial.coeff d.B (n - i)) : Polynomial.coeff d.F n = 1 ∧ (i ≠ n → Polynomial.coeff U n = 0)
+'G105.Side.fire' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.hot {U V R W : G103.Poly.ZP} {i n : ℕ} (d : G105.Side U V R W) (a : Polynomial.coeff U i = 1) (l : i ≤ n)
+  (v : 0 < Polynomial.coeff d.B (n - i)) : Polynomial.coeff d.F n = 1 ∧ (i ≠ n → Polynomial.coeff U n = 0)
+'G105.Side.hot' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.cold {U V R W : G103.Poly.ZP} {i n : ℕ} (d : G105.Side U V R W) (a : Polynomial.coeff V i = 1) (l : i ≤ n)
+  (v : 0 < Polynomial.coeff d.B (n - i)) : Polynomial.coeff d.F n = 1 ∧ (i ≠ n → Polynomial.coeff U n = 0)
+'G105.Side.cold' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.frozen {U V R W : G103.Poly.ZP} {s i e : ℕ} (d : G105.Bridge U V R W) (hs : G105.First s V) (e0 : 0 < e)
+  (mark : Polynomial.coeff R e = 1) (flip : Polynomial.coeff d.f.B (s + e) = d.f.a)
+  (at_i : Polynomial.coeff R i = 1 ∨ Polynomial.coeff W i = 1) (pos : 0 < i) (ne : i ≠ e) :
+  Polynomial.coeff d.f.B (s + i) = 0
+'G105.Bridge.frozen' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Neg.posTwo {U V R W : G103.Poly.ZP} {s t k l b e : ℕ} {d : G105.Bridge U V R W} (c : G105.Neg d s t k l b e) :
+  0 < Polynomial.coeff d.f.B (2 * s)
+'G105.Neg.posTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Neg.reach {U V R W : G103.Poly.ZP} {s t i k l b e : ℕ} {d : G105.Bridge U V R W} (c : G105.Neg d s t k l b e)
+  (lim : i ≤ s) (endpt : b = k ∨ i ≤ e + b ∧ i ≤ e + k) : G104.Low i (U - G105.core k e) ∧ G104.Low (2 * s + i) (U - R)
+'G105.Neg.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Neg.both {U V R W : G103.Poly.ZP} {s t i k l b e : ℕ} {d : G105.Bridge U V R W} (c : G105.Neg d s t k l b e)
+  (lim : i ≤ s) (endpt : b = k ∨ i ≤ e + b ∧ i ≤ e + k) : G104.Low i (R - G105.core k e)
+'G105.Neg.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Neg.same {U V R W : G103.Poly.ZP} {s t k l b e : ℕ} {d : G105.Bridge U V R W} (c : G105.Neg d s t k l b e) : b ≠ k
+'G105.Neg.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106.place {a : ℝ} (ha : a ≠ 0) (A : G103.Poly.RP) (i : ℕ) : i ∈ G106.places A a ↔ Polynomial.coeff A i = a
+'G106.place' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106.encode {a : ℝ} {A : G103.Poly.RP} (pa : 0 < a) (la : a < 1)
+  (vals : ∀ (i : ℕ), Polynomial.coeff A i = 0 ∨ Polynomial.coeff A i = 1 ∨ Polynomial.coeff A i = a) :
+  G104.act a (G103.Poly.mask (G106.places A 1)) (G103.Poly.mask (G106.places A a)) = A
+'G106.encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106.leading {a : ℝ} {A B : G103.Poly.RP} (pa : 0 < a) (la : a < 1)
+  (vals : ∀ (i : ℕ), Polynomial.coeff A i = 0 ∨ Polynomial.coeff A i = 1 ∨ Polynomial.coeff A i = a)
+  (heavy : ∃ i, Polynomial.coeff A i = 1) (nb : B ≠ 0) (pos : G104.NN B) (prod : G104.Bin (A * B)) :
+  Polynomial.Monic A ∧ Polynomial.Monic B
+'G106.leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106.unshift {a : ℝ} {A B : G103.Poly.RP} (pa : 0 < a) (la : a < 1)
+  (vals : ∀ (i : ℕ), Polynomial.coeff A i = 0 ∨ Polynomial.coeff A i = 1 ∨ Polynomial.coeff A i = a)
+  (heavy : ∃ i, Polynomial.coeff A i = 1) (minor : (G106.places A a).Nonempty) (nb : B ≠ 0) (pos : G104.NN B)
+  (prod : G104.Bin (A * B)) :
+  G104.Input a (G103.Poly.mask (G106.places (Polynomial.reverse A) 1))
+    (G103.Poly.mask (G106.places (Polynomial.reverse A) a)) (Polynomial.reverse B)
+'G106.unshift' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106.count_rev {a : ℝ} (pa : 0 < a) (A : G103.Poly.RP) :
+  (G106.places (Polynomial.reverse A) a).card = (G106.places A a).card
+'G106.count_rev' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106.actual {a : ℝ} {A B : G103.Poly.RP} (pa : 0 < a) (la : a < 1)
+  (vals : ∀ (i : ℕ), Polynomial.coeff A i = 0 ∨ Polynomial.coeff A i = 1 ∨ Polynomial.coeff A i = a)
+  (heavy : ∃ i, Polynomial.coeff A i = 1) (minor : (G106.places A a).Nonempty) (nb : B ≠ 0)
+  (pos : ∀ (i : ℕ), 0 ≤ Polynomial.coeff B i)
+  (prod : ∀ (i : ℕ), Polynomial.coeff (A * B) i = 0 ∨ Polynomial.coeff (A * B) i = 1)
+  (degree : (minpoly ℚ a).natDegree = 3) : a ^ 3 + a = 1 ∧ 4 ≤ (G106.places A a).card
+'G106.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106.no_three_light {a : ℝ} {A B : G103.Poly.RP} (pa : 0 < a) (la : a < 1)
+  (vals : ∀ (i : ℕ), Polynomial.coeff A i = 0 ∨ Polynomial.coeff A i = 1 ∨ Polynomial.coeff A i = a)
+  (heavy : ∃ i, Polynomial.coeff A i = 1)
+  (three : (Finset.filter (fun i => Polynomial.coeff A i = a) (Polynomial.support A)).card = 3) (nb : B ≠ 0)
+  (pos : ∀ (i : ℕ), 0 ≤ Polynomial.coeff B i) (degree : (minpoly ℚ a).natDegree = 3) :
+  ¬∀ (i : ℕ), Polynomial.coeff (A * B) i = 0 ∨ Polynomial.coeff (A * B) i = 1
+'G106.no_three_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.bound_t {U V R W : G103.Poly.ZP} {s t : ℕ} (d : G105.Bridge U V R W) (hs : G105.First s V)
+  (ht : G105.First t W) (st : s < t) (f : G104.Low (3 * s + 1) (G105.err s U V))
+  (g : G104.Low (3 * s + 1) (G105.err t R W)) : 2 * t ≤ 3 * s
+'G105.Bridge.bound_t' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.long_pos {U V R W : G103.Poly.ZP} {s t k l : ℕ} (d : G105.Bridge U V R W) (f : G105.Far s t k l U V R W)
+  (v : V = G105.triple s l (k + l)) : 3 * s ≤ 2 * t + k
+'G105.Bridge.long_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.negatives {U V R W : G103.Poly.ZP} {s t k l : ℕ} (d : G105.Bridge U V R W) (f : G105.Far s t k l U V R W)
+  (v : V = G105.triple s k (k + l)) (w : W = G105.triple t l (k + l)) :
+  2 * t + k < 3 * s ∧
+    Polynomial.coeff U (2 * t + k - 2 * s) = 1 ∧
+      Polynomial.coeff d.f.B (2 * t + k - s) = d.f.a ∧ Polynomial.coeff d.h.B (t + k) = d.h.a
+'G105.Bridge.negatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.money_low {U V R W : G103.Poly.ZP} {i j : ℕ} (d : G105.Side U V R W) (ul : G104.Low i (U - 1)) (h : j < i) :
+  d.money j = Polynomial.coeff d.B j
+'G105.Side.money_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Side.minusFive {U V R W : G103.Poly.ZP} {s : ℕ} (d : G105.Side U V R W) (hs : G105.First s V)
+  (u : G104.Low (3 * s + 1) (U - 1)) (f : G104.Low (5 * s + 1) (G105.err s U V)) :
+  Polynomial.coeff d.K (5 * s) = 2 ∧ Polynomial.coeff ((U - 1) * d.b.A) (5 * s) = 0
+'G105.Side.minusFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+G105.Bridge.notSolo {U V R W : G103.Poly.ZP} {s t k l : ℕ} (d : G105.Bridge U V R W) (f : G105.Far s t k l U V R W)
+  (v : V = G105.triple s l (k + l)) : False
+'G105.Bridge.notSolo' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Symmetry106R.lean ---
+[addendum]\lean\Symmetry106R.lean:24:7: warning: unused variable `mid`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+
+--- Audit106R.lean ---
+def G106Audit.Apart : G103.Poly.ZP → G103.Poly.ZP → Prop :=
+fun U V => ∀ (i : ℕ), Polynomial.coeff U i = 1 → Polynomial.coeff V i = 0
+def G106Audit.SymmetricLabels : Finset ℤ → Prop :=
+fun L => ∃ b, ∀ x ∈ L, b - x ∈ L
+def G106Audit.SymmetricMask : G103.Poly.ZP → Prop :=
+fun V => ∃ b, ∀ i ∈ Polynomial.support V, ∃ j ∈ Polynomial.support V, ↑i + ↑j = b
+def G106Audit.weightSet : Finset ℤ → (ℤ → ℝ) → ℝ → Finset ℤ :=
+fun S f w => Finset.filter (fun x => f x = w) S
+def G106Audit.sumMass : Finset ℤ → Finset ℤ → (ℤ → ℝ) → (ℤ → ℝ) → ℤ → ℝ :=
+fun S T f g n => ∑ x ∈ S, ∑ y ∈ T, if x + y = n then f x * g y else 0
+def G106Audit.zeroOutside : Finset ℤ → (ℤ → ℝ) → ℤ → ℝ :=
+fun T g x => if x ∈ T then g x else 0
+def G106Audit.wideHeavy : Finset ℤ :=
+{-25, -23, -21, -1, 21, 23, 25}
+def G106Audit.wideLight : Finset ℤ :=
+{-16, -14, 15}
+def G106Audit.exampleHeavy : Finset ℤ :=
+{-10, -9, 9}
+def G106Audit.exampleLight : Finset ℤ :=
+{-4, -1, 2, 5}
+G106Audit.unequal_sums {S T : Finset ℤ} {f g : ℤ → ℝ} {v z : ℝ} (pv : 0 < v) (vz : v < z)
+  (degree : (minpoly ℚ (v / z)).natDegree = 3) (two : ∀ x ∈ S, f x = z ∨ f x = v) (heavy : ∃ x ∈ S, f x = z)
+  (light : ∃ x ∈ S, f x = v)
+  (test : (G106Audit.weightSet S f v).card ≤ 3 ∨ G106Audit.SymmetricLabels (G106Audit.weightSet S f v))
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) :
+  ∃ x ∈ S, ∃ y ∈ T, ∃ x' ∈ S, ∃ y' ∈ T, G106Audit.sumMass S T f g (x + y) < G106Audit.sumMass S T f g (x' + y')
+'G106Audit.unequal_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.necessary_conditions {a z : ℝ} {S T : Finset ℤ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (degree : (minpoly ℚ a).natDegree = 3) (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z)
+  (light : (G106Audit.weightSet S f (z * a)).Nonempty) (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) {c : ℝ}
+  (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c) :
+  a ^ 3 + a = 1 ∧
+    4 ≤ (G106Audit.weightSet S f (z * a)).card ∧ ¬G106Audit.SymmetricLabels (G106Audit.weightSet S f (z * a))
+'G106Audit.necessary_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.few_lights_dice {a z : ℝ} {S T : Finset ℤ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (degree : (minpoly ℚ a).natDegree = 3) (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z)
+  (light : (G106Audit.weightSet S f (z * a)).Nonempty) (few : (G106Audit.weightSet S f (z * a)).card ≤ 3)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) : ¬∃ c, ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c
+'G106Audit.few_lights_dice' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.symmetric_lights_dice {a z : ℝ} {S T : Finset ℤ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (degree : (minpoly ℚ a).natDegree = 3) (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z)
+  (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (sym : G106Audit.SymmetricLabels (G106Audit.weightSet S f (z * a))) (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) :
+  ¬∃ c, ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c
+'G106Audit.symmetric_lights_dice' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.cubic_ratio_of_dice {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (degree : (minpoly ℚ a).natDegree = 3) (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z)
+  (light : (G106Audit.weightSet S f (z * a)).Nonempty) (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y)
+  (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c) : a ^ 3 + a = 1
+'G106Audit.cubic_ratio_of_dice' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.from_integer_labels {H L : Finset ℤ} {z a : ℝ} {p : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (major : H.Nonempty) (minor : L.Nonempty) (sep : Disjoint H L) (nonneg : ∀ (x : ℤ), 0 ≤ p x) (positive : ∃ x, 0 < p x)
+  (finite : ∃ b e, ∀ (x : ℤ), p x ≠ 0 → b ≤ x ∧ x ≤ e) {c : ℝ} (hc : 0 < c)
+  (uni : ∀ (n : ℤ), G103.sumWeight H L z a p n = 0 ∨ G103.sumWeight H L z a p n = c) :
+  ∃ U V B,
+    G104.Input a U V B ∧
+      (Polynomial.support U).card = H.card ∧
+        (Polynomial.support V).card = L.card ∧ (G106Audit.SymmetricLabels L → G106Audit.SymmetricMask V)
+'G106Audit.from_integer_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.of_dice {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c) :
+  ∃ U V B,
+    G104.Input a U V B ∧
+      (Polynomial.support U).card = (G106Audit.weightSet S f z).card ∧
+        (Polynomial.support V).card = (G106Audit.weightSet S f (z * a)).card ∧
+          (G106Audit.SymmetricLabels (G106Audit.weightSet S f (z * a)) → G106Audit.SymmetricMask V)
+'G106Audit.of_dice' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.near_marker {U V : G103.Poly.ZP} {s t : ℕ} {a : ℝ} {B : G103.Poly.RP} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) (sv : G105.First s V)
+  (tv : G105.First t (Polynomial.reflect (Polynomial.natDegree U) V)) (st : s < t) :
+  2 * t ≤ 3 * s ∧
+    ∃ k,
+      0 < k ∧
+        2 * t + k ≤ 5 * s ∧
+          s + t + 2 * k < Polynomial.natDegree U ∧
+            Polynomial.coeff V (s + k) = Polynomial.coeff U k ∧
+              Polynomial.coeff V (s + k) + Polynomial.coeff V (Polynomial.natDegree U - (t + k)) = 1
+'G106Audit.near_marker' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.marker {U V : G103.Poly.ZP} {s t : ℕ} {a : ℝ} {B : G103.Poly.RP} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) (sv : G105.First s V)
+  (tv : G105.First t (Polynomial.reflect (Polynomial.natDegree U) V)) :
+  s ≠ t ∧
+    2 * max s t ≤ 3 * min s t ∧
+      ∃ k,
+        0 < k ∧
+          2 * max s t + k ≤ 5 * min s t ∧
+            2 * k + s < Polynomial.natDegree V ∧
+              Polynomial.coeff V (s + k) + Polynomial.coeff V (Polynomial.natDegree V - k) = 1
+'G106Audit.marker' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.wide_shape :
+  G106Audit.wideLight.card = 3 ∧
+    -1 ∈ G106Audit.wideHeavy ∧
+      1 ∉ G106Audit.wideHeavy ∧ ∀ i ≤ 22, ↑i - 25 ∈ G106Audit.wideHeavy ↔ 25 - ↑i ∈ G106Audit.wideHeavy
+'G106Audit.wide_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.wide_example {z a : ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z) (degree : (minpoly ℚ a).natDegree = 3)
+  (p : ℤ → ℝ) (nonneg : ∀ (x : ℤ), 0 ≤ p x) (positive : ∃ x, 0 < p x)
+  (finite : ∃ b e, ∀ (x : ℤ), p x ≠ 0 → b ≤ x ∧ x ≤ e) :
+  ¬∃ c,
+      0 < c ∧
+        ∀ (n : ℤ),
+          G103.sumWeight G106Audit.wideHeavy G106Audit.wideLight z a p n = 0 ∨
+            G103.sumWeight G106Audit.wideHeavy G106Audit.wideLight z a p n = c
+'G106Audit.wide_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.symmetric_example {z a : ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z) (degree : (minpoly ℚ a).natDegree = 3)
+  (p : ℤ → ℝ) (nonneg : ∀ (x : ℤ), 0 ≤ p x) (positive : ∃ x, 0 < p x)
+  (finite : ∃ b e, ∀ (x : ℤ), p x ≠ 0 → b ≤ x ∧ x ≤ e) :
+  ¬∃ c,
+      0 < c ∧
+        ∀ (n : ℤ),
+          G103.sumWeight G106Audit.exampleHeavy G106Audit.exampleLight z a p n = 0 ∨
+            G103.sumWeight G106Audit.exampleHeavy G106Audit.exampleLight z a p n = c
+'G106Audit.symmetric_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.occupancy {a : ℝ} {U V : G103.Poly.ZP} (pa : 0 < a) (la : a < 1) (hu : G103.Poly.Bits U)
+  (hv : G103.Poly.Bits V) (sep : G106Audit.Apart U V) (i : ℕ) :
+  ((G104.act a U V).coeff i = 0 ∨ (G104.act a U V).coeff i = 1 ∨ (G104.act a U V).coeff i = a) ∧
+    ((G104.act a U V).coeff i = 1 ↔ Polynomial.coeff U i = 1) ∧
+      ((G104.act a U V).coeff i = a ↔ Polynomial.coeff V i = 1)
+'G106Audit.occupancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.light_width {a : ℝ} {U V : G103.Poly.ZP} (pa : 0 < a) (la : a < 1) (hu : G103.Poly.Bits U)
+  (hv : G103.Poly.Bits V) (nv : V ≠ 0) (sep : G106Audit.Apart U V) : Polynomial.natDegree V ≤ (G104.act a U V).natDegree
+'G106Audit.light_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.reflected_count (D : ℕ) (U : G103.Poly.ZP) :
+  (Polynomial.reflect D U).support.card = (Polynomial.support U).card
+'G106Audit.reflected_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.normalise {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} (pa : 0 < a) (la : a < 1) (hu : G103.Poly.Bits U)
+  (hv : G103.Poly.Bits V) (nu : U ≠ 0) (nv : V ≠ 0) (sep : G106Audit.Apart U V) (pos : G104.NN B) (nb : B ≠ 0)
+  (prod : G104.Bin (G104.act a U V * B)) :
+  G104.Input a (Polynomial.reflect (G104.act a U V).natDegree U) (Polynomial.reflect (G104.act a U V).natDegree V)
+    (Polynomial.reverse B)
+'G106Audit.normalise' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.polynomial_ratio {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} (pa : 0 < a) (la : a < 1)
+  (hu : G103.Poly.Bits U) (hv : G103.Poly.Bits V) (nu : U ≠ 0) (nv : V ≠ 0) (sep : G106Audit.Apart U V)
+  (pos : G104.NN B) (nb : B ≠ 0) (prod : G104.Bin (G104.act a U V * B)) (degree : (minpoly ℚ a).natDegree = 3) :
+  a ^ 3 + a = 1
+'G106Audit.polynomial_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.transport_center {V : G103.Poly.ZP} {D : ℕ} (width : Polynomial.natDegree V ≤ D)
+  (sym : G106Audit.SymmetricMask V) : G106Audit.SymmetricMask (Polynomial.reflect D V)
+'G106Audit.transport_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.centred_shift {L : Finset ℤ} {l : ℤ} (lo : ∀ x ∈ L, l ≤ x) (sym : G106Audit.SymmetricLabels L) :
+  G106Audit.SymmetricMask (G103.Label.indic l L)
+'G106Audit.centred_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.mask_nonzero {l : ℤ} {S : Finset ℤ} (lo : ∀ x ∈ S, l ≤ x) (occupied : S.Nonempty) : G103.Label.indic l S ≠ 0
+'G106Audit.mask_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.apart_shifts {H L : Finset ℤ} {l : ℤ} (hu : ∀ x ∈ H, l ≤ x) (hv : ∀ x ∈ L, l ≤ x) (sep : Disjoint H L) :
+  G106Audit.Apart (G103.Label.indic l H) (G103.Label.indic l L)
+'G106Audit.apart_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.ratio_of_uniform {H L : Finset ℤ} {z a : ℝ} {p : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (major : H.Nonempty) (minor : L.Nonempty) (sep : Disjoint H L) (nonneg : ∀ (x : ℤ), 0 ≤ p x) (positive : ∃ x, 0 < p x)
+  (finite : ∃ b e, ∀ (x : ℤ), p x ≠ 0 → b ≤ x ∧ x ≤ e) (degree : (minpoly ℚ a).natDegree = 3) {c : ℝ} (hc : 0 < c)
+  (uni : ∀ (n : ℤ), G103.sumWeight H L z a p n = 0 ∨ G103.sumWeight H L z a p n = c) : a ^ 3 + a = 1
+'G106Audit.ratio_of_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.mass_by_weight {S : Finset ℤ} {z a : ℝ} {f : ℤ → ℝ} (diff : z ≠ z * a) (two : ∀ x ∈ S, f x = z ∨ f x = z * a)
+  (T : Finset ℤ) (g : ℤ → ℝ) (n : ℤ) :
+  G106Audit.sumMass S T f g n =
+    G103.sumWeight (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a)) z a (G106Audit.zeroOutside T g) n
+'G106Audit.mass_by_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.outside_zero {S T : Finset ℤ} (n : ℤ) (f g : ℤ → ℝ) (absent : ¬∃ x ∈ S, ∃ y ∈ T, x + y = n) :
+  G106Audit.sumMass S T f g n = 0
+'G106Audit.outside_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.at_pair_pos {S T : Finset ℤ} {f g : ℤ → ℝ} (pf : ∀ x ∈ S, 0 < f x) (pg : ∀ y ∈ T, 0 < g y) {x y : ℤ}
+  (hx : x ∈ S) (hy : y ∈ T) : 0 < G106Audit.sumMass S T f g (x + y)
+'G106Audit.at_pair_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.low_of_product {P A : G103.Poly.ZP} {i j : ℕ} (l : G104.Low (i + j) (P * A)) (h : G104.Low j A)
+  (u : Polynomial.coeff A j = 1) : G104.Low i P
+'G106Audit.low_of_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.original_marker {V W : G103.Poly.ZP} {s t k D : ℕ} (hD : Polynomial.natDegree V ≤ D)
+  (wD : Polynomial.natDegree W ≤ D) (hv : G103.Poly.Bits V) (hw : G103.Poly.Bits W)
+  (corr : W * Polynomial.reflect D W = V * Polynomial.reflect D V) (sv : G105.First s V) (tw : G105.First t W)
+  (tv : G105.First t (Polynomial.reflect D V)) (st : s < t)
+  (before : ∀ j < k, Polynomial.coeff V (s + j) = Polynomial.coeff W (t + j))
+  (change : Polynomial.coeff V (s + k) ≠ Polynomial.coeff W (t + k)) :
+  s + t + 2 * k < D ∧
+    (Polynomial.reflect D V).coeff (t + k) = Polynomial.coeff W (t + k) ∧
+      Polynomial.coeff V (s + k) + (Polynomial.reflect D V).coeff (t + k) = 1
+'G106Audit.original_marker' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.spacing {U V R W : G103.Poly.ZP} {s t : ℕ} (d : G105.Bridge U V R W) (hs : G105.First s V)
+  (ht : G105.First t W) (st : s < t) : 2 * t ≤ 3 * s
+'G106Audit.spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.get_readings {U V : G103.Poly.ZP} {t : ℕ} {a : ℝ} {B : G103.Poly.RP} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) (tv : G105.First t (Polynomial.reflect (Polynomial.natDegree U) V)) :
+  ∃ R W, Nonempty (G105.Bridge U V R W) ∧ G105.First t W
+'G106Audit.get_readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.reflected_slot {V : G103.Poly.ZP} (hv : G103.Poly.Bits V) (nv : V ≠ 0) (sym : G106Audit.SymmetricMask V)
+  {s : ℕ} (first : G105.First s V) {k : ℕ} (win : 2 * k + s < Polynomial.natDegree V) :
+  Polynomial.coeff V (s + k) = Polynomial.coeff V (Polynomial.natDegree V - k)
+'G106Audit.reflected_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.asymmetric_light_mask {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} (model : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) : ¬G106Audit.SymmetricMask V
+'G106Audit.asymmetric_light_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.symmetric_lights_impossible {a z : ℝ} {H L : Finset ℤ} {p : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (degree : (minpoly ℚ a).natDegree = 3) (major : H.Nonempty) (minor : L.Nonempty) (sep : Disjoint H L)
+  (sym : G106Audit.SymmetricLabels L) (nonneg : ∀ (x : ℤ), 0 ≤ p x) (positive : ∃ x, 0 < p x)
+  (finite : ∃ b e, ∀ (x : ℤ), p x ≠ 0 → b ≤ x ∧ x ≤ e) :
+  ¬∃ c, 0 < c ∧ ∀ (n : ℤ), G103.sumWeight H L z a p n = 0 ∨ G103.sumWeight H L z a p n = c
+'G106Audit.symmetric_lights_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.few_lights_polynomial {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} (pa : 0 < a) (la : a < 1)
+  (degree : (minpoly ℚ a).natDegree = 3) (hu : G103.Poly.Bits U) (hv : G103.Poly.Bits V) (nu : U ≠ 0) (nv : V ≠ 0)
+  (sep : G106Audit.Apart U V) (few : (Polynomial.support V).card ≤ 3) (pos : G104.NN B) (nb : B ≠ 0) :
+  ¬G104.Bin (G104.act a U V * B)
+'G106Audit.few_lights_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.few_lights_labels {a z : ℝ} {H L : Finset ℤ} {p : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (degree : (minpoly ℚ a).natDegree = 3) (major : H.Nonempty) (minor : L.Nonempty) (sep : Disjoint H L)
+  (few : L.card ≤ 3) (nonneg : ∀ (x : ℤ), 0 ≤ p x) (positive : ∃ x, 0 < p x)
+  (finite : ∃ b e, ∀ (x : ℤ), p x ≠ 0 → b ≤ x ∧ x ≤ e) :
+  ¬∃ c, 0 < c ∧ ∀ (n : ℤ), G103.sumWeight H L z a p n = 0 ∨ G103.sumWeight H L z a p n = c
+'G106Audit.few_lights_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.Apart (U V : G103.Poly.ZP) : Prop
+'G106Audit.Apart' depends on axioms: [propext, Quot.sound]
+G106Audit.SymmetricLabels (L : Finset ℤ) : Prop
+'G106Audit.SymmetricLabels' depends on axioms: [propext, Quot.sound]
+G106Audit.SymmetricMask (V : G103.Poly.ZP) : Prop
+'G106Audit.SymmetricMask' depends on axioms: [propext, Quot.sound]
+G106Audit.weightSet (S : Finset ℤ) (f : ℤ → ℝ) (w : ℝ) : Finset ℤ
+'G106Audit.weightSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.sumMass (S T : Finset ℤ) (f g : ℤ → ℝ) (n : ℤ) : ℝ
+'G106Audit.sumMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.zeroOutside (T : Finset ℤ) (g : ℤ → ℝ) (x : ℤ) : ℝ
+'G106Audit.zeroOutside' depends on axioms: [propext, Classical.choice, Quot.sound]
+G106Audit.wideHeavy : Finset ℤ
+'G106Audit.wideHeavy' depends on axioms: [propext, Quot.sound]
+G106Audit.wideLight : Finset ℤ
+'G106Audit.wideLight' depends on axioms: [propext, Quot.sound]
+G106Audit.exampleHeavy : Finset ℤ
+'G106Audit.exampleHeavy' depends on axioms: [propext, Quot.sound]
+G106Audit.exampleLight : Finset ℤ
+'G106Audit.exampleLight' depends on axioms: [propext, Quot.sound]

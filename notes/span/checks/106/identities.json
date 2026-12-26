@@ -1,0 +1,20 @@
+{
+ "kind": "finite exact coefficient regression, no Lean invocation",
+ "seed": 20261226,
+ "results": {
+  "coefficient_equalities": 1225104,
+  "endpoint_J_eq_5p": 48,
+  "exact_shift_contacts": 471,
+  "long_side_5p_tests": 459,
+  "mutation_missed_T_detected": 7060,
+  "mutation_missed_U_diff_detected": 5047,
+  "mutation_missed_cubic_detected": 406,
+  "negative_b_gt_d": 750,
+  "negative_b_lt_d": 300,
+  "negative_same": 70,
+  "negative_shape_parameters": 1120,
+  "pre_cubic_and_contact_equations": 56000,
+  "second_row_J_plus_p": 406,
+  "three_column_inputs": 11046
+ }
+}

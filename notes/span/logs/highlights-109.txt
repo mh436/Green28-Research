@@ -1,0 +1,221 @@
+def G108.Bounds : ℕ → ℕ → ℕ → ℕ → Prop :=
+fun (D S p q : ℕ) => 0 < p ∧ p < q ∧ 2 * q ≤ 3 * p ∧ D = p + q + S ∧ 4 * q + 5 ≤ D ∧ D + 7 ≤ 2 * S
+def G108.Conclusion : Finset ℤ → Finset ℤ → Finset ℤ → Prop :=
+fun (S H L : Finset ℤ) =>
+  ∀ (l r i j : ℤ),
+    G108.Endpoints S l r →
+      G108.Endpoints L i j →
+        l ∈ H ∧
+          r ∈ H ∧
+            G108.Bounds (G103.Label.off l r) (G103.Label.off i j) (min (G103.Label.off l i) (G103.Label.off j r))
+              (max (G103.Label.off l i) (G103.Label.off j r))
+def G103.Algebra.Zones109.Counts : ℕ → ℕ → Prop :=
+fun (m k : ℕ) => 7 * k ≤ 30 * m ∧ 10 * m ≤ 11 * k ∨ 35 * k ≤ 27 * m
+def G109Audit.Remaining : ℕ → ℕ → Prop :=
+fun (m k : ℕ) => 30 * m < 7 * k ∨ 11 * k < 10 * m ∧ 27 * m < 35 * k
+def G109Audit.Residual : Finset ℤ → Finset ℤ → Finset ℤ → Prop :=
+fun (S H L : Finset ℤ) =>
+  G109Audit.Remaining H.card L.card ∧
+    G109.Centred H L ∧
+      ∃ (l : ℤ) (r : ℤ) (i : ℤ) (j : ℤ), G108.Endpoints S l r ∧ G108.Endpoints L i j ∧ G109.Allowed H L l r i j
+def G109Audit.Shape : Finset ℤ → Finset ℤ → ℤ → ℤ → Prop :=
+fun (H L : Finset ℤ) (l r : ℤ) =>
+  H.card = 5 ∧ (∀ x ∈ H, l + r - x ∈ H) ∧ (∃ x ∈ H, 2 * x = l + r) ∧ ∀ y ∈ L, l + r - y ∉ L
+def G109Audit.ShapeFive : Finset ℤ → Finset ℤ → ℤ → ℤ → Prop :=
+fun (H L : Finset ℤ) (l r : ℤ) =>
+  H.card = 6 ∧ (∀ x ∈ H, l + r - x ∈ H) ∧ (∀ x ∈ H, 2 * x ≠ l + r) ∧ ∀ y ∈ L, l + r - y ∉ L
+def G109Audit.Advance : G103.Poly.ZP → G103.Poly.ZP → G103.Poly.ZP → ℕ → Prop :=
+fun (U V W : G103.Poly.ZP) (s : ℕ) =>
+  (∀ (i : ℕ),
+      Polynomial.coeff V i = 1 →
+        Polynomial.coeff W (i + s) = 1 →
+          2 * s ≤ i ∧ i + 3 * s ≤ Polynomial.natDegree U ∧ 5 * s ≤ Polynomial.natDegree U) ∧
+    (∀ (i : ℕ), Polynomial.coeff U i = 1 ∨ Polynomial.coeff V i = 1 → Polynomial.coeff U (i + s) = 0) ∧
+      ∀ (i : ℕ), Polynomial.coeff U i = 1 → Polynomial.coeff W (i + s) = 0
+def G109Audit.Frontier : G103.Poly.ZP → G103.Poly.ZP → G103.Poly.ZP → ℕ → ℕ → Prop :=
+fun (U V W : G103.Poly.ZP) (s t : ℕ) =>
+  s < t ∧
+    ∃ (d : ℕ),
+      0 < d ∧
+        2 * t + d ≤ 5 * s ∧
+          Polynomial.coeff U (2 * t + d) = 0 ∧
+            Polynomial.coeff V (s + d) ≠ Polynomial.coeff W (t + d) ∧
+              (∀ j < d + 2 * (t - s), Polynomial.coeff V (s + j) = Polynomial.coeff U j) ∧
+                ∀ j < d, Polynomial.coeff W (t + j) = Polynomial.coeff U j
+def G109Audit.Model : ℝ → ℕ → ℕ → Prop :=
+fun (a : ℝ) (m k : ℕ) => ∃ (A : G103.Algebra.ArrayProof a m k ℕ), ∀ i ∈ A.T, 2 * (A.D i).w a ≤ 3 * (1 + a ^ 2)
+
+G108.dice_span {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3)
+  (slope : 4 * (G106Audit.weightSet S f (z * a)).card ≤ 3 * (G106Audit.weightSet S f z).card) :
+  G108.Conclusion S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a))
+'G108.dice_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G108.alternative {U V : G103.Poly.ZP} {a : ℝ} {B : G103.Poly.RP} {s t : ℕ} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) (hs : G105.First s V)
+  (ht : G105.First t (Polynomial.reflect (Polynomial.natDegree U) V)) :
+  G108.Wide (Polynomial.natDegree U) (Polynomial.natDegree V - s) (min s t) (max s t) (Polynomial.natDegree (gcd U V)) ∨
+    Nonempty (G103.Algebra.ArrayProof a (Polynomial.support U).card (Polynomial.support V).card ℕ)
+'G108.alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G109.dice_span {a : ℝ} {S T : Finset ℤ} {z c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3)
+  (ok :
+    ∀ (l r i j : ℤ),
+      G108.Endpoints S l r →
+        G108.Endpoints (G106Audit.weightSet S f (z * a)) i j →
+          G109.Size (G106Audit.weightSet S f z).card (G106Audit.weightSet S f (z * a)).card (G103.Label.off l r)
+            (min (G103.Label.off l i) (G103.Label.off j r)) (max (G103.Label.off l i) (G103.Label.off j r))) :
+  G108.Conclusion S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a))
+'G109.dice_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G109.dice_arithmetic {a : ℝ} {S T : Finset ℤ} {z c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3)
+  (test : ¬G109.Centred (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a))) :
+  G108.Conclusion S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a))
+'G109.dice_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G109.dice_test {a : ℝ} {S T : Finset ℤ} {z c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3)
+  (ok :
+    ∀ (l r i j : ℤ),
+      G108.Endpoints S l r →
+        G108.Endpoints (G106Audit.weightSet S f (z * a)) i j →
+          ¬G109.Allowed (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a)) l r i j) :
+  G108.Conclusion S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a))
+'G109.dice_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G109.residual {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} {s t : ℕ} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) (hs : G105.First s V)
+  (ht : G105.First t (Polynomial.reflect (Polynomial.natDegree U) V))
+  (bad : ¬G108.Bounds (Polynomial.natDegree U) (Polynomial.natDegree V - s) (min s t) (max s t)) :
+  G109.Packed U V (min s t) ∧
+    ¬G109.Size (Polynomial.support U).card (Polynomial.support V).card (Polynomial.natDegree U) (min s t) (max s t) ∧
+      ↑(Polynomial.support U).card ∣ 2 * ↑(Polynomial.support V).card * G109.moment U ∧
+        ∃ W,
+          G109.Compatible U V W s t ∧
+            (G109.Band (Polynomial.support U).card (Polynomial.support V).card →
+              ∃ i, 3 * (1 + a ^ 2) < 2 * (G103.Poly.liftR W * B).coeff i)
+'G109.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G109Audit.interval_bounds {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3)
+  (test : G103.Algebra.Zones109.Counts (G106Audit.weightSet S f z).card (G106Audit.weightSet S f (z * a)).card) :
+  G108.Conclusion S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a))
+'G109Audit.interval_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G109Audit.wide_bound {s t : ℕ} {U V : G103.Poly.ZP} {a : ℝ} {B : G103.Poly.RP} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) (hs : G105.First s V)
+  (ht : G105.First t (Polynomial.reflect (Polynomial.natDegree U) V))
+  (test : G103.Algebra.Zones109.Counts (Polynomial.support U).card (Polynomial.support V).card) :
+  G108.Wide (Polynomial.natDegree U) (Polynomial.natDegree V - s) (min s t) (max s t) (Polynomial.natDegree (gcd U V))
+'G109Audit.wide_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G109Audit.dichotomy {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) :
+  G108.Conclusion S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a)) ∨
+    G109Audit.Residual S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a))
+'G109Audit.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G109Audit.lattice_bounds {d : ℤ} {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3)
+  (test : G103.Algebra.Zones109.Counts (G106Audit.weightSet S f z).card (G106Audit.weightSet S f (z * a)).card) (b : ℤ)
+  (hd : 0 < d) (grid : ∀ x ∈ S, d ∣ x - b) (l r i j : ℤ) :
+  G108.Endpoints S l r →
+    G108.Endpoints (G106Audit.weightSet S f (z * a)) i j →
+      4 * max (i - l) (r - j) + 5 * d ≤ r - l ∧ r - l + 7 * d ≤ 2 * (j - i)
+'G109Audit.lattice_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G109Audit.small_dice {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (size : S.card ≤ 8 ∨ S.card = 10) :
+  G108.Conclusion S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a))
+'G109Audit.small_dice' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G109Audit.up_to_ten {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (size : S.card ≤ 10) :
+  G108.Conclusion S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a)) ∨
+    S.card = 9 ∧
+      (G106Audit.weightSet S f (z * a)).card = 4 ∧
+        G109Audit.Residual S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a)) ∧
+          ∃ (l : ℤ) (r : ℤ),
+            G108.Endpoints S l r ∧ G109Audit.Shape (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a)) l r
+'G109Audit.up_to_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G109Audit.dice_four {a : ℝ} {S T : Finset ℤ} {z c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (four : (G106Audit.weightSet S f (z * a)).card = 4) :
+  G108.Conclusion S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a)) ∨
+    G109Audit.Residual S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a)) ∧
+      ∃ (l : ℤ) (r : ℤ),
+        G108.Endpoints S l r ∧ G109Audit.Shape (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a)) l r
+'G109Audit.dice_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G109Audit.dice_five {a : ℝ} {S T : Finset ℤ} {z c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (five : (G106Audit.weightSet S f (z * a)).card = 5) :
+  G108.Conclusion S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a)) ∨
+    G109Audit.Residual S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a)) ∧
+      ∃ (l : ℤ) (r : ℤ),
+        G108.Endpoints S l r ∧ G109Audit.ShapeFive (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a)) l r
+'G109Audit.dice_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G109Audit.five_align {D s t i j l u v h : ℕ} (a : s < i) (b : i < j) (c : j < l) (d : l < D - t) (a' : t < u)
+  (b' : u < v) (c' : v < h) (d' : h < D - s)
+  (eq :
+    (Polynomial.X ^ t + Polynomial.X ^ u + Polynomial.X ^ v + Polynomial.X ^ h + Polynomial.X ^ (D - s)) *
+        Polynomial.reflect D
+          (Polynomial.X ^ t + Polynomial.X ^ u + Polynomial.X ^ v + Polynomial.X ^ h + Polynomial.X ^ (D - s)) =
+      (Polynomial.X ^ s + Polynomial.X ^ i + Polynomial.X ^ j + Polynomial.X ^ l + Polynomial.X ^ (D - t)) *
+        Polynomial.reflect D
+          (Polynomial.X ^ s + Polynomial.X ^ i + Polynomial.X ^ j + Polynomial.X ^ l + Polynomial.X ^ (D - t))) :
+  i + t = u + s ∧ j + t = v + s ∧ l + t = h + s ∨ u = D - l ∧ v = D - j ∧ h = D - i
+'G109Audit.five_align' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G109Audit.shift {U V W : G103.Poly.ZP} {s i e r : ℕ} (d : G105.Bridge U V U W) (hs : G105.First s V)
+  (v : Polynomial.coeff V e = 1) (w : Polynomial.coeff W i = 1) (b : 0 < Polynomial.coeff d.f.B r) (sum : e + r = i) :
+  3 * s ≤ i ∧ e + 3 * s ≤ Polynomial.natDegree U ∧ 6 * s ≤ Polynomial.natDegree U + r
+'G109Audit.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G109Audit.candidates {s t : ℕ} {U V : G103.Poly.ZP} {a : ℝ} {B : G103.Poly.RP} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) (hs : G105.First s V)
+  (ht : G105.First t (Polynomial.reflect (Polynomial.natDegree U) V))
+  (bad : ¬G108.Bounds (Polynomial.natDegree U) (Polynomial.natDegree V - s) (min s t) (max s t)) :
+  G109Audit.Remaining (Polynomial.support U).card (Polynomial.support V).card ∧
+    G109.Packed U V (min s t) ∧
+      ↑(Polynomial.support U).card ∣ 2 * ↑(Polynomial.support V).card * G109.moment U ∧
+        ∃ (W : G103.Poly.ZP),
+          G109.Compatible U V W s t ∧
+            Nonempty (G105.Bridge U V U W) ∧
+              G109Audit.Advance U V W s ∧
+                G109Audit.Advance U W V t ∧ (G109Audit.Frontier U V W s t ∨ G109Audit.Frontier U W V t s)
+'G109Audit.candidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G109Audit.barrier :
+  ∃ (a : ℝ),
+    0 < a ∧
+      a < 1 ∧
+        a ^ 3 + a = 1 ∧
+          ∀ (t : ℕ),
+            0 < t →
+              G109Audit.Model a (5 * t) (4 * t) ∧ G109Audit.Model a (7 * t) (6 * t) ∧ G109Audit.Model a (2 * t) (12 * t)
+'G109Audit.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,83 @@
+{
+ "kind": "integer support checks only, no candidate factorization or Lean run",
+ "span_limit": 14,
+ "values": {
+  "sets": 16383,
+  "different_pairs": 8145,
+  "mask_size_3": 42,
+  "mask_size_4": 161,
+  "mask_size_5": 490,
+  "mask_size_6": 978,
+  "mask_size_7": 1504,
+  "mask_size_8": 1697,
+  "mask_size_9": 1576,
+  "mask_size_10": 984,
+  "not_reflections": 144,
+  "mask_size_11": 490,
+  "mask_size_12": 175,
+  "mask_size_13": 42,
+  "mask_size_14": 6
+ },
+ "first_nonreflecting_pair": [
+  [
+   0,
+   1,
+   2,
+   6,
+   8,
+   11
+  ],
+  [
+   0,
+   1,
+   6,
+   7,
+   9,
+   11
+  ]
+ ],
+ "boundaries": [
+  {
+   "heavy": [
+    -25,
+    -23,
+    -21,
+    -1,
+    21,
+    23,
+    25
+   ],
+   "light": [
+    -16,
+    -14,
+    15
+   ],
+   "width": 50,
+   "left_gap": 9,
+   "right_gap": 10,
+   "heavy_symmetric": false,
+   "light_symmetric": false,
+   "cut": 22,
+   "first_heavy_difference": 24,
+   "negative_case": "b=d"
+  },
+  {
+   "heavy": [
+    -10,
+    -9,
+    9
+   ],
+   "light": [
+    -4,
+    -1,
+    2,
+    5
+   ],
+   "width": 19,
+   "left_gap": 6,
+   "right_gap": 4,
+   "heavy_symmetric": false,
+   "light_symmetric": true
+  }
+ ]
+}

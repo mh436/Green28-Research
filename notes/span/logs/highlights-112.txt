@@ -1,0 +1,149 @@
+def G106Audit.weightSet : Finset ℤ → (ℤ → ℝ) → ℝ → Finset ℤ :=
+fun S f w => Finset.filter (fun x => f x = w) S
+def G106Audit.sumMass : Finset ℤ → Finset ℤ → (ℤ → ℝ) → (ℤ → ℝ) → ℤ → ℝ :=
+fun S T f g n => ∑ x ∈ S, ∑ y ∈ T, if x + y = n then f x * g y else 0
+def G103.Label.off : ℤ → ℤ → ℕ :=
+fun l x => (x - l).toNat
+
+def G108.Endpoints : Finset ℤ → ℤ → ℤ → Prop :=
+fun S l r => l ∈ S ∧ r ∈ S ∧ ∀ x ∈ S, l ≤ x ∧ x ≤ r
+def G108.Bounds : ℕ → ℕ → ℕ → ℕ → Prop :=
+fun D S p q => 0 < p ∧ p < q ∧ 2 * q ≤ 3 * p ∧ D = p + q + S ∧ 4 * q + 5 ≤ D ∧ D + 7 ≤ 2 * S
+def G108.Conclusion : Finset ℤ → Finset ℤ → Finset ℤ → Prop :=
+fun S H L =>
+  ∀ (l r i j : ℤ),
+    Endpoints S l r →
+      Endpoints L i j → l ∈ H ∧ r ∈ H ∧ Bounds (off l r) (off i j) (min (off l i) (off j r)) (max (off l i) (off j r))
+
+G112Audit.span_ten {S T : Finset ℤ} {z c a : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (size : S.card ≤ 10) : Conclusion S (weightSet S f z) (weightSet S f (z * a))
+'G112Audit.span_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G112Audit.span_four_light {S T : Finset ℤ} {z c a : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (four : (weightSet S f (z * a)).card = 4) :
+  Conclusion S (weightSet S f z) (weightSet S f (z * a))
+'G112Audit.span_four_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G112Audit.lattice_span {d : ℤ} {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (test : S.card ≤ 10 ∨ (weightSet S f (z * a)).card = 4) (b : ℤ) (hd : 0 < d)
+  (grid : ∀ x ∈ S, d ∣ x - b) (l r i j : ℤ) :
+  Endpoints S l r →
+    Endpoints (weightSet S f (z * a)) i j → 4 * max (i - l) (r - j) + 5 * d ≤ r - l ∧ r - l + 7 * d ≤ 2 * (j - i)
+'G112Audit.lattice_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G112Audit.lattice_floor {d : ℤ} {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (test : S.card ≤ 10 ∨ (weightSet S f (z * a)).card = 4) (b : ℤ) (hd : 0 < d)
+  (grid : ∀ x ∈ S, d ∣ x - b) (l r i j : ℤ) :
+  Endpoints S l r →
+    Endpoints (weightSet S f (z * a)) i j →
+      17 * d ≤ r - l ∧ 12 * d ≤ j - i ∧ r - l + 5 * d + 2 * |i - l - (r - j)| ≤ 2 * (j - i)
+'G112Audit.lattice_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G112Audit.endpoints64 {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (test : S.card ≤ 10 ∨ (weightSet S f (z * a)).card = 4)
+  (ends : Endpoints S 0 64) (small : Endpoints (weightSet S f (z * a)) 12 49) : False
+'G112Audit.endpoints64' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G112Audit.eleven_boundary {S T : Finset ℤ} {z c a : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (size : S.card ≤ 11) :
+  Conclusion S (weightSet S f z) (weightSet S f (z * a)) ∨
+    S.card = 11 ∧
+      ((weightSet S f z).card = 2 ∧ (weightSet S f (z * a)).card = 9 ∨
+        (weightSet S f z).card = 6 ∧ (weightSet S f (z * a)).card = 5)
+'G112Audit.eleven_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G112.dice_ten {S T : Finset ℤ} {z c a : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (size : S.card ≤ 10) :
+  G108.Conclusion S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a)) ∨
+    S.card = 9 ∧
+      (G106Audit.weightSet S f (z * a)).card = 4 ∧
+        (G106Audit.weightSet S f z).card = 5 ∧
+          G112.Unresolved S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a))
+'G112.dice_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G112Audit.no_exception {R H E : Finset ℤ} (e : G112.Unresolved R H E) : False
+'G112Audit.no_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G112Audit.profile_span {U V W : ZP} {p q : ℕ} (profile : G112.Profile U V W p q) : 4 * max p q + 5 ≤ natDegree U
+'G112Audit.profile_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G112Audit.no_chart {U V W : ZP} {p q n d i j S m c : ℕ} (b : Bridge U V U W) (h : Data U V W p q n d i j S)
+  (hc : Heavy U c m) (short : natDegree U < 4 * q + 5) (chart : G112.Chart b p q n d i j S c) : False
+'G112Audit.no_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G112Audit.late_reduction {U V W : ZP} {p q n d i j k S y : ℕ} (b : Bridge U V U W) (h : Data U V W p q n d i j S)
+  (heavy : Heavy U k y) (align : n = 2 * p + i) (alpha : (err p U V).coeff n = 1) (kp : p < k) : False
+'G112Audit.late_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G112Audit.no_first {U V W : ZP} {p q n r d i j S l m c : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.PairI b p q n d i j S c m l r) : False
+'G112Audit.no_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G112Audit.no_second {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.PairJ b p q n d c j S m l) : False
+'G112Audit.no_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G112Audit.zero_delay {U V W : ZP} {p q n : ℕ} (b : Bridge U V U W) (c : Cut p q U V U W n)
+  (beta : (err q U W).coeff n = 1) (a : (err p U V).coeff n = 0) :
+  3 * p ≤ n ∧ n < 5 * p ∧ coeff b.f.K n = -1 ∧ G105.read n (3 * p) b.f.K = 1
+'G112Audit.zero_delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G112Audit.inside_long {U V W : ZP} {p q n d i j k S y : ℕ} (b : Bridge U V U W) (h : Data U V W p q n d i j S)
+  (alpha : (err p U V).coeff n = 0) (small : natDegree U < 4 * q + 5) (heavy : Heavy U k y) : k < q
+'G112Audit.inside_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G112Audit.d_order {U V W : ZP} {p q n r d j S l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.MatchD b p q n d c j S m l r x) : c ≤ p + x
+'G112Audit.d_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G112Audit.h_end {U V W : ZP} {p q n r d j S l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.MatchD b p q n d c j S m l r x) : 2 * c ≤ q + d
+'G112Audit.h_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G112Audit.m_short {U V W : ZP} {p q n r d j S l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.MatchD b p q n d c j S m l r x) : q < j
+'G112Audit.m_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G112Audit.no_equal {U V W : ZP} {p q n d j S m c : ℕ} (b : Bridge U V U W) (h : Data U V W p q n d c j S)
+  (hc : Heavy U c m) (alpha : (err p U V).coeff n = 0) (small : natDegree U < 4 * q + 5) : False
+'G112Audit.no_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G112Audit.s_near {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (early : m < p + q) :
+  3 ≤ coeff (U ^ 2 * (b.f.H - b.f.K)) (p + 2 * m)
+'G112Audit.s_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G112Audit.s_far {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (big : p + q ≤ m) :
+  3 ≤ coeff (U ^ 2 * (b.f.H - b.f.K)) (p + 2 * m)
+'G112Audit.s_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G112Audit.v_long {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (big : p + q ≤ m) : 0 < x ∧ c + y < q
+'G112Audit.v_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G112Audit.reflect_inputs {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) : G112Audit.ReflectNeed b p q n d i j S c m l r x y z
+'G112Audit.reflect_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G112Audit.t_end {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) (a : G112Audit.ReflectNeed b p q n d i j S c m l r x y z) : False
+'G112Audit.t_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G112Audit.no_strict {U V W : ZP} {p q n r d i j S y z l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Strict b p q n d i j S c m l r x y z) : False
+'G112Audit.no_strict' depends on axioms: [propext, Classical.choice, Quot.sound]

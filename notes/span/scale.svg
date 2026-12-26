@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="952" height="224" viewBox="0 0 952 224" role="img" aria-labelledby="title desc">
+  <title id="title">A nine-label test for the span inequalities</title>
+  <desc id="desc">Heavy labels 0, 8, 32, 56 and 64 are circles. Light labels 12, 20, 43 and 49 are diamonds. The outer gaps are 12 and 15 and the light span is 37.</desc>
+  <rect width="952" height="224" rx="12" fill="#f4f8f7"/>
+  <g fill="#153747" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle">
+    <text x="60" y="34" text-anchor="start" font-size="16" font-weight="bold">D = 64</text>
+    <circle cx="653" cy="28" r="7" fill="#153747"/>
+    <text x="669" y="34" text-anchor="start" font-size="16">Heavy</text>
+    <path fill="#007463" d="M798 19l9 9-9 9-9-9z"/>
+    <text x="816" y="34" text-anchor="start" font-size="16" fill="#007463">Light</text>
+    <text x="138" y="70" font-family="Georgia, serif" font-style="italic" font-size="21" fill="#38596b">p = 12</text>
+    <path d="M60 77v12m0-6H216m0-6v12" stroke="#506c78" fill="none" stroke-width="1.6"/>
+    <text x="456.5" y="70" font-family="Georgia, serif" font-style="italic" font-size="21" fill="#007463">S = 37</text>
+    <path d="M216 77v12m0-6H697m0-6v12" stroke="#007463" fill="none" stroke-width="1.6"/>
+    <text x="794.5" y="70" font-family="Georgia, serif" font-style="italic" font-size="21" fill="#38596b">q = 15</text>
+    <path d="M697 77v12m0-6H892m0-6v12" stroke="#506c78" fill="none" stroke-width="1.6"/>
+    <path d="M60 119H892" stroke="#8ba2a8" stroke-width="2"/>
+    <circle cx="60" cy="119" r="8" fill="#153747"/>
+    <text x="60" y="155" fill="#153747">0</text>
+    <circle cx="164" cy="119" r="8" fill="#153747"/>
+    <text x="164" y="155" fill="#153747">8</text>
+    <path d="M216 109l10 10-10 10-10-10z" fill="#007463"/>
+    <text x="216" y="155" fill="#007463">12</text>
+    <path d="M320 109l10 10-10 10-10-10z" fill="#007463"/>
+    <text x="320" y="155" fill="#007463">20</text>
+    <circle cx="476" cy="119" r="8" fill="#153747"/>
+    <text x="476" y="155" fill="#153747">32</text>
+    <path d="M619 109l10 10-10 10-10-10z" fill="#007463"/>
+    <text x="619" y="155" fill="#007463">43</text>
+    <path d="M697 109l10 10-10 10-10-10z" fill="#007463"/>
+    <text x="697" y="155" fill="#007463">49</text>
+    <circle cx="788" cy="119" r="8" fill="#153747"/>
+    <text x="788" y="155" fill="#153747">56</text>
+    <circle cx="892" cy="119" r="8" fill="#153747"/>
+    <text x="892" y="155" fill="#153747">64</text>
+    <path d="M60 174H892" stroke="#ccd9d9"/>
+    <text x="254" y="204" fill="#a53e06" font-size="19" font-weight="bold">D = 64 &lt; 4q + 5 = 65</text>
+    <text x="684" y="204" fill="#007463" font-size="19" font-weight="bold">2S = 74 ≥ D + 7 = 71</text>
+  </g>
+</svg>

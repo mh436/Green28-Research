@@ -1,0 +1,1125 @@
+--- Lead112R.lean ---
+G112Audit.mul_nn_early {n k : ℕ} {P Q : ZP} (a : ∀ (i : ℕ), 0 ≤ coeff P i) (low : Low k P)
+  (b : ∀ (j : ℕ), k + j ≤ n → 0 ≤ coeff Q j) : 0 ≤ coeff (P * Q) n
+'G112Audit.mul_nn_early' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.lead_compare {U V W : ZP} {p q n : ℕ} (b : Bridge U V U W) (hs : First p V) (ht : First q W) (st : p < q)
+  (low : Low n (err p U V)) (five : n ≤ 5 * p) (gap : ∀ (j : ℕ), 0 < j → 2 * q + j ≤ n → coeff U j = 0) :
+  coeff b.f.K n ≤ coeff b.f.H n
+'G112Audit.lead_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.out_before {U V W : ZP} {p q n : ℕ} (b : Bridge U V U W) (hs : First p V) (ht : First q W) (st : p < q)
+  (low : Low n (err p U V)) (five : n ≤ 5 * p) (gap : ∀ (j : ℕ), 0 < j → 2 * q + j ≤ n → coeff U j = 0)
+  (stop : n = 5 * p ∨ (err p U V).coeff n ≠ 0) : (err p U V).coeff n = 1
+'G112Audit.out_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Limit112R.lean ---
+G112Audit.expense_any {U V W : ZP} {n s t : ℕ} (d : Bridge U V U W) (hs : First s V) (nt : 3 * t ≤ n)
+  (g : Low (n + 1) (err t U W)) : (err t U W * d.f.b.A).coeff (n + s) ≤ 1
+'G112Audit.expense_any' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.early_limit {U V W : ZP} {p q n d i j S : ℕ} (b : Bridge U V U W) (h : Data U V W p q n d i j S)
+  (alpha : (err p U V).coeff n = 0) (small : natDegree U < 4 * q + 5) (delay : Low (n + (q - p) + 1) (err p U V)) :
+  -4 ≤ coeff b.h.K (n + q)
+'G112Audit.early_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Lanes112R.lean ---
+G112Audit.window {U V W : ZP} {p q n d i j S : ℕ} (b : Bridge U V U W) (h : Data U V W p q n d i j S)
+  (alpha : (err p U V).coeff n = 0) (small : natDegree U < 4 * q + 5) (gap : Low (q + 1) (U - 1)) :
+  G112Audit.Window b p q n d i j S (n - 2 * p)
+'G112Audit.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.read_flag {U V W : ZP} {p n i : ℕ} (f : Side U V U W) (hs : First p V) (lo : n < p + i) :
+  G105.read n i f.b.A = 0 ∨ G105.read n i f.b.A = 1 ∧ G112Audit.flag f.b.A n i
+'G112Audit.read_flag' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.quiet {U : ZP} {q t : ℕ} (A : ZP) (l : Low (q + 1) (U - 1)) (uq : t ≤ q) : coeff (U * A) t = coeff A t
+'G112Audit.quiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.lightVal {U V : ZP} {p q t i j S : ℕ} (A : ZP) (f : Four V p i j S) (hv : Bits V) (l : Low (q + 1) (U - 1))
+  (it : 0 < i) (ij : i < j) (js : j < S) (tq : t ≤ q) (ts : t < S) :
+  (err p U V * A).coeff (2 * p + t) = G105.read t i A + G105.read t j A
+'G112Audit.lightVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- LaneCount112R.lean ---
+G112Audit.no_two {U V W : ZP} {p n i j : ℕ} (f : Side U V U W) (hs : First p V) (l1 : coeff V (p + i) = 1)
+  (l2 : coeff V (p + j) = 1) (nt : n < p) (ne : i ≠ j) (a : G112Audit.flag f.b.A n i) (z : G112Audit.flag f.b.A n j) :
+  False
+'G112Audit.no_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.lane_count {U V W : ZP} {p n i j : ℕ} (f : Side U V U W) (hs : First p V) (l1 : coeff V (p + i) = 1)
+  (l2 : coeff V (p + j) = 1) (pi : 0 < i) (ij : i < j) (nt : n < p) :
+  coeff f.b.A n + 2 * (G105.read n i f.b.A + G105.read n j f.b.A) ≤ 2 ∧
+    (2 ≤ coeff f.b.A n + 2 * (G105.read n i f.b.A + G105.read n j f.b.A) →
+      G112Audit.flag f.b.A n i ∨ G112Audit.flag f.b.A n j)
+'G112Audit.lane_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.lane_eq {U V W : ZP} {p q n t d e i j S : ℕ} (b : Bridge U V U W) (h : G112Audit.Window b p q n d i j S e)
+  (et : e ≤ t) (tq : t ≤ q) :
+  coeff b.h.F (2 * p + t) =
+    coeff b.h.K (2 * p + t) +
+      (coeff b.h.b.A (d + (t - e)) + 2 * (G105.read (d + (t - e)) d b.h.b.A + G105.read (d + (t - e)) (S - i) b.h.b.A))
+'G112Audit.lane_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- LanePush112R.lean ---
+G112Audit.lane_push {U V W : ZP} {p q n t d e i j S : ℕ} (b : Bridge U V U W) (h : G112Audit.Window b p q n d i j S e)
+  (et : e ≤ t) (tq : t ≤ q) (due : G112Audit.flag b.h.b.A t i ∨ G112Audit.flag b.h.b.A t j) :
+  t < q ∧
+    coeff b.h.K t = 0 ∧
+      coeff b.h.K (t - p) = 0 ∧ (G112Audit.flag b.h.b.A (t + (i - e)) i ∨ G112Audit.flag b.h.b.A (t + (i - e)) j)
+'G112Audit.lane_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Ledger112R.lean ---
+G112Audit.cube_ledger {U V W : ZP} {q t : ℕ} (f : Side U V U W) (ht : First q W) (gap : Low (q + 1) (U - 1))
+  (lm : t ≤ 5 * q + 1) : coeff (U * (f.H - f.K)) t = coeff (W ^ 2 * f.b.A) t + coeff (W ^ 3 * ((2 - U) * f.b.A)) t
+'G112Audit.cube_ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.wStart {U V W : ZP} {p q n d i j S : ℕ} (b : Bridge U V U W) (h : Data U V W p q n d i j S) :
+  Low (q + d) (W - X ^ q)
+'G112Audit.wStart' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.first_square {U V W : ZP} {p q n d e i j k S y : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.Window b p q n d i j S e) (heavy : Heavy U k y) : -1 ≤ coeff (W ^ 2 * b.f.b.A) (p + natDegree U)
+'G112Audit.first_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- LateBase112R.lean ---
+G112Audit.range_lag {U V W : ZP} {p n t : ℕ} (f : Side U V U W) (hs : First p V) (lo : Low n (err p U V))
+  (pn : 2 * p < n) (gap : Low (p + 1) (U - 1)) (l : t < 2 * p) :
+  -1 ≤ coeff (G112Audit.lag f) t ∧
+    coeff (G112Audit.lag f) t ≤ 1 ∧
+      (coeff (G112Audit.lag f) t = 1 → coeff f.B t = f.money t ∧ coeff f.F t = 1) ∧
+        (f.money t < 1 → coeff (G112Audit.lag f) t = coeff f.F t) ∧ (t ≤ p → 0 ≤ coeff (G112Audit.lag f) t)
+'G112Audit.range_lag' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.low_lag {U V W : ZP} {p : ℕ} (f : Side U V U W) (gap : Low (p + 1) (U - 1)) :
+  Low (p + 1) (G112Audit.lag f - f.b.A)
+'G112Audit.low_lag' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.unit_payment {U V W : ZP} {p n i j : ℕ} (f : Side U V U W) (hs : First p V) (lo : Low n (err p U V))
+  (pn : 2 * p < n) (gap : Low (p + 1) (U - 1)) (l : i + j < 2 * p) (v : coeff V i = 1) (w : coeff f.B j = 1) :
+  coeff (G112Audit.lag f) (i + j) = 1 ∧ coeff f.B (i + j) = 1 - f.a
+'G112Audit.unit_payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- LateCash112R.lean ---
+G112Audit.lag_off {U V W : ZP} {p n i j : ℕ} (b : Bridge U V U W) (hs : First p V) (lo : Low n (err p U V))
+  (pn : 2 * p < n) (gap : Low (p + 1) (U - 1)) (l : i + j < 2 * p) (v : coeff W i = 1) (w : coeff b.f.B j = 1) :
+  coeff (G112Audit.lag b.f) (i + j) = 0
+'G112Audit.lag_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.collect_lag {U V W : ZP} {p n t : ℕ} (f : Side U V U W) (hs : First p V) (lo : Low n (err p U V))
+  (pn : 2 * p < n) (gap : Low (p + 1) (U - 1)) (l : t < 2 * p) (val : coeff (G112Audit.lag f) t = 1)
+  (nb : coeff f.B t ≠ 1) : ∃ i j, coeff V i = 1 ∧ coeff f.B j = 1 ∧ t = i + j
+'G112Audit.collect_lag' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.open_cell {U V W : ZP} {i j : ℕ} (f : Side U V U W) (v : coeff V i = 1) (w : 0 < coeff f.B j) :
+  coeff f.F (i + j) = 1
+'G112Audit.open_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.void_under {U V W : ZP} {p i j : ℕ} (b : Bridge U V U W) (hs : First p V) (v : coeff W i = 1)
+  (w : coeff b.f.B j = 1) (lt : i + j < 3 * p) : coeff b.f.F (i + j) = 0
+'G112Audit.void_under' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- LateSlots112R.lean ---
+G112Audit.every_read {U V W : ZP} {p t k : ℕ} (f : Side U V U W) (hs : First p V) (lo : t < k + p) :
+  G105.read t k f.b.A = 0 ∨ G105.read t k f.b.A = 1 ∧ ∃ z, t = k + z ∧ coeff f.B z = 1
+'G112Audit.every_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.lag_to_coin {U V W : ZP} {p q n t d i j k S : ℕ} (b : Bridge U V U W) (h : G112Audit.LateCase b p q n d i j S)
+  (lo : t < k + p) :
+  G105.read t k (G112Audit.lag b.f) = 0 ∨ G105.read t k (G112Audit.lag b.f) = 1 ∧ ∃ z, t = k + z ∧ coeff b.f.B z = 1
+'G112Audit.lag_to_coin' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.lag_or_shadow {U V W : ZP} {p q n t d i j k S y z : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.LateCase b p q n d i j S) (w : coeff W y = 1) (lt : t < 2 * p) (early : z < k + p)
+  (dist : ∀ (u : ℕ), z = k + u → t = y + u) : coeff (G112Audit.lag b.f) t + G105.read z k b.f.b.A ≤ 1
+'G112Audit.lag_or_shadow' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.exact_lag {U V W : ZP} {p q n t d i j S : ℕ} (b : Bridge U V U W) (h : G112Audit.LateCase b p q n d i j S)
+  (lt : t < p) (ch : t = i ∨ t = j ∨ t = S) : coeff (G112Audit.lag b.f) (p + t) = 1 ∧ coeff b.f.B (p + t) = 1 - b.f.a
+'G112Audit.exact_lag' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- LateZero112R.lean ---
+[addendum]\lean\LateZero112R.lean:20:7: warning: unused variable `st`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\LateZero112R.lean:52:7: warning: unused variable `st`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\LateZero112R.lean:62:64: warning: 'intros' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+[addendum]\lean\LateZero112R.lean:62:71: warning: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+[addendum]\lean\LateZero112R.lean:62:64: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+[addendum]\lean\LateZero112R.lean:62:71: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+G112Audit.late_low_bar {U V W : ZP} {p q n t d i j S l : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.LateCase b p q n d i j S) (jl : j = i + l) (mass : coeff b.f.B t = 1) :
+  t ≠ p + d + l - q ∧ t + (q - p) ≠ l ∧ t + (q - p) + d ≠ l
+'G112Audit.late_low_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.late_exact_bar {U V W : ZP} {p q n d i j S l : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.LateCase b p q n d i j S) (jl : j = i + l) :
+  G105.read (3 * p + j) (3 * q) b.f.b.A = 0 ∧
+    G105.read (3 * p + j) (3 * q + d) b.f.b.A = 0 ∧
+      G105.read (3 * p + j) (3 * q + 2 * d) b.f.b.A = 0 ∧
+        G105.read (3 * p + S) (3 * q + d) b.f.b.A = 0 ∧
+          G105.read (3 * p + S) (3 * q + 2 * d) b.f.b.A = 0 ∧ G105.read (3 * p + S) (3 * q + 3 * d) b.f.b.A = 0
+'G112Audit.late_exact_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- LateRows112R.lean ---
+G112Audit.first_cubic {U V W : ZP} {p q t : ℕ} (f : Side U V U W) (hs : First p V) (ht : First q W) (st : p ≤ q)
+  (gap : Low (p + 1) (U - 1)) (small : t < 4 * p) :
+  coeff (f.H - f.F) t = coeff ((W ^ 2 - V ^ 2) * G112Audit.lag f) t + coeff ((W ^ 3 - V ^ 3) * f.b.A) t
+'G112Audit.first_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.third_money {U V W : ZP} {p q n t d i j S : ℕ} (b : Bridge U V U W) (h : G112Audit.LateCase b p q n d i j S)
+  (tp : t < p) :
+  -1 ≤
+    G105.read (3 * p + t) (2 * q) (G112Audit.lag b.f) - coeff (G112Audit.lag b.f) (p + t) +
+          coeff (G111.six i j d * G112Audit.lag b.f) (p + t - i) +
+        coeff (W ^ 3 * b.f.b.A) (3 * p + t) -
+      coeff (V ^ 3 * b.f.b.A) (3 * p + t)
+'G112Audit.third_money' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.six_eval {t d i j : ℕ} (P : ZP) (l : ℕ) (eq : j - i = l) :
+  coeff (G111.six i j d * P) t =
+    G105.read t d P + G105.read t (d + 2 * l) P + G105.read t (d + 2 * j) P -
+      (G105.read t i P + G105.read t (i + 2 * l) P + G105.read t (i + 2 * (l + d)) P)
+'G112Audit.six_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- LateDebt112R.lean ---
+G112Audit.nonneg_prod {t : ℕ} {P A : ZP} (pos : ∀ (j : ℕ), 0 ≤ coeff P j) (nn : ∀ j ≤ t, 0 ≤ coeff A j) :
+  0 ≤ coeff (P * A) t
+'G112Audit.nonneg_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.lower_cube {U V W : ZP} {p q n t d i j S : ℕ} (b : Bridge U V U W) (h : G112Audit.LateCase b p q n d i j S)
+  (tp : t < p) (choice : t = j ∨ t = S) : 3 + 3 * G105.read t (2 * i) b.f.b.A ≤ coeff (V ^ 3 * b.f.b.A) (3 * p + t)
+'G112Audit.lower_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- LateCredit112R.lean ---
+[addendum]\lean\LateCredit112R.lean:18:7: warning: unused variable `di`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.upper_cube {U V W : ZP} {p q n t d i j S : ℕ} (b : Bridge U V U W) (h : G112Audit.LateCase b p q n d i j S)
+  {l : ℕ} (jl : j = i + l) (ts : t ≤ S) :
+  coeff (W ^ 3 * b.f.b.A) (3 * p + t) =
+    G105.read (3 * p + t) (3 * q) b.f.b.A + 3 * G105.read (3 * p + t) (3 * q + d) b.f.b.A +
+          3 * G105.read (3 * p + t) (3 * q + 2 * d) b.f.b.A +
+        G105.read (3 * p + t) (3 * q + 3 * d) b.f.b.A +
+      3 * G105.read (3 * p + t) (3 * q + d + l) b.f.b.A
+'G112Audit.upper_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- LateJ112R.lean ---
+[addendum]\lean\LateJ112R.lean:51:7: warning: unused variable `st`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\LateJ112R.lean:57:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+G112Audit.square_j {U V W : ZP} {p q n d i j S l : ℕ} (b : Bridge U V U W) (h : G112Audit.LateCase b p q n d i j S)
+  (jl : j = i + l) :
+  coeff (G111.six i j d * G112Audit.lag b.f) (p + j - i) ≤
+    coeff (G112Audit.lag b.f) (p + l - d) - coeff (G112Audit.lag b.f) (p + l - i)
+'G112Audit.square_j' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.firm_j {U V W : ZP} {p q n d i j S l : ℕ} (b : Bridge U V U W) (h : G112Audit.LateCase b p q n d i j S)
+  (jl : j = i + l) : i < l ∧ coeff (G112Audit.lag b.f) (p + d + l) = 1
+'G112Audit.firm_j' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- LateSlack112R.lean ---
+[addendum]\lean\LateSlack112R.lean:48:7: warning: unused variable `st`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.no_lag_end {U V W : ZP} {p q n d i j S l : ℕ} (b : Bridge U V U W) (h : G112Audit.LateCase b p q n d i j S)
+  (jl : j = i + l) : coeff b.f.B (p - l) ≠ 1
+'G112Audit.no_lag_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.square_s {U V W : ZP} {p q n d i j S l : ℕ} (b : Bridge U V U W) (h : G112Audit.LateCase b p q n d i j S)
+  (jl : j = i + l) (pay : coeff (G112Audit.lag b.f) (p + (S - 2 * i)) = 1) :
+  coeff (G111.six i j d * G112Audit.lag b.f) (p + S - i) ≤ 1
+'G112Audit.square_s' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- LateUnit112R.lean ---
+[addendum]\lean\LateUnit112R.lean:20:7: warning: unused variable `st`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.unit_j {U V W : ZP} {p q n d i j S l : ℕ} (b : Bridge U V U W) (h : G112Audit.LateCase b p q n d i j S)
+  (jl : j = i + l) : G105.read S (2 * i) b.f.b.A = 1 ∧ coeff (G112Audit.lag b.f) (p + (S - 2 * i)) = 1
+'G112Audit.unit_j' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- LateEnd112R.lean ---
+[addendum]\lean\LateEnd112R.lean:14:7: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\LateEnd112R.lean:19:7: warning: unused variable `st`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\LateEnd112R.lean:36:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+[addendum]\lean\LateEnd112R.lean:46:9: warning: unused variable `m`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.late_closed {U V W : ZP} {p q n d i j S : ℕ} (b : Bridge U V U W) (h : G112Audit.LateCase b p q n d i j S) :
+  False
+'G112Audit.late_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.late_reduction {U V W : ZP} {p q n d i j k S y : ℕ} (b : Bridge U V U W) (h : Data U V W p q n d i j S)
+  (heavy : Heavy U k y) (align : n = 2 * p + i) (alpha : (err p U V).coeff n = 1) (kp : p < k) : False
+'G112Audit.late_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- JFrame112R.lean ---
+[addendum]\lean\JFrame112R.lean:72:13: warning: unused variable `dc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JFrame112R.lean:72:19: warning: unused variable `cp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JFrame112R.lean:72:22: warning: unused variable `st`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JFrame112R.lean:72:25: warning: unused variable `rel`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JFrame112R.lean:72:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.param_j {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W) (h : G112Audit.PairJ b p q n d c j S m l) :
+  0 < d ∧
+    d < c ∧
+      c < j ∧
+        c < p ∧
+          p < q ∧
+            2 * q ≤ 3 * p ∧
+              n = 2 * q + d ∧ n = 2 * p + j ∧ S = j + d ∧ j = c + l ∧ natDegree U = 2 * m ∧ 2 * m = p + q + S
+'G112Audit.param_j' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.heavy_emit {U : ZP} {m c : ℕ} (hc : Heavy U c m) (hu : Bits U) :
+  U = 1 + X ^ c + X ^ m + X ^ (2 * m - c) + X ^ (2 * m)
+'G112Audit.heavy_emit' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.heavy_quiet {U : ZP} {m c : ℕ} (hc : Heavy U c m) (hu : Bits U) : Low c (U - 1)
+'G112Audit.heavy_quiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.inner_gap {U : ZP} {m c : ℕ} (hc : Heavy U c m) (hu : Bits U) : Low m (U - 1 - X ^ c)
+'G112Audit.inner_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.inner_k {U : ZP} {t m c : ℕ} (hc : Heavy U c m) (hu : Bits U) (A : ZP) (tm : t < m) :
+  coeff (U * A) t = coeff A t + G105.read t c A
+'G112Audit.inner_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.shift_inner {U : ZP} {t k m c : ℕ} (hc : Heavy U c m) (hu : Bits U) (A : ZP) (z : Low k A) (tm : t < k + m) :
+  coeff (U * A) t = coeff A t + G105.read t c A
+'G112Audit.shift_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.read_change {i j y x : ℕ} (A : ZP) (eq : i + y = j + x) : G105.read i x A = G105.read j y A
+'G112Audit.read_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.light_zeros {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.PairJ b p q n d c j S m l) :
+  coeff V p = 1 ∧
+    coeff V (p + c) = 1 ∧
+      coeff V (p + j) = 1 ∧
+        coeff V (p + S) = 1 ∧ coeff W q = 1 ∧ coeff W (q + d) = 1 ∧ coeff W (q + (d + l)) = 1 ∧ coeff W (q + S) = 1
+'G112Audit.light_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- JGain112R.lean ---
+G112Audit.charge_eq {U V W : ZP} (f : Side U V U W) : U ^ 2 * G112Audit.eqpay f = V ^ 2 * (U * f.b.A) + V ^ 3 * f.b.A
+'G112Audit.charge_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.gap_pay {U V : ZP} {p : ℕ} {Y A : ZP} (eq : U ^ 2 * Y = V ^ 2 * (U * A) + V ^ 3 * A) (u0 : coeff U 0 = 1)
+  (lp : Low p V) : Low (2 * p) Y
+'G112Audit.gap_pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.enough_pay {U V W : ZP} {t : ℕ} (f : Side U V U W) :
+  coeff (G112Audit.gain f) t ≤ coeff (G112Audit.eqpay f) t + 1 ∧
+    (2 ≤ coeff (G112Audit.gain f) t → coeff (G112Audit.gain f) t ≤ coeff (G112Audit.eqpay f) t) ∧
+      coeff (G112Audit.eqpay f) t ≤ coeff (G112Audit.gain f) t + 1
+'G112Audit.enough_pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.times_u {U V W : ZP} {p t d : ℕ} {Y A : ZP} (eq : U ^ 2 * Y = V ^ 2 * (U * A) + V ^ 3 * A)
+  (u0 : coeff U 0 = 1) (v : V = X ^ p * W) (gap : Low d (U - 1)) (light : Low d (W - 1)) (bound : t < p + d) :
+  coeff (U * Y) (2 * p + t) = coeff (W ^ 2 * A) t + G105.read t p A
+'G112Audit.times_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- JRho112R.lean ---
+[addendum]\lean\JRho112R.lean:36:19: warning: unused variable `cp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JRho112R.lean:36:22: warning: unused variable `st`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JRho112R.lean:36:25: warning: unused variable `rel`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JRho112R.lean:36:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JRho112R.lean:55:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.read_low {t i k : ℕ} {A : ZP} (lo : Low i A) (early : t < i + k) : G105.read t k A = 0
+'G112Audit.read_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.rho_square {t : ℕ} (S d l : ℕ) (wd : d + l < S) (A : ZP) (tt : t < d + l + S) :
+  let R := 1 + X ^ d + X ^ (d + l) + X ^ S;
+  coeff (R ^ 2 * A) t =
+    coeff A t + 2 * G105.read t d A + 2 * G105.read t (d + l) A + 2 * G105.read t S A + G105.read t (2 * d) A +
+          2 * G105.read t (2 * d + l) A +
+        2 * G105.read t (d + S) A +
+      G105.read t (2 * d + 2 * l) A
+'G112Audit.rho_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.long_pair {U V W : ZP} {p q n t d j S l m c : ℕ} {Y A : ZP} (b : Bridge U V U W)
+  (h : G112Audit.PairJ b p q n d c j S m l) (eq : U ^ 2 * Y = W ^ 2 * (U * A) + W ^ 3 * A) (tm : t < m) (tq : t < q + d)
+  (tt : t < d + l + S) :
+  coeff Y (2 * q + t) + G105.read (2 * q + t) c Y =
+    coeff A t + 2 * G105.read t d A + 2 * G105.read t (d + l) A + 2 * G105.read t S A + G105.read t (2 * d) A +
+            2 * G105.read t (2 * d + l) A +
+          2 * G105.read t (d + S) A +
+        G105.read t (2 * d + 2 * l) A +
+      G105.read t q A
+'G112Audit.long_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.long_first {U V W : ZP} {p q n t d j S l m c : ℕ} {Y A : ZP} (b : Bridge U V U W)
+  (h : G112Audit.PairJ b p q n d c j S m l) (eq : U ^ 2 * Y = W ^ 2 * (U * A) + W ^ 3 * A) (early : t < d) :
+  coeff Y (2 * q + t) = coeff A t
+'G112Audit.long_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- JShort112R.lean ---
+[addendum]\lean\JShort112R.lean:12:19: warning: unused variable `cp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JShort112R.lean:12:22: warning: unused variable `st`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JShort112R.lean:12:25: warning: unused variable `rel`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JShort112R.lean:12:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JShort112R.lean:28:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.j_error {U V W : ZP} {p q n t d j S l m c : ℕ} (b : Bridge U V U W) (h : G112Audit.PairJ b p q n d c j S m l)
+  (A : ZP) (bd : t < 2 * m - c) :
+  (err p U V * A).coeff (2 * p + t) = G105.read t j A + G105.read t S A - G105.read t m A
+'G112Audit.j_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.short_read {U V W : ZP} {p q n t d j S l m c : ℕ} {Y A : ZP} (b : Bridge U V U W)
+  (h : G112Audit.PairJ b p q n d c j S m l) (row : Y * U ^ 2 = norm U V * A) (small : t < 2 * j) (bd : t < p + j)
+  (tm : t < m) :
+  coeff (Y - U * A) (2 * p + t) = coeff (U * A) t + G105.read t p (U * A) + 2 * (G105.read t j A + G105.read t S A)
+'G112Audit.short_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.kshort {U V W : ZP} {p q n t d j S l m c : ℕ} (b : Bridge U V U W) (h : G112Audit.PairJ b p q n d c j S m l)
+  (small : t < 2 * j) (bd : t < p + j) (tm : t < m) :
+  coeff (G112Audit.eqpay b.f) (2 * p + t) =
+    coeff b.f.K t + G105.read t p b.f.K + 2 * (G105.read t j b.f.b.A + G105.read t S b.f.b.A)
+'G112Audit.kshort' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.low_bank_zero {U V W : ZP} {p t : ℕ} (f : Side U V U W) (hs : First p V) (early : t < p)
+  (nb : coeff f.B t ≠ 1) : coeff f.b.A t = 0
+'G112Audit.low_bank_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.low_bank_one {U V W : ZP} {p t : ℕ} (f : Side U V U W) (hs : First p V) (early : t < p)
+  (nb : coeff f.B t = 1) : coeff f.b.A t = 1
+'G112Audit.low_bank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.low_bit {U V W : ZP} {p t : ℕ} (f : Side U V U W) (hs : First p V) (early : t < p) :
+  0 ≤ coeff f.b.A t ∧ coeff f.b.A t ≤ 1
+'G112Audit.low_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- JBank112R.lean ---
+[addendum]\lean\JBank112R.lean:25:22: warning: unused variable `st`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JBank112R.lean:25:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JBank112R.lean:38:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JBank112R.lean:38:13: warning: unused variable `dc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JBank112R.lean:38:16: warning: unused variable `cj`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JBank112R.lean:38:19: warning: unused variable `cp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JBank112R.lean:38:22: warning: unused variable `st`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JBank112R.lean:38:25: warning: unused variable `rel`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JBank112R.lean:38:38: warning: unused variable `cl`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JBank112R.lean:38:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.small_mark {U V W : ZP} {p t k : ℕ} (f : Side U V U W) (hs : First p V) (l : t < k + p) :
+  0 ≤ G105.read t k f.b.A ∧ G105.read t k f.b.A ≤ 1
+'G112Audit.small_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.mark_is {U V W : ZP} {p t k : ℕ} (f : Side U V U W) (hs : First p V) (l : t < k + p)
+  (u : G105.read t k f.b.A = 1) : ∃ y, t = k + y ∧ coeff f.B y = 1
+'G112Audit.mark_is' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.high_fill {U V W : ZP} {p t k : ℕ} (b : Bridge U V U W) (hs : First p V) (v : coeff V k = 1)
+  (t1 : coeff V (k + t) = 1) (tp : t < p) (pos : 0 < t) : coeff b.f.b.A t = 0
+'G112Audit.high_fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.low_four {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W) (h : G112Audit.PairJ b p q n d c j S m l)
+  (lq : p + l < q) : coeff b.f.b.A d = 0 ∧ coeff b.f.b.A l = 0 ∧ coeff b.f.b.A (d + l) = 0 ∧ coeff b.f.b.A (p - c) = 0
+'G112Audit.low_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.split_cost {U V W : ZP} {p q n t d j S l m c : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.PairJ b p q n d c j S m l) (tp : t < 2 * p) (tq : t < p + q) :
+  coeff b.f.K t + G105.read t q b.f.b.A ≤ 1
+'G112Audit.split_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- JDirection112R.lean ---
+[addendum]\lean\JDirection112R.lean:16:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JDirection112R.lean:44:77: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+G112Audit.heavy_doubled {U V W : ZP} {p c : ℕ} (f : Side U V U W) (hs : First p V) (uc : coeff U c = 1) :
+  coeff f.F (2 * p + c) = 1
+'G112Audit.heavy_doubled' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.directional {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.PairJ b p q n d c j S m l) : p + l < q
+'G112Audit.directional' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- JMargin112R.lean ---
+[addendum]\lean\JMargin112R.lean:13:25: warning: unused variable `rel`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JMargin112R.lean:13:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JMargin112R.lean:26:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JMargin112R.lean:40:16: warning: unused variable `vj`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.gamma_middle {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.PairJ b p q n d c j S m l) (lq : p + l < q) :
+  coeff (G112Audit.gain b.f) (n + l) = 2 + G105.read l d b.f.b.A
+'G112Audit.gamma_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.margin_j {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W) (h : G112Audit.PairJ b p q n d c j S m l)
+  (lq : p + l < q) : p ≤ j + l
+'G112Audit.margin_j' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- JThird112R.lean ---
+[addendum]\lean\JThird112R.lean:12:13: warning: unused variable `dc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JThird112R.lean:12:16: warning: unused variable `cj`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JThird112R.lean:12:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JThird112R.lean:31:13: warning: unused variable `dc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JThird112R.lean:31:16: warning: unused variable `cj`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JThird112R.lean:31:19: warning: unused variable `cp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JThird112R.lean:31:25: warning: unused variable `rel`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JThird112R.lean:31:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.pay_third {U V W : ZP} {p q n s d j S l m c : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.PairJ b p q n d c j S m l) (lq : p + l < q) (pj : p ≤ j + l) (sp : p = j + s) :
+  1 + G105.read p S b.f.b.A ≤ coeff b.f.b.A (d + s) + 2 * G105.read s l b.f.b.A
+'G112Audit.pay_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.zero_before_j {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.PairJ b p q n d c j S m l) (lq : p + l < q) (pj : p ≤ j + l) :
+  G105.read p j b.f.b.A = 0 ∧ (p = j + l ∨ G105.read p S b.f.b.A = 0)
+'G112Audit.zero_before_j' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- JResidue112R.lean ---
+[addendum]\lean\JResidue112R.lean:19:22: warning: unused variable `st`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JResidue112R.lean:19:25: warning: unused variable `rel`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JResidue112R.lean:19:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JResidue112R.lean:63:13: warning: unused variable `dc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JResidue112R.lean:63:16: warning: unused variable `cj`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JResidue112R.lean:63:19: warning: unused variable `cp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JResidue112R.lean:63:22: warning: unused variable `st`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JResidue112R.lean:63:25: warning: unused variable `rel`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JResidue112R.lean:63:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.pdef {U V W : ZP} {p : ℕ} (f : Side U V U W) : U * (f.b.P - X ^ p * f.b.A) = dev p U V * f.b.A
+'G112Audit.pdef' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.p_level {U V W : ZP} {p q n t d j S l m c : ℕ} (b : Bridge U V U W) (h : G112Audit.PairJ b p q n d c j S m l)
+  (tp : t < p) (tc : t < j + c) :
+  coeff b.f.b.P (p + t) = coeff b.f.b.A t + (G105.read t j b.f.b.A + G105.read t S b.f.b.A)
+'G112Audit.p_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.value_p {U V W : ZP} {p t : ℕ} (f : Side U V U W) (hs : First p V) (tp : t < 2 * p) :
+  (coeff f.b.P t = 0 → coeff f.B t = 0 ∨ coeff f.B t = 1) ∧ (coeff f.b.P t = 1 → coeff f.B t = 1 - f.a)
+'G112Audit.value_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.low_natural {U V W : ZP} {p q n t d j S l m c : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.PairJ b p q n d c j S m l) (tj : t < j) (tp : t < p) (z : coeff b.f.b.A t = 0) :
+  coeff b.f.B (p + t) = 0 ∨ coeff b.f.B (p + t) = 1
+'G112Audit.low_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- JMass112R.lean ---
+[addendum]\lean\JMass112R.lean:73:19: warning: unused variable `cp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JMass112R.lean:73:22: warning: unused variable `st`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JMass112R.lean:73:25: warning: unused variable `rel`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JMass112R.lean:73:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.real_at {t k : ℕ} (B : RP) (l : k ≤ t) : G112Audit.real_read t k B = coeff B (t - k)
+'G112Audit.real_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.real_before {t k : ℕ} (B : RP) (l : t < k) : G112Audit.real_read t k B = 0
+'G112Audit.real_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.real_change {i j y x : ℕ} (B : RP) (eq : i + y = j + x) :
+  G112Audit.real_read i x B = G112Audit.real_read j y B
+'G112Audit.real_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.real_nonneg {U V W : ZP} (f : Side U V U W) (t k : ℕ) : 0 ≤ G112Audit.real_read t k f.B
+'G112Audit.real_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.real_cast {U V W : ZP} {p t k : ℕ} (f : Side U V U W) (hs : First p V) (l : t < k + p) :
+  G112Audit.real_read t k f.B = ↑(G105.read t k f.b.A)
+'G112Audit.real_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.real_heavy {U V W : ZP} {t m c : ℕ} (f : Side U V U W) (hc : Heavy U c m) (small : t < 2 * m - c) :
+  f.money t = coeff f.B t + G112Audit.real_read t c f.B + G112Audit.real_read t m f.B
+'G112Audit.real_heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.real_clear {U V W : ZP} {p t m c : ℕ} (f : Side U V U W) (hc : Heavy U c m) (hs : First p V) (tm : t < m + p)
+  (small : t < 2 * m - c) (lt : f.money t < 1) : f.money t = coeff f.B t + G112Audit.real_read t c f.B
+'G112Audit.real_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.real_four {U V W : ZP} {p i j S : ℕ} (f : Side U V U W) (four : Four V p i j S) (ip : 0 < i) (ij : i < j)
+  (js : j < S) (t : ℕ) :
+  (liftR V * f.B).coeff (p + t) =
+    coeff f.B t + G112Audit.real_read t i f.B + G112Audit.real_read t j f.B + G112Audit.real_read t S f.B
+'G112Audit.real_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.f_account {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W) (h : G112Audit.PairJ b p q n d c j S m l)
+  (t : ℕ) :
+  b.f.money (p + t) +
+      b.f.a *
+        (coeff b.f.B t + G112Audit.real_read t c b.f.B + G112Audit.real_read t j b.f.B +
+          G112Audit.real_read t S b.f.B) =
+    ↑(coeff b.f.F (p + t))
+'G112Audit.f_account' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- JDouble112R.lean ---
+[addendum]\lean\JDouble112R.lean:13:16: warning: unused variable `cj`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JDouble112R.lean:13:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JDouble112R.lean:34:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.at_first {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W) (h : G112Audit.PairJ b p q n d c j S m l) :
+  coeff b.f.B p = 1 - b.f.a ∧ coeff b.f.b.A p = 1
+'G112Audit.at_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.no_cash {U V W : ZP} {t i : ℕ} (f : Side U V U W) (hit : coeff U i = 1) (lim : f.money (i + t) < 1)
+  (bn : coeff f.B t = 0 ∨ coeff f.B t = 1) : coeff f.B t = 0
+'G112Audit.no_cash' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.value_double {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.PairJ b p q n d c j S m l) (lq : p + l < q) (pj : p ≤ j + l) :
+  coeff b.f.B (2 * p) + b.f.a * (1 - b.f.a + ↑(G105.read p S b.f.b.A)) = 1
+'G112Audit.value_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- JMarks112R.lean ---
+[addendum]\lean\JMarks112R.lean:20:13: warning: unused variable `dc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JMarks112R.lean:20:25: warning: unused variable `rel`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JMarks112R.lean:20:38: warning: unused variable `cl`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JMarks112R.lean:20:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JMarks112R.lean:22:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JMarks112R.lean:38:19: warning: unused variable `cp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JMarks112R.lean:38:22: warning: unused variable `st`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JMarks112R.lean:38:25: warning: unused variable `rel`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JMarks112R.lean:38:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JMarks112R.lean:40:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.light_cost {U V W : ZP} {t k : ℕ} (f : Side U V U W) (v : coeff V k = 1) (unit : coeff f.B t = 1) :
+  f.money (k + t) ≤ 1 - f.a
+'G112Audit.light_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.trigger_s {U V W : ZP} {p q n t d j S l m c : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.PairJ b p q n d c j S m l) (lq : p + l < q) (pj : p ≤ j + l) (v : coeff V (p + (c + t)) = 1)
+  (ht : 0 < t) (mark : G105.read p t b.f.b.A = 1) : p = j + l ∧ G105.read p S b.f.b.A = 1
+'G112Audit.trigger_s' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.no_two_marks {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.PairJ b p q n d c j S m l) (lq : p + l < q) (pj : p ≤ j + l) :
+  G105.read p l b.f.b.A = 0 ∧ G105.read p (d + l) b.f.b.A = 0
+'G112Audit.no_two_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- JApprox112R.lean ---
+G112Audit.second_order {U V : ZP} {p t k c : ℕ} {Y A : ZP} (eq : Y * U ^ 2 = norm U V * A) (u : coeff U 0 = 1)
+  (gap : Low c (U - 1)) (ld : Low k (dev p U V)) (hs : First p V) (bound : t < k + k + c) (cp : c ≤ p) :
+  coeff Y t =
+    coeff (U * A) t + G105.read t (2 * p) (U * A) + G105.read t (3 * p) (U * A) + 2 * (err p U V * A).coeff t +
+        3 * G105.read t p (err p U V * A) +
+      coeff (dev p U V * dev p U V * A) t
+'G112Audit.second_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- JSquare112R.lean ---
+[addendum]\lean\JSquare112R.lean:13:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JSquare112R.lean:42:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.dev_square {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W) (h : G112Audit.PairJ b p q n d c j S m l)
+  (A : ZP) : coeff (dev p U V * dev p U V * A) (n + p) = G105.read p j A + 2 * G105.read p S A + G105.read p (S + d) A
+'G112Audit.dev_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.mark_middle {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.PairJ b p q n d c j S m l) : G105.read (p + j) m b.f.b.A = 0
+'G112Audit.mark_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- JHigh112R.lean ---
+[addendum]\lean\JHigh112R.lean:14:16: warning: unused variable `cj`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JHigh112R.lean:14:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JHigh112R.lean:36:13: warning: unused variable `dc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JHigh112R.lean:36:16: warning: unused variable `cj`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JHigh112R.lean:36:25: warning: unused variable `rel`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JHigh112R.lean:36:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.high_floor {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W) (h : G112Audit.PairJ b p q n d c j S m l)
+  (lq : p + l < q) (pj : p ≤ j + l) :
+  6 + 2 * G105.read p d b.f.b.A + 2 * G105.read p S b.f.b.A + G105.read p (S + d) b.f.b.A ≤
+    coeff (G112Audit.eqpay b.f) (n + p)
+'G112Audit.high_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.high_sum {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W) (h : G112Audit.PairJ b p q n d c j S m l)
+  (lq : p + l < q) (pj : p ≤ j + l) :
+  coeff (G112Audit.gain b.f) (n + p) + coeff (G112Audit.gain b.f) (n + p - c) + coeff b.f.b.A (p - c + d) =
+    coeff b.f.K (p + d) + G105.read (p + d) q b.f.b.A + 2 + G105.read p d b.f.b.A + G105.read p (d + 2 * l) b.f.b.A +
+      2 * G105.read p S b.f.b.A
+'G112Audit.high_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- JEqual112R.lean ---
+[addendum]\lean\JEqual112R.lean:12:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JEqual112R.lean:32:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.below_high {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W) (h : G112Audit.PairJ b p q n d c j S m l)
+  (lq : p + l < q) (pj : p ≤ j + l) :
+  coeff (G112Audit.eqpay b.f) (n + p - c) = coeff b.f.K (p + l) + 2 * G105.read (p - c) d b.f.b.A
+'G112Audit.below_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.match_j {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W) (h : G112Audit.PairJ b p q n d c j S m l)
+  (lq : p + l < q) (pj : p ≤ j + l) : G112Audit.ExactJ b p q n d c l
+'G112Audit.match_j' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- JRoot112R.lean ---
+[addendum]\lean\JRoot112R.lean:12:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JRoot112R.lean:14:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JRoot112R.lean:16:7: warning: unused variable `vv`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JRoot112R.lean:41:22: warning: unused variable `st`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JRoot112R.lean:41:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JRoot112R.lean:43:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.from_debt {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W) (h : G112Audit.PairJ b p q n d c j S m l)
+  (lq : p + l < q) (pj : p ≤ j + l) (ex : G112Audit.ExactJ b p q n d c l) :
+  ∃ u, u + c = p - c + d ∧ 0 < coeff (G112Audit.gain b.f) (2 * q + u)
+'G112Audit.from_debt' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.first_donor {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.PairJ b p q n d c j S m l) (lq : p + l < q) (pj : p ≤ j + l) (ex : G112Audit.ExactJ b p q n d c l) :
+  j < p ∧ ∃ y, (y = 0 ∨ y = d) ∧ (G105.read (p - c + l + y) j b.f.b.A = 1 ∨ G105.read (p - c + l + y) S b.f.b.A = 1)
+'G112Audit.first_donor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- JDonor112R.lean ---
+[addendum]\lean\JDonor112R.lean:13:13: warning: unused variable `dc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JDonor112R.lean:13:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JDonor112R.lean:15:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JDonor112R.lean:40:22: warning: unused variable `st`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JDonor112R.lean:40:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JDonor112R.lean:41:7: warning: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JDonor112R.lean:42:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.forced_unit {U V W : ZP} {p q n t d j S l m c : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.PairJ b p q n d c j S m l) (tp : t < p) (th : t < j + c)
+  (don : G105.read t j b.f.b.A = 1 ∨ G105.read t S b.f.b.A = 1) : coeff b.f.b.A t = 0 ∧ coeff b.f.B (p + t) = 1 - b.f.a
+'G112Audit.forced_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.light_near {U V W : ZP} {p q n t d j S y l m c : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.PairJ b p q n d c j S m l) (lq : p + l < q) (ly : y = 0 ∨ y = d) (ty : t = l + y) :
+  coeff b.f.b.A t = 0 ∧ coeff b.f.B (p + t) = 0 ∧ coeff V (p + (c + t)) = 1
+'G112Audit.light_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- JSplit112R.lean ---
+[addendum]\lean\JSplit112R.lean:33:22: warning: unused variable `st`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JSplit112R.lean:33:25: warning: unused variable `rel`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JSplit112R.lean:33:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JSplit112R.lean:35:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JSplit112R.lean:55:25: warning: unused variable `rel`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JSplit112R.lean:55:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.pair_value {U V W : ZP} {p t m c : ℕ} (f : Side U V U W) (hs : First p V) (hc : Heavy U c m) (lt : t < m + p)
+  (hi : t < 2 * m - c) (zero : (liftR V * f.B).coeff t = 0) (cost : G112Audit.real_read t c f.B = 1 - f.a) :
+  coeff f.B t = f.a
+'G112Audit.pair_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.light_off {U V W : ZP} {p q n t d j S y l m c : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.PairJ b p q n d c j S m l) (lq : p + l < q) (ex : G112Audit.ExactJ b p q n d c l) (ly : y = 0 ∨ y = d)
+  (ty : t = l + y) (uz : coeff b.f.b.A (p - c + t) = 0) : (liftR V * b.f.B).coeff (2 * p + t) = 0
+'G112Audit.light_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.complement {U V W : ZP} {p q n t d j S y l m c : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.PairJ b p q n d c j S m l) (lq : p + l < q) (pj : p ≤ j + l) (ex : G112Audit.ExactJ b p q n d c l)
+  (ly : y = 0 ∨ y = d) (ty : t = l + y)
+  (don : G105.read (p - c + t) j b.f.b.A = 1 ∨ G105.read (p - c + t) S b.f.b.A = 1) : coeff b.f.B (2 * p + t) = b.f.a
+'G112Audit.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- JClose112R.lean ---
+[addendum]\lean\JClose112R.lean:14:86: warning: unused variable `jp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JClose112R.lean:17:22: warning: unused variable `st`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JClose112R.lean:17:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JClose112R.lean:19:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JClose112R.lean:49:22: warning: unused variable `st`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JClose112R.lean:49:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JClose112R.lean:50:7: warning: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JClose112R.lean:51:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.bank_bit_zero {U V W : ZP} {p t : ℕ} (f : Side U V U W) (hs : First p V) (tp : t < p)
+  (e : coeff f.b.A t = 0) : coeff f.B t = 0
+'G112Audit.bank_bit_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.direct_hit {U V W : ZP} {p q n d j S y l m c : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.PairJ b p q n d c j S m l) (lq : p + l < q) (jp : j < p) (ly : y = 0 ∨ y = d)
+  (z : coeff b.f.B (j + y) = 0) : coeff b.f.B (p + (j + y)) = 1 - b.f.a
+'G112Audit.direct_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.overpay {U V W : ZP} {i : ℕ} (f : Side U V U W) (s t : ℝ) (full : f.a ≤ f.money i)
+  (amt : s + t ≤ (liftR V * f.B).coeff i) (x : s = 1 - f.a) (y : t = 1 - f.a) : False
+'G112Audit.overpay' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.complete_hit {U V W : ZP} {p q n d j S y l m c : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.PairJ b p q n d c j S m l) (ly : y = 0 ∨ y = d) (pay : coeff b.f.B (2 * p + (l + y)) = b.f.a)
+  (z : coeff b.f.B (p + (j + y)) = 1 - b.f.a) : False
+'G112Audit.complete_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- JTouch112R.lean ---
+[addendum]\lean\JTouch112R.lean:13:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JTouch112R.lean:16:17: warning: unused variable `vs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JTouch112R.lean:36:82: warning: unused variable `jp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JTouch112R.lean:38:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JTouch112R.lean:38:25: warning: unused variable `rel`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JTouch112R.lean:38:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JTouch112R.lean:40:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.reach_d {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W) (h : G112Audit.PairJ b p q n d c j S m l)
+  (lq : p + l < q) (ex : G112Audit.ExactJ b p q n d c l) (pay : coeff b.f.B (2 * p + (l + d)) = b.f.a) :
+  G105.read (p + d) q b.f.b.A = 1
+'G112Audit.reach_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.miss_d {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W) (h : G112Audit.PairJ b p q n d c j S m l)
+  (lq : p + l < q) (jp : j < p) (one : G105.read (p + d) q b.f.b.A = 1) : G105.read d l b.f.b.A = 0
+'G112Audit.miss_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- JUpper112R.lean ---
+[addendum]\lean\JUpper112R.lean:12:25: warning: unused variable `rel`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JUpper112R.lean:12:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JUpper112R.lean:14:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JUpper112R.lean:34:16: warning: unused variable `cj`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JUpper112R.lean:34:25: warning: unused variable `rel`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JUpper112R.lean:34:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.cap_d {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W) (h : G112Audit.PairJ b p q n d c j S m l)
+  (lq : p + l < q) (jp : j < p) (one : G105.read (p + d) q b.f.b.A = 1) : coeff (G112Audit.gain b.f) (n + d) ≤ 2
+'G112Audit.cap_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.tight_s {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W) (h : G112Audit.PairJ b p q n d c j S m l)
+  (lq : p + l < q) (jp : j < p) (one : G105.read (p + d) q b.f.b.A = 1) : coeff b.f.K S + G105.read S p b.f.K ≤ 1
+'G112Audit.tight_s' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- JEnd112R.lean ---
+[addendum]\lean\JEnd112R.lean:12:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JEnd112R.lean:37:13: warning: unused variable `dc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JEnd112R.lean:37:16: warning: unused variable `cj`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JEnd112R.lean:37:19: warning: unused variable `cp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JEnd112R.lean:37:25: warning: unused variable `rel`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JEnd112R.lean:37:38: warning: unused variable `cl`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JEnd112R.lean:37:41: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\JEnd112R.lean:39:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.zero_s {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W) (h : G112Audit.PairJ b p q n d c j S m l)
+  (lq : p + l < q) (jp : j < p) (one : G105.read (p + d) q b.f.b.A = 1) : coeff b.f.B S = 0
+'G112Audit.zero_s' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.no_second {U V W : ZP} {p q n d j S l m c : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.PairJ b p q n d c j S m l) : False
+'G112Audit.no_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- KLinear112R.lean ---
+G112Audit.k_shift {U V W : ZP} {q t d : ℕ} (f : Side U V U W) (ht : First q W) (gap : Low d (U - 1))
+  (st : Low (q + d) (W - X ^ q)) (lt : t < 4 * q + d) :
+  coeff (U * G112Audit.gain f) t = coeff (W ^ 2 * f.b.A) t + coeff (W * G112Audit.gain f) t - G105.read t (4 * q) f.b.A
+'G112Audit.k_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- KRoom112R.lean ---
+[addendum]\lean\KRoom112R.lean:13:34: warning: unused variable `xd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:13:37: warning: unused variable `xp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:13:52: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:13:58: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:18:10: warning: unused variable `xr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:18:13: warning: unused variable `ce`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:18:16: warning: unused variable `jm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:18:19: warning: unused variable `sm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:18:22: warning: unused variable `dp0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:18:38: warning: unused variable `l4`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:18:41: warning: unused variable `cq1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:19:7: warning: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:21:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:22:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:34:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:34:16: warning: unused variable `cj`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:34:19: warning: unused variable `cq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:34:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:34:28: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:34:34: warning: unused variable `xd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:34:37: warning: unused variable `xp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:34:40: warning: unused variable `ej`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:34:49: warning: unused variable `ne`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:34:52: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:34:58: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:35:10: warning: unused variable `xr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:35:13: warning: unused variable `ce`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:35:16: warning: unused variable `jm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:35:19: warning: unused variable `sm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:35:22: warning: unused variable `dp0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:35:26: warning: unused variable `lt1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:35:30: warning: unused variable `lt2`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:35:34: warning: unused variable `lt3`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KRoom112R.lean:35:41: warning: unused variable `cq1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.k_room {U V W : ZP} {p q n r d j S l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.MatchD b p q n d c j S m l r x) (jq : j ≤ q) :
+  x < r ∧
+    c < p + x ∧
+      j < m ∧
+        S < m ∧
+          d < p ∧ p + 2 * m < 3 * p + 2 * q ∧ 2 * m < p + c + 2 * q ∧ m < 2 * q ∧ p + 2 * m < 4 * q + d ∧ c < p + 2 * r
+'G112Audit.k_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.k_stash {U V W : ZP} {p q n r t d j S l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.MatchD b p q n d c j S m l r x) (jq : j ≤ q) (lt : t ≤ p + 2 * m) : 0 ≤ coeff (W ^ 2 * b.f.b.A) t
+'G112Audit.k_stash' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.k_compare {U V W : ZP} {p q n r t d j S l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.MatchD b p q n d c j S m l r x) (jq : j ≤ q) (lt : t ≤ p + 2 * m) :
+  coeff (W * G112Audit.gain b.f) t ≤ coeff (U * G112Audit.gain b.f) t + G105.read t (4 * q) b.f.b.A
+'G112Audit.k_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- KSum112R.lean ---
+[addendum]\lean\KSum112R.lean:11:10: warning: unused variable `dp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:11:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:11:28: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:11:34: warning: unused variable `xd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:11:37: warning: unused variable `xp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:11:40: warning: unused variable `ej`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:11:52: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:11:58: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:12:7: warning: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:14:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:15:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:33:19: warning: unused variable `cq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:33:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:33:28: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:33:34: warning: unused variable `xd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:33:37: warning: unused variable `xp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:33:40: warning: unused variable `ej`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:33:52: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:33:58: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:41:16: warning: unused variable `cj`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:41:28: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:41:34: warning: unused variable `xd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:41:37: warning: unused variable `xp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:41:52: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:41:58: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:42:10: warning: unused variable `xr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:42:16: warning: unused variable `jm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:42:19: warning: unused variable `sm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:42:26: warning: unused variable `lt1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:42:30: warning: unused variable `lt2`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:42:34: warning: unused variable `lt3`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:42:38: warning: unused variable `l4`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:42:41: warning: unused variable `cq1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:43:7: warning: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:45:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KSum112R.lean:46:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.k_tiny {U V W : ZP} {p q n r t d j S l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.MatchD b p q n d c j S m l r x) (sm : t < n) :
+  coeff (G112Audit.gain b.f) t = G105.read t (2 * q) b.f.b.A
+'G112Audit.k_tiny' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.k_mirror {U V W : ZP} {p q n r d j S l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.MatchD b p q n d c j S m l r x) (Y : ZP) (s : ℕ) :
+  coeff (W * Y) (p + 2 * m - s) =
+    G105.read (p + 2 * m - s) q Y + G105.read (p + 2 * m - s) (q + d) Y + G105.read (p + 2 * m - s) (q + (d + l)) Y +
+      G105.read (p + 2 * m - s) (q + S) Y
+'G112Audit.k_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.k_sum {U V W : ZP} {p q n r d j S l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.MatchD b p q n d c j S m l r x) (jq : j ≤ q) :
+  coeff (W * G112Audit.gain b.f) (p + 2 * m) =
+    coeff (G112Audit.gain b.f) (2 * p + S) + coeff (G112Audit.gain b.f) (2 * p + j) + G105.read c (2 * r) b.f.b.A
+'G112Audit.k_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- KCuts112R.lean ---
+[addendum]\lean\KCuts112R.lean:10:76: warning: unused variable `jq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:11:19: warning: unused variable `cq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:11:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:11:28: warning: unused variable `rp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:11:34: warning: unused variable `xd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:11:37: warning: unused variable `xp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:11:52: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:11:58: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:13:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:14:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:15:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:16:10: warning: unused variable `vp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:16:13: warning: unused variable `vc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:16:16: warning: unused variable `vj`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:16:19: warning: unused variable `vs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:16:22: warning: unused variable `wq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:16:25: warning: unused variable `wd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:16:28: warning: unused variable `wl`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:26:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:26:34: warning: unused variable `xd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:26:52: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:26:58: warning: unused variable `deg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:28:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:29:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:30:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:31:10: warning: unused variable `xr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:31:26: warning: unused variable `lt1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:31:34: warning: unused variable `lt3`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:31:38: warning: unused variable `l4`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:54:22: warning: unused variable `ri`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:54:34: warning: unused variable `xd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:54:52: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:56:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:58:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:59:22: warning: unused variable `dp0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:59:26: warning: unused variable `lt1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:59:34: warning: unused variable `lt3`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KCuts112R.lean:59:38: warning: unused variable `l4`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.k_forbid {U V W : ZP} {p q n r d j S l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.MatchD b p q n d c j S m l r x) (jq : j ≤ q) : G105.read q j b.f.b.A = 0
+'G112Audit.k_forbid' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.k_cut {U V W : ZP} {p q n r t d j S l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.MatchD b p q n d c j S m l r x) (jq : j ≤ q) (alt : t = j ∨ t = S) :
+  1 + coeff b.f.K t + coeff b.f.K (t - p) ≤ coeff (G112Audit.gain b.f) (2 * p + t)
+'G112Audit.k_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+G112Audit.k_two {U V W : ZP} {p q n r t d j S l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.MatchD b p q n d c j S m l r x) (jq : j ≤ q) (alt : t = j ∨ t = S) :
+  1 ≤ coeff (G112Audit.gain b.f) (2 * p + t) ∧
+    (coeff (G112Audit.gain b.f) (2 * p + t) = 1 → coeff b.f.K t = 0 ∧ coeff b.f.K (t - p) = 0)
+'G112Audit.k_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- KBoundary112R.lean ---
+[addendum]\lean\KBoundary112R.lean:15:13: warning: unused variable `dc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KBoundary112R.lean:15:16: warning: unused variable `cj`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KBoundary112R.lean:15:19: warning: unused variable `cq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KBoundary112R.lean:15:34: warning: unused variable `xd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KBoundary112R.lean:15:37: warning: unused variable `xp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KBoundary112R.lean:15:52: warning: unused variable `nx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KBoundary112R.lean:16:13: warning: unused variable `ce`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KBoundary112R.lean:16:16: warning: unused variable `jm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KBoundary112R.lean:16:19: warning: unused variable `sm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KBoundary112R.lean:16:22: warning: unused variable `dp0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KBoundary112R.lean:16:26: warning: unused variable `lt1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KBoundary112R.lean:16:30: warning: unused variable `lt2`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KBoundary112R.lean:16:38: warning: unused variable `l4`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KBoundary112R.lean:18:7: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KBoundary112R.lean:19:7: warning: unused variable `lo`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\KBoundary112R.lean:20:7: warning: unused variable `ol`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G112Audit.k_budget {U V W : ZP} {p q n r d j S l m c x : ℕ} (b : Bridge U V U W)
+  (h : G112Audit.MatchD b p q n d c j S m l r x) (jq : j ≤ q) :
+  coeff (G112Audit.gain b.f) (2 * p + j) = 1 ∧
+    coeff (G112Audit.gain b.f) (2 * p + S) = 1 ∧
+      G105.read c (2 * r) b.f.b.A = 0 ∧
+        G105.read (q + d) j b.f.b.A = 1 ∧
+          (G105.read q S b.f.b.A = 1 ∧ S ≤ q ∨ G105.read (p + 2 * m) (4 * q) b.f.b.A = 1 ∧ 4 * q ≤ p + 2 * m)
+'G112Audit.k_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

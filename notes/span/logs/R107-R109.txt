@@ -1,0 +1,1688 @@
+--- Reduced107.lean ---
+G107.obstruction {a : ℝ} {U V F G L T E : ZP} {B : RP} (c : Input a U V B) (deg : (minpoly ℚ a).natDegree = 3)
+  (slope : 4 * (support V).card ≤ 3 * (support U).card) (hf : Bits F) (eq : G104.act a U V * B = liftR F)
+  (el : U = G * L) (et : V = G * T) (dt : natDegree T ≤ natDegree L) (ef : F = N L T * E) : reflect (natDegree L) L ≠ L
+'G107.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Span108.lean ---
+def G108.Wide : ℕ → ℕ → ℕ → ℕ → ℕ → Prop :=
+fun D S p q g =>
+  0 < p ∧
+    p < q ∧
+      2 * q ≤ 3 * p ∧
+        D = p + q + S ∧
+          (∃ k, 0 < k ∧ 2 * q + k ≤ 5 * p ∧ g + 4 * q + 2 * k + 3 ≤ D) ∧ g + 4 * q + 5 ≤ D ∧ D + g + 7 ≤ 2 * S
+G108.span {U V : ZP} {a : ℝ} {B : RP} {s t : ℕ} (c : Input a U V B) (deg : (minpoly ℚ a).natDegree = 3) (hs : First s V)
+  (ht : First t (reflect (natDegree U) V)) (slope : 4 * (support V).card ≤ 3 * (support U).card) :
+  G108.Wide (natDegree U) (natDegree V - s) (min s t) (max s t) (natDegree (GCDMonoid.gcd U V))
+'G108.span' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Positions108.lean ---
+[home]\Green28-R108\lean\Positions108.lean:50:7: warning: unused variable `e`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+
+--- Dice108.lean ---
+def G108.Bounds : ℕ → ℕ → ℕ → ℕ → Prop :=
+fun D S p q => 0 < p ∧ p < q ∧ 2 * q ≤ 3 * p ∧ D = p + q + S ∧ 4 * q + 5 ≤ D ∧ D + 7 ≤ 2 * S
+def G108.Conclusion : Finset ℤ → Finset ℤ → Finset ℤ → Prop :=
+fun S H L =>
+  ∀ (l r i j : ℤ),
+    G108.Endpoints S l r →
+      G108.Endpoints L i j →
+        l ∈ H ∧ r ∈ H ∧ G108.Bounds (off l r) (off i j) (min (off l i) (off j r)) (max (off l i) (off j r))
+G108.dice_span {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (slope : 4 * (weightSet S f (z * a)).card ≤ 3 * (weightSet S f z).card) :
+  G108.Conclusion S (weightSet S f z) (weightSet S f (z * a))
+'G108.dice_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Cross109.lean ---
+G109.cross {a : ℝ} {U V W : ZP} {B : RP} {s i : ℕ} (c : Input a U V B) (ind : Indep a) (root : a ^ 3 + a = 1)
+  (hs : First s V) (bw : Bits W) (dw : natDegree W ≤ natDegree U)
+  (opp : Bin (act a (reflect (natDegree U) U) (reflect (natDegree U) W) * B)) (v : coeff V i = 1) (w : coeff W i = 1) :
+  3 * s ≤ i
+'G109.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Overlap109.lean ---
+G109.zone {U V W : ZP} {s t i : ℕ} (d : Bridge U V U W) (hs : First s V) (ht : First t W) (v : i ∈ support V)
+  (w : i ∈ support W) : 3 * max s t ≤ i ∧ i + 3 * max s t ≤ natDegree U
+'G109.zone' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.packing {U V W : ZP} {s t : ℕ} (d : Bridge U V U W) (hs : First s V) (ht : First t W)
+  (lt : natDegree U < 6 * max s t) : G109.Packed U V (min s t)
+'G109.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Slope109.lean ---
+[home]\Green28-R109\lean\Slope109.lean:32:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+[home]\Green28-R109\lean\Slope109.lean:38:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+--- Fork109.lean ---
+[home]\Green28-R109\lean\Fork109.lean:53:7: warning: unused variable `s0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[home]\Green28-R109\lean\Fork109.lean:54:7: warning: unused variable `t0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[home]\Green28-R109\lean\Fork109.lean:64:7: warning: unused variable `s0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+def G109.Size : ℕ → ℕ → ℕ → ℕ → ℕ → Prop :=
+fun m k D p q => 289 * k ≤ 217 * m ∨ D + 1 < 2 * k + max m (2 * p) ∨ 4 * q + 5 < 2 * k + max m (2 * p)
+G109.fork {a : ℝ} {U V : ZP} {B : RP} {s t : ℕ} (c : Input a U V B) (deg : (minpoly ℚ a).natDegree = 3) (hs : First s V)
+  (ht : First t (reflect (natDegree U) V)) :
+  Wide (natDegree U) (natDegree V - s) (min s t) (max s t) (natDegree (GCDMonoid.gcd U V)) ∨
+    6 * max s t ≤ natDegree U ∨
+      G109.Packed U V (min s t) ∧
+        217 * (support U).card < 289 * (support V).card ∧
+          ∃ W, Nonempty (Bridge U V U W) ∧ First t W ∧ Disjoint (support V) (support W)
+'G109.fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.span {a : ℝ} {U V : ZP} {B : RP} {s t : ℕ} (c : Input a U V B) (deg : (minpoly ℚ a).natDegree = 3) (hs : First s V)
+  (ht : First t (reflect (natDegree U) V))
+  (sufficient :
+    G109.Size (support U).card (support V).card (natDegree U) (min s t) (max s t) ∨ ¬G109.Packed U V (min s t)) :
+  Bounds (natDegree U) (natDegree V - s) (min s t) (max s t)
+'G109.span' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Dice109.lean ---
+[home]\Green28-R109\lean\Dice109.lean:32:7: warning: unused variable `e`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G109.dice_span {a : ℝ} {S T : Finset ℤ} {z c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3)
+  (ok :
+    ∀ (l r i j : ℤ),
+      Endpoints S l r →
+        Endpoints (weightSet S f (z * a)) i j →
+          G109.Size (weightSet S f z).card (weightSet S f (z * a)).card (off l r) (min (off l i) (off j r))
+            (max (off l i) (off j r))) :
+  Conclusion S (weightSet S f z) (weightSet S f (z * a))
+'G109.dice_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Moment109.lean ---
+G109.centre {U V G L T : ZP} (el : U = G * L) (et : V = G * T) (hu : Bits U) (hv : Bits V)
+  (pal : reflect (natDegree L) L = L) : ↑(support U).card ∣ 2 * ↑(support V).card * G109.moment U
+'G109.centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Excess109.lean ---
+G109.excess {a : ℝ} {U V F G L T : ZP} {B : RP} (c : Input a U V B) (ha : G103.Root a) (hf : Bits F) (nf : F ≠ 0)
+  (eq : G104.act a U V * B = liftR F) (el : U = G * L) (et : V = G * T) (dt : natDegree T ≤ natDegree L)
+  (big : 4 ≤ (support V).card) (s : Split L T F) (band : G109.Band (support U).card (support V).card) :
+  ∃ i, 3 * (1 + a ^ 2) < 2 * (liftR (G * reflect (natDegree L) T) * B).coeff i
+'G109.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Witness109.lean ---
+structure G109.Compatible : ZP → ZP → ZP → ℕ → ℕ → Prop
+number of parameters: 5
+constructor:
+G109.Compatible.mk : ∀ {U V W : ZP} {s t : ℕ},
+  Bits W →
+    First t W →
+      natDegree W + s = natDegree U →
+        (support W).card = (support V).card →
+          Disjoint (support W) (support U ∪ support V) →
+            W * reflect (natDegree U) W = V * reflect (natDegree U) V →
+              U * reflect (natDegree U) W = V * reflect (natDegree U) U → G109.Compatible U V W s t
+fields:
+bits : Bits W
+first : First t W
+last : natDegree W + s = natDegree U
+size : (support W).card = (support V).card
+avoid : Disjoint (support W) (support U ∪ support V)
+corr : W * reflect (natDegree U) W = V * reflect (natDegree U) V
+link : U * reflect (natDegree U) W = V * reflect (natDegree U) U
+G109.residual {a : ℝ} {U V : ZP} {B : RP} {s t : ℕ} (c : Input a U V B) (deg : (minpoly ℚ a).natDegree = 3)
+  (hs : First s V) (ht : First t (reflect (natDegree U) V))
+  (bad : ¬Bounds (natDegree U) (natDegree V - s) (min s t) (max s t)) :
+  G109.Packed U V (min s t) ∧
+    ¬G109.Size (support U).card (support V).card (natDegree U) (min s t) (max s t) ∧
+      ↑(support U).card ∣ 2 * ↑(support V).card * G109.moment U ∧
+        ∃ W,
+          G109.Compatible U V W s t ∧
+            (G109.Band (support U).card (support V).card → ∃ i, 3 * (1 + a ^ 2) < 2 * (liftR W * B).coeff i)
+'G109.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Fibres109.lean ---
+[home]\Green28-R109\lean\Fibres109.lean:74:12: warning: unused variable `hj`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G109.four {U V W : ZP} {a : ℝ} {B : RP} {s t i : ℕ} (c : Input a U V B) (ha : G103.Root a)
+  (h : G109.Compatible U V W s t) (big : 3 * (1 + a ^ 2) < 2 * (liftR W * B).coeff i) : 4 ≤ (G109.fibre W B i).card
+'G109.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Labels109.lean ---
+[home]\Green28-R109\lean\Labels109.lean:38:7: warning: unused variable `e`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+def G109.Allowed : Finset ℤ → Finset ℤ → ℤ → ℤ → ℤ → ℤ → Prop :=
+fun H L l r i j =>
+  G109.Centred H L ∧
+    ¬G109.Size H.card L.card (off l r) (min (off l i) (off j r)) (max (off l i) (off j r)) ∧
+      G109.Packed (indic l H) (indic l L) (min (off l i) (off j r)) ∧
+        ∃ W, G109.Compatible (indic l H) (indic l L) W (off l i) (off j r)
+G109.dice_arithmetic {a : ℝ} {S T : Finset ℤ} {z c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (test : ¬G109.Centred (weightSet S f z) (weightSet S f (z * a))) :
+  Conclusion S (weightSet S f z) (weightSet S f (z * a))
+'G109.dice_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.dice_test {a : ℝ} {S T : Finset ℤ} {z c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3)
+  (ok :
+    ∀ (l r i j : ℤ),
+      Endpoints S l r →
+        Endpoints (weightSet S f (z * a)) i j → ¬G109.Allowed (weightSet S f z) (weightSet S f (z * a)) l r i j) :
+  Conclusion S (weightSet S f z) (weightSet S f (z * a))
+'G109.dice_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Cluster109.lean ---
+G109.cluster {H L T : Finset ℤ} {a z c : ℝ} {B : RP} {W : ZP} {l b : ℤ} {g : ℤ → ℝ} {s t n : ℕ}
+  (f : Input a (indic l H) (indic l L) B) (ha : G103.Root a) (lo : ∀ x ∈ L, l ≤ x) (hc : 0 < c)
+  (r : ∀ (i : ℕ), coeff B i = z / c * zeroOutside T g (b + ↑i)) (h : G109.Compatible (indic l H) (indic l L) W s t)
+  (big : 3 * (1 + a ^ 2) < 2 * (liftR W * B).coeff n) : G109.Cluster L T g z a c
+'G109.cluster' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Partner109.lean ---
+[home]\Green28-R109\lean\Partner109.lean:33:7: warning: unused variable `e`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+def G109.Cluster : Finset ℤ → Finset ℤ → (ℤ → ℝ) → ℝ → ℝ → ℝ → Prop :=
+fun L T g z a c =>
+  ∃ I ⊆ T, 4 ≤ I.card ∧ (∀ x ∈ I, ∀ y ∈ I, ∃ u ∈ L, ∃ v ∈ L, x + u = y + v) ∧ 3 * c < 2 * (z * a) * ∑ x ∈ I, g x
+G109.dice_cluster {a : ℝ} {S T : Finset ℤ} {z c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (band : G109.Band (weightSet S f z).card (weightSet S f (z * a)).card)
+  (limit : ¬G109.Cluster (weightSet S f (z * a)) T g z a c) : Conclusion S (weightSet S f z) (weightSet S f (z * a))
+'G109.dice_cluster' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Audit109.lean ---
+structure G104.Input : ℝ → G103.Poly.ZP → G103.Poly.ZP → G103.Poly.RP → Prop
+number of parameters: 4
+constructor:
+G104.Input.mk : ∀ {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP},
+  0 < a →
+    a < 1 →
+      G103.Poly.Bits U →
+        G103.Poly.Bits V →
+          V ≠ 0 →
+            Polynomial.natDegree V < Polynomial.natDegree U →
+              Polynomial.coeff U 0 = 1 →
+                Polynomial.coeff V 0 = 0 →
+                  G104.NN B → Polynomial.coeff B 0 = 1 → G104.Bin (G104.act a U V * B) → G104.Input a U V B
+fields:
+pos : 0 < a
+lt : a < 1
+hu : G103.Poly.Bits U
+hv : G103.Poly.Bits V
+nv : V ≠ 0
+dv : Polynomial.natDegree V < Polynomial.natDegree U
+u : Polynomial.coeff U 0 = 1
+v : Polynomial.coeff V 0 = 0
+hb : G104.NN B
+b : Polynomial.coeff B 0 = 1
+bin : G104.Bin (G104.act a U V * B)
+structure G105.First : ℕ → G103.Poly.ZP → Prop
+number of parameters: 2
+constructor:
+G105.First.mk : ∀ {s : ℕ} {V : G103.Poly.ZP}, 0 < s → Polynomial.coeff V s = 1 → G104.Low s V → G105.First s V
+fields:
+pos : 0 < s
+at_s : Polynomial.coeff V s = 1
+low : G104.Low s V
+def G106Audit.weightSet : Finset ℤ → (ℤ → ℝ) → ℝ → Finset ℤ :=
+fun S f w => Finset.filter (fun x => f x = w) S
+def G106Audit.sumMass : Finset ℤ → Finset ℤ → (ℤ → ℝ) → (ℤ → ℝ) → ℤ → ℝ :=
+fun S T f g n => ∑ x ∈ S, ∑ y ∈ T, if x + y = n then f x * g y else 0
+G107.reduced {F L T E : G103.Poly.ZP} (ef : F = G103.Poly.N L T * E)
+  (dt : Polynomial.natDegree T ≤ Polynomial.natDegree L) (pal : Polynomial.reflect (Polynomial.natDegree L) L = L) :
+  G103.Poly.Split L T F
+G107.totals {U V F G L T : G103.Poly.ZP} (s : G103.Poly.Split L T F) (hu : G103.Poly.Bits U) (hv : G103.Poly.Bits V)
+  (el : U = G * L) (et : V = G * T) (dt : Polynomial.natDegree T ≤ Polynomial.natDegree L)
+  (hn : ↑(Polynomial.eval 1 (G103.Poly.N U V)) ≠ 0) (p : G103.Algebra.Exp) (hp : p ∈ G103.Algebra.exps) :
+  ∑ i ∈ Finset.range (s.width + 1), s.entry i p =
+    G103.Poly.Split.mass U V F * G103.Algebra.mon (↑(Polynomial.support U).card) (↑(Polynomial.support V).card) p
+'G107.totals' depends on axioms: [propext, Classical.choice, Quot.sound]
+G107.factorBridge {a : ℝ} {U V F : G103.Poly.ZP} {B : G103.Poly.RP} (c : G104.Input a U V B) (ind : G104.Indep a)
+  (root : a ^ 3 + a = 1) (bf : G103.Poly.Bits F) (eq : G104.act a U V * B = G103.Poly.liftR F) :
+  ∃ L T E,
+    Polynomial.natDegree T < Polynomial.natDegree L ∧
+      U = gcd U V * L ∧
+        V = gcd U V * T ∧
+          F = G103.Poly.N L T * E ∧
+            Nonempty
+              (G105.Bridge U V (gcd U V * Polynomial.reflect (Polynomial.natDegree L) L)
+                (gcd U V * Polynomial.reflect (Polynomial.natDegree L) T))
+'G107.factorBridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+G107.reduced_rows {a : ℝ} {U V F G L T : G103.Poly.ZP} {B : G103.Poly.RP} (c : G104.Input a U V B) (ha : G103.Root a)
+  (hf : G103.Poly.Bits F) (nf : F ≠ 0) (eq : G104.act a U V * B = G103.Poly.liftR F) (el : U = G * L) (et : V = G * T)
+  (dt : Polynomial.natDegree T ≤ Polynomial.natDegree L) (big : 4 ≤ (Polynomial.support V).card)
+  (s : G103.Poly.Split L T F) :
+  Nonempty (G103.Algebra.ArrayProof a (Polynomial.support U).card (Polynomial.support V).card ℕ)
+'G107.reduced_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+G107.obstruction {a : ℝ} {U V F G L T E : G103.Poly.ZP} {B : G103.Poly.RP} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) (slope : 4 * (Polynomial.support V).card ≤ 3 * (Polynomial.support U).card)
+  (hf : G103.Poly.Bits F) (eq : G104.act a U V * B = G103.Poly.liftR F) (el : U = G * L) (et : V = G * T)
+  (dt : Polynomial.natDegree T ≤ Polynomial.natDegree L) (ef : F = G103.Poly.N L T * E) :
+  Polynomial.reflect (Polynomial.natDegree L) L ≠ L
+'G107.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+def G108.Conclusion : Finset ℤ → Finset ℤ → Finset ℤ → Prop :=
+fun S H L =>
+  ∀ (l r i j : ℤ),
+    G108.Endpoints S l r →
+      G108.Endpoints L i j →
+        l ∈ H ∧
+          r ∈ H ∧
+            G108.Bounds (G103.Label.off l r) (G103.Label.off i j) (min (G103.Label.off l i) (G103.Label.off j r))
+              (max (G103.Label.off l i) (G103.Label.off j r))
+G108.conditional_bounds {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3)
+  (ban : G103.Root a → G108.Condition a (G106Audit.weightSet S f z).card (G106Audit.weightSet S f (z * a)).card) :
+  G108.Conclusion S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a))
+'G108.conditional_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+G108.dice_span {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3)
+  (slope : 4 * (G106Audit.weightSet S f (z * a)).card ≤ 3 * (G106Audit.weightSet S f z).card) :
+  G108.Conclusion S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a))
+'G108.dice_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+G108.gap {U G L : G103.Poly.ZP} {n : ℕ} (el : U = G * L) (top : Polynomial.coeff U 0 = 1)
+  (agree : G104.Low n (G * Polynomial.reflect (Polynomial.natDegree L) L - U))
+  (ne : Polynomial.reflect (Polynomial.natDegree L) L ≠ L) : Polynomial.natDegree G + 2 * n + 1 ≤ Polynomial.natDegree U
+'G108.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+G108.align {U V R W : G103.Poly.ZP} {s t : ℕ} (d : G105.Bridge U V R W) (hs : G105.First s V) (ht : G105.First t W) :
+  s ≠ t ∧ ∃ k, 0 < k ∧ 2 * max s t + k ≤ 5 * min s t ∧ G104.Low (2 * max s t + k + 1) (R - U)
+'G108.align' depends on axioms: [propext, Classical.choice, Quot.sound]
+G108.label_input {H L : Finset ℤ} {z a : ℝ} {p : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z) (major : H.Nonempty)
+  (minor : L.Nonempty) (sep : Disjoint H L) (nonneg : ∀ (x : ℤ), 0 ≤ p x) (positive : ∃ x, 0 < p x)
+  (finite : ∃ b e, ∀ (x : ℤ), p x ≠ 0 → b ≤ x ∧ x ≤ e) {c : ℝ} (hc : 0 < c)
+  (uni : ∀ (n : ℤ), G103.sumWeight H L z a p n = 0 ∨ G103.sumWeight H L z a p n = c) (l : ℤ) :
+  l ∈ H ∪ L → (∀ x ∈ H ∪ L, l ≤ x) → ∃ B, G104.Input a (G103.Label.indic l H) (G103.Label.indic l L) B
+'G108.label_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+def G108.Endpoints : Finset ℤ → ℤ → ℤ → Prop :=
+fun S l r => l ∈ S ∧ r ∈ S ∧ ∀ x ∈ S, l ≤ x ∧ x ≤ r
+G108.edges (S : Finset ℤ) (h : S.Nonempty) : G108.Endpoints S (S.min' h) (S.max' h)
+'G108.edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+def G108.Bounds : ℕ → ℕ → ℕ → ℕ → Prop :=
+fun D S p q => 0 < p ∧ p < q ∧ 2 * q ≤ 3 * p ∧ D = p + q + S ∧ 4 * q + 5 ≤ D ∧ D + 7 ≤ 2 * S
+def G108.Condition : ℝ → ℕ → ℕ → Prop :=
+fun a m k => ¬Nonempty (G103.Algebra.ArrayProof a m k ℕ)
+G108.by_count {a : ℝ} (ha : G103.Root a) {m k : ℕ} (kp : 0 < k) (slope : 4 * k ≤ 3 * m) : G108.Condition a m k
+'G108.by_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+G108.positions {H L : Finset ℤ} {l r i j : ℤ} {a : ℝ} {B : G103.Poly.RP} (main : G108.Endpoints (H ∪ L) l r)
+  (light : G108.Endpoints L i j) (c : G104.Input a (G103.Label.indic l H) (G103.Label.indic l L) B)
+  (deg : (minpoly ℚ a).natDegree = 3) (ban : G108.Condition a H.card L.card) :
+  l ∈ H ∧
+    r ∈ H ∧
+      G108.Bounds (G103.Label.off l r) (G103.Label.off i j) (min (G103.Label.off l i) (G103.Label.off j r))
+        (max (G103.Label.off l i) (G103.Label.off j r))
+'G108.positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def G108.Wide : ℕ → ℕ → ℕ → ℕ → ℕ → Prop :=
+fun D S p q g =>
+  0 < p ∧
+    p < q ∧
+      2 * q ≤ 3 * p ∧
+        D = p + q + S ∧
+          (∃ k, 0 < k ∧ 2 * q + k ≤ 5 * p ∧ g + 4 * q + 2 * k + 3 ≤ D) ∧ g + 4 * q + 5 ≤ D ∧ D + g + 7 ≤ 2 * S
+G108.alternative {U V : G103.Poly.ZP} {a : ℝ} {B : G103.Poly.RP} {s t : ℕ} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) (hs : G105.First s V)
+  (ht : G105.First t (Polynomial.reflect (Polynomial.natDegree U) V)) :
+  G108.Wide (Polynomial.natDegree U) (Polynomial.natDegree V - s) (min s t) (max s t) (Polynomial.natDegree (gcd U V)) ∨
+    Nonempty (G103.Algebra.ArrayProof a (Polynomial.support U).card (Polynomial.support V).card ℕ)
+'G108.alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+G108.span {U V : G103.Poly.ZP} {a : ℝ} {B : G103.Poly.RP} {s t : ℕ} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) (hs : G105.First s V)
+  (ht : G105.First t (Polynomial.reflect (Polynomial.natDegree U) V))
+  (slope : 4 * (Polynomial.support V).card ≤ 3 * (Polynomial.support U).card) :
+  G108.Wide (Polynomial.natDegree U) (Polynomial.natDegree V - s) (min s t) (max s t) (Polynomial.natDegree (gcd U V))
+'G108.span' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.real_involution (A : G103.Poly.RP) (z : Polynomial.coeff A 0 ≠ 0) : (Polynomial.reverse A).reverse = A
+'G109.real_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.with_partner {H L : Finset ℤ} {z a : ℝ} {p : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z) (major : H.Nonempty)
+  (minor : L.Nonempty) (sep : Disjoint H L) (nonneg : ∀ (x : ℤ), 0 ≤ p x) (positive : ∃ x, 0 < p x)
+  (finite : ∃ b e, p b ≠ 0 ∧ ∀ (x : ℤ), p x ≠ 0 → b ≤ x ∧ x ≤ e) {c : ℝ} (hc : 0 < c)
+  (uni : ∀ (n : ℤ), G103.sumWeight H L z a p n = 0 ∨ G103.sumWeight H L z a p n = c) (l : ℤ) :
+  l ∈ H ∪ L →
+    (∀ x ∈ H ∪ L, l ≤ x) →
+      ∃ B,
+        G104.Input a (G103.Label.indic l H) (G103.Label.indic l L) B ∧
+          ∃ b, ∀ (n : ℕ), Polynomial.coeff B n = z / c * p (b + ↑n)
+'G109.with_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+def G109.Cluster : Finset ℤ → Finset ℤ → (ℤ → ℝ) → ℝ → ℝ → ℝ → Prop :=
+fun L T g z a c =>
+  ∃ I ⊆ T, 4 ≤ I.card ∧ (∀ x ∈ I, ∀ y ∈ I, ∃ u ∈ L, ∃ v ∈ L, x + u = y + v) ∧ 3 * c < 2 * (z * a) * ∑ x ∈ I, g x
+G109.cluster {H L T : Finset ℤ} {a z c : ℝ} {B : G103.Poly.RP} {W : G103.Poly.ZP} {l b : ℤ} {g : ℤ → ℝ} {s t n : ℕ}
+  (f : G104.Input a (G103.Label.indic l H) (G103.Label.indic l L) B) (ha : G103.Root a) (lo : ∀ x ∈ L, l ≤ x)
+  (hc : 0 < c) (r : ∀ (i : ℕ), Polynomial.coeff B i = z / c * G106Audit.zeroOutside T g (b + ↑i))
+  (h : G109.Compatible (G103.Label.indic l H) (G103.Label.indic l L) W s t)
+  (big : 3 * (1 + a ^ 2) < 2 * (G103.Poly.liftR W * B).coeff n) : G109.Cluster L T g z a c
+'G109.cluster' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.heavyOnly {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} {i : ℕ} (c : G104.Input a U V B)
+  (u : Polynomial.coeff U i = 1) : Polynomial.coeff V i = 0
+'G109.heavyOnly' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.early {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} {s i : ℕ} (c : G104.Input a U V B) (ind : G104.Indep a)
+  (root : a ^ 3 + a = 1) (hs : G105.First s V) (lt : i < 3 * s) (hit : (G104.act a U V * B).coeff i = 1) :
+  0 < (G103.Poly.liftR U * B).coeff i
+'G109.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.void {a : ℝ} {U V W : G103.Poly.ZP} {B : G103.Poly.RP} {i : ℕ} (c : G104.Input a U V B) (bw : G103.Poly.Bits W)
+  (dw : Polynomial.natDegree W ≤ Polynomial.natDegree U)
+  (opp :
+    G104.Bin
+      (G104.act a (Polynomial.reflect (Polynomial.natDegree U) U) (Polynomial.reflect (Polynomial.natDegree U) W) * B))
+  (w : Polynomial.coeff W i = 1) : (G103.Poly.liftR U * B).coeff i = 0
+'G109.void' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.cross {a : ℝ} {U V W : G103.Poly.ZP} {B : G103.Poly.RP} {s i : ℕ} (c : G104.Input a U V B) (ind : G104.Indep a)
+  (root : a ^ 3 + a = 1) (hs : G105.First s V) (bw : G103.Poly.Bits W)
+  (dw : Polynomial.natDegree W ≤ Polynomial.natDegree U)
+  (opp :
+    G104.Bin
+      (G104.act a (Polynomial.reflect (Polynomial.natDegree U) U) (Polynomial.reflect (Polynomial.natDegree U) W) * B))
+  (v : Polynomial.coeff V i = 1) (w : Polynomial.coeff W i = 1) : 3 * s ≤ i
+'G109.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.positions {H L : Finset ℤ} {l r i j : ℤ} {a : ℝ} {B : G103.Poly.RP} (main : G108.Endpoints (H ∪ L) l r)
+  (light : G108.Endpoints L i j) (c : G104.Input a (G103.Label.indic l H) (G103.Label.indic l L) B)
+  (deg : (minpoly ℚ a).natDegree = 3)
+  (enough :
+    G109.Size H.card L.card (G103.Label.off l r) (min (G103.Label.off l i) (G103.Label.off j r))
+      (max (G103.Label.off l i) (G103.Label.off j r))) :
+  l ∈ H ∧
+    r ∈ H ∧
+      G108.Bounds (G103.Label.off l r) (G103.Label.off i j) (min (G103.Label.off l i) (G103.Label.off j r))
+        (max (G103.Label.off l i) (G103.Label.off j r))
+'G109.positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.dice_span {a : ℝ} {S T : Finset ℤ} {z c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3)
+  (ok :
+    ∀ (l r i j : ℤ),
+      G108.Endpoints S l r →
+        G108.Endpoints (G106Audit.weightSet S f (z * a)) i j →
+          G109.Size (G106Audit.weightSet S f z).card (G106Audit.weightSet S f (z * a)).card (G103.Label.off l r)
+            (min (G103.Label.off l i) (G103.Label.off j r)) (max (G103.Label.off l i) (G103.Label.off j r))) :
+  G108.Conclusion S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a))
+'G109.dice_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.excess {a : ℝ} {U V F G L T : G103.Poly.ZP} {B : G103.Poly.RP} (c : G104.Input a U V B) (ha : G103.Root a)
+  (hf : G103.Poly.Bits F) (nf : F ≠ 0) (eq : G104.act a U V * B = G103.Poly.liftR F) (el : U = G * L) (et : V = G * T)
+  (dt : Polynomial.natDegree T ≤ Polynomial.natDegree L) (big : 4 ≤ (Polynomial.support V).card)
+  (s : G103.Poly.Split L T F) (band : G109.Band (Polynomial.support U).card (Polynomial.support V).card) :
+  ∃ i, 3 * (1 + a ^ 2) < 2 * (G103.Poly.liftR (G * Polynomial.reflect (Polynomial.natDegree L) T) * B).coeff i
+'G109.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.distance {U V W : G103.Poly.ZP} {s t i j : ℕ} (h : G109.Compatible U V W s t)
+  (dV : Polynomial.natDegree V ≤ Polynomial.natDegree U) (hi : i ∈ Polynomial.support W)
+  (hj : j ∈ Polynomial.support W) : ∃ x ∈ Polynomial.support V, ∃ y ∈ Polynomial.support V, i + y = j + x
+'G109.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+def G109.fibre : G103.Poly.ZP → G103.Poly.RP → ℕ → Finset ℕ :=
+fun W B i => Finset.filter (fun j => Polynomial.coeff B (i - j) ≠ 0) (G103.Poly.cells W i)
+G109.four {U V W : G103.Poly.ZP} {a : ℝ} {B : G103.Poly.RP} {s t i : ℕ} (c : G104.Input a U V B) (ha : G103.Root a)
+  (h : G109.Compatible U V W s t) (big : 3 * (1 + a ^ 2) < 2 * (G103.Poly.liftR W * B).coeff i) :
+  4 ≤ (G109.fibre W B i).card
+'G109.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+def G109.Size : ℕ → ℕ → ℕ → ℕ → ℕ → Prop :=
+fun m k D p q => 289 * k ≤ 217 * m ∨ D + 1 < 2 * k + max m (2 * p) ∨ 4 * q + 5 < 2 * k + max m (2 * p)
+G109.fork {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} {s t : ℕ} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) (hs : G105.First s V)
+  (ht : G105.First t (Polynomial.reflect (Polynomial.natDegree U) V)) :
+  G108.Wide (Polynomial.natDegree U) (Polynomial.natDegree V - s) (min s t) (max s t) (Polynomial.natDegree (gcd U V)) ∨
+    6 * max s t ≤ Polynomial.natDegree U ∨
+      G109.Packed U V (min s t) ∧
+        217 * (Polynomial.support U).card < 289 * (Polynomial.support V).card ∧
+          ∃ W, Nonempty (G105.Bridge U V U W) ∧ G105.First t W ∧ Disjoint (Polynomial.support V) (Polynomial.support W)
+'G109.fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.span {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} {s t : ℕ} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) (hs : G105.First s V)
+  (ht : G105.First t (Polynomial.reflect (Polynomial.natDegree U) V))
+  (sufficient :
+    G109.Size (Polynomial.support U).card (Polynomial.support V).card (Polynomial.natDegree U) (min s t) (max s t) ∨
+      ¬G109.Packed U V (min s t)) :
+  G108.Bounds (Polynomial.natDegree U) (Polynomial.natDegree V - s) (min s t) (max s t)
+'G109.span' depends on axioms: [propext, Classical.choice, Quot.sound]
+def G109.Allowed : Finset ℤ → Finset ℤ → ℤ → ℤ → ℤ → ℤ → Prop :=
+fun H L l r i j =>
+  G109.Centred H L ∧
+    ¬G109.Size H.card L.card (G103.Label.off l r) (min (G103.Label.off l i) (G103.Label.off j r))
+          (max (G103.Label.off l i) (G103.Label.off j r)) ∧
+      G109.Packed (G103.Label.indic l H) (G103.Label.indic l L) (min (G103.Label.off l i) (G103.Label.off j r)) ∧
+        ∃ W, G109.Compatible (G103.Label.indic l H) (G103.Label.indic l L) W (G103.Label.off l i) (G103.Label.off j r)
+G109.position_test {H L : Finset ℤ} {l r i j : ℤ} {a : ℝ} {B : G103.Poly.RP} (main : G108.Endpoints (H ∪ L) l r)
+  (light : G108.Endpoints L i j) (c : G104.Input a (G103.Label.indic l H) (G103.Label.indic l L) B)
+  (deg : (minpoly ℚ a).natDegree = 3) (enough : ¬G109.Allowed H L l r i j) :
+  l ∈ H ∧
+    r ∈ H ∧
+      G108.Bounds (G103.Label.off l r) (G103.Label.off i j) (min (G103.Label.off l i) (G103.Label.off j r))
+        (max (G103.Label.off l i) (G103.Label.off j r))
+'G109.position_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.dice_test {a : ℝ} {S T : Finset ℤ} {z c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3)
+  (ok :
+    ∀ (l r i j : ℤ),
+      G108.Endpoints S l r →
+        G108.Endpoints (G106Audit.weightSet S f (z * a)) i j →
+          ¬G109.Allowed (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a)) l r i j) :
+  G108.Conclusion S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a))
+'G109.dice_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.dice_arithmetic {a : ℝ} {S T : Finset ℤ} {z c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3)
+  (test : ¬G109.Centred (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a))) :
+  G108.Conclusion S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a))
+'G109.dice_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+def G109.moment : G103.Poly.ZP → ℤ :=
+fun P => Polynomial.eval 1 (Polynomial.derivative P)
+G109.moment_prod (A B : G103.Poly.ZP) :
+  G109.moment (A * B) = G109.moment A * Polynomial.eval 1 B + Polynomial.eval 1 A * G109.moment B
+'G109.moment_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.moment_range {U : G103.Poly.ZP} {n : ℕ} (bound : Polynomial.natDegree U ≤ n) :
+  G109.moment U = ∑ i ∈ Finset.range (n + 1), Polynomial.coeff U i * ↑i
+'G109.moment_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.moment_reflect {U : G103.Poly.ZP} {n : ℕ} (bound : Polynomial.natDegree U ≤ n) :
+  G109.moment (Polynomial.reflect n U) + G109.moment U = Polynomial.eval 1 U * ↑n
+'G109.moment_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.centre {U V G L T : G103.Poly.ZP} (el : U = G * L) (et : V = G * T) (hu : G103.Poly.Bits U) (hv : G103.Poly.Bits V)
+  (pal : Polynomial.reflect (Polynomial.natDegree L) L = L) :
+  ↑(Polynomial.support U).card ∣ 2 * ↑(Polynomial.support V).card * G109.moment U
+'G109.centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+def G109.Centred : Finset ℤ → Finset ℤ → Prop :=
+fun H L => ↑H.card ∣ 2 * ↑L.card * ∑ x ∈ H, x
+G109.tags {H : Finset ℤ} {l : ℤ} (low : ∀ x ∈ H, l ≤ x) : G109.moment (G103.Label.indic l H) = ∑ x ∈ H, x - ↑H.card * l
+'G109.tags' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.centred {H K : Finset ℤ} {l : ℤ} (low : ∀ x ∈ H, l ≤ x) (low' : ∀ x ∈ K, l ≤ x)
+  (h :
+    ↑(Polynomial.support (G103.Label.indic l H)).card ∣
+      2 * ↑(Polynomial.support (G103.Label.indic l K)).card * G109.moment (G103.Label.indic l H)) :
+  G109.Centred H K
+'G109.centred' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.both {U V W : G103.Poly.ZP} {s t i : ℕ} (d : G105.Bridge U V U W) (hs : G105.First s V) (_ht : G105.First t W)
+  (v : Polynomial.coeff V i = 1) (w : Polynomial.coeff W i = 1) : 3 * s ≤ i ∧ i + 3 * s ≤ Polynomial.natDegree U
+'G109.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.zone {U V W : G103.Poly.ZP} {s t i : ℕ} (d : G105.Bridge U V U W) (hs : G105.First s V) (ht : G105.First t W)
+  (v : i ∈ Polynomial.support V) (w : i ∈ Polynomial.support W) :
+  3 * max s t ≤ i ∧ i + 3 * max s t ≤ Polynomial.natDegree U
+'G109.zone' depends on axioms: [propext, Classical.choice, Quot.sound]
+def G109.middle : G103.Poly.ZP → ℕ → Finset ℕ :=
+fun U p => Finset.filter (fun i => p ≤ i ∧ i + p ≤ Polynomial.natDegree U) (Polynomial.support U)
+def G109.Packed : G103.Poly.ZP → G103.Poly.ZP → ℕ → Prop :=
+fun U V p =>
+  2 * (Polynomial.support V).card + max (Polynomial.support U).card (2 * p + (G109.middle U p).card) ≤
+    Polynomial.natDegree U + 1
+G109.packing {U V W : G103.Poly.ZP} {s t : ℕ} (d : G105.Bridge U V U W) (hs : G105.First s V) (ht : G105.First t W)
+  (lt : Polynomial.natDegree U < 6 * max s t) : G109.Packed U V (min s t)
+'G109.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.position_cluster {H L : Finset ℤ} {l r i j : ℤ} {a : ℝ} {B : G103.Poly.RP} {T : Finset ℤ} {g : ℤ → ℝ} {b : ℤ}
+  {z c0 : ℝ} (main : G108.Endpoints (H ∪ L) l r) (light : G108.Endpoints L i j)
+  (c : G104.Input a (G103.Label.indic l H) (G103.Label.indic l L) B) (deg : (minpoly ℚ a).natDegree = 3)
+  (read : ∀ (n : ℕ), Polynomial.coeff B n = z / c0 * G106Audit.zeroOutside T g (b + ↑n)) (hc : 0 < c0)
+  (band : G109.Band H.card L.card) (limit : ¬G109.Cluster L T g z a c0) :
+  l ∈ H ∧
+    r ∈ H ∧
+      G108.Bounds (G103.Label.off l r) (G103.Label.off i j) (min (G103.Label.off l i) (G103.Label.off j r))
+        (max (G103.Label.off l i) (G103.Label.off j r))
+'G109.position_cluster' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.dice_cluster {a : ℝ} {S T : Finset ℤ} {z c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3)
+  (band : G109.Band (G106Audit.weightSet S f z).card (G106Audit.weightSet S f (z * a)).card)
+  (limit : ¬G109.Cluster (G106Audit.weightSet S f (z * a)) T g z a c) :
+  G108.Conclusion S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a))
+'G109.dice_cluster' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.negU : G103.Algebra.negative G103.Data.vU4 4 289 3 217 = true
+'G109.negU' depends on axioms: [propext]
+G109.negA : G103.Algebra.negative G103.Data.vE2 764 661 1000 1000 = true
+'G109.negA' depends on axioms: [propext]
+G109.negB : G103.Algebra.negative G103.Data.vE3 1004 787 1000 1000 = true
+'G109.negB' depends on axioms: [propext]
+G109.more {a : ℝ} {k m : ℕ} (ha : G103.Root a) (kp : 0 < k) (slope : 289 * k ≤ 217 * m) : G108.Condition a m k
+'G109.more' depends on axioms: [propext, Classical.choice, Quot.sound]
+def G109.Band : ℕ → ℕ → Prop :=
+fun m k => 661 * k ≤ 1000 * m ∧ 1000 * m < 764 * k ∨ 787 * k ≤ 1000 * m ∧ 1000 * m < 1004 * k
+G109.reject {a : ℝ} {k m : ℕ} (ha : G103.Root a) (band : G109.Band m k) (u : G103.Algebra.ArrayProof a m k ℕ)
+  (cap : ∀ i ∈ u.T, 2 * (u.D i).w a ≤ 3 * (1 + a ^ 2)) : False
+'G109.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure G109.Compatible : G103.Poly.ZP → G103.Poly.ZP → G103.Poly.ZP → ℕ → ℕ → Prop
+number of parameters: 5
+constructor:
+G109.Compatible.mk : ∀ {U V W : G103.Poly.ZP} {s t : ℕ},
+  G103.Poly.Bits W →
+    G105.First t W →
+      Polynomial.natDegree W + s = Polynomial.natDegree U →
+        (Polynomial.support W).card = (Polynomial.support V).card →
+          Disjoint (Polynomial.support W) (Polynomial.support U ∪ Polynomial.support V) →
+            W * Polynomial.reflect (Polynomial.natDegree U) W = V * Polynomial.reflect (Polynomial.natDegree U) V →
+              U * Polynomial.reflect (Polynomial.natDegree U) W = V * Polynomial.reflect (Polynomial.natDegree U) U →
+                G109.Compatible U V W s t
+fields:
+bits : G103.Poly.Bits W
+first : G105.First t W
+last : Polynomial.natDegree W + s = Polynomial.natDegree U
+size : (Polynomial.support W).card = (Polynomial.support V).card
+avoid : Disjoint (Polynomial.support W) (Polynomial.support U ∪ Polynomial.support V)
+corr : W * Polynomial.reflect (Polynomial.natDegree U) W = V * Polynomial.reflect (Polynomial.natDegree U) V
+link : U * Polynomial.reflect (Polynomial.natDegree U) W = V * Polynomial.reflect (Polynomial.natDegree U) U
+G109.link {U V G L T : G103.Poly.ZP} (el : U = G * L) (et : V = G * T) (u : Polynomial.coeff U 0 = 1)
+  (dt : Polynomial.natDegree T ≤ Polynomial.natDegree L) (pal : Polynomial.reflect (Polynomial.natDegree L) L = L) :
+  U * Polynomial.reflect (Polynomial.natDegree U) (G * Polynomial.reflect (Polynomial.natDegree L) T) =
+    V * Polynomial.reflect (Polynomial.natDegree U) U
+'G109.link' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.compatible_unique {U V : G103.Poly.ZP} {s t : ℕ} (u : Polynomial.coeff U 0 = 1) {X Y : G103.Poly.ZP}
+  (x : G109.Compatible U V X s t) (y : G109.Compatible U V Y s t) : X = Y
+'G109.compatible_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.value {U V W : G103.Poly.ZP} {s t : ℕ} (h : G109.Compatible U V W s t) (n : ℤ) :
+  Polynomial.eval n U ∣ Polynomial.eval n V * Polynomial.eval n (Polynomial.reflect (Polynomial.natDegree U) U)
+'G109.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109.residual {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} {s t : ℕ} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) (hs : G105.First s V)
+  (ht : G105.First t (Polynomial.reflect (Polynomial.natDegree U) V))
+  (bad : ¬G108.Bounds (Polynomial.natDegree U) (Polynomial.natDegree V - s) (min s t) (max s t)) :
+  G109.Packed U V (min s t) ∧
+    ¬G109.Size (Polynomial.support U).card (Polynomial.support V).card (Polynomial.natDegree U) (min s t) (max s t) ∧
+      ↑(Polynomial.support U).card ∣ 2 * ↑(Polynomial.support V).card * G109.moment U ∧
+        ∃ W,
+          G109.Compatible U V W s t ∧
+            (G109.Band (Polynomial.support U).card (Polynomial.support V).card →
+              ∃ i, 3 * (1 + a ^ 2) < 2 * (G103.Poly.liftR W * B).coeff i)
+'G109.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Intervals109R.lean ---
+def G103.Algebra.Zones109.Counts : ℕ → ℕ → Prop :=
+fun m k => 7 * k ≤ 30 * m ∧ 10 * m ≤ 11 * k ∨ 35 * k ≤ 27 * m
+G103.Algebra.Zones109.reject.{u_1} {a : ℝ} {m k : ℕ} {ι : Type u_1} (ha : Root a) (u : ArrayProof a m k ι) (hk : 0 < k)
+  (cnt : Counts m k) : False
+'G103.Algebra.Zones109.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Dice109R.lean ---
+def G109Audit.Residual : Finset ℤ → Finset ℤ → Finset ℤ → Prop :=
+fun S H L =>
+  G109Audit.Remaining H.card L.card ∧
+    G109.Centred H L ∧ ∃ l r i j, Endpoints S l r ∧ Endpoints L i j ∧ G109.Allowed H L l r i j
+G109Audit.interval_bounds {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (test : Counts (weightSet S f z).card (weightSet S f (z * a)).card) :
+  Conclusion S (weightSet S f z) (weightSet S f (z * a))
+'G109Audit.interval_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.dichotomy {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) :
+  Conclusion S (weightSet S f z) (weightSet S f (z * a)) ∨
+    G109Audit.Residual S (weightSet S f z) (weightSet S f (z * a))
+'G109Audit.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.four_lights {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (four : (weightSet S f (z * a)).card = 4) :
+  Conclusion S (weightSet S f z) (weightSet S f (z * a)) ∨
+    (weightSet S f z).card = 5 ∧
+      5 ∣ ∑ x ∈ weightSet S f z, x ∧ G109Audit.Residual S (weightSet S f z) (weightSet S f (z * a))
+'G109Audit.four_lights' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Turn109R.lean ---
+[addendum]\lean\Turn109R.lean:60:16: warning: unused variable `dt`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\Turn109R.lean:60:22: warning: unused variable `et`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\Turn109R.lean:60:25: warning: unused variable `ef`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G109Audit.reflectedFour {s t : ℕ} {U V R W : ZP} (d : Bridge U V R W) (hs : First s V) (ht : First t W) (st : s < t)
+  (c : (support V).card = 4) : W = reflect (natDegree U) V ∧ R = reflect (natDegree U) U
+'G109Audit.reflectedFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.shortFour {s t : ℕ} {U V : ZP} {a : ℝ} {B : RP} (c : Input a U V B) (deg : (minpoly ℚ a).natDegree = 3)
+  (hs : First s V) (ht : First t (reflect (natDegree U) V)) (four : (support V).card = 4)
+  (bad : ¬Bounds (natDegree U) (natDegree V - s) (min s t) (max s t)) :
+  U = reflect (natDegree U) U ∧ Disjoint (reflect (natDegree U) V).support (support V)
+'G109Audit.shortFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.parityFour {s t : ℕ} {U V : ZP} {a : ℝ} {B : RP} (c : Input a U V B) (deg : (minpoly ℚ a).natDegree = 3)
+  (hs : First s V) (ht : First t (reflect (natDegree U) V)) (four : (support V).card = 4) (five : (support U).card = 5)
+  (bad : ¬Bounds (natDegree U) (natDegree V - s) (min s t) (max s t)) : 2 ∣ natDegree U
+'G109Audit.parityFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- FourLabels109R.lean ---
+[addendum]\lean\FourLabels109R.lean:74:7: warning: unused variable `e`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+def G109Audit.Shape : Finset ℤ → Finset ℤ → ℤ → ℤ → Prop :=
+fun H L l r => H.card = 5 ∧ (∀ x ∈ H, l + r - x ∈ H) ∧ (∃ x ∈ H, 2 * x = l + r) ∧ ∀ y ∈ L, l + r - y ∉ L
+G109Audit.fixed_label {H : Finset ℤ} {l r : ℤ} (five : H.card = 5) (sym : ∀ x ∈ H, l + r - x ∈ H) :
+  ∃ x ∈ H, 2 * x = l + r
+'G109Audit.fixed_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.labelledFour {H L : Finset ℤ} {l r i j : ℤ} {a : ℝ} {B : RP} (main : Endpoints (H ∪ L) l r)
+  (light : Endpoints L i j) (c : Input a (indic l H) (indic l L) B) (deg : (minpoly ℚ a).natDegree = 3)
+  (four : L.card = 4) (five : H.card = 5) (enough : ¬G109Audit.Shape H L l r) :
+  l ∈ H ∧ r ∈ H ∧ Bounds (off l r) (off i j) (min (off l i) (off j r)) (max (off l i) (off j r))
+'G109Audit.labelledFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.dice_four {a : ℝ} {S T : Finset ℤ} {z c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (four : (weightSet S f (z * a)).card = 4) :
+  Conclusion S (weightSet S f z) (weightSet S f (z * a)) ∨
+    G109Audit.Residual S (weightSet S f z) (weightSet S f (z * a)) ∧
+      ∃ l r, Endpoints S l r ∧ G109Audit.Shape (weightSet S f z) (weightSet S f (z * a)) l r
+'G109Audit.dice_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- FiveAlign109R.lean ---
+[addendum]\lean\FiveAlign109R.lean:22:49: warning: unused variable `d`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G109Audit.five_align {D s t i j l u v h : ℕ} (a : s < i) (b : i < j) (c : j < l) (d : l < D - t) (a' : t < u)
+  (b' : u < v) (c' : v < h) (d' : h < D - s)
+  (eq :
+    (X ^ t + X ^ u + X ^ v + X ^ h + X ^ (D - s)) * reflect D (X ^ t + X ^ u + X ^ v + X ^ h + X ^ (D - s)) =
+      (X ^ s + X ^ i + X ^ j + X ^ l + X ^ (D - t)) * reflect D (X ^ s + X ^ i + X ^ j + X ^ l + X ^ (D - t))) :
+  i + t = u + s ∧ j + t = v + s ∧ l + t = h + s ∨ u = D - l ∧ v = D - j ∧ h = D - i
+'G109Audit.five_align' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- TurnFive109R.lean ---
+[addendum]\lean\TurnFive109R.lean:8:47: warning: unused variable `st`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\TurnFive109R.lean:51:16: warning: unused variable `dt`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\TurnFive109R.lean:51:22: warning: unused variable `et`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\TurnFive109R.lean:51:25: warning: unused variable `ef`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G109Audit.reflectedFive {s t : ℕ} {U V R W : ZP} (d : Bridge U V R W) (hs : First s V) (ht : First t W) (st : s < t)
+  (c : (support V).card = 5) : W = reflect (natDegree U) V ∧ R = reflect (natDegree U) U
+'G109Audit.reflectedFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.shortFive {s t : ℕ} {U V : ZP} {a : ℝ} {B : RP} (c : Input a U V B) (deg : (minpoly ℚ a).natDegree = 3)
+  (hs : First s V) (ht : First t (reflect (natDegree U) V)) (five : (support V).card = 5)
+  (bad : ¬Bounds (natDegree U) (natDegree V - s) (min s t) (max s t)) :
+  U = reflect (natDegree U) U ∧ Disjoint (reflect (natDegree U) V).support (support V)
+'G109Audit.shortFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- FiveLabels109R.lean ---
+def G109Audit.ShapeFive : Finset ℤ → Finset ℤ → ℤ → ℤ → Prop :=
+fun H L l r => H.card = 6 ∧ (∀ x ∈ H, l + r - x ∈ H) ∧ (∀ x ∈ H, 2 * x ≠ l + r) ∧ ∀ y ∈ L, l + r - y ∉ L
+G109Audit.no_fixed {H : Finset ℤ} {l r : ℤ} (six : H.card = 6) (sym : ∀ x ∈ H, l + r - x ∈ H) (x : ℤ) :
+  x ∈ H → 2 * x ≠ l + r
+'G109Audit.no_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.labelledFive {H L : Finset ℤ} {l r i j : ℤ} {a : ℝ} {B : RP} (main : Endpoints (H ∪ L) l r)
+  (light : Endpoints L i j) (c : Input a (indic l H) (indic l L) B) (deg : (minpoly ℚ a).natDegree = 3)
+  (five : L.card = 5) (remaining : G109Audit.Remaining H.card L.card) (enough : ¬G109Audit.ShapeFive H L l r) :
+  l ∈ H ∧ r ∈ H ∧ Bounds (off l r) (off i j) (min (off l i) (off j r)) (max (off l i) (off j r))
+'G109Audit.labelledFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.dice_five {a : ℝ} {S T : Finset ℤ} {z c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (five : (weightSet S f (z * a)).card = 5) :
+  Conclusion S (weightSet S f z) (weightSet S f (z * a)) ∨
+    G109Audit.Residual S (weightSet S f z) (weightSet S f (z * a)) ∧
+      ∃ l r, Endpoints S l r ∧ G109Audit.ShapeFive (weightSet S f z) (weightSet S f (z * a)) l r
+'G109Audit.dice_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Lattice109R.lean ---
+G109Audit.residue_sum {d : ℤ} (S T : Finset ℤ) (f g : ℤ → ℝ) (b r n : ℤ) (hd : 0 < d) :
+  sumMass (image (G109Audit.line b d) S) T f g (G109Audit.line (b + r) d n) =
+    sumMass S (G109Audit.fibre T r hd) (f ∘ G109Audit.line b d) (g ∘ G109Audit.line r d) n
+'G109Audit.residue_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.residue_dice {d : ℤ} {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (test : Counts (weightSet S f z).card (weightSet S f (z * a)).card) (b : ℤ)
+  (hd : 0 < d) (grid : ∀ x ∈ S, d ∣ x - b) :
+  Conclusion (G109Audit.fibre S b hd) (weightSet (G109Audit.fibre S b hd) (f ∘ G109Audit.line b d) z)
+    (weightSet (G109Audit.fibre S b hd) (f ∘ G109Audit.line b d) (z * a))
+'G109Audit.residue_dice' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Scale109R.lean ---
+G109Audit.lattice_bounds {d : ℤ} {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (test : Counts (weightSet S f z).card (weightSet S f (z * a)).card) (b : ℤ)
+  (hd : 0 < d) (grid : ∀ x ∈ S, d ∣ x - b) (l r i j : ℤ) :
+  Endpoints S l r →
+    Endpoints (weightSet S f (z * a)) i j → 4 * max (i - l) (r - j) + 5 * d ≤ r - l ∧ r - l + 7 * d ≤ 2 * (j - i)
+'G109Audit.lattice_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Small109R.lean ---
+G109Audit.wide_bound {s t : ℕ} {U V : ZP} {a : ℝ} {B : RP} (c : Input a U V B) (deg : (minpoly ℚ a).natDegree = 3)
+  (hs : First s V) (ht : First t (reflect (natDegree U) V)) (test : Counts (support U).card (support V).card) :
+  Wide (natDegree U) (natDegree V - s) (min s t) (max s t) (natDegree (GCDMonoid.gcd U V))
+'G109Audit.wide_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.count_input {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) :
+  2 ≤ (weightSet S f z).card ∧
+    4 ≤ (weightSet S f (z * a)).card ∧ S.card = (weightSet S f z).card + (weightSet S f (z * a)).card
+'G109Audit.count_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.small_dice {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (size : S.card ≤ 8 ∨ S.card = 10) :
+  Conclusion S (weightSet S f z) (weightSet S f (z * a))
+'G109Audit.small_dice' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.up_to_ten {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (size : S.card ≤ 10) :
+  Conclusion S (weightSet S f z) (weightSet S f (z * a)) ∨
+    S.card = 9 ∧
+      (weightSet S f (z * a)).card = 4 ∧
+        G109Audit.Residual S (weightSet S f z) (weightSet S f (z * a)) ∧
+          ∃ l r, Endpoints S l r ∧ G109Audit.Shape (weightSet S f z) (weightSet S f (z * a)) l r
+'G109Audit.up_to_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Shift109R.lean ---
+[addendum]\lean\Shift109R.lean:53:41: warning: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[addendum]\lean\Shift109R.lean:54:5: warning: unused variable `st`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G109Audit.shift {U V W : ZP} {s i e r : ℕ} (d : Bridge U V U W) (hs : First s V) (v : coeff V e = 1) (w : coeff W i = 1)
+  (b : 0 < coeff d.f.B r) (sum : e + r = i) : 3 * s ≤ i ∧ e + 3 * s ≤ natDegree U ∧ 6 * s ≤ natDegree U + r
+'G109Audit.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.gap_shift {U V W : ZP} {s e : ℕ} (d : Bridge U V U W) (hs : First s V) (v : coeff V e = 1)
+  (w : coeff W (e + s) = 1) : 2 * s ≤ e ∧ e + 3 * s ≤ natDegree U ∧ 5 * s ≤ natDegree U
+'G109Audit.gap_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.long_shift {U V W : ZP} {s t : ℕ} (d : Bridge U V U W) (hs : First s V) (ht : First t W) (st : s < t)
+  (big : 5 ≤ t) (small : natDegree U < 4 * t + 5) (e : ℕ) : e ∈ support W → e + t ∉ support V
+'G109Audit.long_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Front109R.lean ---
+[addendum]\lean\Front109R.lean:84:25: warning: unused variable `ef`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+G109Audit.advance {s : ℕ} {U V W : ZP} (d : Bridge U V U W) (hs : First s V) : G109Audit.Advance U V W s
+'G109Audit.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.frontier {s t : ℕ} {U V W : ZP} (x : Bridge U V U W) (hs : First s V) (ht : First t W) (st : s < t) :
+  G109Audit.Frontier U V W s t
+'G109Audit.frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.candidates {s t : ℕ} {U V : ZP} {a : ℝ} {B : RP} (c : Input a U V B) (deg : (minpoly ℚ a).natDegree = 3)
+  (hs : First s V) (ht : First t (reflect (natDegree U) V))
+  (bad : ¬Bounds (natDegree U) (natDegree V - s) (min s t) (max s t)) :
+  G109Audit.Remaining (support U).card (support V).card ∧
+    Packed U V (min s t) ∧
+      ↑(support U).card ∣ 2 * ↑(support V).card * moment U ∧
+        ∃ W,
+          Compatible U V W s t ∧
+            Nonempty (Bridge U V U W) ∧
+              G109Audit.Advance U V W s ∧
+                G109Audit.Advance U W V t ∧ (G109Audit.Frontier U V W s t ∨ G109Audit.Frontier U W V t s)
+'G109Audit.candidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Weighted109R.lean ---
+[addendum]\lean\Weighted109R.lean:42:14: warning: unused variable `hi`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+
+--- TabM5K4R.lean ---
+[addendum]\lean\TabM5K4R.lean:105:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+G103.Algebra.Table109.M5K4.exists_array {a : ℝ} (ha : G103.Root a) : ∃ A, ∀ i ∈ A.T, 2 * (A.D i).w a ≤ 3 * (1 + a ^ 2)
+'G103.Algebra.Table109.M5K4.exists_array' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- TabM7K6R.lean ---
+[addendum]\lean\TabM7K6R.lean:105:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+G103.Algebra.Table109.M7K6.exists_array {a : ℝ} (ha : G103.Root a) : ∃ A, ∀ i ∈ A.T, 2 * (A.D i).w a ≤ 3 * (1 + a ^ 2)
+'G103.Algebra.Table109.M7K6.exists_array' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- TabM2K12R.lean ---
+[addendum]\lean\TabM2K12R.lean:105:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+G103.Algebra.Table109.M2K12.exists_array {a : ℝ} (ha : G103.Root a) : ∃ A, ∀ i ∈ A.T, 2 * (A.D i).w a ≤ 3 * (1 + a ^ 2)
+'G103.Algebra.Table109.M2K12.exists_array' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Barrier109R.lean ---
+structure G103.Algebra.ArrayProof.{u_2} : ℝ → ℕ → ℕ → Type u_2 → Type u_2
+number of parameters: 4
+constructor:
+G103.Algebra.ArrayProof.mk : {a : ℝ} →
+  {m k : ℕ} →
+    {ι : Type u_2} →
+      (T : Finset ι) →
+        (D : ι → Col) →
+          (f : ι → Exp → ℝ) →
+            (g : Exp → ℝ) →
+              (H : ℝ) →
+                0 < H →
+                  (∀ i ∈ T, Col.Good a (decide (k ≤ 3)) (D i)) →
+                    (∀ i ∈ T, (D i).vec = List.map (f i) exps) →
+                      (∀ p ∈ exps, ∑ i ∈ T, f i p = H * mon (↑m) (↑k) p) → products T f g exps → ArrayProof a m k ι
+fields:
+T : Finset ι
+D : ι → Col
+f : ι → Exp → ℝ
+g : Exp → ℝ
+H : ℝ
+positive : 0 < self.H
+rows : ∀ i ∈ self.T, Col.Good a (decide (k ≤ 3)) (self.D i)
+col : ∀ i ∈ self.T, (self.D i).vec = List.map (self.f i) exps
+tot : ∀ p ∈ exps, ∑ i ∈ self.T, self.f i p = self.H * mon (↑m) (↑k) p
+gram : products self.T self.f self.g exps
+def G109Audit.Model : ℝ → ℕ → ℕ → Prop :=
+fun (a : ℝ) (m k : ℕ) => ∃ (A : ArrayProof a m k ℕ), ∀ i ∈ A.T, 2 * (A.D i).w a ≤ 3 * (1 + a ^ 2)
+G109Audit.models {a : ℝ} (ha : Root a) {t : ℕ} (ht : 0 < t) :
+  G109Audit.Model a (5 * t) (4 * t) ∧ G109Audit.Model a (7 * t) (6 * t) ∧ G109Audit.Model a (2 * t) (12 * t)
+'G109Audit.models' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.barrier :
+  ∃ a,
+    0 < a ∧
+      a < 1 ∧
+        a ^ 3 + a = 1 ∧
+          ∀ (t : ℕ),
+            0 < t →
+              G109Audit.Model a (5 * t) (4 * t) ∧ G109Audit.Model a (7 * t) (6 * t) ∧ G109Audit.Model a (2 * t) (12 * t)
+'G109Audit.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- Audit109R.lean ---
+def G108.Bounds : ℕ → ℕ → ℕ → ℕ → Prop :=
+fun (D S p q : ℕ) => 0 < p ∧ p < q ∧ 2 * q ≤ 3 * p ∧ D = p + q + S ∧ 4 * q + 5 ≤ D ∧ D + 7 ≤ 2 * S
+def G108.Conclusion : Finset ℤ → Finset ℤ → Finset ℤ → Prop :=
+fun (S H L : Finset ℤ) =>
+  ∀ (l r i j : ℤ),
+    G108.Endpoints S l r →
+      G108.Endpoints L i j →
+        l ∈ H ∧
+          r ∈ H ∧
+            G108.Bounds (G103.Label.off l r) (G103.Label.off i j) (min (G103.Label.off l i) (G103.Label.off j r))
+              (max (G103.Label.off l i) (G103.Label.off j r))
+def G103.Algebra.Zones109.Counts : ℕ → ℕ → Prop :=
+fun (m k : ℕ) => 7 * k ≤ 30 * m ∧ 10 * m ≤ 11 * k ∨ 35 * k ≤ 27 * m
+def G109Audit.Remaining : ℕ → ℕ → Prop :=
+fun (m k : ℕ) => 30 * m < 7 * k ∨ 11 * k < 10 * m ∧ 27 * m < 35 * k
+def G109Audit.Residual : Finset ℤ → Finset ℤ → Finset ℤ → Prop :=
+fun (S H L : Finset ℤ) =>
+  G109Audit.Remaining H.card L.card ∧
+    G109.Centred H L ∧
+      ∃ (l : ℤ) (r : ℤ) (i : ℤ) (j : ℤ), G108.Endpoints S l r ∧ G108.Endpoints L i j ∧ G109.Allowed H L l r i j
+def G109Audit.Shape : Finset ℤ → Finset ℤ → ℤ → ℤ → Prop :=
+fun (H L : Finset ℤ) (l r : ℤ) =>
+  H.card = 5 ∧ (∀ x ∈ H, l + r - x ∈ H) ∧ (∃ x ∈ H, 2 * x = l + r) ∧ ∀ y ∈ L, l + r - y ∉ L
+def G109Audit.ShapeFive : Finset ℤ → Finset ℤ → ℤ → ℤ → Prop :=
+fun (H L : Finset ℤ) (l r : ℤ) =>
+  H.card = 6 ∧ (∀ x ∈ H, l + r - x ∈ H) ∧ (∀ x ∈ H, 2 * x ≠ l + r) ∧ ∀ y ∈ L, l + r - y ∉ L
+def G109Audit.Advance : G103.Poly.ZP → G103.Poly.ZP → G103.Poly.ZP → ℕ → Prop :=
+fun (U V W : G103.Poly.ZP) (s : ℕ) =>
+  (∀ (i : ℕ),
+      Polynomial.coeff V i = 1 →
+        Polynomial.coeff W (i + s) = 1 →
+          2 * s ≤ i ∧ i + 3 * s ≤ Polynomial.natDegree U ∧ 5 * s ≤ Polynomial.natDegree U) ∧
+    (∀ (i : ℕ), Polynomial.coeff U i = 1 ∨ Polynomial.coeff V i = 1 → Polynomial.coeff U (i + s) = 0) ∧
+      ∀ (i : ℕ), Polynomial.coeff U i = 1 → Polynomial.coeff W (i + s) = 0
+def G109Audit.Frontier : G103.Poly.ZP → G103.Poly.ZP → G103.Poly.ZP → ℕ → ℕ → Prop :=
+fun (U V W : G103.Poly.ZP) (s t : ℕ) =>
+  s < t ∧
+    ∃ (d : ℕ),
+      0 < d ∧
+        2 * t + d ≤ 5 * s ∧
+          Polynomial.coeff U (2 * t + d) = 0 ∧
+            Polynomial.coeff V (s + d) ≠ Polynomial.coeff W (t + d) ∧
+              (∀ j < d + 2 * (t - s), Polynomial.coeff V (s + j) = Polynomial.coeff U j) ∧
+                ∀ j < d, Polynomial.coeff W (t + j) = Polynomial.coeff U j
+def G109Audit.Model : ℝ → ℕ → ℕ → Prop :=
+fun (a : ℝ) (m k : ℕ) => ∃ (A : G103.Algebra.ArrayProof a m k ℕ), ∀ i ∈ A.T, 2 * (A.D i).w a ≤ 3 * (1 + a ^ 2)
+G103.Algebra.Zones109.bal0 : G103.Algebra.balanced G103.Algebra.Zones109.s0 G103.Algebra.Zones109.v0 = true
+'G103.Algebra.Zones109.bal0' does not depend on any axioms
+G103.Algebra.Zones109.end0 : G103.Algebra.negative G103.Algebra.Zones109.v0 1 7 3 30 = true
+'G103.Algebra.Zones109.end0' depends on axioms: [propext]
+G103.Algebra.Zones109.bal1 : G103.Algebra.balanced G103.Algebra.Zones109.s1 G103.Algebra.Zones109.v1 = true
+'G103.Algebra.Zones109.bal1' does not depend on any axioms
+G103.Algebra.Zones109.end1 : G103.Algebra.negative G103.Algebra.Zones109.v1 7 1 15 3 = true
+'G103.Algebra.Zones109.end1' depends on axioms: [propext]
+G103.Algebra.Zones109.bal2 : G103.Algebra.balanced G103.Algebra.Zones109.s2 G103.Algebra.Zones109.v2 = true
+'G103.Algebra.Zones109.bal2' does not depend on any axioms
+G103.Algebra.Zones109.end2 : G103.Algebra.negative G103.Algebra.Zones109.v2 8 7 15 15 = true
+'G103.Algebra.Zones109.end2' depends on axioms: [propext]
+G103.Algebra.Zones109.bal3 : G103.Algebra.balanced G103.Algebra.Zones109.s3 G103.Algebra.Zones109.v3 = true
+'G103.Algebra.Zones109.bal3' does not depend on any axioms
+G103.Algebra.Zones109.end3 : G103.Algebra.negative G103.Algebra.Zones109.v3 3 8 5 15 = true
+'G103.Algebra.Zones109.end3' depends on axioms: [propext]
+G103.Algebra.Zones109.bal4 : G103.Algebra.balanced G103.Algebra.Zones109.s4 G103.Algebra.Zones109.v4 = true
+'G103.Algebra.Zones109.bal4' does not depend on any axioms
+G103.Algebra.Zones109.end4 : G103.Algebra.negative G103.Algebra.Zones109.v4 23 3 30 5 = true
+'G103.Algebra.Zones109.end4' depends on axioms: [propext]
+G103.Algebra.Zones109.bal5 : G103.Algebra.balanced G103.Algebra.Zones109.s5 G103.Algebra.Zones109.v5 = true
+'G103.Algebra.Zones109.bal5' does not depend on any axioms
+G103.Algebra.Zones109.end5 : G103.Algebra.negative G103.Algebra.Zones109.v5 13 23 15 30 = true
+'G103.Algebra.Zones109.end5' depends on axioms: [propext]
+G103.Algebra.Zones109.bal6 : G103.Algebra.balanced G103.Algebra.Zones109.s6 G103.Algebra.Zones109.v6 = true
+'G103.Algebra.Zones109.bal6' does not depend on any axioms
+G103.Algebra.Zones109.end6 : G103.Algebra.negative G103.Algebra.Zones109.v6 11 13 10 15 = true
+'G103.Algebra.Zones109.end6' depends on axioms: [propext]
+G103.Algebra.Zones109.last6 : G103.Algebra.negative G103.Algebra.Zones109.v6 13 11 15 10 = true
+'G103.Algebra.Zones109.last6' depends on axioms: [propext]
+G103.Algebra.Zones109.bal7 : G103.Algebra.balanced G103.Algebra.Zones109.s7 G103.Algebra.Zones109.v7 = true
+'G103.Algebra.Zones109.bal7' does not depend on any axioms
+G103.Algebra.Zones109.end7 : G103.Algebra.negative G103.Algebra.Zones109.v7 4 35 3 27 = true
+'G103.Algebra.Zones109.end7' depends on axioms: [propext]
+G109Audit.model_scale {a : ℝ} {m k t : ℕ} (large : 4 ≤ k) (ht : 0 < t) (x : G109Audit.Model a m k) :
+  G109Audit.Model a (m * t) (k * t)
+'G109Audit.model_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.models {a : ℝ} (ha : G103.Root a) {t : ℕ} (ht : 0 < t) :
+  G109Audit.Model a (5 * t) (4 * t) ∧ G109Audit.Model a (7 * t) (6 * t) ∧ G109Audit.Model a (2 * t) (12 * t)
+'G109Audit.models' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.barrier :
+  ∃ (a : ℝ),
+    0 < a ∧
+      a < 1 ∧
+        a ^ 3 + a = 1 ∧
+          ∀ (t : ℕ),
+            0 < t →
+              G109Audit.Model a (5 * t) (4 * t) ∧ G109Audit.Model a (7 * t) (6 * t) ∧ G109Audit.Model a (2 * t) (12 * t)
+'G109Audit.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.interval_bounds {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3)
+  (test : G103.Algebra.Zones109.Counts (G106Audit.weightSet S f z).card (G106Audit.weightSet S f (z * a)).card) :
+  G108.Conclusion S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a))
+'G109Audit.interval_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.dichotomy {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) :
+  G108.Conclusion S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a)) ∨
+    G109Audit.Residual S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a))
+'G109Audit.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.four_lights {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (four : (G106Audit.weightSet S f (z * a)).card = 4) :
+  G108.Conclusion S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a)) ∨
+    (G106Audit.weightSet S f z).card = 5 ∧
+      5 ∣ ∑ x ∈ G106Audit.weightSet S f z, x ∧
+        G109Audit.Residual S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a))
+'G109Audit.four_lights' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.mates {x y p q : ℕ} (sum : x + y = p + q) (low : min x y = min p q) : G109Audit.Mates x y p q
+'G109Audit.mates' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.Mates.two_equal {D x y p q : ℕ} (z : G109Audit.Mates x y p q) : G109Audit.two D x y = G109Audit.two D p q
+'G109Audit.Mates.two_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.Mates.outer_equal {D x y p q g : ℕ} (z : G109Audit.Mates x y p q) :
+  G109Audit.outer D x y g = G109Audit.outer D p q g
+'G109Audit.Mates.outer_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.same_side {D s t i j l u v h : ℕ} (a : s < i) (b : i < j) (c : j < l) (d : l < D - t) (a' : t < u)
+  (b' : u < v) (c' : v < h) (d' : h < D - s) (f : G109Audit.Mates (i + t) (s + (D - l)) (u + s) (t + (D - h)))
+  (g : G109Audit.Mates (j + t) (s + (D - j)) (v + s) (t + (D - v)))
+  (k : G109Audit.Mates (i + (D - j)) (j + (D - l)) (u + (D - v)) (v + (D - h))) :
+  i + t = u + s ∧ j + t = v + s ∧ l + t = h + s ∨ u = D - l ∧ v = D - j ∧ h = D - i
+'G109Audit.same_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.five_align {D s t i j l u v h : ℕ} (a : s < i) (b : i < j) (c : j < l) (d : l < D - t) (a' : t < u)
+  (b' : u < v) (c' : v < h) (d' : h < D - s)
+  (eq :
+    (Polynomial.X ^ t + Polynomial.X ^ u + Polynomial.X ^ v + Polynomial.X ^ h + Polynomial.X ^ (D - s)) *
+        Polynomial.reflect D
+          (Polynomial.X ^ t + Polynomial.X ^ u + Polynomial.X ^ v + Polynomial.X ^ h + Polynomial.X ^ (D - s)) =
+      (Polynomial.X ^ s + Polynomial.X ^ i + Polynomial.X ^ j + Polynomial.X ^ l + Polynomial.X ^ (D - t)) *
+        Polynomial.reflect D
+          (Polynomial.X ^ s + Polynomial.X ^ i + Polynomial.X ^ j + Polynomial.X ^ l + Polynomial.X ^ (D - t))) :
+  i + t = u + s ∧ j + t = v + s ∧ l + t = h + s ∨ u = D - l ∧ v = D - j ∧ h = D - i
+'G109Audit.five_align' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.fivePos {s : ℕ} {P : G103.Poly.ZP} (hs : G105.First s P) (bits : G103.Poly.Bits P)
+  (c : (Polynomial.support P).card = 5) :
+  ∃ (i : ℕ) (j : ℕ) (l : ℕ),
+    s < i ∧
+      i < j ∧
+        j < l ∧
+          l < Polynomial.natDegree P ∧
+            P =
+              Polynomial.X ^ s + Polynomial.X ^ i + Polynomial.X ^ j + Polynomial.X ^ l +
+                Polynomial.X ^ Polynomial.natDegree P
+'G109Audit.fivePos' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.pairedMoment {D : ℕ} (n : ℕ) (lt : n < D) : G109Audit.lowMoment D (G109Audit.paired D n) = ↑n
+'G109Audit.pairedMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.begins {D n : ℕ} (h : n < D) : G109Audit.Starts (G109Audit.paired D n) n
+'G109Audit.begins' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.Starts.sum {i j : ℕ} {P Q : G103.Poly.ZP} (A : G109Audit.Starts P i) (B : G109Audit.Starts Q j) :
+  G109Audit.Starts (P + Q) (min i j)
+'G109Audit.Starts.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.Starts.same {i j : ℕ} {P Q : G103.Poly.ZP} (A : G109Audit.Starts P i) (B : G109Audit.Starts Q j)
+  (eq : P = Q) : i = j
+'G109Audit.Starts.same' depends on axioms: [propext, Quot.sound]
+G109Audit.two_start {D i j : ℕ} (a : i < D) (b : j < D) : G109Audit.Starts (G109Audit.two D i j) (min i j)
+'G109Audit.two_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.two_comm (D i j : ℕ) : G109Audit.two D i j = G109Audit.two D j i
+'G109Audit.two_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.outer_comm (D i j g : ℕ) : G109Audit.outer D i j g = G109Audit.outer D j i g
+'G109Audit.outer_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.no_fixed {H : Finset ℤ} {l r : ℤ} (six : H.card = 6) (sym : ∀ x ∈ H, l + r - x ∈ H) (x : ℤ) :
+  x ∈ H → 2 * x ≠ l + r
+'G109Audit.no_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.labelledFive {H L : Finset ℤ} {l r i j : ℤ} {a : ℝ} {B : G103.Poly.RP} (main : G108.Endpoints (H ∪ L) l r)
+  (light : G108.Endpoints L i j) (c : G104.Input a (G103.Label.indic l H) (G103.Label.indic l L) B)
+  (deg : (minpoly ℚ a).natDegree = 3) (five : L.card = 5) (remaining : G109Audit.Remaining H.card L.card)
+  (enough : ¬G109Audit.ShapeFive H L l r) :
+  l ∈ H ∧
+    r ∈ H ∧
+      G108.Bounds (G103.Label.off l r) (G103.Label.off i j) (min (G103.Label.off l i) (G103.Label.off j r))
+        (max (G103.Label.off l i) (G103.Label.off j r))
+'G109Audit.labelledFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.dice_five {a : ℝ} {S T : Finset ℤ} {z c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (five : (G106Audit.weightSet S f (z * a)).card = 5) :
+  G108.Conclusion S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a)) ∨
+    G109Audit.Residual S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a)) ∧
+      ∃ (l : ℤ) (r : ℤ),
+        G108.Endpoints S l r ∧ G109Audit.ShapeFive (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a)) l r
+'G109Audit.dice_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.five_prod {D s t i j l : ℕ} (a : s < i) (b : i < j) (c : j < l) (d : l < D - t) :
+  (Polynomial.X ^ s + Polynomial.X ^ i + Polynomial.X ^ j + Polynomial.X ^ l + Polynomial.X ^ (D - t)) *
+      Polynomial.reflect D
+        (Polynomial.X ^ s + Polynomial.X ^ i + Polynomial.X ^ j + Polynomial.X ^ l + Polynomial.X ^ (D - t)) =
+    5 * Polynomial.X ^ D + G109Audit.paired D (s + t) + G109Audit.paired D (D - (l - i)) +
+      G109Audit.fiveBody D s t i j l
+'G109Audit.five_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.five_moment {D s t i j l : ℕ} (a : s < i) (b : i < j) (c : j < l) (d : l < D - t) :
+  G109Audit.lowMoment D (G109Audit.paired D (D - (l - i)) + G109Audit.fiveBody D s t i j l) =
+    6 * ↑D + 3 * (↑s + ↑t) - 2 * (↑l - ↑i)
+'G109Audit.five_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.mid_start {D s t i j l : ℕ} (a : s < i) (b : i < j) (c : j < l) (d : l < D - t) :
+  G109Audit.Starts (G109Audit.middle D (j + t) (s + (D - j)) (i + (D - j)) (j + (D - l))) (min (j + t) (s + (D - j)))
+'G109Audit.mid_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.five_start {D s t i j l : ℕ} (a : s < i) (b : i < j) (c : j < l) (d : l < D - t) :
+  G109Audit.Starts (G109Audit.fiveBody D s t i j l) (min (i + t) (s + (D - l)))
+'G109Audit.five_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.fourPos {s : ℕ} {P : G103.Poly.ZP} (hs : G105.First s P) (bits : G103.Poly.Bits P)
+  (c : (Polynomial.support P).card = 4) :
+  ∃ (i : ℕ) (j : ℕ),
+    s < i ∧
+      i < j ∧
+        j < Polynomial.natDegree P ∧
+          P = Polynomial.X ^ s + Polynomial.X ^ i + Polynomial.X ^ j + Polynomial.X ^ Polynomial.natDegree P
+'G109Audit.fourPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.low_add (D : ℕ) (P Q : G103.Poly.ZP) :
+  G109Audit.lowMoment D (P + Q) = G109Audit.lowMoment D P + G109Audit.lowMoment D Q
+'G109Audit.low_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.low_pow (D n : ℕ) : G109Audit.lowMoment D (Polynomial.X ^ n) = ↑(if n < D then n else 0)
+'G109Audit.low_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.moment4 {s t D i j : ℕ} (h1 : s < i) (h2 : i < j) (h3 : j < D - t) :
+  G109Audit.lowMoment D
+      ((Polynomial.X ^ s + Polynomial.X ^ i + Polynomial.X ^ j + Polynomial.X ^ (D - t)) *
+        Polynomial.reflect D (Polynomial.X ^ s + Polynomial.X ^ i + Polynomial.X ^ j + Polynomial.X ^ (D - t))) =
+    3 * ↑D + 3 * (↑s + ↑t) + ↑i - ↑j
+'G109Audit.moment4' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.product4 {s t D i j : ℕ} (h1 : s < i) (h2 : i < j) (h3 : j < D - t) :
+  (Polynomial.X ^ s + Polynomial.X ^ i + Polynomial.X ^ j + Polynomial.X ^ (D - t)) *
+      Polynomial.reflect D (Polynomial.X ^ s + Polynomial.X ^ i + Polynomial.X ^ j + Polynomial.X ^ (D - t)) =
+    Polynomial.X ^ (s + t) + Polynomial.X ^ (D + (D - s - t)) + 4 * Polynomial.X ^ D + Polynomial.X ^ (D + (j - i)) +
+        Polynomial.X ^ (D - (j - i)) +
+      (1 + Polynomial.X ^ (j - i)) * (1 + Polynomial.X ^ (D - s - t)) *
+        (Polynomial.X ^ (i + t) + Polynomial.X ^ (s + (D - j)))
+'G109Audit.product4' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.fixed_label {H : Finset ℤ} {l r : ℤ} (five : H.card = 5) (sym : ∀ x ∈ H, l + r - x ∈ H) :
+  ∃ x ∈ H, 2 * x = l + r
+'G109Audit.fixed_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.labelledFour {H L : Finset ℤ} {l r i j : ℤ} {a : ℝ} {B : G103.Poly.RP} (main : G108.Endpoints (H ∪ L) l r)
+  (light : G108.Endpoints L i j) (c : G104.Input a (G103.Label.indic l H) (G103.Label.indic l L) B)
+  (deg : (minpoly ℚ a).natDegree = 3) (four : L.card = 4) (five : H.card = 5) (enough : ¬G109Audit.Shape H L l r) :
+  l ∈ H ∧
+    r ∈ H ∧
+      G108.Bounds (G103.Label.off l r) (G103.Label.off i j) (min (G103.Label.off l i) (G103.Label.off j r))
+        (max (G103.Label.off l i) (G103.Label.off j r))
+'G109Audit.labelledFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.dice_four {a : ℝ} {S T : Finset ℤ} {z c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (four : (G106Audit.weightSet S f (z * a)).card = 4) :
+  G108.Conclusion S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a)) ∨
+    G109Audit.Residual S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a)) ∧
+      ∃ (l : ℤ) (r : ℤ),
+        G108.Endpoints S l r ∧ G109Audit.Shape (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a)) l r
+'G109Audit.dice_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.advance {s : ℕ} {U V W : G103.Poly.ZP} (d : G105.Bridge U V U W) (hs : G105.First s V) :
+  G109Audit.Advance U V W s
+'G109Audit.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.frontier {s t : ℕ} {U V W : G103.Poly.ZP} (x : G105.Bridge U V U W) (hs : G105.First s V)
+  (ht : G105.First t W) (st : s < t) : G109Audit.Frontier U V W s t
+'G109Audit.frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.candidates {s t : ℕ} {U V : G103.Poly.ZP} {a : ℝ} {B : G103.Poly.RP} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) (hs : G105.First s V)
+  (ht : G105.First t (Polynomial.reflect (Polynomial.natDegree U) V))
+  (bad : ¬G108.Bounds (Polynomial.natDegree U) (Polynomial.natDegree V - s) (min s t) (max s t)) :
+  G109Audit.Remaining (Polynomial.support U).card (Polynomial.support V).card ∧
+    G109.Packed U V (min s t) ∧
+      ↑(Polynomial.support U).card ∣ 2 * ↑(Polynomial.support V).card * G109.moment U ∧
+        ∃ (W : G103.Poly.ZP),
+          G109.Compatible U V W s t ∧
+            Nonempty (G105.Bridge U V U W) ∧
+              G109Audit.Advance U V W s ∧
+                G109Audit.Advance U W V t ∧ (G109Audit.Frontier U V W s t ∨ G109Audit.Frontier U W V t s)
+'G109Audit.candidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.deny0.{u_1} {a : ℝ} {m k : ℕ} {ι : Type u_1} (ha : G103.Root a)
+  (u : G103.Algebra.ArrayProof a m k ι) (lo : 7 * k ≤ 30 * m) (hi : 3 * m < 1 * k) : False
+'G103.Algebra.Zones109.deny0' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.deny1.{u_1} {a : ℝ} {m k : ℕ} {ι : Type u_1} (ha : G103.Root a)
+  (u : G103.Algebra.ArrayProof a m k ι) (lo : 1 * k ≤ 3 * m) (hi : 15 * m < 7 * k) : False
+'G103.Algebra.Zones109.deny1' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.deny2.{u_1} {a : ℝ} {m k : ℕ} {ι : Type u_1} (ha : G103.Root a)
+  (u : G103.Algebra.ArrayProof a m k ι) (lo : 7 * k ≤ 15 * m) (hi : 15 * m < 8 * k) : False
+'G103.Algebra.Zones109.deny2' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.deny3.{u_1} {a : ℝ} {m k : ℕ} {ι : Type u_1} (ha : G103.Root a)
+  (u : G103.Algebra.ArrayProof a m k ι) (lo : 8 * k ≤ 15 * m) (hi : 5 * m < 3 * k) : False
+'G103.Algebra.Zones109.deny3' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.deny4.{u_1} {a : ℝ} {m k : ℕ} {ι : Type u_1} (ha : G103.Root a)
+  (u : G103.Algebra.ArrayProof a m k ι) (lo : 3 * k ≤ 5 * m) (hi : 30 * m < 23 * k) : False
+'G103.Algebra.Zones109.deny4' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.deny5.{u_1} {a : ℝ} {m k : ℕ} {ι : Type u_1} (ha : G103.Root a)
+  (u : G103.Algebra.ArrayProof a m k ι) (lo : 23 * k ≤ 30 * m) (hi : 15 * m < 13 * k) : False
+'G103.Algebra.Zones109.deny5' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.deny6.{u_1} {a : ℝ} {m k : ℕ} {ι : Type u_1} (ha : G103.Root a)
+  (u : G103.Algebra.ArrayProof a m k ι) (hk : 0 < k) (lo : 13 * k ≤ 15 * m) (hi : 10 * m ≤ 11 * k) : False
+'G103.Algebra.Zones109.deny6' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.deny7.{u_1} {a : ℝ} {m k : ℕ} {ι : Type u_1} (ha : G103.Root a)
+  (u : G103.Algebra.ArrayProof a m k ι) (lo : 35 * k ≤ 27 * m) (hi : 3 * m < 4 * k) : False
+'G103.Algebra.Zones109.deny7' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.reject.{u_1} {a : ℝ} {m k : ℕ} {ι : Type u_1} (ha : G103.Root a)
+  (u : G103.Algebra.ArrayProof a m k ι) (hk : 0 < k) (cnt : G103.Algebra.Zones109.Counts m k) : False
+'G103.Algebra.Zones109.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.one_one {d : ℤ} (hd : 0 < d) (b : ℤ) : Function.Injective (G109Audit.line b d)
+'G109Audit.one_one' depends on axioms: [propext]
+G109Audit.in_fibre {d : ℤ} (T : Finset ℤ) (b i : ℤ) (hd : 0 < d) : i ∈ G109Audit.fibre T b hd ↔ G109Audit.line b d i ∈ T
+'G109Audit.in_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.covered {d : ℤ} (T : Finset ℤ) (b : ℤ) (hd : 0 < d) (grid : ∀ x ∈ T, d ∣ x - b) :
+  Finset.image (G109Audit.line b d) (G109Audit.fibre T b hd) = T
+'G109Audit.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.residue_sum {d : ℤ} (S T : Finset ℤ) (f g : ℤ → ℝ) (b r n : ℤ) (hd : 0 < d) :
+  G106Audit.sumMass (Finset.image (G109Audit.line b d) S) T f g (G109Audit.line (b + r) d n) =
+    G106Audit.sumMass S (G109Audit.fibre T r hd) (f ∘ G109Audit.line b d) (g ∘ G109Audit.line r d) n
+'G109Audit.residue_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.residue_dice {d : ℤ} {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3)
+  (test : G103.Algebra.Zones109.Counts (G106Audit.weightSet S f z).card (G106Audit.weightSet S f (z * a)).card) (b : ℤ)
+  (hd : 0 < d) (grid : ∀ x ∈ S, d ∣ x - b) :
+  G108.Conclusion (G109Audit.fibre S b hd) (G106Audit.weightSet (G109Audit.fibre S b hd) (f ∘ G109Audit.line b d) z)
+    (G106Audit.weightSet (G109Audit.fibre S b hd) (f ∘ G109Audit.line b d) (z * a))
+'G109Audit.residue_dice' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.case00 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.gapZone 552254685 8 G103.Algebra.Zones109.s0 0)
+'G103.Algebra.Zones109.case00' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.case01 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.gapZone 552254685 9 G103.Algebra.Zones109.s0 1)
+'G103.Algebra.Zones109.case01' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.case02 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.litZone 122607967 6 1 G103.Algebra.Zones109.s0 0)
+'G103.Algebra.Zones109.case02' depends on axioms: [propext]
+G103.Algebra.Zones109.case03 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.litZone 122607967 8 5 G103.Algebra.Zones109.s0 1)
+'G103.Algebra.Zones109.case03' depends on axioms: [propext, Quot.sound]
+G103.Algebra.Zones109.score0 {a : ℝ} (ha : G103.Root a) : G103.Algebra.Pass a false G103.Algebra.Zones109.s0
+'G103.Algebra.Zones109.score0' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.case10 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.gapZone 0 4 G103.Algebra.Zones109.s1 0)
+'G103.Algebra.Zones109.case10' depends on axioms: [propext]
+G103.Algebra.Zones109.case11 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.gapZone 0 4 G103.Algebra.Zones109.s1 1)
+'G103.Algebra.Zones109.case11' depends on axioms: [propext]
+G103.Algebra.Zones109.case12 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.litZone 316909539 4 0 G103.Algebra.Zones109.s1 0)
+'G103.Algebra.Zones109.case12' depends on axioms: [propext]
+G103.Algebra.Zones109.case13 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.litZone 316909539 4 1 G103.Algebra.Zones109.s1 1)
+'G103.Algebra.Zones109.case13' depends on axioms: [propext]
+G103.Algebra.Zones109.score1 {a : ℝ} (ha : G103.Root a) : G103.Algebra.Pass a false G103.Algebra.Zones109.s1
+'G103.Algebra.Zones109.score1' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.case20 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.gapZone 0 4 G103.Algebra.Zones109.s2 0)
+'G103.Algebra.Zones109.case20' depends on axioms: [propext]
+G103.Algebra.Zones109.case21 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.gapZone 0 4 G103.Algebra.Zones109.s2 1)
+'G103.Algebra.Zones109.case21' depends on axioms: [propext]
+G103.Algebra.Zones109.case22 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.litZone 116420054 3 0 G103.Algebra.Zones109.s2 0)
+'G103.Algebra.Zones109.case22' depends on axioms: [propext]
+G103.Algebra.Zones109.case23 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.litZone 255275271 4 2 G103.Algebra.Zones109.s2 1)
+'G103.Algebra.Zones109.case23' depends on axioms: [propext]
+G103.Algebra.Zones109.score2 {a : ℝ} (ha : G103.Root a) : G103.Algebra.Pass a false G103.Algebra.Zones109.s2
+'G103.Algebra.Zones109.score2' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.case30 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.gapZone 0 4 G103.Algebra.Zones109.s3 0)
+'G103.Algebra.Zones109.case30' depends on axioms: [propext]
+G103.Algebra.Zones109.case31 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.gapZone 0 4 G103.Algebra.Zones109.s3 1)
+'G103.Algebra.Zones109.case31' depends on axioms: [propext]
+G103.Algebra.Zones109.case32 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.litZone 365132582 3 0 G103.Algebra.Zones109.s3 0)
+'G103.Algebra.Zones109.case32' depends on axioms: [propext]
+G103.Algebra.Zones109.case33 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.litZone 365132582 3 0 G103.Algebra.Zones109.s3 1)
+'G103.Algebra.Zones109.case33' depends on axioms: [propext]
+G103.Algebra.Zones109.score3 {a : ℝ} (ha : G103.Root a) : G103.Algebra.Pass a false G103.Algebra.Zones109.s3
+'G103.Algebra.Zones109.score3' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.case40 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.gapZone 2747480 4 G103.Algebra.Zones109.s4 0)
+'G103.Algebra.Zones109.case40' depends on axioms: [propext]
+G103.Algebra.Zones109.case41 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.gapZone 0 4 G103.Algebra.Zones109.s4 1)
+'G103.Algebra.Zones109.case41' depends on axioms: [propext]
+G103.Algebra.Zones109.case42 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.litZone 18974691 4 0 G103.Algebra.Zones109.s4 0)
+'G103.Algebra.Zones109.case42' depends on axioms: [propext]
+G103.Algebra.Zones109.case43 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.litZone 10990821 4 0 G103.Algebra.Zones109.s4 1)
+'G103.Algebra.Zones109.case43' depends on axioms: [propext]
+G103.Algebra.Zones109.score4 {a : ℝ} (ha : G103.Root a) : G103.Algebra.Pass a false G103.Algebra.Zones109.s4
+'G103.Algebra.Zones109.score4' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.case50 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.gapZone 130418954 3 G103.Algebra.Zones109.s5 0)
+'G103.Algebra.Zones109.case50' depends on axioms: [propext]
+G103.Algebra.Zones109.case51 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.gapZone 130418954 3 G103.Algebra.Zones109.s5 1)
+'G103.Algebra.Zones109.case51' depends on axioms: [propext]
+G103.Algebra.Zones109.case52 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.litZone 741617886 5 0 G103.Algebra.Zones109.s5 0)
+'G103.Algebra.Zones109.case52' depends on axioms: [propext]
+G103.Algebra.Zones109.case53 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.litZone 741617886 5 0 G103.Algebra.Zones109.s5 1)
+'G103.Algebra.Zones109.case53' depends on axioms: [propext]
+G103.Algebra.Zones109.score5 {a : ℝ} (ha : G103.Root a) : G103.Algebra.Pass a false G103.Algebra.Zones109.s5
+'G103.Algebra.Zones109.score5' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.case60 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.gapZone 4804715667 7 G103.Algebra.Zones109.s6 0)
+'G103.Algebra.Zones109.case60' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.case61 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.gapZone 5631511241 8 G103.Algebra.Zones109.s6 1)
+'G103.Algebra.Zones109.case61' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.case62 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.litZone 40518530903 21 0 G103.Algebra.Zones109.s6 0)
+'G103.Algebra.Zones109.case62' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.case63 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.litZone 54219998137 26 0 G103.Algebra.Zones109.s6 1)
+'G103.Algebra.Zones109.case63' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.score6 {a : ℝ} (ha : G103.Root a) : G103.Algebra.Pass a false G103.Algebra.Zones109.s6
+'G103.Algebra.Zones109.score6' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.case70 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.gapZone 306863818 4 G103.Algebra.Zones109.s7 0)
+'G103.Algebra.Zones109.case70' depends on axioms: [propext]
+G103.Algebra.Zones109.case71 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.gapZone 352156488 5 G103.Algebra.Zones109.s7 1)
+'G103.Algebra.Zones109.case71' depends on axioms: [propext]
+G103.Algebra.Zones109.case72 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.litZone 792562124 5 0 G103.Algebra.Zones109.s7 0)
+'G103.Algebra.Zones109.case72' depends on axioms: [propext]
+G103.Algebra.Zones109.case73 :
+  G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.litZone 1325383516 5 2 G103.Algebra.Zones109.s7 1)
+'G103.Algebra.Zones109.case73' depends on axioms: [propext]
+G103.Algebra.Zones109.score7 {a : ℝ} (ha : G103.Root a) : G103.Algebra.Pass a false G103.Algebra.Zones109.s7
+'G103.Algebra.Zones109.score7' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.route_spec {a : ℝ} {gate : G103.Algebra.Zones109.Gate} (h : G103.Root a) {R j : ℕ} {M : G103.Q}
+  {post : G103.Algebra.Check} (xs : List ℤ) (len : xs.length = j)
+  (take : xs ≠ [] → gate (G103.Algebra.Zones109.anchor xs) = true)
+  (chk : G103.Algebra.Zones109.route gate R j M post = true)
+  (bad : G103.Algebra.qeval a M (G103.Algebra.re (xs ++ [1])) < 0) : post (xs ++ [1]) = true
+'G103.Algebra.Zones109.route_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.line_order {d : ℤ} (hd : 0 < d) {b i j : ℤ} (h : G109Audit.line b d i ≤ G109Audit.line b d j) : i ≤ j
+'G109Audit.line_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.scaled_edges {d : ℤ} {S : Finset ℤ} {b i j : ℤ} (hd : 0 < d)
+  (h : G108.Endpoints S (G109Audit.line b d i) (G109Audit.line b d j)) : G108.Endpoints (G109Audit.fibre S b hd) i j
+'G109Audit.scaled_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.scale_values {d : ℤ} (hd : 0 < d) (b : ℤ) {l r i j : ℤ} (low : l ≤ i) (mid : i ≤ j) (hi : j ≤ r)
+  (h :
+    G108.Bounds (G103.Label.off l r) (G103.Label.off i j) (min (G103.Label.off l i) (G103.Label.off j r))
+      (max (G103.Label.off l i) (G103.Label.off j r))) :
+  4 * max (G109Audit.line b d i - G109Audit.line b d l) (G109Audit.line b d r - G109Audit.line b d j) + 5 * d ≤
+      G109Audit.line b d r - G109Audit.line b d l ∧
+    G109Audit.line b d r - G109Audit.line b d l + 7 * d ≤ 2 * (G109Audit.line b d j - G109Audit.line b d i)
+'G109Audit.scale_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.lattice_bounds {d : ℤ} {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3)
+  (test : G103.Algebra.Zones109.Counts (G106Audit.weightSet S f z).card (G106Audit.weightSet S f (z * a)).card) (b : ℤ)
+  (hd : 0 < d) (grid : ∀ x ∈ S, d ∣ x - b) (l r i j : ℤ) :
+  G108.Endpoints S l r →
+    G108.Endpoints (G106Audit.weightSet S f (z * a)) i j →
+      4 * max (i - l) (r - j) + 5 * d ≤ r - l ∧ r - l + 7 * d ≤ 2 * (j - i)
+'G109Audit.lattice_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.shadow {a : ℝ} {U V W : G103.Poly.ZP} {B : G103.Poly.RP} {s i e r : ℕ} (c : G104.Input a U V B)
+  (ind : G104.Indep a) (root : a ^ 3 + a = 1) (hs : G105.First s V) (bw : G103.Poly.Bits W)
+  (dw : Polynomial.natDegree W ≤ Polynomial.natDegree U)
+  (opp :
+    G104.Bin
+      (G104.act a (Polynomial.reflect (Polynomial.natDegree U) U) (Polynomial.reflect (Polynomial.natDegree U) W) * B))
+  (v : Polynomial.coeff V e = 1) (w : Polynomial.coeff W i = 1) (b : 0 < Polynomial.coeff B r) (sum : e + r = i) :
+  3 * s ≤ i
+'G109Audit.shadow' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.shift {U V W : G103.Poly.ZP} {s i e r : ℕ} (d : G105.Bridge U V U W) (hs : G105.First s V)
+  (v : Polynomial.coeff V e = 1) (w : Polynomial.coeff W i = 1) (b : 0 < Polynomial.coeff d.f.B r) (sum : e + r = i) :
+  3 * s ≤ i ∧ e + 3 * s ≤ Polynomial.natDegree U ∧ 6 * s ≤ Polynomial.natDegree U + r
+'G109Audit.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.gap_shift {U V W : G103.Poly.ZP} {s e : ℕ} (d : G105.Bridge U V U W) (hs : G105.First s V)
+  (v : Polynomial.coeff V e = 1) (w : Polynomial.coeff W (e + s) = 1) :
+  2 * s ≤ e ∧ e + 3 * s ≤ Polynomial.natDegree U ∧ 5 * s ≤ Polynomial.natDegree U
+'G109Audit.gap_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.long_shift {U V W : G103.Poly.ZP} {s t : ℕ} (d : G105.Bridge U V U W) (hs : G105.First s V)
+  (ht : G105.First t W) (st : s < t) (big : 5 ≤ t) (small : Polynomial.natDegree U < 4 * t + 5) (e : ℕ) :
+  e ∈ Polynomial.support W → e + t ∉ Polynomial.support V
+'G109Audit.long_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.wide_bound {s t : ℕ} {U V : G103.Poly.ZP} {a : ℝ} {B : G103.Poly.RP} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) (hs : G105.First s V)
+  (ht : G105.First t (Polynomial.reflect (Polynomial.natDegree U) V))
+  (test : G103.Algebra.Zones109.Counts (Polynomial.support U).card (Polynomial.support V).card) :
+  G108.Wide (Polynomial.natDegree U) (Polynomial.natDegree V - s) (min s t) (max s t) (Polynomial.natDegree (gcd U V))
+'G109Audit.wide_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.count_input {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) :
+  2 ≤ (G106Audit.weightSet S f z).card ∧
+    4 ≤ (G106Audit.weightSet S f (z * a)).card ∧
+      S.card = (G106Audit.weightSet S f z).card + (G106Audit.weightSet S f (z * a)).card
+'G109Audit.count_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.small_dice {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (size : S.card ≤ 8 ∨ S.card = 10) :
+  G108.Conclusion S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a))
+'G109Audit.small_dice' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.up_to_ten {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c)
+  (degree : (minpoly ℚ a).natDegree = 3) (size : S.card ≤ 10) :
+  G108.Conclusion S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a)) ∨
+    S.card = 9 ∧
+      (G106Audit.weightSet S f (z * a)).card = 4 ∧
+        G109Audit.Residual S (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a)) ∧
+          ∃ (l : ℤ) (r : ℤ),
+            G108.Endpoints S l r ∧ G109Audit.Shape (G106Audit.weightSet S f z) (G106Audit.weightSet S f (z * a)) l r
+'G109Audit.up_to_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Table109.M2K12.pos : 0 < G103.Algebra.Table109.M2K12.multiplier
+'G103.Algebra.Table109.M2K12.pos' does not depend on any axioms
+G103.Algebra.Table109.M2K12.rows :
+  (List.all G103.Algebra.Table109.M2K12.B fun (x : G103.Algebra.Table109.Row) => G103.Algebra.Table109.good x.2) = true
+'G103.Algebra.Table109.M2K12.rows' depends on axioms: [propext]
+G103.Algebra.Table109.M2K12.r0 : G103.Algebra.Table109.M2K12.test (0, 0) = true
+'G103.Algebra.Table109.M2K12.r0' depends on axioms: [propext]
+G103.Algebra.Table109.M2K12.r1 : G103.Algebra.Table109.M2K12.test (1, 0) = true
+'G103.Algebra.Table109.M2K12.r1' depends on axioms: [propext]
+G103.Algebra.Table109.M2K12.r2 : G103.Algebra.Table109.M2K12.test (0, 1) = true
+'G103.Algebra.Table109.M2K12.r2' depends on axioms: [propext]
+G103.Algebra.Table109.M2K12.r3 : G103.Algebra.Table109.M2K12.test (2, 0) = true
+'G103.Algebra.Table109.M2K12.r3' depends on axioms: [propext]
+G103.Algebra.Table109.M2K12.r4 : G103.Algebra.Table109.M2K12.test (1, 1) = true
+'G103.Algebra.Table109.M2K12.r4' depends on axioms: [propext]
+G103.Algebra.Table109.M2K12.r5 : G103.Algebra.Table109.M2K12.test (0, 2) = true
+'G103.Algebra.Table109.M2K12.r5' depends on axioms: [propext]
+G103.Algebra.Table109.M2K12.r6 : G103.Algebra.Table109.M2K12.test (3, 0) = true
+'G103.Algebra.Table109.M2K12.r6' depends on axioms: [propext]
+G103.Algebra.Table109.M2K12.r7 : G103.Algebra.Table109.M2K12.test (2, 1) = true
+'G103.Algebra.Table109.M2K12.r7' depends on axioms: [propext]
+G103.Algebra.Table109.M2K12.r8 : G103.Algebra.Table109.M2K12.test (1, 2) = true
+'G103.Algebra.Table109.M2K12.r8' depends on axioms: [propext]
+G103.Algebra.Table109.M2K12.r9 : G103.Algebra.Table109.M2K12.test (0, 3) = true
+'G103.Algebra.Table109.M2K12.r9' depends on axioms: [propext]
+G103.Algebra.Table109.M2K12.balanced : G103.Algebra.exps.all G103.Algebra.Table109.M2K12.test = true
+'G103.Algebra.Table109.M2K12.balanced' depends on axioms: [propext]
+G103.Algebra.Table109.M2K12.exists_array {a : ℝ} (ha : G103.Root a) :
+  ∃ (A : G103.Algebra.ArrayProof a 2 12 ℕ), ∀ i ∈ A.T, 2 * (A.D i).w a ≤ 3 * (1 + a ^ 2)
+'G103.Algebra.Table109.M2K12.exists_array' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Table109.M5K4.pos : 0 < G103.Algebra.Table109.M5K4.multiplier
+'G103.Algebra.Table109.M5K4.pos' does not depend on any axioms
+G103.Algebra.Table109.M5K4.rows :
+  (List.all G103.Algebra.Table109.M5K4.B fun (x : G103.Algebra.Table109.Row) => G103.Algebra.Table109.good x.2) = true
+'G103.Algebra.Table109.M5K4.rows' depends on axioms: [propext]
+G103.Algebra.Table109.M5K4.r0 : G103.Algebra.Table109.M5K4.test (0, 0) = true
+'G103.Algebra.Table109.M5K4.r0' depends on axioms: [propext]
+G103.Algebra.Table109.M5K4.r1 : G103.Algebra.Table109.M5K4.test (1, 0) = true
+'G103.Algebra.Table109.M5K4.r1' depends on axioms: [propext]
+G103.Algebra.Table109.M5K4.r2 : G103.Algebra.Table109.M5K4.test (0, 1) = true
+'G103.Algebra.Table109.M5K4.r2' depends on axioms: [propext]
+G103.Algebra.Table109.M5K4.r3 : G103.Algebra.Table109.M5K4.test (2, 0) = true
+'G103.Algebra.Table109.M5K4.r3' depends on axioms: [propext]
+G103.Algebra.Table109.M5K4.r4 : G103.Algebra.Table109.M5K4.test (1, 1) = true
+'G103.Algebra.Table109.M5K4.r4' depends on axioms: [propext]
+G103.Algebra.Table109.M5K4.r5 : G103.Algebra.Table109.M5K4.test (0, 2) = true
+'G103.Algebra.Table109.M5K4.r5' depends on axioms: [propext]
+G103.Algebra.Table109.M5K4.r6 : G103.Algebra.Table109.M5K4.test (3, 0) = true
+'G103.Algebra.Table109.M5K4.r6' depends on axioms: [propext]
+G103.Algebra.Table109.M5K4.r7 : G103.Algebra.Table109.M5K4.test (2, 1) = true
+'G103.Algebra.Table109.M5K4.r7' depends on axioms: [propext]
+G103.Algebra.Table109.M5K4.r8 : G103.Algebra.Table109.M5K4.test (1, 2) = true
+'G103.Algebra.Table109.M5K4.r8' depends on axioms: [propext]
+G103.Algebra.Table109.M5K4.r9 : G103.Algebra.Table109.M5K4.test (0, 3) = true
+'G103.Algebra.Table109.M5K4.r9' depends on axioms: [propext]
+G103.Algebra.Table109.M5K4.balanced : G103.Algebra.exps.all G103.Algebra.Table109.M5K4.test = true
+'G103.Algebra.Table109.M5K4.balanced' depends on axioms: [propext]
+G103.Algebra.Table109.M5K4.exists_array {a : ℝ} (ha : G103.Root a) :
+  ∃ (A : G103.Algebra.ArrayProof a 5 4 ℕ), ∀ i ∈ A.T, 2 * (A.D i).w a ≤ 3 * (1 + a ^ 2)
+'G103.Algebra.Table109.M5K4.exists_array' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Table109.M7K6.pos : 0 < G103.Algebra.Table109.M7K6.multiplier
+'G103.Algebra.Table109.M7K6.pos' does not depend on any axioms
+G103.Algebra.Table109.M7K6.rows :
+  (List.all G103.Algebra.Table109.M7K6.B fun (x : G103.Algebra.Table109.Row) => G103.Algebra.Table109.good x.2) = true
+'G103.Algebra.Table109.M7K6.rows' depends on axioms: [propext]
+G103.Algebra.Table109.M7K6.r0 : G103.Algebra.Table109.M7K6.test (0, 0) = true
+'G103.Algebra.Table109.M7K6.r0' depends on axioms: [propext]
+G103.Algebra.Table109.M7K6.r1 : G103.Algebra.Table109.M7K6.test (1, 0) = true
+'G103.Algebra.Table109.M7K6.r1' depends on axioms: [propext]
+G103.Algebra.Table109.M7K6.r2 : G103.Algebra.Table109.M7K6.test (0, 1) = true
+'G103.Algebra.Table109.M7K6.r2' depends on axioms: [propext]
+G103.Algebra.Table109.M7K6.r3 : G103.Algebra.Table109.M7K6.test (2, 0) = true
+'G103.Algebra.Table109.M7K6.r3' depends on axioms: [propext]
+G103.Algebra.Table109.M7K6.r4 : G103.Algebra.Table109.M7K6.test (1, 1) = true
+'G103.Algebra.Table109.M7K6.r4' depends on axioms: [propext]
+G103.Algebra.Table109.M7K6.r5 : G103.Algebra.Table109.M7K6.test (0, 2) = true
+'G103.Algebra.Table109.M7K6.r5' depends on axioms: [propext]
+G103.Algebra.Table109.M7K6.r6 : G103.Algebra.Table109.M7K6.test (3, 0) = true
+'G103.Algebra.Table109.M7K6.r6' depends on axioms: [propext]
+G103.Algebra.Table109.M7K6.r7 : G103.Algebra.Table109.M7K6.test (2, 1) = true
+'G103.Algebra.Table109.M7K6.r7' depends on axioms: [propext]
+G103.Algebra.Table109.M7K6.r8 : G103.Algebra.Table109.M7K6.test (1, 2) = true
+'G103.Algebra.Table109.M7K6.r8' depends on axioms: [propext]
+G103.Algebra.Table109.M7K6.r9 : G103.Algebra.Table109.M7K6.test (0, 3) = true
+'G103.Algebra.Table109.M7K6.r9' depends on axioms: [propext]
+G103.Algebra.Table109.M7K6.balanced : G103.Algebra.exps.all G103.Algebra.Table109.M7K6.test = true
+'G103.Algebra.Table109.M7K6.balanced' depends on axioms: [propext]
+G103.Algebra.Table109.M7K6.exists_array {a : ℝ} (ha : G103.Root a) :
+  ∃ (A : G103.Algebra.ArrayProof a 7 6 ℕ), ∀ i ∈ A.T, 2 * (A.D i).w a ≤ 3 * (1 + a ^ 2)
+'G103.Algebra.Table109.M7K6.exists_array' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.zone_ok {a : ℝ} (h : G103.Root a) {M : G103.Q} {j : ℤ} {n R : ℕ}
+  (checked : G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.gapZone n R M j)) (A P v t k : ℤ)
+  (hw : 0 ≤ ↑v - a * ↑t + (1 + a ^ 2) * ↑k) :
+  0 ≤
+    G103.Algebra.qeval a M
+      [1, 0, ↑j, ↑A, ↑P, 0, ↑v - a * ↑t + (1 + a ^ 2) * ↑k, ↑v - (a + (1 + a ^ 2)) * (↑A - ↑v - ↑t) + (1 + a ^ 2) * ↑j,
+        -a * ↑t + (1 + a ^ 2) * (↑P - ↑t - ↑k)]
+'G103.Algebra.Zones109.zone_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.litZone_ok {a : ℝ} (h : G103.Root a) {M : G103.Q} {j : ℤ} {n R depth : ℕ}
+  (chk : G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.litZone n R depth M j)) (A P : ℤ) (y w η ω : ℝ)
+  (hy : 0 ≤ y) (hy' : y ≤ 1 + a ^ 2) (hw : 0 ≤ w) : 0 ≤ G103.Algebra.qeval a M [1, 1, ↑j, ↑A, ↑P, y, w, η, ω]
+'G103.Algebra.Zones109.litZone_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.passZone {a : ℝ} {M : G103.Q} {u v R S n m p t i j : ℕ} (ha : G103.Root a)
+  (gap0 : G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.gapZone u R M 0))
+  (gap1 : G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.gapZone v S M 1))
+  (lit0 : G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.litZone n p i M 0))
+  (lit1 : G103.Algebra.Zones109.Covered (G103.Algebra.Zones109.litZone m t j M 1)) : G103.Algebra.Pass a false M
+'G103.Algebra.Zones109.passZone' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.reflectedFour {s t : ℕ} {U V R W : G103.Poly.ZP} (d : G105.Bridge U V R W) (hs : G105.First s V)
+  (ht : G105.First t W) (st : s < t) (c : (Polynomial.support V).card = 4) :
+  W = Polynomial.reflect (Polynomial.natDegree U) V ∧ R = Polynomial.reflect (Polynomial.natDegree U) U
+'G109Audit.reflectedFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.shortFour {s t : ℕ} {U V : G103.Poly.ZP} {a : ℝ} {B : G103.Poly.RP} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) (hs : G105.First s V)
+  (ht : G105.First t (Polynomial.reflect (Polynomial.natDegree U) V)) (four : (Polynomial.support V).card = 4)
+  (bad : ¬G108.Bounds (Polynomial.natDegree U) (Polynomial.natDegree V - s) (min s t) (max s t)) :
+  U = Polynomial.reflect (Polynomial.natDegree U) U ∧
+    Disjoint (Polynomial.reflect (Polynomial.natDegree U) V).support (Polynomial.support V)
+'G109Audit.shortFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.parityFour {s t : ℕ} {U V : G103.Poly.ZP} {a : ℝ} {B : G103.Poly.RP} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) (hs : G105.First s V)
+  (ht : G105.First t (Polynomial.reflect (Polynomial.natDegree U) V)) (four : (Polynomial.support V).card = 4)
+  (five : (Polynomial.support U).card = 5)
+  (bad : ¬G108.Bounds (Polynomial.natDegree U) (Polynomial.natDegree V - s) (min s t) (max s t)) :
+  2 ∣ Polynomial.natDegree U
+'G109Audit.parityFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.translated_five {s t D i j l u v h k : ℕ} (st : s < t) (d' : h < D - s) (d : l < D - t) (p : i + t = u + s)
+  (q : j + t = v + s) (r : l + t = h + s) :
+  Polynomial.coeff (Polynomial.X ^ s + Polynomial.X ^ i + Polynomial.X ^ j + Polynomial.X ^ l + Polynomial.X ^ (D - t))
+      (s + k) =
+    Polynomial.coeff
+      (Polynomial.X ^ t + Polynomial.X ^ u + Polynomial.X ^ v + Polynomial.X ^ h + Polynomial.X ^ (D - s)) (t + k)
+'G109Audit.translated_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.reflectedFive {s t : ℕ} {U V R W : G103.Poly.ZP} (d : G105.Bridge U V R W) (hs : G105.First s V)
+  (ht : G105.First t W) (st : s < t) (c : (Polynomial.support V).card = 5) :
+  W = Polynomial.reflect (Polynomial.natDegree U) V ∧ R = Polynomial.reflect (Polynomial.natDegree U) U
+'G109Audit.reflectedFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+G109Audit.shortFive {s t : ℕ} {U V : G103.Poly.ZP} {a : ℝ} {B : G103.Poly.RP} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) (hs : G105.First s V)
+  (ht : G105.First t (Polynomial.reflect (Polynomial.natDegree U) V)) (five : (Polynomial.support V).card = 5)
+  (bad : ¬G108.Bounds (Polynomial.natDegree U) (Polynomial.natDegree V - s) (min s t) (max s t)) :
+  U = Polynomial.reflect (Polynomial.natDegree U) U ∧
+    Disjoint (Polynomial.reflect (Polynomial.natDegree U) V).support (Polynomial.support V)
+'G109Audit.shortFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Table109.vec (v : G103.Algebra.Col) : v.vec = List.map (G103.Algebra.Table109.read v) G103.Algebra.exps
+'G103.Algebra.Table109.vec' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Table109.expand (b : G103.Algebra.Table109.Block) :
+  ∃ (n : ℕ) (v : ℕ → G103.Algebra.Col),
+    (∀ i ∈ Finset.range n, ∃ r ∈ b, v i = r.2) ∧
+      ∀ (p : G103.Algebra.Col → ℤ), ∑ i ∈ Finset.range n, ↑(p (v i)) = ↑(G103.Algebra.Table109.isum p b)
+'G103.Algebra.Table109.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Table109.eval_y (v : G103.Algebra.Col) (a : ℝ) : G103.K.val a (G103.Algebra.Table109.yy v) = v.y a
+'G103.Algebra.Table109.eval_y' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Table109.eval_w (v : G103.Algebra.Col) (a : ℝ) : G103.K.val a (G103.Algebra.Table109.ww v) = v.w a
+'G103.Algebra.Table109.eval_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Table109.of_good {a : ℝ} (ha : G103.Root a) (v : G103.Algebra.Col)
+  (chk : G103.Algebra.Table109.good v = true) (cap : Bool) : G103.Algebra.Col.Good a cap v
+'G103.Algebra.Table109.of_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Table109.realise {a : ℝ} {m k : ℕ} (ha : G103.Root a) {d : ℤ} {G : G103.Algebra.Exp → ℤ}
+  {B : G103.Algebra.Table109.Block} (pos : 0 < d)
+  (rows : (List.all B fun (x : G103.Algebra.Table109.Row) => G103.Algebra.Table109.good x.2) = true)
+  (balance : G103.Algebra.exps.all (G103.Algebra.Table109.line m k d G B) = true) :
+  ∃ (A : G103.Algebra.ArrayProof a m k ℕ), ∀ i ∈ A.T, 2 * (A.D i).w a ≤ 3 * (1 + a ^ 2)
+'G103.Algebra.Table109.realise' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Zones109.case00part0 :
+  (G103.Algebra.Zones109.gapZone 552254685 8 G103.Algebra.Zones109.s0 0 fun (x : ℤ) => decide (x ≤ -1)) = true
+'G103.Algebra.Zones109.case00part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case00part1 :
+  (G103.Algebra.Zones109.gapZone 552254685 8 G103.Algebra.Zones109.s0 0 fun (x : ℤ) => decide (-1 < x ∧ x ≤ 0)) = true
+'G103.Algebra.Zones109.case00part1' depends on axioms: [propext]
+G103.Algebra.Zones109.case00part2 :
+  (G103.Algebra.Zones109.gapZone 552254685 8 G103.Algebra.Zones109.s0 0 fun (x : ℤ) => decide (0 < x ∧ x ≤ 1)) = true
+'G103.Algebra.Zones109.case00part2' depends on axioms: [propext]
+G103.Algebra.Zones109.case00part3 :
+  (G103.Algebra.Zones109.gapZone 552254685 8 G103.Algebra.Zones109.s0 0 fun (x : ℤ) => decide (1 < x)) = true
+'G103.Algebra.Zones109.case00part3' depends on axioms: [propext]
+G103.Algebra.Zones109.case01part0 :
+  (G103.Algebra.Zones109.gapZone 552254685 9 G103.Algebra.Zones109.s0 1 fun (x : ℤ) => decide (x ≤ -1)) = true
+'G103.Algebra.Zones109.case01part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case01part1 :
+  (G103.Algebra.Zones109.gapZone 552254685 9 G103.Algebra.Zones109.s0 1 fun (x : ℤ) => decide (-1 < x ∧ x ≤ 0)) = true
+'G103.Algebra.Zones109.case01part1' depends on axioms: [propext]
+G103.Algebra.Zones109.case01part2 :
+  (G103.Algebra.Zones109.gapZone 552254685 9 G103.Algebra.Zones109.s0 1 fun (x : ℤ) => decide (0 < x ∧ x ≤ 1)) = true
+'G103.Algebra.Zones109.case01part2' depends on axioms: [propext]
+G103.Algebra.Zones109.case01part3 :
+  (G103.Algebra.Zones109.gapZone 552254685 9 G103.Algebra.Zones109.s0 1 fun (x : ℤ) => decide (1 < x)) = true
+'G103.Algebra.Zones109.case01part3' depends on axioms: [propext]
+G103.Algebra.Zones109.case02part0 :
+  (G103.Algebra.Zones109.litZone 122607967 6 1 G103.Algebra.Zones109.s0 0 fun (x : ℤ) => true) = true
+'G103.Algebra.Zones109.case02part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case03part0 :
+  (G103.Algebra.Zones109.litZone 122607967 8 5 G103.Algebra.Zones109.s0 1 fun (x : ℤ) => decide (x ≤ -1)) = true
+'G103.Algebra.Zones109.case03part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case03part1 :
+  (G103.Algebra.Zones109.litZone 122607967 8 5 G103.Algebra.Zones109.s0 1 fun (x : ℤ) => decide (-1 < x)) = true
+'G103.Algebra.Zones109.case03part1' depends on axioms: [propext]
+G103.Algebra.Zones109.case10part0 :
+  (G103.Algebra.Zones109.gapZone 0 4 G103.Algebra.Zones109.s1 0 fun (x : ℤ) => true) = true
+'G103.Algebra.Zones109.case10part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case11part0 :
+  (G103.Algebra.Zones109.gapZone 0 4 G103.Algebra.Zones109.s1 1 fun (x : ℤ) => true) = true
+'G103.Algebra.Zones109.case11part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case12part0 :
+  (G103.Algebra.Zones109.litZone 316909539 4 0 G103.Algebra.Zones109.s1 0 fun (x : ℤ) => true) = true
+'G103.Algebra.Zones109.case12part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case13part0 :
+  (G103.Algebra.Zones109.litZone 316909539 4 1 G103.Algebra.Zones109.s1 1 fun (x : ℤ) => true) = true
+'G103.Algebra.Zones109.case13part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case20part0 :
+  (G103.Algebra.Zones109.gapZone 0 4 G103.Algebra.Zones109.s2 0 fun (x : ℤ) => true) = true
+'G103.Algebra.Zones109.case20part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case21part0 :
+  (G103.Algebra.Zones109.gapZone 0 4 G103.Algebra.Zones109.s2 1 fun (x : ℤ) => true) = true
+'G103.Algebra.Zones109.case21part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case22part0 :
+  (G103.Algebra.Zones109.litZone 116420054 3 0 G103.Algebra.Zones109.s2 0 fun (x : ℤ) => true) = true
+'G103.Algebra.Zones109.case22part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case23part0 :
+  (G103.Algebra.Zones109.litZone 255275271 4 2 G103.Algebra.Zones109.s2 1 fun (x : ℤ) => true) = true
+'G103.Algebra.Zones109.case23part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case30part0 :
+  (G103.Algebra.Zones109.gapZone 0 4 G103.Algebra.Zones109.s3 0 fun (x : ℤ) => true) = true
+'G103.Algebra.Zones109.case30part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case31part0 :
+  (G103.Algebra.Zones109.gapZone 0 4 G103.Algebra.Zones109.s3 1 fun (x : ℤ) => true) = true
+'G103.Algebra.Zones109.case31part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case32part0 :
+  (G103.Algebra.Zones109.litZone 365132582 3 0 G103.Algebra.Zones109.s3 0 fun (x : ℤ) => true) = true
+'G103.Algebra.Zones109.case32part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case33part0 :
+  (G103.Algebra.Zones109.litZone 365132582 3 0 G103.Algebra.Zones109.s3 1 fun (x : ℤ) => true) = true
+'G103.Algebra.Zones109.case33part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case40part0 :
+  (G103.Algebra.Zones109.gapZone 2747480 4 G103.Algebra.Zones109.s4 0 fun (x : ℤ) => true) = true
+'G103.Algebra.Zones109.case40part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case41part0 :
+  (G103.Algebra.Zones109.gapZone 0 4 G103.Algebra.Zones109.s4 1 fun (x : ℤ) => true) = true
+'G103.Algebra.Zones109.case41part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case42part0 :
+  (G103.Algebra.Zones109.litZone 18974691 4 0 G103.Algebra.Zones109.s4 0 fun (x : ℤ) => true) = true
+'G103.Algebra.Zones109.case42part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case43part0 :
+  (G103.Algebra.Zones109.litZone 10990821 4 0 G103.Algebra.Zones109.s4 1 fun (x : ℤ) => true) = true
+'G103.Algebra.Zones109.case43part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case50part0 :
+  (G103.Algebra.Zones109.gapZone 130418954 3 G103.Algebra.Zones109.s5 0 fun (x : ℤ) => true) = true
+'G103.Algebra.Zones109.case50part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case51part0 :
+  (G103.Algebra.Zones109.gapZone 130418954 3 G103.Algebra.Zones109.s5 1 fun (x : ℤ) => true) = true
+'G103.Algebra.Zones109.case51part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case52part0 :
+  (G103.Algebra.Zones109.litZone 741617886 5 0 G103.Algebra.Zones109.s5 0 fun (x : ℤ) => true) = true
+'G103.Algebra.Zones109.case52part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case53part0 :
+  (G103.Algebra.Zones109.litZone 741617886 5 0 G103.Algebra.Zones109.s5 1 fun (x : ℤ) => true) = true
+'G103.Algebra.Zones109.case53part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case60part0 :
+  (G103.Algebra.Zones109.gapZone 4804715667 7 G103.Algebra.Zones109.s6 0 fun (x : ℤ) => decide (x ≤ 0)) = true
+'G103.Algebra.Zones109.case60part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case60part1 :
+  (G103.Algebra.Zones109.gapZone 4804715667 7 G103.Algebra.Zones109.s6 0 fun (x : ℤ) => decide (0 < x ∧ x ≤ 1)) = true
+'G103.Algebra.Zones109.case60part1' depends on axioms: [propext]
+G103.Algebra.Zones109.case60part2 :
+  (G103.Algebra.Zones109.gapZone 4804715667 7 G103.Algebra.Zones109.s6 0 fun (x : ℤ) => decide (1 < x)) = true
+'G103.Algebra.Zones109.case60part2' depends on axioms: [propext]
+G103.Algebra.Zones109.case61part0 :
+  (G103.Algebra.Zones109.gapZone 5631511241 8 G103.Algebra.Zones109.s6 1 fun (x : ℤ) => decide (x ≤ 0)) = true
+'G103.Algebra.Zones109.case61part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case61part1 :
+  (G103.Algebra.Zones109.gapZone 5631511241 8 G103.Algebra.Zones109.s6 1 fun (x : ℤ) => decide (0 < x ∧ x ≤ 1)) = true
+'G103.Algebra.Zones109.case61part1' depends on axioms: [propext]
+G103.Algebra.Zones109.case61part2 :
+  (G103.Algebra.Zones109.gapZone 5631511241 8 G103.Algebra.Zones109.s6 1 fun (x : ℤ) => decide (1 < x)) = true
+'G103.Algebra.Zones109.case61part2' depends on axioms: [propext]
+G103.Algebra.Zones109.case62part0 :
+  (G103.Algebra.Zones109.litZone 40518530903 21 0 G103.Algebra.Zones109.s6 0 fun (x : ℤ) => decide (x ≤ -1)) = true
+'G103.Algebra.Zones109.case62part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case62part1 :
+  (G103.Algebra.Zones109.litZone 40518530903 21 0 G103.Algebra.Zones109.s6 0 fun (x : ℤ) => decide (-1 < x ∧ x ≤ 1)) =
+    true
+'G103.Algebra.Zones109.case62part1' depends on axioms: [propext]
+G103.Algebra.Zones109.case62part2 :
+  (G103.Algebra.Zones109.litZone 40518530903 21 0 G103.Algebra.Zones109.s6 0 fun (x : ℤ) => decide (1 < x)) = true
+'G103.Algebra.Zones109.case62part2' depends on axioms: [propext]
+G103.Algebra.Zones109.case63part0 :
+  (G103.Algebra.Zones109.litZone 54219998137 26 0 G103.Algebra.Zones109.s6 1 fun (x : ℤ) => decide (x ≤ -1)) = true
+'G103.Algebra.Zones109.case63part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case63part1 :
+  (G103.Algebra.Zones109.litZone 54219998137 26 0 G103.Algebra.Zones109.s6 1 fun (x : ℤ) => decide (-1 < x ∧ x ≤ 1)) =
+    true
+'G103.Algebra.Zones109.case63part1' depends on axioms: [propext]
+G103.Algebra.Zones109.case63part2 :
+  (G103.Algebra.Zones109.litZone 54219998137 26 0 G103.Algebra.Zones109.s6 1 fun (x : ℤ) => decide (1 < x)) = true
+'G103.Algebra.Zones109.case63part2' depends on axioms: [propext]
+G103.Algebra.Zones109.case70part0 :
+  (G103.Algebra.Zones109.gapZone 306863818 4 G103.Algebra.Zones109.s7 0 fun (x : ℤ) => true) = true
+'G103.Algebra.Zones109.case70part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case71part0 :
+  (G103.Algebra.Zones109.gapZone 352156488 5 G103.Algebra.Zones109.s7 1 fun (x : ℤ) => true) = true
+'G103.Algebra.Zones109.case71part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case72part0 :
+  (G103.Algebra.Zones109.litZone 792562124 5 0 G103.Algebra.Zones109.s7 0 fun (x : ℤ) => true) = true
+'G103.Algebra.Zones109.case72part0' depends on axioms: [propext]
+G103.Algebra.Zones109.case73part0 :
+  (G103.Algebra.Zones109.litZone 1325383516 5 2 G103.Algebra.Zones109.s7 1 fun (x : ℤ) => true) = true
+'G103.Algebra.Zones109.case73part0' depends on axioms: [propext]

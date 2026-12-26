@@ -1,0 +1,30 @@
+{
+  "arithmetic": {
+    "check_middle": {
+      "formal identities": 22,
+      "impossible systems": 1,
+      "strict guard calls": 60
+    },
+    "check_reduced": {
+      "admissible bit triples": 5,
+      "forced bit pairs": 1,
+      "formal identities": 36,
+      "ordered triple multiplicities": 5,
+      "signed boundary controls": 5,
+      "strict guard calls": 132
+    },
+    "check_strict": {
+      "formal identities": 48,
+      "impossible systems": 4,
+      "strict guard calls": 139
+    }
+  },
+  "audit": {
+    "declarations": 41,
+    "failed_seconds": "41.188",
+    "failures": 2,
+    "peak_bytes": 525836288,
+    "success": 15,
+    "success_seconds": "283.562"
+  }
+}

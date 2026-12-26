@@ -1,0 +1,168 @@
+G106Audit.unequal_sums {S T : Finset ℤ} {f g : ℤ → ℝ} {v z : ℝ} (pv : 0 < v) (vz : v < z)
+  (degree : (minpoly ℚ (v / z)).natDegree = 3) (two : ∀ x ∈ S, f x = z ∨ f x = v) (heavy : ∃ x ∈ S, f x = z)
+  (light : ∃ x ∈ S, f x = v)
+  (test : (G106Audit.weightSet S f v).card ≤ 3 ∨ G106Audit.SymmetricLabels (G106Audit.weightSet S f v))
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) :
+  ∃ x ∈ S, ∃ y ∈ T, ∃ x' ∈ S, ∃ y' ∈ T, G106Audit.sumMass S T f g (x + y) < G106Audit.sumMass S T f g (x' + y')
+'G106Audit.unequal_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G106Audit.necessary_conditions {a z : ℝ} {S T : Finset ℤ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (degree : (minpoly ℚ a).natDegree = 3) (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z)
+  (light : (G106Audit.weightSet S f (z * a)).Nonempty) (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) {c : ℝ}
+  (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c) :
+  a ^ 3 + a = 1 ∧
+    4 ≤ (G106Audit.weightSet S f (z * a)).card ∧ ¬G106Audit.SymmetricLabels (G106Audit.weightSet S f (z * a))
+'G106Audit.necessary_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G106Audit.few_lights_dice {a z : ℝ} {S T : Finset ℤ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (degree : (minpoly ℚ a).natDegree = 3) (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z)
+  (light : (G106Audit.weightSet S f (z * a)).Nonempty) (few : (G106Audit.weightSet S f (z * a)).card ≤ 3)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) : ¬∃ c, ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c
+'G106Audit.few_lights_dice' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G106Audit.symmetric_lights_dice {a z : ℝ} {S T : Finset ℤ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (degree : (minpoly ℚ a).natDegree = 3) (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z)
+  (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (sym : G106Audit.SymmetricLabels (G106Audit.weightSet S f (z * a))) (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) :
+  ¬∃ c, ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c
+'G106Audit.symmetric_lights_dice' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G106Audit.cubic_ratio_of_dice {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (degree : (minpoly ℚ a).natDegree = 3) (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z)
+  (light : (G106Audit.weightSet S f (z * a)).Nonempty) (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y)
+  (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c) : a ^ 3 + a = 1
+'G106Audit.cubic_ratio_of_dice' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G106Audit.from_integer_labels {H L : Finset ℤ} {z a : ℝ} {p : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (major : H.Nonempty) (minor : L.Nonempty) (sep : Disjoint H L) (nonneg : ∀ (x : ℤ), 0 ≤ p x) (positive : ∃ x, 0 < p x)
+  (finite : ∃ b e, ∀ (x : ℤ), p x ≠ 0 → b ≤ x ∧ x ≤ e) {c : ℝ} (hc : 0 < c)
+  (uni : ∀ (n : ℤ), G103.sumWeight H L z a p n = 0 ∨ G103.sumWeight H L z a p n = c) :
+  ∃ U V B,
+    G104.Input a U V B ∧
+      (Polynomial.support U).card = H.card ∧
+        (Polynomial.support V).card = L.card ∧ (G106Audit.SymmetricLabels L → G106Audit.SymmetricMask V)
+'G106Audit.from_integer_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G106Audit.of_dice {S T : Finset ℤ} {z a c : ℝ} {f g : ℤ → ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z)
+  (two : ∀ x ∈ S, f x = z ∨ f x = z * a) (heavy : ∃ x ∈ S, f x = z) (light : (G106Audit.weightSet S f (z * a)).Nonempty)
+  (anyT : T.Nonempty) (pg : ∀ y ∈ T, 0 < g y) (uniform : ∀ x ∈ S, ∀ y ∈ T, G106Audit.sumMass S T f g (x + y) = c) :
+  ∃ U V B,
+    G104.Input a U V B ∧
+      (Polynomial.support U).card = (G106Audit.weightSet S f z).card ∧
+        (Polynomial.support V).card = (G106Audit.weightSet S f (z * a)).card ∧
+          (G106Audit.SymmetricLabels (G106Audit.weightSet S f (z * a)) → G106Audit.SymmetricMask V)
+'G106Audit.of_dice' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G106Audit.near_marker {U V : G103.Poly.ZP} {s t : ℕ} {a : ℝ} {B : G103.Poly.RP} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) (sv : G105.First s V)
+  (tv : G105.First t (Polynomial.reflect (Polynomial.natDegree U) V)) (st : s < t) :
+  2 * t ≤ 3 * s ∧
+    ∃ k,
+      0 < k ∧
+        2 * t + k ≤ 5 * s ∧
+          s + t + 2 * k < Polynomial.natDegree U ∧
+            Polynomial.coeff V (s + k) = Polynomial.coeff U k ∧
+              Polynomial.coeff V (s + k) + Polynomial.coeff V (Polynomial.natDegree U - (t + k)) = 1
+'G106Audit.near_marker' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G106Audit.marker {U V : G103.Poly.ZP} {s t : ℕ} {a : ℝ} {B : G103.Poly.RP} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) (sv : G105.First s V)
+  (tv : G105.First t (Polynomial.reflect (Polynomial.natDegree U) V)) :
+  s ≠ t ∧
+    2 * max s t ≤ 3 * min s t ∧
+      ∃ k,
+        0 < k ∧
+          2 * max s t + k ≤ 5 * min s t ∧
+            2 * k + s < Polynomial.natDegree V ∧
+              Polynomial.coeff V (s + k) + Polynomial.coeff V (Polynomial.natDegree V - k) = 1
+'G106Audit.marker' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G106Audit.wide_shape :
+  G106Audit.wideLight.card = 3 ∧
+    -1 ∈ G106Audit.wideHeavy ∧
+      1 ∉ G106Audit.wideHeavy ∧ ∀ i ≤ 22, ↑i - 25 ∈ G106Audit.wideHeavy ↔ 25 - ↑i ∈ G106Audit.wideHeavy
+'G106Audit.wide_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G106Audit.wide_example {z a : ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z) (degree : (minpoly ℚ a).natDegree = 3)
+  (p : ℤ → ℝ) (nonneg : ∀ (x : ℤ), 0 ≤ p x) (positive : ∃ x, 0 < p x)
+  (finite : ∃ b e, ∀ (x : ℤ), p x ≠ 0 → b ≤ x ∧ x ≤ e) :
+  ¬∃ c,
+      0 < c ∧
+        ∀ (n : ℤ),
+          G103.sumWeight G106Audit.wideHeavy G106Audit.wideLight z a p n = 0 ∨
+            G103.sumWeight G106Audit.wideHeavy G106Audit.wideLight z a p n = c
+'G106Audit.wide_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G106Audit.symmetric_example {z a : ℝ} (pa : 0 < a) (la : a < 1) (hz : 0 < z) (degree : (minpoly ℚ a).natDegree = 3)
+  (p : ℤ → ℝ) (nonneg : ∀ (x : ℤ), 0 ≤ p x) (positive : ∃ x, 0 < p x)
+  (finite : ∃ b e, ∀ (x : ℤ), p x ≠ 0 → b ≤ x ∧ x ≤ e) :
+  ¬∃ c,
+      0 < c ∧
+        ∀ (n : ℤ),
+          G103.sumWeight G106Audit.exampleHeavy G106Audit.exampleLight z a p n = 0 ∨
+            G103.sumWeight G106Audit.exampleHeavy G106Audit.exampleLight z a p n = c
+'G106Audit.symmetric_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G104.ratio {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) : a ^ 3 + a = 1
+'G104.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G105.minimum {U V : G103.Poly.ZP} {a : ℝ} {B : G103.Poly.RP} (c : G104.Input a U V B)
+  (deg : (minpoly ℚ a).natDegree = 3) : 3 ≤ (Polynomial.support V).card
+'G105.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G105.Bridge.distinguish {U V R W : G103.Poly.ZP} {s t : ℕ} (d : G105.Bridge U V R W) (hs : G105.First s V)
+  (ht : G105.First t W) (st : s < t) :
+  ∃ k,
+    0 < k ∧
+      k + 2 * t ≤ 5 * s ∧
+        Polynomial.coeff V (s + k) ≠ Polynomial.coeff W (t + k) ∧
+          Polynomial.coeff V (s + k) = Polynomial.coeff U k ∧
+            G104.Low (2 * t + k + 1) (R - U) ∧ ∀ j < k, Polynomial.coeff V (s + j) = Polynomial.coeff W (t + j)
+'G105.Bridge.distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G105.Bridge.turn {U V R W : G103.Poly.ZP} {s t : ℕ} (d : G105.Bridge U V R W) (hs : G105.First s V)
+  (ht : G105.First t W) (st : s < t) (c : (Polynomial.support V).card = 3) :
+  W = Polynomial.reflect (Polynomial.natDegree U) V ∧ R = Polynomial.reflect (Polynomial.natDegree U) U
+'G105.Bridge.turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G105.Bridge.three {U V R W : G103.Poly.ZP} {s t : ℕ} (d : G105.Bridge U V R W) (hs : G105.First s V)
+  (ht : G105.First t W) (st : s < t) (three : (Polynomial.support V).card = 3) : False
+'G105.Bridge.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G106.no_three {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} (actual : G104.Input a U V B)
+  (degree : (minpoly ℚ a).natDegree = 3) (three : (Polynomial.support V).card = 3) : False
+'G106.no_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G106.four_or_more {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} (actual : G104.Input a U V B)
+  (degree : (minpoly ℚ a).natDegree = 3) : 4 ≤ (Polynomial.support V).card
+'G106.four_or_more' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G106.actual {a : ℝ} {A B : G103.Poly.RP} (pa : 0 < a) (la : a < 1)
+  (vals : ∀ (i : ℕ), Polynomial.coeff A i = 0 ∨ Polynomial.coeff A i = 1 ∨ Polynomial.coeff A i = a)
+  (heavy : ∃ i, Polynomial.coeff A i = 1) (minor : (G106.places A a).Nonempty) (nb : B ≠ 0)
+  (pos : ∀ (i : ℕ), 0 ≤ Polynomial.coeff B i)
+  (prod : ∀ (i : ℕ), Polynomial.coeff (A * B) i = 0 ∨ Polynomial.coeff (A * B) i = 1)
+  (degree : (minpoly ℚ a).natDegree = 3) : a ^ 3 + a = 1 ∧ 4 ≤ (G106.places A a).card
+'G106.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G106.no_three_light {a : ℝ} {A B : G103.Poly.RP} (pa : 0 < a) (la : a < 1)
+  (vals : ∀ (i : ℕ), Polynomial.coeff A i = 0 ∨ Polynomial.coeff A i = 1 ∨ Polynomial.coeff A i = a)
+  (heavy : ∃ i, Polynomial.coeff A i = 1)
+  (three : (Finset.filter (fun i => Polynomial.coeff A i = a) (Polynomial.support A)).card = 3) (nb : B ≠ 0)
+  (pos : ∀ (i : ℕ), 0 ≤ Polynomial.coeff B i) (degree : (minpoly ℚ a).natDegree = 3) :
+  ¬∀ (i : ℕ), Polynomial.coeff (A * B) i = 0 ∨ Polynomial.coeff (A * B) i = 1
+'G106.no_three_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G103.three_light {a : ℝ} (ha : 0 < a) (cubic : a ^ 3 + a = 1) (U V : Polynomial ℤ) (hu : G103.Poly.Bits U)
+  (hv : G103.Poly.Bits V) (u0 : U.coeff 0 = 1) (pal : Polynomial.reflect U.natDegree U = U)
+  (dv : V.natDegree < U.natDegree) (three : V.support.card = 3) (B : Polynomial ℝ) (nb : B ≠ 0)
+  (bb : ∀ (i : ℕ), 0 ≤ B.coeff i) : ¬G103.Poly.Binary ((G103.Poly.liftR U + Polynomial.C a * G103.Poly.liftR V) * B)
+'G103.three_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+G103.no_binary_product {a : ℝ} (ha : 0 < a) (cubic : a ^ 3 + a = 1) (U V : Polynomial ℤ) (hu : G103.Poly.Bits U)
+  (hv : G103.Poly.Bits V) (u0 : U.coeff 0 = 1) (pal : Polynomial.reflect U.natDegree U = U)
+  (dv : V.natDegree < U.natDegree) (nv : V ≠ 0) (bound : V.support.card ≤ 3 ∨ 4 * V.support.card ≤ 3 * U.support.card)
+  (B : Polynomial ℝ) (nb : B ≠ 0) (bb : ∀ (i : ℕ), 0 ≤ B.coeff i) :
+  ¬G103.Poly.Binary ((G103.Poly.liftR U + Polynomial.C a * G103.Poly.liftR V) * B)
+'G103.no_binary_product' depends on axioms: [propext, Classical.choice, Quot.sound]
