@@ -2,6 +2,8 @@
 
 [结论及符号 · Overview](../README.md) · [旧归约 · Earlier reduction](../../cubic-ratio/proofs/guide.md) · [算术复算 · Replay](../checks/replay.py)
 
+> 本页记录 R48–R54 的路线。给定两型共有的对称性，[R103](../../reflection/)不再需要间距递推。The later reflection theorem excludes both arrangements without the spacing recurrences.
+
 先选排列。II 型从 q 端读，I 型主要从 p 端读。两者都只对第一枚的最大权重位置使用反射对称性。第二枚翻转时，同一系数的下标随之改变。
 
 Choose the arrangement first. Case II reads from the q end, case I mainly from the p end. Reflection preserves the first die's unit mask. The second die must actually be reversed when changing ends.
@@ -32,6 +34,6 @@ Choose the arrangement first. Case II reads from the q end, case I mainly from t
 4. [禁位](r54/supplement/holes.md) · [跨界](r54/supplement/wrap.md) · [另一支选择式](r54/supplement/two.md) · [间距](r54/supplement/gap.md) · [模六](r54/supplement/six.md). The two choices in the second branch need not be exclusive under the local constraints.
 5. [第二起点](grid.md) · [整条链](switch.md). Applying the equality case at $d-r$ strengthens the narrow bound to 14. The final argument extends the choice from heads to all marked indices below d and constrains a late change.
 
-**复核入口 · Controls.** [R48](r48/narrow.md) · [R49](r49/controls.md) · [R50](r50/controls.md) · [R51](r51/controls.md) · [R52](r52/checks.md) · [R53](r53/checks.md) · [R54](r54/controls.md). Earlier local examples and unresolved steps retain their role as tests. The progression above gives the current status. The arithmetic scripts preserve the numerical outputs of the individual checks. Archive-specific input counts are replaced by one [digest manifest](../SHA256SUMS).
+**复核入口 · Controls.** [R48](r48/narrow.md) · [R49](r49/controls.md) · [R50](r50/controls.md) · [R51](r51/controls.md) · [R52](r52/checks.md) · [R53](r53/checks.md) · [R54](r54/controls.md). Earlier local examples and unresolved steps retain their role as tests. The progression above records the status at R54. The arithmetic scripts preserve the numerical outputs of the individual checks. Archive-specific input counts are replaced by one [digest manifest](../SHA256SUMS).
 
 反射矩阵背景见 [twinheterodox 的单位矩阵推导](https://github.com/twinheterodox/combinatorics-and-probability/blob/02c51ad0a5e4ae573a64a76b9d1ac210a7bd30d2/letac-one-lighter-label/paper/units.tex#L85-L112). The cited construction motivated the reflected tables. All claims here are project research notes, pending external review.

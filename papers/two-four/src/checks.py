@@ -134,18 +134,39 @@ for n,p,t,s in product(range(3,7),range(1,7),(-1,0,1,2),(-2,1)):
     norm_reads(n,p,t,s)
 print("PASS  Appendix A, 192 signed norm expansions before saturation")
 
-# Appendix B. Numerical checks of the deductions from the written inputs.
-def gap_bounds(r, d, g):
-    e = 2*r+d
-    span = e+d
-    shift = min(2*r, d) if g > 2*span+d else 1
-    return g-2*span-d+shift, (g+4*e+2)//2
-assert gap_bounds(2,3,100) == (80,65)
-assert gap_bounds(2,3,40) == (20,35)
-for r,d in product(range(1,13),repeat=2):
-    if r==d:continue
-    span = 2*(r+d)
-    g0 = 4*span+2*d-2*min(2*r,d)
-    for g in (g0, g0+1, 2*g0, 10*g0):
-        assert 2*min(gap_bounds(r,d,g)) >= g
-print("PASS  Appendix B, two examples and 528 threshold checks")
+# Appendix B. These checks do not need a checkout of the proof archive.
+from sympy import Rational
+a, U, V, W, A, P, h, v, t, K = symbols("a U V W A P h v t K")
+b = 1+a**2
+eq(rem((U+a*V)*(U**2-a*U*V+b*V**2)-(U**3+U*V**2+V**3), a**3+a-1, a), 0)
+eq(rem(a*b-1, a**3+a-1, a), 0)
+r = A-v-t
+j = h-r
+o = P-t-K
+eq(v-a*r+b*j, v-(a+b)*(A-v-t)+b*h)
+eq(-a*t+b*o, -a*t+b*(P-t-K))
+# The B.1 illustration and the zeroth-order linear term of matrix U4.
+heavy, light = (0,3,9,12), (1,5,8)
+assert set(heavy) == {12-x for x in heavy}
+assert 3*len(heavy) == 4*len(light) and not set(heavy).intersection(light)
+for i in range(-12,25):
+    assert (i-11)+5 == (i-7)+1 == i-6
+    for x in light:
+        for y in light:
+            if x != y:
+                assert i-12+x+y == (i-12+y)+x
+coeff = [149721940,-1019836698,-1133611596+269510094*a,10901471346-808530282*a**2]
+g = sum(u*4**(3-j) for j,u in enumerate(coeff))
+eq(g,-8811254-808530282*(a-Rational(2,3))**2)
+lo = Rational(682327803828019327369483739711,10**30)
+hi = lo + Rational(1,10**30)
+assert lo**3+lo < 1 < hi**3+hi
+assert -5214882+4522342*(hi+hi**2)<0
+assert [(m,k) for k in range(1,4) for m in range(2,4*k+1) if 3*m<4*k] == [(2,2),(2,3),(3,3)]
+# The displayed Bernstein coefficients for every cubic on a unit interval.
+t,l,c0,c1,c2,c3 = symbols("t l c0 c1 c2 c3")
+def g(x):return c0+c1*x+c2*x**2+c3*x**3
+def dg(x):return c1+2*c2*x+3*c3*x**2
+eq(g(l+t),g(l)*(1-t)**3+(3*g(l)+dg(l))*t*(1-t)**2
+   +(3*g(l+1)-dg(l+1))*t**2*(1-t)+g(l+1)*t**3)
+print("PASS  Appendix B, norm, empty rows, two readings, boundary score and interval basis")

@@ -1,10 +1,12 @@
-# 三个小概率点数的间距 · Spacing of three lighter labels
+# I 型间距证明归档 · Case I spacing archive, R55–R100
 
 [项目首页 · Project](../../README.md) · [论文 · Paper](../../papers/two-four/) · [两种排列 · Two arrangements](../three-labels/) · [证明索引 · Index](INDEX.md) · [复算 · Reproduce](REPRODUCE.md)
 
-**若这种骰子存在，它的前三个最大概率点数不能挤得太近。** 从较近的一端读，第一段间距为 $g$。当 $g$ 相对于三个小概率点数的跨度足够大时，第二段至少是第一段的 **1.5 倍**。这个条件尚未排除 I 型。
+**I 型已由 [R103 的反射定理](../reflection/)排除。** 本目录保留 R55–R100 的研究记录。在当时的假设下，第一段间距 $g$ 相对于三个轻标签的跨度足够大时，第二段至少是第一段的 **1.5 倍**。新证明对全部间距同时成立。
 
-**The second gap must be at least 1.5 times the first** once the first gap is sufficiently large compared with the span of the three lighter labels. The result restricts a hypothetical pair of dice. Existence in case I remains open.
+**[R103 excludes case I](../reflection/lean/TypeI103.lean) for every spacing.** This archive preserves the earlier proof that the second gap is at least 1.5 times the first, once the first gap is sufficiently large relative to the span of the three light labels. The reflection proof does not use this bound.
+
+[新版附录 B · Current Appendix B](../../papers/two-four/paper.pdf#page=19) · [第四稿原间距附录 · Original spacing appendix](https://github.com/mh436/Green28-Research/blob/128ab73d781c569d868cc95de81dabe83ef5a672/papers/two-four/paper.pdf#page=19)
 
 ## 在什么条件下 · Hypotheses
 
@@ -64,10 +66,10 @@ If it failed, the transfer lemma would force the three entries of $Z$ at $g+i,g+
 
 第一行还用到 [R95](Green28-R95/proofs/ends.md) 的禁位。For $g=40$, the value 100 would have $\delta=20=2S<g$, which R95 excludes. In the second row, $v\ge265$ means a first gap of 100 requires a second gap of at least 165.
 
-## 开放部分 · What remains
+## R100 的界限与后续证明 · From R100 to R103
 
-第四个最大概率位置可以参与新的和。R100 在特定条件下锁定唯一的补量，却不能保证每次补量都迫使更早的缺口出现。$v\ge3g$ 时还需要适用于更远位置的论证。另见[递推中负值的下界](Green28-R100/inputs/current/depth.md)。
+R100 在特定条件下锁定唯一的补量，却不能保证每次补量都迫使更早的缺口出现，尤其难以处理 $v\ge3g$。见[递推中负值的下界](Green28-R100/inputs/current/depth.md)。[后续证明](../reflection/proof.md)让反射前后的读数共用同一枚骰子，直接从所有行的总分推出矛盾。
 
-The first-failure lemma can force an earlier obstruction, but a proof that this repeats indefinitely is missing. The range $v\ge3g$ also remains. These are written arguments with exact finite checks. No new Lean theorem, independent peer review or priority claim is asserted for these notes. The [two-against-four theorem](../../R42/lean/Uniform42.lean#L70) retains its original hypotheses.
+At R100 the first-failure lemma gave no indefinite descent, and large distances still required an argument. [The new proof](../reflection/) compares two readings of the same partner and uses a global quadratic identity. The R55–R100 bounds here retain their original written proofs and exact finite checks.
 
 **阶段归档 · Checkpoint**　R55–R100. [逐轮索引 · All reports](INDEX.md) · [来源 · Provenance](SOURCES.json) · [检查清单 · Manifest](SHA256SUMS)

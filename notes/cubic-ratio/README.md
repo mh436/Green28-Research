@@ -7,9 +7,9 @@
 
 **Scope.** Two independent dice have finite integer supports and a uniform sum on its support. The first die uses exactly two positive probabilities, with smaller-to-larger ratio $a$. The second die may use any number of probabilities. If $a$ has degree three over the rationals, it must satisfy $a^3+a=1$. The labels of smaller probability cannot be symmetric about the midpoint of their extremes.
 
-这排除了小概率只出现在一个或两个点数上，也排除了任意等差数列。**小概率恰好出现三次时，后续[三点排列证明](../three-labels/)排除了 II 型，I 型仍开放。** 更高代数次数也未由这套论证解决。以下均为书面推导，尚未经 Lean 验证或独立同行评审。
+这排除了小概率只出现在一个或两个点数上，也排除了任意等差数列。**恰有三个小概率点数时，两种排列也都已排除。** 前作纸证给出两种排列和共同的重标签对称性，[R103 反射定理](../reflection/)从指定正根和这项对称性推出矛盾。更高代数次数不在这套归约的范围内。
 
-This rules out one or two smaller-probability labels and every arithmetic progression in the cubic case. **For exactly three lighter labels, the [subsequent proof](../three-labels/) excludes II. Case I remains open.** Higher degrees are outside this reduction. These are written arguments, without Lean certification or independent peer review. The [formal two-by-four theorem](../../R42/lean/Uniform42.lean#L70) has different hypotheses.
+This rules out one or two light labels and every arithmetic progression in the cubic case. **With three light labels both arrangements are now excluded.** The earlier written classification gives symmetry of the heavy labels. The [reflection theorem](../reflection/lean/Dice103.lean) takes that symmetry and the specified root as inputs. The classification is not part of the Lean proof. The [two-by-four theorem](../../R42/lean/Uniform42.lean#L70) has different hypotheses.
 
 ## 如何读两端 · Reading both ends
 
@@ -26,7 +26,9 @@ Translate the first die to start at zero. Its span is $D$. Orient it so that the
 | I | $b+d,\ d$ | $S=b+2d$，$p\ge 2S-d$ |
 | II | $b,\ d$ | $S=b+d$，$0<d<r$，$p\ge 11r+2\min(2r,4d+3)+d$ |
 
-[后续进展 · Subsequent results](../three-labels/)　下文的跨度限制仍适用于 I 型。第二种排列现已排除。The bounds below still apply to I. The subsequent argument excludes II.
+[II 型的间距证明 · Spacing proof for II](../three-labels/) · [两型的统一排除 · Unified exclusion](../reflection/)
+
+以下保留 R47 当时的必要条件和手算示例。The span bounds and example below describe the earlier reduction.
 
 **两端必须属于同一枚骰子。** 把第二枚中能与第一枚拼出同一个和的两个点数连边。每个连通分量内，最大和最小点数的差记作 $M$。两种排列都要求每个分量满足 **$M>2D$**。这是跨度限制，不能用点数的个数代替。
 

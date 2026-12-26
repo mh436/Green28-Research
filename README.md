@@ -7,32 +7,33 @@
 
 The dice are independent, with finite sets of integer labels. Gaps are allowed. Combine the probabilities of repeated labels. A fair die gives each distinct label the same probability. The general case of [Green’s Problem 28](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#page=16), also known as **Letac’s dice conjecture**, remains open.
 
-[论文 · Paper](#paper)　[I 型间距 · Spacing](notes/type-i/)　[三次比值 · Cubic ratios](#cubic)　[成果表 · Results](#results)　[与前作比较 · Related work](#weights)　[反例限制 · Constraints](#algebra)　[证明与复核 · Verification](#verify)
+[论文 · Paper](#paper)　[反射定理 · Reflection](notes/reflection/)　[成果表 · Results](#results)　[三次比值 · Cubic ratios](#cubic)　[与前作比较 · Related work](#weights)　[证明与复核 · Verification](#verify)
 
-**研究暂存于 R100 · Research checkpoint**　[三点间距与算例 · Spacing bounds](notes/type-i/) · [按主题找证明 · Proof index](notes/type-i/INDEX.md) · [24 次 Lean 证明 · Degree 24](R07/) · [第四稿 · Draft 4](papers/two-four/paper.pdf)
+## 两个主要结果 · Two main results
 
-## 核心结果 · Main result
+**R103 · I 型已排除，间距不限。** [中英导读 · Overview](notes/reflection/) · [中文证明](notes/reflection/proof.md) · [定理与公理 · Lean output](notes/reflection/logs/key-theorems.txt)
 
-**一枚骰子各点数的出现概率至多有两种，另一枚至多有四种。此时，如果所有可能的和等概率，两枚骰子就一定各自公平。** 每枚骰子可以有任意多个点数，事先也无需限制有多少对点数能掷出同一个和。
+第一枚骰子恰有两种正概率，小与大之比 $a$ 满足 $a^3+a=1$。较大概率所在的 $m$ 个点数包括首尾，且关于这两端的中点对称。较小概率出现 $k$ 次。若 **$k\le3$ 或 $3m\ge4k$**，则无论怎样选第二枚独立骰子，和都不可能均匀。第二枚的正概率可以有任意多种。
 
-**Suppose one die uses at most two distinct positive probabilities and the other at most four. If the sum is uniform on its support, each die is fair.** The theorem places no limit on the number of labels or on how many pairs can give the same sum.
+**R103 · Case I is excluded for all spacings.** Suppose the first die has two probability levels in ratio $a$ with $a^3+a=1$. Its $m$ heavier labels include both endpoints and are symmetric about their midpoint. If the number $k$ of lighter labels satisfies **$k\le3$ or $3m\ge4k$**, no independent partner can give a uniform sum. The partner may have arbitrarily many probability levels.
 
-例如，一枚骰子有 100 个点数，其中 40 个的概率各为 $1/160$，另外 60 个各为 $1/80$。它只用了两种概率，却不公平。配上任何一枚至多使用四种正概率的独立骰子，和都不可能均匀。
+例如，给 $0,3,9,12$ 各赋权重 1，给 $1,5,8$ 各赋权重 $a$，再除以 $4+3a$ 得到概率。重标签关于 6 对称，且 $3m=4k=12$，恰好落在定理的边界。<br>
+For example, assign weight 1 to $0,3,9,12$ and weight $a$ to $1,5,8$, then divide by $4+3a$. Reflection about 6 preserves the heavier labels. This example satisfies $3m=4k=12$.
 
-For example, a die with 100 labels can assign probability $1/160$ to 40 labels and $1/80$ to the other 60. It uses only two probabilities and is unfair. No independent partner using at most four positive probabilities can make the sum uniform.
+**R42 · 两种对四种。** 若一枚骰子至多有两种正概率，另一枚至多有四种，且所有可能的和等概率，两枚就都公平，每个和都只有一种表示。[证明 · Proof](R42/proofs/two-four.md) · [Lean](R42/lean/Uniform42.lean#L70)
+
+**R42 · Two levels against four.** If one die has at most two distinct positive probabilities and the other at most four, uniformity of the sum forces both dice to be fair. Each attainable sum has exactly one representation. Neither the number of labels nor the number of representations is bounded in advance.
 
 <a name="paper"></a>
 
 ### 研究论文 · Research paper
 
-**[Uniform sums of independent dice](papers/two-four/paper.pdf)** · 24 页 · Research draft 4
+**[Uniform sums of independent dice](papers/two-four/paper.pdf)** · 28 页 · Research draft 5 · 26 December 2026
 
-[论文 PDF](papers/two-four/paper.pdf) · [中文导读](papers/two-four/README.md) · [LaTeX 源码 · Source](papers/two-four/src/) · [Lean 定理 · Theorem](R42/lean/Uniform42.lean#L70)
+[中文导读 · Chinese guide](papers/two-four/paper.pdf#page=25) · [分节导航 · Reading guide](papers/two-four/) · [LaTeX 源码 · Source](papers/two-four/src/) · [第四稿 · Draft 4](https://github.com/mh436/Green28-Research/blob/128ab73d781c569d868cc95de81dabe83ef5a672/papers/two-four/paper.pdf)
 
-第 2 页对照前作的假设，第 5 至 7 页给出核心证明，第 17 至 18 页讨论三次比值，第 19 至 21 页新增三点排列和间距界，第 22 至 24 页是中文导读。<br>
-Page 2 compares hypotheses with earlier work. Pages 5–7 give the central argument. Appendix A treats cubic ratios on pages 17–18. Appendix B covers three lighter labels and the spacing bounds on pages 19–21. The Chinese guide is on pages 22–24.
-
-[证明 · Proof](R42/proofs/two-four.md) · [公理审计 · Axioms](R42/logs/audit.txt) · [复现 · Reproduce](R42/REPRODUCE.md)
+第 1 页是两种对四种的定理，第 2 页比较相关研究。第 19 页从反射定理和三轻标签推论开始，读者可以直接从这里看新成果。第 25–28 页是中文导读。<br>
+The two-by-four theorem opens the paper. Page 2 compares related work. For the new reflection proof, start at [Appendix B, pp. 19–24](papers/two-four/paper.pdf#page=19). The Chinese guide follows on pp. 25–28.
 
 <a name="cubic"></a>
 
@@ -42,22 +43,15 @@ Page 2 compares hypotheses with earlier work. Pages 5–7 give the central argum
 
 Suppose the first die uses exactly two positive probabilities with smaller-to-larger ratio $a$. If the sum is uniform and $a$ has degree three, **$a^3+a=1$** and the smaller-probability labels cannot form a reflection-symmetric set. This rules out one label, two labels and arithmetic progressions.
 
-**小概率恰好出现三次时，只剩 I 型。** 从两端到最近一个小概率点数的距离记为 $p<q$。从 q 端读，若第一段内距为 d，三个小概率点数的跨度必须是 $2(q-p)+2d$。另一种跨度 $2(q-p)+d$ 已由书面反证排除，间距不限。I 型是否可行仍开放。
+**三次比值下，小概率至多出现三次的情形均已排除。** 恰好三次时，[早期纸面分类](notes/cubic-ratio/proofs/guide.md)给出两种排列。两种排列的[大概率位置都对称](notes/cubic-ratio/proofs/r46/positive.md)，因此都能直接使用 R103。II 型还有一条[独立的间距证明](notes/three-labels/proofs/r52/close.md)。I 型此前只有必要的[间距界](notes/type-i/)，现在由[同一组卷积读数](notes/reflection/proof.md)统一排除。
 
-**Exactly three lighter labels leave only case I.** Let $p<q$ be the distances from the two ends to the nearest lighter label. Reading from the q end, let d be the first internal gap. The span of the three labels must be $2(q-p)+2d$. The written proof rules out the alternative span $2(q-p)+d$ for every spacing. Existence in case I remains open.
+**A cubic ratio now requires at least four lighter labels.** With exactly three, the earlier written classification leaves two arrangements. The heavier labels are symmetric in both, so R103 applies to each. Case II also has a separate spacing proof. Case I, formerly subject only to necessary bounds, is now excluded without an upper bound on the span.
 
-**I 型的间距界。** 从离小概率点数较近的一端读，前三个最大概率点数记为 $0,g,v$。设 $S=2(q-p)+2d$ 为三个小概率点数的跨度。若 $g\ge4S+2d-2\min(2(q-p),d)$，则第二段 $v-g$ 至少是第一段的 **1.5 倍**。一般也有 $v\ge2g+7$。这是本分支的必要条件，采用书面证明和外部精确检查。
+**验证边界。** [整数卷积定理](notes/reflection/lean/Dice103.lean)和[多项式定理](notes/reflection/lean/Final103.lean)均已通过 Lean。由代数次数为三推出指定比值和两种排列，仍用前作纸证。未统一解决不对称的重标签、其他次数或 $k\ge4$ 且 $3m<4k$ 的所有情况。
 
-**Case I spacing.** Read from the nearer end, with $0,g,v$ the first three labels of maximum probability. If the displayed threshold holds, the second gap is **at least 1.5 times the first**. The bound $v\ge2g+7$ holds throughout case I. These are necessary conditions established by written arguments and exact finite checks. The Lean theorem above retains both probability bounds.
+**Scope of verification.** The symmetric-label and polynomial theorems have Lean proofs. The deduction from algebraic degree three to the specific root and two arrangements uses written arguments. Arbitrary asymmetric heavy sets, other degrees and the entire range $k\ge4$ with $3m<4k$ are not settled by this argument.
 
-[间距公式与算例 · Bounds and examples](notes/type-i/) · [R55–R100 证明索引 · Proof index](notes/type-i/INDEX.md) · [检查说明 · Reproduction](notes/type-i/REPRODUCE.md)
-
-**[三个小概率点数 · Three lighter labels](notes/three-labels/)** · [II 型反证 · Exclusion of II](notes/three-labels/proofs/README.md) · [I 型整条链的规律 · One change along a chain](notes/three-labels/proofs/switch.md) · [整数复算 · Replay](notes/three-labels/README.md#checks)
-
-**[R43–R47 研究笔记 · Research notes](notes/cubic-ratio/)** · [两端的跨度限制 · Span bound](notes/cubic-ratio/proofs/common.md) · [手算例子 · Why 7:4 fails](notes/cubic-ratio/proofs/ratios.md) · [复算 · Checks](notes/cubic-ratio/README.md#checks)
-
-以上为书面推导。R42 的 Lean 主定理仍以两种对四种为条件。<br>
-These are written arguments. The Lean theorem in R42 retains the two-by-four hypotheses.
+[比值与分类 · R43–R47](notes/cubic-ratio/) → [II 型 · R48–R54](notes/three-labels/) → [间距归档 · R55–R100](notes/type-i/INDEX.md) → [反射与行评分 · R101–R103](notes/reflection/)
 
 <a name="results"></a>
 
@@ -69,18 +63,19 @@ Each row gives a separate result under the uniform-sum hypothesis.
 | 已知条件 · Given | 结论 · Conclusion | 证据 · Evidence |
 | --- | --- | --- |
 | [正概率种数 · Probability values](#weights) | 至多 2 种和 4 种，两枚都公平。<br>At most 2 and 4 distinct values imply fairness. | [Lean](R42/lean/Weights42.lean#L56) |
-| [第一枚有两种概率，比值是三次代数数 · Two values with a cubic ratio](#cubic) | 第二枚不限。比值满足 $a^3+a=1$，小概率点数不对称。<br>Unrestricted partner. The ratio and label positions obey the constraints above. | [比值 · Ratio](notes/cubic-ratio/proofs/guide.md) · [三点排列 · Three labels](notes/three-labels/) |
+| [第一枚有两种概率，比值的代数次数为三 · Cubic ratio](#cubic) | 必有 $a^3+a=1$，小概率至少出现四次。<br>The specified root is necessary and at least four labels carry the lighter weight. | [分类 · Written](notes/cubic-ratio/proofs/guide.md) + [Lean](notes/reflection/lean/Dice103.lean) |
+| [指定三次根，重标签对称且含两端 · Specified root, symmetric heavy labels including both endpoints](notes/reflection/) | 第二枚不限。必有 $k\ge4$ 且 $3m<4k$。<br>Any partner. Necessarily $k\ge4$ and $3m<4k$. | [整数标签 · Lean](notes/reflection/lean/Dice103.lean) |
 | [和的个数 · Distinct sums](#sums) | 至多 19 个，两枚都公平。恰好 19 个时，至少一枚只有一个点数。<br>Up to 19 sums imply fairness. At exactly 19, one die is constant. | [Lean](R33/lean/Nineteen33.lean#L63) |
 | [更多的和 · Larger sum sets](#sums) | 20 至 25 个和也能推出公平。<br>Fairness extends to 20–25 sums. | [Lean + 外部枚举 · Enumeration](R37/R37_REPORT.md) |
 | [概率的代数性质 · Number fields](#algebra) | 只要一枚的所有概率都属于同一个全实数域，两枚就都公平。<br>Both are fair if one die's probabilities lie in a single totally real number field. | [Lean](R21/lean/StandardReal21.lean#L48) |
 | [只有一个低概率点数 · One less likely label](#algebra) | 若一枚恰有一个点数的概率低于其最大值，另一枚至少有 11 种正概率，和至少有 26 个。<br>One label below the maximum on one die forces at least 11 positive probability values on the other and at least 26 sums. | [Lean](R29/lean/Strict29.lean#L20) |
 | [和的取值分成两段 · Two blocks of sums](#blocks) | 已知局部公平性时，五层间距判据可处理任意大的次数。<br>Five criteria use local fairness to handle arbitrarily large degrees. | [Lean](R15/lean/FifthPositive.lean#L31) |
-| [小概率占三个点数 · Three lighter labels](notes/type-i/) | 在上述三次情形，只剩 I 型，且 $v\ge2g+7$。<br>For a cubic ratio only case I survives, with a strict spacing bound. | [II 型排除 · Case II](notes/three-labels/proofs/README.md) · [间距 · Gaps](notes/type-i/Green28-R100/inputs/current/band.md) |
+| [三次比值，三个轻标签 · Three lighter labels with a cubic ratio](notes/reflection/) | I、II 两型均不可能。<br>Both arrangements are excluded. | [两型 · Written](notes/cubic-ratio/proofs/r46/positive.md) + [Lean](notes/reflection/lean/TypeI103.lean) |
 | [最大和与最小和之差 · Span of sums](#degree) | 跨度至多 32 时两枚都公平，至多 24 的部分有 Lean 证明。<br>Fair through span 32, with a public Lean proof through 24. | [24 · Lean](R07/lean/Through24.lean) / [32 · 精确证书 · Certificate](R02/proofs/finite-certification.md) |
 
-**怎样看证据**　Lean 表示相应的实多项式定理已经通过内核检查。独立性使和的概率等于两列概率的卷积，恰好对应多项式乘法。概率表述由此得到。标明外部枚举或证书的结论还依赖独立程序。
+**怎样看证据**　Lean 表示对应的多项式或有限卷积定理已通过内核检查。独立性使和的概率等于两列概率的卷积。标明纸证、外部枚举或证书的结论还使用相应的书面推导或程序。
 
-**Evidence**　Lean checks the real polynomial statements. Independence turns the distribution of the sum into a convolution, which is polynomial multiplication. The probability statements follow by this [correspondence](proofs/equivalence.md). Entries marked “enumeration” or “certificate” also rely on external programs.
+**Evidence**　Lean checks real polynomial or finite convolution statements. The probability interpretation follows by [independence](proofs/equivalence.md). Entries marked “written”, “enumeration” or “certificate” also rely on the indicated arguments or programs.
 
 <a name="weights"></a>
 
@@ -90,12 +85,16 @@ Each row gives a separate result under the uniform-sum hypothesis.
 
 A **representation** of a sum is a pair of labels giving that sum. If each die has labels 0 and 1, the sum 1 has two representations while 0 has one. With fair dice this makes 1 twice as likely. Could several less likely pairs on unfair dice compensate exactly, at every sum?
 
-| 研究 · Work | 已证明的范围 · Scope |
+| 研究 · Work | 范围与证据 · Scope and evidence |
 | --- | --- |
 | [C. D. Long, §3](https://github.com/octonion/unfair_dice/blob/30e4820264521cabf5d4cfea66468ea2688d92fb/research/arithmetic/coefficient_fields.md) | 两种对三种，无表示数限制。两种对四种时，按系数域次数分类，排除了四次情形，指出剩余的三次情形。<br>Two against three with no representation bound. For two against four, Long excluded coefficient fields of degree four and identified the remaining cubic case. |
 | [twinheterodox, Theorem 1](https://hexagonmath.org/pdf/2612.01146v1#page=1) | 两种对四种，每个和至多有三种表示。<br>Two against four with at most three representations per sum. |
 | [Solved Conjectures](https://itsdavis.com/solved-conjectures/results/letac-unfair-dice/) | 另一方向的书面证明。每个和至多有两种表示，正概率种数不限。<br>A written proof for at most two representations per sum with unrestricted probability values. |
-| **[Green28 · R42](R42/R42_REPORT.md)** | **两种对四种，去掉表示数限制，闭合上述三次情形。**<br>**Two against four with no representation bound, including the remaining cubic case.** |
+| **[Green28 · R42](R42/R42_REPORT.md)** | 两种对四种，无表示数限制，含三次情形。<br>Two against four with no representation bound, including the cubic case. |
+| [Dev Singh · Two against five](https://github.com/DevSingh05/math/blob/bea25b75993925de691f4c326cd7708844b4cc74/arxiv-2209.09843/analytic/TwoFive.md) | 新提出的书面论证覆盖两种对五种，若成立则包含 R42 的范围。本项目未独立验收。<br>This proposed extension would include R42. We have not independently verified it. |
+| **[Green28 · R103](notes/reflection/)** | 另一种条件。第一枚有指定比值、重标签对称且满足数量条件，第二枚不限。<br>A specified ratio, symmetry and a count condition on the first die. The partner is unrestricted. |
+
+反射研究借鉴了 [C. D. Long 的能量方法](https://github.com/octonion/unfair_dice/blob/c9025343d4dffaef4d8057d85849f548d7daa7e8/research/2026-12/galois-orbits/README.md) 和 [Dev Singh 的列交换](https://github.com/DevSingh05/math/blob/bea25b75993925de691f4c326cd7708844b4cc74/arxiv-2209.09843/analytic/Last.md)。[探索记录 · Origins of the reflection method](notes/reflection/Green28-R101/inputs/note.md)
 
 **关键一步**　[twinheterodox 的第 5 命题](https://hexagonmath.org/pdf/2612.01146v1#page=9)在 159 张候选表中排除了至少 123 张。[R34](R34/R34_REPORT.md) 处理剩余 36 张中的 34 张，[R38](R38/lean/All38.lean#L18) 补上余表编号 4、5。放宽表示数后还可能出现目录以外的表。R39–R42 直接从原始分解推出矛盾，最终定理不需要这份目录。
 
@@ -210,13 +209,20 @@ After translating the least sum to zero, the product degree is the largest sum m
 
 ## 证明与复核 · Proofs and verification
 
-- **主定理 · Main theorem**　[概率权重 · Probability weights](R42/lean/Uniform42.lean#L70) · [首一分解 · Monic factors](R42/lean/Weights42.lean#L56) · [逐步推导 · Derivation](R42/proofs/two-four.md) · [Lean 4.12.0](R42/LEAN_VERIFICATION.md)
+- **反射定理 · Reflection**　[定理类型 · Types](notes/reflection/logs/key-theorems.txt) · [数学证明 · Proof](notes/reflection/proof.md) · [Lean](notes/reflection/LEAN_VERIFICATION.md) · [复算 · Replay](notes/reflection/README.md#verification)
+- **两种对四种 · Two against four**　[概率权重 · Probability weights](R42/lean/Uniform42.lean#L70) · [首一分解 · Monic factors](R42/lean/Weights42.lean#L56) · [逐步推导 · Derivation](R42/proofs/two-four.md) · [Lean 4.12.0](R42/LEAN_VERIFICATION.md)
 - **书面补充 · Paper proofs**　[三数子集和与无挠阿贝尔群 · Subset sums and torsion-free abelian groups](R27-R42.md) · [投影定量下界 · Quantitative projection bound](projection-defect.md) · [三次比值与两端比较 · Cubic ratios and endpoint constraints](notes/cubic-ratio/) · [三点排列 · Three labels](notes/three-labels/)
 - **英文文稿 · English papers**　[R02 有限次数转移 · Degree transfer](R02/paper/green28-r02.pdf) · [R03 不等次区块 · Unequal blocks](R03/paper/green28-r03.pdf) · [R04 第二层 · Second layer](R04/paper/green28-r04.pdf)
 - **复现 · Reproduction**　[项目基础 · Foundations](VERIFY.md) · [21 次 · Degree 21](REPRODUCE_R06.md) · [24 次 · Degree 24](R07/) · [19 个和 · 19 sums](R33/REPRODUCE.md) · [25 个和 · 25 sums](R37/REPRODUCE.md) · [两种对四种 · Two against four](R42/REPRODUCE.md)
 
-从仓库根目录可用 Python 标准库核验 32 次证书。<br>
-To check the degree-32 certificate with the Python standard library, run this from the repository root.
+核对 R101–R103 的 69 个 Lean 模块的构建记录、352 项查询和两套精确验算，在仓库根目录运行以下命令。此步骤不重新编译 Lean。<br>
+Check the recorded inputs and audit for 69 modules and 352 queries, then replay the two exact arithmetic checks without recompiling Lean.
+
+```sh
+python -I -S -B notes/reflection/verify.py
+```
+
+另可独立核验 32 次证书。To replay the separate degree-32 certificates, run
 
 ```bash
 python -S R02/repro/check_finite.py R02/evidence/finite32-certificates.zip --max-degree 32

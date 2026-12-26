@@ -11,9 +11,9 @@
 \definecolor{mist}{HTML}{B3C9CA}
 \hypersetup{unicode=true,pdfencoding=auto,colorlinks=true,linkcolor=sea,
  citecolor=sea,urlcolor=sea,bookmarksnumbered=true,bookmarksopen=true,bookmarksopenlevel=0,
- pdftitle={Uniform sums of independent dice. At most two distinct probabilities on one die and at most four on the other},
+ pdftitle={Uniform sums of independent dice. Two probability bounds and a reflection theorem},
  pdfauthor={Green28 Research},
- pdfsubject={A case of the unfair dice conjecture, with a guide in Chinese},
+ pdfsubject={Two versus four levels and an unrestricted partner, with a guide in Chinese},
  pdfkeywords={Letac, Green Problem 28, binary polynomial, convolution, Lean}}
 \newtheoremstyle{mainstyle}{9pt plus 3pt minus 2pt}{7pt plus 2pt minus 1pt}
  {\itshape}{}{\color{ink}\bfseries}{.}{.45em}{}
@@ -49,7 +49,7 @@
 \newcommand{\margintext}[1]{{\footnotesize\sffamily\color{slate}#1}}
 \fancyhead[L]{\margintext{\running}}
 \fancyhead[R]{\margintext{GREEN28 RESEARCH}}
-\fancyfoot[L]{\margintext{Research draft 4\enspace/\enspace 20 December 2026}}
+\fancyfoot[L]{\margintext{Research draft 5\enspace/\enspace 26 December 2026}}
 \fancyfoot[R]{\textcolor{ink}{\sffamily\thepage}}
 \renewcommand{\headrule}{{\color{mist}\hrule height .45pt width\headwidth}}
 \fancypagestyle{opening}{\fancyhead{}\renewcommand{\headrule}{}}
@@ -67,6 +67,9 @@
 \newcommand{\repo}[2]{\href{https://github.com/mh436/Green28-Research/blob/\pin/#1}{#2}}
 \newcommand{\decl}[3]{\href{https://github.com/mh436/Green28-Research/blob/\pin/R42/lean/#1.lean\#L#2}{\texttt{#3}}}
 \newcommand{\rootrepo}[1]{\href{https://github.com/mh436/Green28-Research/tree/\pin}{#1}}
+\newcommand{\newpin}{5b9ff7ea6bbbbef642c63feff96d1cae0292a1ab}
+\newcommand{\noteref}[2]{\href{https://github.com/mh436/Green28-Research/blob/\newpin/notes/#1}{#2}}
+\newcommand{\proofref}[2]{\noteref{reflection/#1}{#2}}
 \newcommand{\step}[1]{\par\smallskip\noindent\textbf{#1.}\enspace}
 \newcommand{\sref}[1]{Section~\ref{#1}}
 \newcommand{\propref}[1]{Proposition~\ref{#1}}
@@ -83,6 +86,8 @@
     \newfontfamily\zhfont[BoldFont=FandolHei-Bold.otf]{FandolHei-Regular.otf}%
   }%
 }
+% Keep small-text indices legible at the same size as the body indices.
+\DeclareMathSizes{10}{10}{8}{6}
 \begin{document}
 \input{intro}
 \input{setting}

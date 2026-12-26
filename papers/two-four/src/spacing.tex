@@ -1,209 +1,406 @@
 \clearpage
-\renewcommand{\running}{Three lighter labels}
-\section{Three lighter labels and the spacing of the others}\label{spacing}
-\newcommand{\noteref}[2]{\href{https://github.com/mh436/Green28-Research/blob/5ec3f7e5fa25c7fb6926a49cacb514ed91117359/notes/#1}{#2}}
-\newcommand{\gapref}[2]{\noteref{type-i/Green28-R#1}{#2}}
-Suppose that the smaller of the two positive probabilities on the first
-die occurs at exactly three labels, and that the probability ratio has
-degree three. Can the sum be uniform if the second die is unrestricted?
-Proposition~\ref{ratio} gives $a^3+a=1$. We now ask where the labels
-of \emph{larger} probability could be. This appendix derives a gap
-bound from the linked research notes. It is independent of the proof
-of Theorem~\ref{dice}.
+\renewcommand{\running}{Reflection with an unrestricted partner}
+\section{A reflection obstruction for an unrestricted partner}\label{spacing}
+A restriction on the \emph{locations} of the more likely labels allows us
+to remove the bound on $\ell(T)$ altogether. The proof uses the same
+partner twice. We reflect the lighter labels of the first die and
+compare the two resulting convolutions at every integer.
 
-\subsection{The two orientations}
-Translate the first support to have endpoints $0,D$. Let $p\le q$ be the
-distances from the two ends to the nearest lighter label. The
-\noteref{cubic-ratio/proofs/guide.md}{cubic-ratio reduction} gives
-$p<q$. Put $r=q-p$. Reading from the end with distance $q$, the three
-lighter labels must have one of the following lists of offsets, for
-some positive integer $d$:
+\begin{theorem}[Symmetric heavy labels]\label{heavy}
+Let $S,T$ be independent with finite integer supports. On the first
+die let the two positive probabilities be $z$ and $za$, where $z>0$,
+$a>0$ and $a^3+a=1$. Call the $m$ labels of probability $z$ heavy and
+the $k$ labels of probability $za$ light. The heavy set contains both
+endpoints of the support and is invariant under reflection in their
+midpoint. If
 \[
-\begin{array}{c|ccc}
- &\text{first}&\text{second}&\text{third}\\ \hline
-\mathrm{I}&q&q+d&q+2r+2d\\
-\mathrm{II}&q&q+d&q+2r+d
-\end{array}
+                  k\le 3\qquad\mathrm{or}\qquad 3m\ge4k ,
 \]
-The \noteref{three-labels/proofs/README.md}{case II argument} derives
-incompatible orientations for a cycle of three positions. It applies
-without a bound on the spacing. We use that exclusion as an input.
+then $S+T$ cannot be uniform on its support.
+\end{theorem}
 
-Read case I from the other end for the rest of this appendix. Write
-\[
- b=2r,\quad e=b+d,\quad S=e+d,\quad D=2p+r+S.
-\]
-Here $S$ denotes the span of the three lighter labels, and $d$ is a
-gap. The first die has normalized polynomial
-$U+aX^p(1+X^e+X^S)$, with lighter labels $p,p+e,p+S$. Its first
-three labels of weight one are $0,g,v$. The
-\gapref{59/BASELINE.md}{initial reduction} gives $r\ne d$ and
-$U_j=U_{D-j}$. No symmetry of the second die is used.
-
-\begin{proposition}[Spacing bound from the companion notes]\label{spacing-result}
-Under the preceding hypotheses, if the sum is uniform on its support,
-then $g>S$, $p\ge 6S+37$ and $v\ge 2g+7$. Moreover, for
-$m=\min(2r,d)$,
-\[
-                 g\ge4S+2d-2m
-        \quad\Longrightarrow\quad v-g\ge\lceil 3g/2\rceil.
-\]
-\end{proposition}
-Thus for $d\le 2r$, a first gap at least four times the span $S$
-forces the second gap to be at least half as long again. These
-inequalities give no example attaining equality.
+\noindent
+There is no restriction on the spacings of the light labels or on the
+number of representations of any sum. For example, take heavy labels
+$\{0,3,9,12\}$ and light labels $\{1,5,8\}$. Here $z=1/(4+3a)$ and
+$3m=4k=12$. Every choice of three light labels among the unoccupied
+interior positions gives the same conclusion.
 
 \begin{center}
-\setlength{\unitlength}{1pt}
-\begin{picture}(365,69)
-\put(12,35){\color{slate}\rule{126pt}{1.4pt}}
-\put(138,35){\color{sea}\rule{189pt}{1.4pt}}
-\put(12,31){\color{ink}\rule{1pt}{10pt}}
-\put(138,31){\color{ink}\rule{1pt}{10pt}}
-\put(327,31){\color{sea}\rule{1pt}{10pt}}
-\put(75,51){\makebox(0,0){\color{slate}first gap $g$}}
-\put(232,51){\makebox(0,0){\color{sea}second gap at least $3g/2$}}
-\put(12,19){\makebox(0,0){$0$}}
-\put(138,19){\makebox(0,0){$g$}}
-\put(327,19){\makebox(0,0){$5g/2$}}
-\end{picture}
-
-\begin{minipage}{.93\linewidth}
-\textbf{Figure 2.} Once the hypothesis on $g$ holds, the third
-unit position $v$ lies at or to the right of the last tick. All
-positions are integers, so an odd $g$ gives the next integer as
-the lower bound.
-\end{minipage}
+\begingroup
+\setlength{\tabcolsep}{5pt}
+\newcommand{\heavycell}{{\color{ink}\bfseries 1}}
+\newcommand{\lightcell}{{\color{sea}$a$}}
+\newcommand{\hole}{{\color{mist}$\cdot$}}
+\begin{tabular}{@{}l*{13}{c}@{}}
+\toprule
+Label & 0&1&2&3&4&5&6&7&8&9&10&11&12\\
+\midrule
+$U+aV$ &\heavycell&\lightcell&\hole&\heavycell&\hole&\lightcell&\hole&\hole&\lightcell&\heavycell&\hole&\hole&\heavycell\\
+$U+aW$ &\heavycell&\hole&\hole&\heavycell&\lightcell&\hole&\hole&\lightcell&\hole&\heavycell&\hole&\lightcell&\heavycell\\
+\bottomrule
+\end{tabular}
+\endgroup
 \end{center}
+\noindent
+Dots denote zeros. Reflection $x\mapsto12-x$ fixes the heavy set
+and sends the light set to $\{4,7,11\}$. The second row is an auxiliary
+reading. No uniformity is imposed on its product with the partner.
 
-\clearpage
-\subsection{How a later label can fill a missing contribution}\label{late-section}
-Put $\delta=v-2g$. For $v\ge3g$ the asserted gap estimates are
-immediate since $g>S\ge6$. Consider $0<\delta<g$.
-By the \gapref{91/proofs/four.md}{fourth-position bound}, $p>4g$ and
-the only unit positions of $U$ below $4g$ are $0,g,v$.
-For the second normalized die $B$ put
-\[
- Z_j=[B_j=1],\quad T=(1+X^e+X^S)Z,\quad
- c_j=B_{p+j},\quad h=1-a.
-\]
-Coefficients outside a support are zero. In particular, $c_j$ need
-not vanish for $j<0$. Below $p$, the coefficients of $B$ are binary
-by successive comparison with the binary product. In a row $p+i$
-with $i<p$ the three light terms therefore contribute $aT_i$. Since
-$a>2/3$, the sum of these terms permits only $T_i=0$ or $1$.
-
-\begin{lemma}[A unique later contribution]\label{late-fill}
-Let $0\le t<g$ and $n=g+v+t<p$. Suppose
-\[
-                   T_t=1,\qquad T_{g+t}=T_{t-\delta}=0.
-\]
-Then exactly one unit position $s\in[4g,n]$ has $T_{n-s}=1$.
-It contributes $h$ to row $p+n$. In particular $n\ge4g$.
-\end{lemma}
+\subsection{A consequence of the earlier classification}
+\begin{corollary}[Three light labels]\label{threecor}
+Suppose the first die has two positive probability levels. If the
+smaller occurs at exactly three labels and the ratio of the two levels
+has degree three over $\Q$, no independent finite integer-valued partner
+can give a uniform sum.
+\end{corollary}
 
 \begin{proof}
-For $0\le j<g$, all positive unit positions read integral entries
-in row $p+j$. Thus $T_j=1$ forces $c_j=h$, while $T_j=0$ makes
-$c_j$ integral. Row $p+t$ gives $c_t=h$. In row $p+g+t$ the shift by
-$g$ already contributes $h$. The light terms vanish and the other
-positive shifts read integers, so $c_{g+t}=a$. Now in row $p+2g+t$,
-the shift by $g$ contributes $a$ and that by $v$ reads $c_{t-\delta}$,
-an integer even if $t-\delta<0$. The light terms cannot add a second
-$a$. Hence $c_{2g+t}=h$.
-
-Reflect the unit positions of the first die. In the two rows
-$p+D+t$ and $p+D+g+t$, the shifts $D,D-g$ contribute $h+a$ and
-$a+h$, respectively. Both rows are full. In particular the shift
-$D-v$ forces $c_{v+t}=c_n=0$.
-
-In row $p+n$ the shifts $0,g$ now give zero, and $v$ gives $a$.
-The light terms must vanish. Each later unit position $s$ reads an
-entry $c_{n-s}$ with $n-s\le n-4g=t+\delta-g<g$. Its only possible
-nonintegral contribution is $h$. The row needs exactly $h$, so one
-and only one of these entries supplies it.
+By \propref{ratio}, uniformity would force $a^3+a=1$. The earlier
+\noteref{cubic-ratio/proofs/guide.md}{written classification} gives
+two arrangements. In \noteref{cubic-ratio/proofs/r46/positive.md}{both
+arrangements} the heavy set is invariant under reflection. The endpoints
+are heavy since the least and greatest sums each have a unique
+representation and the largest pair mass cannot exceed the common
+mass of a sum. Apply \thmref{heavy} with $k=3$.
 \end{proof}
 
 \noindent
-The two full rows and the resulting restriction can be read together:
+The corollary uses the written classification. The proof below starts
+directly from the hypotheses of \thmref{heavy}. In particular, case~I
+of the earlier work has light positions $p,p+e,p+S_0$ with
+$0<e<S_0$ and $p+S_0<D$, where $D$ is the span of the first die.
+The proof works for every such triple. It supersedes the
+\href{https://github.com/mh436/Green28-Research/blob/128ab73d781c569d868cc95de81dabe83ef5a672/papers/two-four/paper.pdf\#page=19}{spacing bound in draft~4}.
+Neither result settles all cubic ratios.
+
+\clearpage
+\subsection{Ten finite integer columns}\label{ten}
+Translate the supports to start at zero. Let $U,V$ be the binary
+polynomials of the heavy and light sets, of sizes $m,k$. Thus
+$U(0)=1$, $\deg U=D$, $\deg V<D$, and $U^*=U$, where
+$F^*(X)=X^D F(X^{-1})$. Set $W=V^*$. All shorter reflections below
+use the stated width. If the sum were uniform, scaling the partner by
+$z$ divided by the common mass of a sum would give
+\[
+             C=(U+aV)B\ \text{binary},\qquad B\ne0,\quad B\ge0 .
+\]
+We prove that no such real polynomial $B$ exists.
+
+\step{Reflection of a common factor}
+Write $U=GL$, $V=GT$, where $G$ is the monic greatest common divisor
+and $L,T$ are coprime. Here $T$ denotes a polynomial. The factors are
+integral by Gauss's lemma. Since $G(0)$ divides 1 and $G$ has no
+positive real root, $G(0)=1$. Reflect $G$ at its own degree and put
+$U'=G^*L$. Then $U'(1)=U(1)$ and $U'(U')^*=UU^*$.
+The central coefficient of the latter identity gives equality of
+the sums of squared coefficients. Thus $U'$ is binary, since
+$j^2-j\ge0$ for every integer $j$, with equality only for $0,1$.
+
+Compare coefficients from the ends inward. Once the outer pairs
+agree, the next comparison gives $U'_i+U'_{D-i}=2U_i$, so both
+entries agree as well. The endpoints already agree. Hence $U'=U$
+and $G^*=G$. With $L,T$ reflected at width $D-\deg G$, this gives
+$L^*=L$ and $W=GT^*$.
+
+\step{Cancellation of the denominator}
+Set $b=1+a^2=1/a$, $N(U,V)=U^3+UV^2+V^3$ and $N_0=N(L,T)$.
+Multiplication gives
+\[
+       N(U,V)B=C\big(U^2-aUV+bV^2\big).
+\]
+Divide the three integer columns $C(U^2+V^2),-CUV,CV^2$ by the
+monic $N(U,V)$. Their remainders combine to zero with weights
+$1,a,a^2$, which are rationally independent by the rational root
+test. Thus $N(U,V)\mid CU^2$. Cancelling $G^2$ gives
+$N_0\mid CL^2$, and $\gcd(N_0,L)=1$ gives $N_0\mid C$.
+Write $J=C/N_0\in\Z[X]$. Reflection of the factor $N_0$ in $C$
+again preserves both coefficient sums, so $\widehat C=J N(L,T^*)$
+is binary.
+
+\step{The columns}
+The rational function $H=C/N(U,V)=J/G^3$ produces the ten columns
+\[
+\begin{aligned}
+ &(z_0,u,v,s,t,r,l,\kappa,o,j)\\
+ &\qquad=H\big(U^3,U^2V,U^2W,UV^2,UVW,UW^2,V^3,V^2W,VW^2,W^3\big).
+\end{aligned}
+\]
+Every entry is a polynomial in $\Z[X]$, since it is $J$ times the
+corresponding cubic monomial in $L,T,T^*$. For example
+\[
+ HUVW=J L T T^*, \qquad HV^2W=J T^2 T^* .
+\]
+This cancellation matters. Assuming that $N(U,V)$ itself divides
+$C$ would discard the possible denominator $G^3$.
+
+\clearpage
+\subsection{What an empty row tells us}\label{empty}
+Fix an output label $i$. Use each column name for its coefficient at
+$i$, extending by zero. Form the vector
+\[
+ x_i=(1,c,h,A,P,y,w,\eta,\omega)^{\top}
+\]
+from the following linear combinations of those ten integers.
+\begin{equation}\label{readings}
+\begin{aligned}
+ c&=z_0+s+l,                 & h&=z_0+r+j,\\
+ A&=u+v+s+t+r,               & P&=s+t+l+\kappa+o,\\
+ y&=u-as+bl,                 & w&=v-at+b\kappa,\\
+ \eta&=v-ar+bj,              & \omega&=u-at+bo .
+\end{aligned}
+\end{equation}
+The first pair are the coefficients of $C,\widehat C$ and so lie in
+$\bit$. The second pair are integers. Since $B=H(U^2-aUV+bV^2)$,
+the third pair have a direct interpretation,
+\[
+     y=(VB)_i,\qquad w=(WB)_i,\qquad
+     0\le y\le bc,\qquad w\ge0 .
+\]
+In particular, $w$ is a reading of the \emph{same} $B$.
+
+\step{When there are at most three light labels}
+For distinct exponents $d,e$ of $V$, the two contributions
+$B_{i-D+d}$ and $B_{i-D+e}$ to $w$ both occur in the coefficient
+of $VB$ at $i-D+d+e$. Their sum is at most $b$. For three labels
+add the three pairwise bounds. Each term occurs twice, so $2w\le3b$.
+For one or two labels $w\le b$. Only the small-count certificates
+will need the bound $2w\le3b$.
+
+For the example on page~\pageref{heavy}, write $\beta_d=B_{i-12+d}$ for
+$d=1,5,8$. The three contributions to $w$ occur in pairs in the
+original convolution.
 \begin{center}
-\begin{tabular}{@{}lll@{}}
+\begin{tabular}{@{}lccc@{}}
 \toprule
-Row & Known contributions & Consequence\\
+Row of $VB$ & $i-6$ & $i-3$ & $i+1$\\
 \midrule
-$p+D+t$ & $c_t+c_{g+t}=h+a$ & $c_{v+t}=0$\\
-$p+D+g+t$ & $c_{g+t}+c_{2g+t}=a+h$ & $c_n=0$\\
-$p+n$ & $c_n+c_{v+t}+c_{g+t}=a$ & One later unit must supply $h$\\
+Contributions & $\beta_1+\beta_5$ & $\beta_1+\beta_8$ & $\beta_5+\beta_8$\\
 \bottomrule
 \end{tabular}
 \end{center}
-If $t+\delta<g$, then $n<4g$, leaving no possible later unit.
-Consequently $T_t\le T_{g+t}+T_{t-\delta}$ throughout that range.
-At $t+\delta=g$ the same argument leaves exactly one possible index
-$s=4g$. Excluding it requires the additional first-failure argument
-in the \gapref{100/proofs/transfer.md}{companion proof}.
+\noindent
+Each displayed pair has sum at most $b$, even when other terms
+contribute to that row.
+
+\step{Occupied rows}
+When $c=1$, retain just the bounds on $y,w$, the bit $h$ and the
+integrality of $A,P$. Allow arbitrary real values of $\eta,\omega$.
+
+\step{Empty rows}
+When $c=0$, we get $y=0$. Independence of $1,a,a^2$ in
+$u+l-as+a^2l=0$ forces $u=s=l=0$ and hence $z_0=0$.
+This leaves the bit $h$ and just five integers $A,P,v,t,\kappa$,
+with no bound on their sizes. In particular
+\begin{equation}\label{empty-readings}
+\begin{aligned}
+ w&=v-at+b\kappa,\\
+ \eta&=v-(a+b)(A-v-t)+bh,\\
+ \omega&=-at+b(P-t-\kappa).
+\end{aligned}
+\end{equation}
+For instance, the vector $(1,0,0,1,-1,0,0,-1,-1)^{\top}$
+passes all the numerical range tests above. But $w=0$ forces
+$v=t=\kappa=0$ by the same independence argument. Then
+$\eta=-(a+b)$ and $\omega=-b$, contradicting the proposed last
+two entries. Dropping the empty-row equations would admit this vector.
 
 \clearpage
-\subsection{Combining the two alternatives}\label{gap-proof}
-We give the deduction of Proposition~\ref{spacing-result}, indicating
-where the longer arguments and finite checks enter. All links in this
-appendix refer to \noteref{type-i/README.md}{revision
-\texttt{5ec3f7e5fa25}}. The bounds $g>S$ and $p\ge6S+37$ are from
-\gapref{86/R86_REPORT.md}{the span argument and its finite check}.
-The \gapref{89/R89_REPORT.md}{strict gap inequality} gives $v>2g$,
-and \gapref{94/proofs/stride.md}{the progression argument} raises
-$\delta$ to at least seven.
+\subsection{Nonnegative rows with a negative total}\label{global}
+For each matrix $M$ in the certificate table, score row $i$ by
+$x_i^{\top}Mx_i$. The matrices are symmetric of size nine, with
+entries in $\Z[a]$ and $M_{00}=0$, numbering from zero. Thus only
+finitely many rows score nontrivially. We explain the three tests
+which, taken together, give the contradiction.
 
-Assume again $v<3g$. The \gapref{91/proofs/beyond.md}{three-column
-argument} gives exactly one of $Z_{g-S}=1$ and $Z_{g-2S}=1$.
-In the latter case the \gapref{99/proofs/return.md}{first-failure
-argument} gives $2\delta\ge g+4e+1$. In the former, the
-\gapref{100/inputs/current/extend.md}{interior} and
-\gapref{100/inputs/current/edge.md}{endpoint} checks give
-$k:=\delta+2S+d-g\ge1$. We explain how to improve this to
-$k\ge m$ when $g>2S+d$.
-
-Suppose $0<k<m$. Take $i=2S+d$ and $n=g+v+i=4g+k$.
-Then $i<g$ and $n<5g-S-e\le p$ by the
-\gapref{91/proofs/four.md}{bound on $p$}. We claim that
-\begin{equation}\label{new-row}
-                  T_i+Z_{g+d}\le 1+T_{g+i}+T_{i-\delta}.
+\step{The quadratic part cancels}
+Let $f=(f_1,\ldots,f_8)^{\top}$ be the cubic forms in $U,V,W$
+obtained by inserting the ten monomials of \sref{ten} into
+\eqref{readings} \emph{without} their factor $H$. In particular,
+$f_1=N(U,V)$ and $f_2=N(U,W)$. With $M'$ denoting the block on
+indices $1,\ldots,8$, the first test is the formal identity
+\begin{equation}\label{swap}
+           f(U,V,W)^{\top} M' f(U,W,V)=0 .
 \end{equation}
-A violation would give the hypotheses of Lemma~\ref{late-fill} with
-$t=i$, together with $Z_{g+d}=1$. In the range $0<k<b$, the
-\gapref{100/proofs/transfer.md}{first-window refinement} of that
-lemma gives $Z_{g+i}+Z_{g+i-S}+Z_{g+i-2S}=0$.
-Its last summand is $Z_{g+d}$, a contradiction.
-The \gapref{100/inputs/current/band.md}{interval check} combines
-\eqref{new-row} with the earlier constraints. It uses 164 finite
-relations on 263 variables, with positive coordinates
-$k,d-k,b-k,\delta-k$. Two orders of propagation close the same
-relaxation. The reduction to these relations is a written argument.
+This is an equality of degree-six polynomials in three indeterminates.
+For example, write $R=U(V+W)+V^2+VW+W^2$. The third and fourth
+forms are $UR$ and $VR$. Symmetry of $R$ gives
+$Wf_4(U,V,W)=Vf_4(U,W,V)$. The matrix test checks all coefficients
+of \eqref{swap} using $a^3=1-a$.
 
-\step{What the finite check certifies}
-The four positive coordinates above recover the parameters by
-addition. For instance $g=2S+d+(\delta-k)$. A comparison is imposed
-only when it holds for every choice of the positive coordinates.
-If two different symbolic indices happen to agree for some parameters,
-keeping two variables for them enlarges the allowable set. Thus an
-empty table after exhaustive propagation and branching excludes the
-whole region. The \gapref{100/inputs/current/band.py}{first check}
-and the \gapref{100/inputs/current/reroute.py}{reordered check}
-use the same index set and visit 1,265 and 1,579 nodes, respectively.
-
-Taking the weaker of the two alternatives, with $c=m$ for $g>2S+d$
-and $c=1$ otherwise, gives
+To see its effect, set $F=J f(L,T,T^*)$. The coefficients of $F$ at
+$i$ are exactly the last eight entries of $x_i$. Put $d=D-\deg G$.
+The sum of their quadratic terms is
 \[
- \delta\ge\max\left\{7,\min\left(g-2S-d+c,
-                   \left\lceil (g+4e+1)/2\right\rceil\right)\right\}.
+ [X^0]\,F(X)^{\top}M'F(X^{-1}).
 \]
-For $g\ge4S+2d-2m$ both entries in the minimum are at least $g/2$.
-This proves the stated consequence of the companion results.
+Since $L^*=L$, the Laurent polynomial inside the coefficient operator
+is $J(X)J(X^{-1})X^{-3d}$ times the left side of \eqref{swap} at
+$(L,T,T^*)$. It vanishes. No assumption about reflection of $B$ or
+$J$ has entered the argument.
 
-\step{Example and limit}
-For $r=2,d=3,g=100$ the alternatives give $\delta\ge80$ and
-$\delta\ge65$, hence $v\ge265$. For $g=40$ with the same $r,d$, they give
-$\delta\ge20$ and $\delta\ge35$. The \gapref{95/proofs/ends.md}{forbidden
-value} $\delta=2S<g$ removes 20, so $v\ge101$.
-Neither the interval argument nor the unique contribution in Lemma~\ref{late-fill} rules out all larger
-values. The existence of a pair in case I remains open.
+\step{The surviving linear part is negative}
+Let $\theta=3m/k$ and define the cubic
+$g_M(t)=\sum_{j=1}^8 M_{0j}f_j(t,3,3)$. Evaluating the eight columns
+at 1 and using $W(1)=V(1)=k$ gives
+\begin{equation}\label{total}
+ \sum_i x_i^{\top}Mx_i=2H(1)(k/3)^3 g_M(\theta).
+\end{equation}
+Here $H(1)>0$ because $C$ is nonzero and binary. The second test
+checks $g_M(\theta)<0$ on the indicated range. For the example
+$m=4,k=3$, the matrix $M=U_4$ gives, by direct substitution,
+\[
+ g_M(4)=-8\,811\,254-808\,530\,282\,(a-2/3)^2<0 .
+\]
+
+\step{Every admissible row has nonnegative score}
+The third test uses the constraints of \sref{empty} to show
+$x_i^{\top}Mx_i\ge0$ for each $i$. This contradicts \eqref{total}.
+For comparison, the impossible vector at the end of \sref{empty}
+would score $-5\,214\,882+4\,522\,342(a+a^2)<0$ under $D_4$.
+Thus the empty-row equations are essential for this certificate.
+
+\step{Why the row indices matter}
+The \proofref{Green28-R101/R101_REPORT.md}{aggregate test} that motivated
+this argument retained 22 moment constraints and unordered matches
+of triples. It admits a positive rational solution with 51 row types
+and 68 matches. Those frequencies can be scaled to positive integers.
+They do not produce a convolution. The pointwise restriction
+\eqref{empty-readings} uses information lost on passing to those totals.
+
+\clearpage
+\subsection{The finite certificate and its coverage}\label{scores}
+The \proofref{lean/Data103.lean}{matrix file} gives each upper triangle
+as 45 triples $(p,q,r)$ for $p+qa+ra^2$. Each row of the file lists
+a diagonal entry followed by the entries to its right.
+The first six matrices suffice. The last three, together with
+$E_2,E_3$, give a second proof when $k=3$.
+
+\begin{center}
+\begin{tabular}{@{}lllcc@{}}
+\toprule
+Matrix & Range tested & Bound on $w$ & $R_{0}$ & $R_{1}$\\
+\midrule
+$E_2$ & $(m,k)=(2,3)$ & $2w\le3b$ & $4,4$ & $5,5$\\
+$E_3$ & $(m,k)=(2,2),(3,3)$ & $2w\le3b$ & $4,4$ & $4,4$\\
+$U_4$ & $4\le\theta\le5$ & no upper bound & $4,5$ & $4,3$\\
+$U_5$ & $5\le\theta\le6$ & no upper bound & $13,14$ & $24,24$\\
+$U_6$ & $6\le\theta\le7$ & no upper bound & $6,7$ & $5,6$\\
+$U_7$ & $7\le\theta$ & no upper bound & $3,2$ & $3,3$\\
+\midrule
+$D_4$ & $k=3,\ m=4,5$ & $2w\le3b$ & $3,3$ & $4,3$\\
+$D_6$ & $k=3,\ m=6,7,8$ & $2w\le3b$ & $3,3$ & $2,2$\\
+$D_9$ & $k=3,\ m\ge9$ & $2w\le3b$ & $2,2$ & $2,2$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent
+All rows require $w\ge0$. The last two columns give the integer
+cutoffs used in \sref{certification} for $c=0,1$. Each pair is in
+the order $h=0,1$. The cutoffs are checked within the proof.
+
+\step{Coverage and signs}
+The $U$ rows cover $\theta\ge4$ without using an upper bound on $w$.
+If $k\le3$ and $\theta<4$, then $m\ge2$ leaves precisely the three
+pairs in the $E$ rows. For a unit interval $[l,l+1]$ write
+$t=\theta-l$. In the basis
+\[
+ (1-t)^3,\quad t(1-t)^2,\quad t^2(1-t),\quad t^3 ,
+\]
+the four coefficients of $g=g_M$ are
+\[
+ g(l),\quad 3g(l)+g'(l),\quad 3g(l+1)-g'(l+1),\quad g(l+1).
+\]
+All four are negative in each of $U_4,U_5,U_6$. For $U_7$ expand
+$g(7+t)$ in powers of $t$. The constant is negative and the remaining
+coefficients are nonpositive. The $D_9$ test works at 9 in the same
+way. All other tests of the linear term are direct substitutions.
+
+\step{Exact arithmetic}
+The checks reduce products by $a^3=1-a$ and verify \eqref{swap}
+coefficient by coefficient. For signs, substitution in the strictly
+increasing cubic gives
+\[
+ n\le 10^{30}a\le n+1,\qquad n=682327803828019327369483739711.
+\]
+Evaluating the linear
+and quadratic terms at the endpoint appropriate to their signs gives
+a rigorous lower bound. Every required comparison succeeds with this
+fixed precision.
+
+\clearpage
+\subsection{Checking all rows without a height bound}\label{certification}
+The final test has infinitely many possible integer and real entries.
+We describe the reduction implemented in the linked proof so that the
+role of the finite tables is explicit.
+
+\step{Elimination and the two tails}
+For a quadratic with positive leading coefficient $d$, use
+\[
+ d(dx^2+2tx+u)=(dx+t)^2+du-t^2.
+\]
+Thus $du-t^2\ge0$ suffices for all real $x$. Eliminating variables
+successively gives lower bounds in the remaining variables, up to
+positive factors. For integer variables, restore them in reverse
+order. At each step, with the later coordinates fixed, check
+$dx^2+2tx+u$ at $x=\pm R$ and check both outward derivatives there
+are nonnegative. Convexity covers both exterior rays. Inside the
+cutoffs, only values whose bound fails to certify nonnegativity need
+further examination. The \proofref{lean/Sweep103.lean}{integer sweep}
+checks these conditions before accepting a cutoff.
+
+\step{Two kinds of rows}
+For $c=0$ substitute \eqref{empty-readings} and apply the sweep to
+the five integers. For $c=1$ first eliminate $\eta,\omega$ over the
+reals. To bound $A,P$, one may add the nonpositive term
+$4ny(y-b)$ and, when $2w\le3b$, also $2nw(2w-3b)$ before eliminating
+the real variables. The latter term also helps on empty rows.
+The nonnegative integer $n$ is specified in the individual tests.
+These smaller forms are used only to obtain bounds. Every remaining
+tuple is checked against the original score or proved inadmissible.
+
+\step{The remaining real variables}
+For fixed $A,P$, express the remaining quadratic in $y/b\in[0,1]$
+in the quadratic Bernstein basis. Its three coefficients are
+quadratics in $w$. For $2w\le3b$, set
+$w=(3b/2)v/(u+v)$ with $u,v\ge0$ and $u+v>0$. Multiply by $4(u+v)^2$.
+For unbounded $w$ use $w=v/u$, $u>0$, $v\ge0$, and multiply by $u^2$.
+For each coefficient $Cu^2+Duv+Ev^2$ it suffices to have $C,E\ge0$
+and either $D\ge0$ or $D^2\le4CE$. Subdivision of the $y$ interval
+is allowed. The \proofref{lean/Cone103.lean}{cone test} proves the
+bound on the full domain.
+
+\step{Verification}
+The \proofref{lean/Closed103.lean}{assembled proof} checks the three
+tests for each range. This proves \thmref{heavy}.
+The Lean statements \proofref{lean/Dice103.lean}{\texttt{integer\_labels}}
+and \proofref{lean/Final103.lean}{\texttt{no\_binary\_product}}
+start at finite convolution and polynomial multiplication respectively.
+All 36 choices of matrix and pair $(c,h)$ are checked in the kernel.
+The \proofref{logs/key-theorems.txt}{type and axiom log} and
+\proofref{verify.py}{two exact arithmetic replays} are available at
+revision \texttt{5b9ff7ea6bbb}. The formal proof does not
+require the replays or the search that produced the matrices.\hfill$\square$
+
+\step{Guide to the formal proof}
+These modules connect the convolution to the score tests. The last
+two columns of the certificate table can be read directly from
+\proofref{lean/EdgeU5H1.lean}{an empty-row test} and
+\proofref{lean/FaceU5H1.lean}{an occupied-row test}, here for $U_5$
+with $h=1$.
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Step & Selected modules in revision \texttt{5b9ff7ea6bbb}\\
+\midrule
+Integral columns & \proofref{lean/Mirror103.lean}{Mirror103},
+\proofref{lean/Divide103.lean}{Divide103}, \proofref{lean/Split103.lean}{Split103}\\
+Two readings & \proofref{lean/Read103.lean}{Read103},
+\proofref{lean/Cap103.lean}{Cap103}, \proofref{lean/Gap103.lean}{Gap103}\\
+Cancellation and signs & \proofref{lean/Columns103.lean}{Columns103},
+\proofref{lean/Balance103.lean}{Balance103}, \proofref{lean/Mix103.lean}{Mix103}\\
+Assembly and audit & \proofref{lean/Assembly103.lean}{Assembly103},
+\proofref{lean/TypeI103.lean}{TypeI103}, \proofref{lean/Audit103.lean}{Audit103}\\
+\bottomrule
+\end{tabular}
+\end{center}

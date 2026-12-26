@@ -8,24 +8,24 @@
 Uniform sums of independent dice\par}
 \vspace{6pt}
 {\noindent\fontsize{12.3}{15}\selectfont\color{ink}%
-At most two distinct probabilities on one die and at most four on the other\par}
+Two probability bounds and a reflection theorem\par}
 \vspace{11pt}
-\noindent\rootrepo{\textbf{Green28 Research}}\hfill
-{\small\sffamily\color{slate}20 December 2026}\par
+\noindent\href{https://github.com/mh436/Green28-Research}{\textbf{Green28 Research}}\hfill
+{\small\sffamily\color{slate}26 December 2026}\par
 \vspace{15pt}
 \begingroup\small\noindent
 \textbf{Abstract.}
-Let $S$ and $T$ be independent random variables with finite integer supports.
-Suppose the positive atom probabilities of $S$ take at most two distinct
-values and those of $T$ at most four. If $S+T$ is uniform on its support,
-then each variable is uniform on its own support. Every attainable sum
-has a unique representation, with no restriction on the number of
-representations imposed in advance. We reduce a hypothetical counterexample
-to a cubic number field and locate the first failure of a shift relation
-between coefficient sequences. Three convolution identities then yield
-a binary polynomial ruled out by a positive definite integral quadratic
-form. The equivalent polynomial theorem has been verified in Lean~4.
-We also prove a variant for subset sums of three prescribed weights.\par
+If two independent integer-valued dice of finite support have a uniform
+sum, must both be fair? We prove this when one die uses at most two
+positive probability values and the other at most four. Each sum then
+has a unique representation. A second result leaves the partner
+unrestricted. Suppose the first die has two weights in ratio $a$,
+where $a^3+a=1$, and the $m$ heavier labels include both endpoints and
+are symmetric about their midpoint. With $k$ lighter labels, a uniform
+sum is impossible if $k\le3$ or $3m\ge4k$. Reflection gives ten integer
+coefficient sequences. A quadratic form has nonnegative score at each
+label but strictly negative total. The first polynomial theorem and
+the second finite convolution theorem have Lean~4 proofs.\par
 \endgroup
 \vspace{5pt}
 
@@ -90,7 +90,7 @@ For each integer $n$, let $r(n)$ count the pairs $(s,t)$ of supported
 labels with $s+t=n$. Even for two fair dice, $r(n)$ can be large before
 we impose uniformity on the sum. Two fair dice on $\{0,\ldots,m-1\}$
 have $r(m-1)=m$. The table separates the assumptions on probabilities
-from those on representations. All four results assume a uniform sum.
+from those on representations. The listed results assume a uniform sum.
 
 \begin{center}\small
 \begin{tabular}{@{}lccc@{}}
@@ -101,16 +101,17 @@ Long~\cite{long}, App.~A & $\le 2$ & $\le 3$ & Unrestricted\\
 twinheterodox~\cite{four}, Thm.~1 & $\le 2$ & $\le 4$ & $\le 3$\\
 Solved Conjectures~\cite{two} & Unrestricted & Unrestricted & $\le 2$\\
 \textbf{Theorem~\ref{dice}} & $\le 2$ & $\le 4$ & Unrestricted\\
+Singh~\cite{singh}, proposed & $\le 2$ & $\le 5$ & Unrestricted\\
 \bottomrule
 \end{tabular}
 \end{center}
 
-Long~\cite{long} also excludes the degree-four case for two and four
-levels. Here a single argument rules out that degree and leads to a cubic
-field. We resolve the cubic case without a bound on $r(n)$. This removes
-the additional hypothesis of \cite[Theorem~1]{four}. For results with a
-specified polynomial factor, see Ghidelli~\cite{ghidelli}. The general
-conjecture remains outside the scope of this theorem.
+Long~\cite{long} excludes degree four for two and four levels.
+Our proof reduces to a cubic field and removes the representation
+bound of~\cite{four}. Singh's proposed two-by-five result~\cite{singh}
+would include \thmref{dice}. We do not rely on that argument.
+For specified factors see Ghidelli~\cite{ghidelli}. Theorem~\ref{heavy}
+uses a different hypothesis on the first die and no bound on $\ell(T)$.
 
 \subsection{How to read the proof}
 The proof of the main theorem occupies Sections~\ref{setting}--\ref{finish},
@@ -119,4 +120,4 @@ degree three (\sref{degree}). The second locates a forced discrepancy
 between two shifted coefficient sequences (Sections~\ref{prefix}
 and~\ref{deviation}). Section~\ref{extensions} gives further consequences.
 Section~\ref{verification} links to the formal statements.
-Appendices~\ref{beyond} and~\ref{spacing} treat cubic ratios and three lighter labels with no bound on $\ell(T)$.
+For an unrestricted partner, see Appendices~\ref{beyond} and~\ref{spacing}.

@@ -67,4 +67,4 @@ Write $r:d=R:n$ in lowest terms and $m=R-n$. The earlier restriction is $m\ge3$.
 
 **Limits at R47.** Compatible finite prefixes can be realized at the two ends of a single integer polynomial while producing invalid coefficients in the middle. The [negative controls and open step](limits.md) explain why the length bound alone does not close either case.
 
-**后续进展 · Subsequent work.** [三点排列与反射表](../../three-labels/)利用同一枚骰子上不同位置的约束，排除了 II 型。The [later argument](../../three-labels/proofs/README.md) uses reflected tables to exclude II. Case I remains open.
+**后续进展 · Subsequent work.** [三点排列与反射表](../../three-labels/)排除了 II 型。[R103](../../reflection/)从两型共有的重标签对称性统一排除它们。这里的分类仍为书面推导。The [spacing argument](../../three-labels/proofs/README.md) excludes II. The [new theorem](../../reflection/lean/Dice103.lean) excludes both using symmetry of the heavy labels. The reduction in this guide remains a written argument.

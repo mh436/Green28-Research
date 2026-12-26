@@ -2,6 +2,8 @@
 
 [最终结论 · Results](README.md) · [基本记号 · Setup](Green28-R59/BASELINE.md) · [复算 · Checks](REPRODUCE.md)
 
+> [R101–R103](../reflection/) 已统一排除 I 型。以下索引保留这条较早的研究路线。The reflection theorem has superseded the spacing bounds indexed below.
+
 按主题阅读左栏，按轮次核查右栏。每批最后一篇是该批的合并报告。表内保留当时适用的记号。早期的 u 和后来的 g 要按各篇定义解读。
 
 The last report in each row combines the batch. Earlier notation is local to each report. For the final bounds start with [R86](Green28-R86/R86_REPORT.md), [R89](Green28-R89/R89_REPORT.md), [R100](Green28-R100/R100_REPORT.md) and the [interval supplement](Green28-R100/inputs/current/band.md).

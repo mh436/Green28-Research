@@ -1,4 +1,4 @@
-# 三个小概率点数，只剩一种排列 · Three lighter labels, one arrangement left
+# 三个轻标签的两种排列 · The two arrangements of three light labels
 
 [项目首页 · Project](../../README.md) · [前置归约 · Cubic ratios](../cubic-ratio/) · [证明地图 · Proof map](proofs/README.md) · [复算 · Checks](#checks)
 
@@ -6,13 +6,11 @@
 
 **Question.** Suppose two independent dice with finite integer supports have a uniform sum on its support. The first has two distinct positive probabilities. Exactly three labels carry the smaller one, and the ratio $a$ of the smaller to the larger has degree three over the rationals. The partner is unrestricted. Can such a pair exist?
 
-**结论。** [先前的归约](../cubic-ratio/proofs/guide.md)给出 $a^3+a=1$ 和两种排列。下文的书面证明排除了所有间距的 II 型。I 型仍未解决。<br>
-**Result.** The earlier reduction forces $a^3+a=1$ and two possible arrangements. The written argument below excludes case II for arbitrary integer spacings. Case I remains open.
+**结论。两种排列都不可能。** [先前的归约](../cubic-ratio/proofs/guide.md)给出 $a^3+a=1$ 和两种排列，最大概率的位置在两种排列中都对称。下文保留了 R48–R54 对 II 型的独立反证。[R103 的反射定理](../reflection/)直接排除了两种排列。由三次比值走到对称性仍需用前作纸证。
 
-**后续结论 · Later work**　[I 型间距界与算例 · Case I spacing](../type-i/) · [R55–R100 证明索引 · Proof index](../type-i/INDEX.md) · [论文附录 B · Appendix B](../../papers/two-four/)
+**Neither arrangement can occur.** The earlier written classification gives $a^3+a=1$ and symmetric heavy labels in both cases. These notes preserve the R48–R54 proof for II. The [reflection theorem](../reflection/lean/Dice103.lean) excludes both arrangements once the root and symmetry are given.
 
-以下保留 R48–R54 的证明及当时的限制。后续工作排除了部分早期候选。
-These notes preserve the earlier argument. The linked continuation excludes some of the local candidates below.
+[反射定理与证明 · Reflection](../reflection/) · [I 型间距史料 · Earlier bounds](../type-i/) · [论文附录 B · Appendix B](../../papers/two-four/paper.pdf#page=19)
 
 ## 两种排列差在哪里 · Reading the three labels
 
@@ -21,7 +19,7 @@ Read the first die from both ends. Let $p<q$ be the distances to the nearest lig
 
 | 排列 · Case | 三个位置 · Three offsets | 结论 · Status |
 |---|---|---|
-| I | $q,\ q+d,\ q+b+2d$ | [还有必要条件 · Restricted, open](proofs/switch.md) |
+| I | $q,\ q+d,\ q+b+2d$ | [全部排除 · Excluded](../reflection/lean/TypeI103.lean) |
 | II | $q,\ q+d,\ q+b+d$ | [全部排除 · Excluded](proofs/r52/close.md) |
 
 例如 $r=7,d=4$ 时，把首个小概率位置当成起点，两排分别为 $0,4,22$ 和 $0,4,18$。只凭两种排列的分类，不能推断第一排一定可行。<br>
@@ -69,8 +67,8 @@ From this directory, use Python 3.10 or later with the standard library.
 python -I -B -S checks/replay.py
 ```
 
-[复算程序](checks/replay.py)先校验[文件摘要](SHA256SUMS)，再依次复算整数恒等式、有限关系和边界对照。参数无上限的结论依赖书面证明。R42 的 [Lean 主定理](../../R42/lean/Uniform42.lean#L70)继续保留两种对四种的假设。
+[复算程序](checks/replay.py)校验[文件摘要](SHA256SUMS)、整数恒等式、有限关系和边界对照。本目录记录的 R48–R54 间距证明属于书面推导。[论文第 5 稿](../../papers/two-four/)的附录 B 给出新的统一证明。
 
-The replay checks file digests, exact identities, finite relations and boundary examples. The unbounded statements rely on the written arguments. They have not been certified in Lean. The [paper](../../papers/two-four/) records the earlier stage through R47. Its main theorem is unchanged.
+The replay checks the file digests, exact identities, finite relations and boundary examples. The R48–R54 spacing arguments are written proofs. [Appendix B of draft 5](../../papers/two-four/) gives a separate proof with a formal convolution theorem.
 
 Green28 Research · R48–R54 and joint analysis · AI 辅助研究，未经独立同行评议，不主张原创优先权。AI-assisted research, without independent peer review or a priority claim. [许可与署名 · Licenses and attribution](../../LICENSE.md)

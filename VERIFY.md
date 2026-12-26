@@ -2,7 +2,19 @@
 
 Run the commands from a clone of this public repository. Use Python 3.12 for the recorded run and Lean 4.12.0 for the pinned Lean project. New outputs can be written in a separate scratch directory.
 
-## Research notes through R100
+## R101–R103 reflection theorem
+
+Run this lightweight check at the repository root with Python 3.10+ and assertions enabled.
+
+```sh
+python -I -S -B notes/reflection/verify.py
+```
+
+This checks the [manifest](notes/reflection/SHA256SUMS) and the recorded inputs, imports, types and axiom output for 69 Lean modules. It matches all 405 coefficient triples, then executes both exact arithmetic replays. It needs no packages or network and does not rebuild Lean. See the [independent build instructions](notes/reflection/README.md#verification) for the pinned compiler, dependencies and order.
+
+The [formal theorem](notes/reflection/lean/Dice103.lean) assumes the specified cubic root and reflection symmetry of the heavy labels. The [earlier classification](notes/cubic-ratio/proofs/guide.md) used to deduce the three-light-label corollary is a written argument. The [paper](papers/two-four/) includes both the proof and a guide in Chinese.
+
+## Historical spacing notes through R100
 
 [Replay the R55–R100 integer checks](notes/type-i/REPRODUCE.md) and read the [proof index](notes/type-i/INDEX.md). These arguments include written reductions. The [paper source](papers/two-four/src/README.md) describes separate algebra and example checks.
 

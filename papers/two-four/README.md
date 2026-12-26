@@ -1,16 +1,23 @@
 # Uniform sums of independent dice
 
-**[论文全文 · Read the paper](paper.pdf)** · [LaTeX 源码 · Source](src/) · [Lean 定理 · Theorem](../../R42/lean/Uniform42.lean#L70) · [项目首页 · Project](../../README.md)
+**[论文全文 · Read the paper](paper.pdf)** · [中文导读 · Chinese guide, p. 25](paper.pdf#page=25) · [LaTeX 源码 · Source](src/) · [项目首页 · Project](../../README.md)
 
-Green28 Research · 20 December 2026 · Research draft 4
+Green28 Research · 26 December 2026 · Research draft 5
 
-If two independent dice with finite integer supports have a uniform sum, must both dice be fair? This paper proves the implication when one die has at most two distinct positive probabilities and the other at most four. Every attainable sum then has a unique representation. The proof places no prior bound on the number of representations.
+## 两个可以分开读的定理 · Two independent results
 
-**第四稿新增附录 B。** 附录 A 给出三次比值的必要条件 $a^3+a=1$。若恰有三个点数取小概率，附录 B 从[两种排列的归约](../../notes/cubic-ratio/)和[II 型的排除](../../notes/three-labels/)出发，解释同一枚骰子的两端如何限制另一个位置的概率，并给出 [I 型的间距界](../../notes/type-i/)。第二枚骰子的概率种数在这两篇附录里不受限。I 型的存在性与一般猜想仍开放。主定理 1.1 保持原有假设。
+| 从这里读 · Start here | 结论 · Result | 证明入口 · Formal proof |
+| --- | --- | --- |
+| [第 1 页 · Theorem 1.1](paper.pdf#page=1) | 两枚独立的有限整数骰子至多用两种和四种正概率。若和均匀，则各自公平，每个和只有一种表示。<br>With at most two probability levels on one die and four on the other, a uniform sum forces fairness and unique representations. | [Polynomial theorem, R42](../../R42/lean/Uniform42.lean#L70) |
+| [第 19 页 · Theorem B.1](paper.pdf#page=19) | 第一枚有指定的三次比值和对称的重标签，且满足下述计数条件。任何第二枚独立骰子都不能使和均匀。<br>A cubic ratio, symmetry and a count condition on the first die rule out **every** independent partner. | [Integer convolution, R103](../../notes/reflection/lean/Dice103.lean) |
 
-**New in draft 4.** Appendix B follows the cubic-ratio test of Appendix A. For exactly three lighter labels it gives the surviving arrangement, proves a lemma on a unique later contribution and derives the spacing bound using the linked written arguments and finite checks. Theorem 1.1 and its Lean scope are unchanged. [Proof index](../../notes/type-i/INDEX.md) · [Check the tables](../../notes/type-i/REPRODUCE.md)
+**第五稿新增。** 第一枚有两种正概率，小与大之比 $a$ 是 $a^3+a=1$ 的正根。大概率出现于 $m$ 个点数，包括两端，关于两端中点对称。小概率出现于 $k$ 个点数。只要 $k\le3$ 或 $3m\ge4k$，和就不可能在其支撑上均匀。轻标签不需要对称。第二枚的概率种数、点数间距都不限。
 
-[第三稿 · Draft 3 (PDF)](https://github.com/mh436/Green28-Research/blob/65d4f6dee6747b95d806e4ea1cf5d0422d2e1f1f/papers/two-four/paper.pdf) · [第二稿 · Draft 2 (PDF)](https://github.com/mh436/Green28-Research/blob/263569c024f71568ddacd480aabfa6864c5a6495/papers/two-four/paper.pdf)
+**New in draft 5.** Let the smaller-to-larger probability ratio on the first die be the positive root of $a^3+a=1$. Its $m$ heavier labels include both endpoints and are symmetric about their midpoint. Let $k$ count the lighter labels. If $k\le3$ or $3m\ge4k$, the sum cannot be uniform on its support. The second die has no bound on its probability levels or spacing.
+
+**推论 B.2 · Corollary B.2.** 把 [R43–R46 的纸面分类](../../notes/cubic-ratio/proofs/guide.md)与[新定理](../../notes/reflection/)合用，三次比值下小概率恰出现三次的两种排列均被排除。With the earlier written classification, this excludes both arrangements of three lighter labels when the ratio has degree three. The new proof needs no spacing bounds from the earlier appendix.
+
+[第四稿 · Draft 4, spacing proof](https://github.com/mh436/Green28-Research/blob/128ab73d781c569d868cc95de81dabe83ef5a672/papers/two-four/paper.pdf#page=19) · [第三稿 · Draft 3](https://github.com/mh436/Green28-Research/blob/65d4f6dee6747b95d806e4ea1cf5d0422d2e1f1f/papers/two-four/paper.pdf) · [第二稿 · Draft 2](https://github.com/mh436/Green28-Research/blob/263569c024f71568ddacd480aabfa6864c5a6495/papers/two-four/paper.pdf)
 
 ## 中文导读
 
@@ -48,6 +55,10 @@ If two independent dice with finite integer supports have a uniform sum, must bo
 
 三行合在一起，迫使一个辅助多项式的系数全为 $0$ 或 $1$。引理 3.2 用二次型证明，在这些参数下这样的多项式不可能存在。至此排除反例。一般猜想仍未解决。
 
+### 第二枚骰子完全不设限时，怎么证明？
+
+以点数 $0,3,9,12$ 的权重为 1、$1,5,8$ 的权重为 $a$ 为例。反射之后，四个重标签保持原位，轻标签变成 $4,7,11$。两种读法中，第二枚骰子的每个点数始终使用同一个权重。这个约束连不能掷出的和也能利用，详见[第 21 页的空行算例](paper.pdf#page=21)。最终每行的二次式都非负，合计却严格为负。
+
 ## 阅读与复核 · Reading and verification
 
 | 页码 · Pages | 内容 · Contents |
@@ -57,11 +68,13 @@ If two independent dice with finite integer supports have a uniform sum, must bo
 | 7–14 | 为什么只剩三次域，为什么一定出现位置 $j$ · Proofs of the two reductions |
 | 14–16 | 推论、适用范围、Lean 声明与文献 · Extensions, scope, formal statements and references |
 | 17–18 | 附录 A，三次比值的必要条件 · Appendix A, a necessary condition on cubic ratios |
-| 19–21 | 附录 B，三点排列、唯一补量和间距界 · Appendix B, three lighter labels and the gap bound |
-| 22–24 | 中文摘要与导读 · Chinese abstract and guide |
+| 19–21 | 附录 B 的新定理、两种读法与空行约束 · Reflection theorem and the empty-row identity |
+| 22–24 | 总分矛盾、证书范围、如何核验无界变量 · Cancellation, certificate ranges and unbounded variables |
+| 25–28 | 中文摘要与导读 · Chinese abstract and guide |
 
-Lean 4.12.0 已验证[多项式主定理](../../R42/lean/Uniform42.lean#L70)。概率解释、一般投影引理、第 8 节的推广和附录 A 采用书面证明。附录 B 还使用了外部整数检查。本文由 AI 辅助完成，尚未经过独立同行评审，不主张原创优先权。
+Lean 4.12.0 已分别验证 [R42 的多项式形式](../../R42/logs/audit.txt)与 [R103 的有限整数卷积形式](../../notes/reflection/logs/key-theorems.txt)。附录 B 的九份矩阵均由 Lean 核验。将概率翻译为卷积、一般投影引理、第 8 节的推广、附录 A 和推论 B.2 所引用的早期分类保留为书面论证。[复算方法](../../notes/reflection/README.md#verification) · [文献与假设比较](../../README.md#weights)
 
-Lean 4.12.0 checks the polynomial theorem. The probability translation, the projection lemma for general parameters, the extensions in Section 8 and Appendix A are written arguments. Appendix B draws on written proofs and finite checks at [the pinned notes revision](https://github.com/mh436/Green28-Research/tree/5ec3f7e5fa25c7fb6926a49cacb514ed91117359/notes/type-i). This AI-assisted draft has not undergone independent peer review and makes no priority claim.
+Lean checks the two-by-four polynomial theorem and the reflection theorem on finite convolution, including all nine matrices. The translation from independence, general projection lemma, extensions in Section 8, Appendix A and the classification used by Corollary B.2 are written mathematics.
 
-[证明基线 · r42](https://github.com/mh436/Green28-Research/tree/4ace019b75ff6ce06cdffac30e1b3c347ebf8947) · [公理审计 · Axiom log](../../R42/logs/audit.txt) · [复现 · Reproduction](../../R42/REPRODUCE.md) · [许可与署名 · Attribution](../../LICENSE.md)
+AI 辅助研究稿，尚未经过独立同行评审，不主张原创优先权。一般猜想仍开放。<br>
+This AI-assisted draft has not undergone independent peer review and makes no priority claim. The general conjecture remains open.

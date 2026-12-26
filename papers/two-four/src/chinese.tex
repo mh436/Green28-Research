@@ -11,7 +11,7 @@
 \newcommand{\zhhead}[1]{\par\medskip{\color{ink}\bfseries\large #1}\par\nobreak}
 \newcommand{\zhline}[1]{{\color{sea}\bfseries #1}\par\nobreak}
 \zhfont\fontsize{11.3}{18.3}\selectfont
-\zhline{中文摘要与导读\qquad 1 / 3}
+\zhline{中文摘要与导读\qquad 1 / 4}
 {\fontsize{19}{25}\selectfont\bfseries\color{ink}两枚骰子的点数和均匀，每枚骰子也公平吗？\par}
 {\color{slate}一枚骰子各点数的概率至多有两种，另一枚至多有四种。此时答案是肯定的。}\par
 {\color{mist}\rule{\linewidth}{.7pt}}\par
@@ -35,10 +35,10 @@
 如果两枚骰子都公平，每一对点数出现的概率就相同。最小的和只能由两边最小的点数相加得到。因此，只要另一个和有两种拼法，它的概率就至少是最小和的两倍。难点在于倒过来的推理。尚未证明两枚骰子公平时，不同配对的概率可以不同，几项小概率相加，表面上完全可能抵得上一项大概率。
 
 \zhhead{这次向前走了多远}
-在相同的概率种数限制下，文献 \cite{four} 的定理还要求每个和最多有三种表示。本文去掉了这条限制。因此，如果一般猜想的某个反例中有一枚骰子只用了两种正概率，另一枚就至少要用五种。各项假设见\hyperref[compare]{第 \ref*{compare} 节对照表}。
+文献 \cite{four} 还要求每个和最多有三种表示。本文去掉了这条限制。Singh 在文献 \cite{singh} 中提出了“两种对五种”的进一步证明。本文未采用该推导。\hyperref[compare]{第 \ref*{compare} 节} 列出了各项假设。附录 B 改从第一枚骰子的点数分布入手，对第二枚的概率种数没有要求。
 
 \clearpage
-\zhline{中文摘要与导读\qquad 2 / 3}
+\zhline{中文摘要与导读\qquad 2 / 4}
 {\fontsize{19}{25}\selectfont\bfseries\color{ink}证明里最关键的三行\par}
 {\color{slate}读懂配对怎样移动，就能看懂最后的矛盾从哪里来。}\par
 {\color{mist}\rule{\linewidth}{.7pt}}\par
@@ -55,34 +55,61 @@
 为什么会矛盾？在\hyperref[norm]{引理 \ref*{norm}} 中，把一个辅助因子反读并取复共轭，所得乘积的每个非零系数都对应一个长度至少为一的向量。若刚构造的多项式是二值的，这些向量的长度之和就等于它们相加后的长度，而且每个向量长度都为一。它们只能完全相同，因子首尾位置的约束却排除了这种可能。
 
 \zhhead{如何核查}
-想先看核心证明，可从\hyperref[finish]{第 \ref*{finish} 节} 读起。想核查 $j$ 为什么一定出现，见\hyperref[prefix]{第 \ref*{prefix} 节} 和\hyperref[deviation]{第 \ref*{deviation} 节}。Lean 已验证\hyperref[poly]{定理 \ref*{poly}} 的多项式形式。\hyperref[verification]{第 \ref*{verification} 节} 列出源码和审计记录。概率解释、推广与附录均为书面证明。
+核心证明从\hyperref[finish]{第 \ref*{finish} 节} 读起。位置 $j$ 的存在性见\hyperref[prefix]{第 \ref*{prefix} 节} 和\hyperref[deviation]{第 \ref*{deviation} 节}。Lean 已验证\hyperref[poly]{定理 \ref*{poly}} 的多项式形式。\hyperref[verification]{第 \ref*{verification} 节} 列出源码和审计记录。附录 B 另有从整数卷积出发的 Lean 证明。
 
 \zhhead{去掉第二枚骰子的限制会怎样？}
-\hyperref[beyond]{附录 \ref*{beyond}} 证明，若第一枚恰有两种正概率，较小者与较大者的比值 $a$ 是三次代数数，那么和均匀必使 $a^3+a=1$。这个必要条件允许第二枚骰子有任意多种概率。该比值能否真正出现，仍未解决。
+\hyperref[beyond]{附录 \ref*{beyond}} 证明，若第一枚恰有两种正概率，较小者与较大者的比值 $a$ 是三次代数数，那么和均匀必使 $a^3+a=1$。下页给出进一步的排除条件。
 \clearpage
-\zhline{中文摘要与导读\qquad 3 / 3}
-\zhhead{第二枚骰子不设限，第一枚恰有三个小概率点数}
+\zhline{中文摘要与导读\qquad 3 / 4}
+{\fontsize{19}{25}\selectfont\bfseries\color{ink}第二枚骰子可以有任意多种概率\par}
+{\color{slate}这次要看第一枚骰子的大概率点数排在什么位置。}\par
+{\color{mist}\rule{\linewidth}{.7pt}}\par
 
-\hyperref[spacing]{附录 B} 研究一个更窄的问题。设第一枚骰子只有两种正概率，小与大之比 $a$ 是三次代数数，恰好三个点数具有较小概率。第二枚可以有任意多种概率。如果所有可能的和等概率，附录 A 已经给出 $a^3+a=1$。接下来要看这些点数排在什么地方。
+\hyperref[heavy]{定理 \ref*{heavy}} 仍然讨论两枚相互独立、只有有限个整数点数的骰子。第一枚恰有两种正概率，小与大之比 $a$ 满足 $a^3+a=1$，即 $a\approx0.682328$。把大概率对应的点数叫作重标签，其余点数叫作轻标签。第一枚的两个端点都是重标签，所有重标签关于首尾的中点对称。轻标签无需对称。
 
-\zhhead{先确定朝向，再量间距}
-平移后，第一枚最小点数为 0，最大点数为 $D$。从两端到最近的小概率点数的距离分别为 $p$ 和 $p+r$，其中 $r>0$。以较近的一端为起点。前作已排除两种排列中的 II 型，余下的 I 型必须满足
+\zhhead{先看一枚具体的骰子}
+将第一枚骰子的概率除以最大值，得到下面的权重。实际概率等于表内权重除以 $4+3a$。
+\begin{center}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+点数 & $0$ & $1$ & $3$ & $5$ & $8$ & $9$ & $12$\\
+\midrule
+权重 & $1$ & $a$ & $1$ & $a$ & $a$ & $1$ & $1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+把每个点数 $x$ 换成 $12-x$，四个重标签两两互换。三个轻标签从 $1,5,8$ 变为 $11,7,4$。定理告诉我们，任意选择第二枚独立骰子，点数和都不可能均匀。即使把三个轻标签换到两端之间任意三个空位，结论仍然成立。
+
+\zhhead{三个轻标签只是其中一种情况}
+用 $m$ 表示大概率出现的次数，用 $k$ 表示小概率出现的次数。只要满足下面两条中的任意一条，就能排除均匀和。
 \[
-p,\quad p+e,\quad p+S,\qquad e=2r+d,\quad S=e+d.
+               \boxed{\ k\le3\quad\text{或}\quad 3m\ge4k\ }
 \]
-这里列出的三个数是小概率点数，$S$ 是它们的首尾跨度。第一枚的前三个大概率点数记作 $0,g,v$，两段间距就是 $g$ 和 $v-g$。\hyperref[spacing-result]{命题 \ref*{spacing-result}} 给出
+例子中 $m=4,k=3$，恰好有 $3m=4k$。又如 $m=6,k=4$ 时，第一条已经不适用，第二条仍然成立。这里的 $m,k$ 都在数第一枚骰子的点数。
+
+\zhhead{为什么这就排除了 I 型？}
+此前的\noteref{cubic-ratio/proofs/guide.md}{书面分类}表明，若比值的代数次数为三，小概率恰好出现三次，那么均匀和只留下 I、II 两种候选排列。两种排列中，大概率点数都是对称的。现在可以同时排除两种排列，不必继续区分它们的间距。这个合并推论的前半段仍引用纸面证明。
+
+\clearpage
+\zhline{中文摘要与导读\qquad 4 / 4}
+{\fontsize{19}{25}\selectfont\bfseries\color{ink}同一枚骰子，为什么要读两次？\par}
+{\color{slate}每一行都能单独凑出的数字，放在一起可能互相冲突。}\par
+{\color{mist}\rule{\linewidth}{.7pt}}\par
+
+\zhhead{只统计每种配对出现多少次，信息会丢失}
+把所有可能的和列成一张表。一行对应一个和，列出两枚骰子能拼成它的所有点数对。如果把行号抹去，只留下各种读数的出现次数和无序配对，便能找到一张满足 22 条总量等式的表。它有 51 种行和 68 种配对，频数清除分母后都是正整数。可是把标签贴回去时，同一个点数可能被要求同时有两种概率。这张\proofref{Green28-R101/R101_REPORT.md}{频数表}只通过了放宽后的检查。
+
+\zhhead{同一个点数只能有一个概率}
+把第二枚缩放后的权重记为 $B_j$。仍用上页的例子，在和为 $i$ 的那一行，第一枚的三个轻标签读到第二枚的
 \[
-g\ge4S+2d-2\min(2r,d)\quad\Longrightarrow\quad
-                    v-g\ge \lceil 3g/2\rceil .
+                 B_{i-1},\quad B_{i-5},\quad B_{i-8}.
 \]
-因此当 $d\le2r$ 时，只要第一段达到 $4S$，第二段就至少是第一段的 1.5 倍。
+把第一枚的轻标签反射后，在同一行读到 $B_{i-11},B_{i-7},B_{i-4}$。例如前两项会同时出现在原来和为 $i-6$ 的那一行，因为 $5+(i-11)=1+(i-7)=i-6$。第二枚从头到尾都没有换。用这个关系，可以证明反读的三项之和至多为 $3/(2a)$。
 
-\zhhead{为什么同一枚骰子的两端都能提供信息}
-每枚的概率除以它的最大值，每个可达的和都必须恰好凑成 1。在\hyperref[late]{引理 \ref*{late-fill}} 的条件下，连续读出 $1-a,a,1-a$。第一枚的大概率位置关于中点对称，反向读两次，$a$ 和 $1-a$ 恰好占满了两行。这使另一枚在两个指定位置的系数必须为零。回到原方向，下一行已有 $a$，剩下的 $1-a$ 只能由一个更晚的大概率位置补足。整个过程没有要求第二枚也对称。
+\zhhead{一行不漏地加起来}
+没有任何配对的行也有用。\hyperref[empty]{第 \ref*{empty} 节}把每行记成十个整数。原来那一行一旦是空的，就有四个整数必须同时为零。用这些限制构造一个二次式，给每一行打分。所有可能的行都只能得到非负分。可是把全表加起来，二次项恰好全部相消，剩下的总分严格小于零。两件事不能同时发生。
 
-\zhhead{一个代入与还没解决的问题}
-取 $r=2,d=3,g=100$。两个方向分别要求 $v\ge280$ 和 $v\ge265$。只能确定其中一个方向成立，故取较小值 265。没有构造出达到该界的骰子。能否排除整个 I 型仍是开放问题。
-
-附录 B 合并了配套研究笔记中的书面证明和有限整数核查，链接固定在 \noteref{type-i/README.md}{本次研究归档}。主定理的 Lean 验证范围保持不变。
+\zhhead{哪些已经核验，哪些仍需研究}
+\proofref{lean/Dice103.lean}{整数标签定理}和\proofref{lean/Final103.lean}{多项式定理}均已在 Lean 中验证。九份矩阵及其适用范围也包括在证明内。从任意三次比值推出两种排列的旧分类仍为纸证。更高代数次数、任意不对称的大概率位置，以及 $k\ge4$ 且 $3m<4k$ 的整个范围，仍未由这里的定理解决。一般猜想依然开放。
 
 \endgroup
