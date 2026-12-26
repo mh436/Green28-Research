@@ -1,0 +1,916 @@
+G103.integer_labels {a : ℝ} (ha : 0 < a) (cubic : a ^ 3 + a = 1) (H L : Finset ℤ) (l r : ℤ) (hl : l ∈ H) (hr : r ∈ H)
+  (hH : ∀ x ∈ H, l ≤ x ∧ x ≤ r) (sym : ∀ x ∈ H, l + r - x ∈ H) (hL : ∀ x ∈ L, l < x ∧ x < r) (hasL : L.Nonempty)
+  (bound : L.card ≤ 3 ∨ 4 * L.card ≤ 3 * H.card) (p : ℤ → ℝ) (nonneg : ∀ (x : ℤ), 0 ≤ p x) (positive : ∃ x, 0 < p x)
+  (finite : ∃ b e, ∀ (x : ℤ), p x ≠ 0 → b ≤ x ∧ x ≤ e) {z : ℝ} (hz : 0 < z) :
+  ¬∃ c, 0 < c ∧ ∀ (n : ℤ), G103.sumWeight H L z a p n = 0 ∨ G103.sumWeight H L z a p n = c
+'G103.integer_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.type_I {a : ℝ} (ha : 0 < a) (cubic : a ^ 3 + a = 1) (U : Polynomial ℤ) (hu : G103.Poly.Bits U) (u0 : U.coeff 0 = 1)
+  (pal : Polynomial.reflect U.natDegree U = U) (p e S : ℕ) (he : 0 < e) (hes : e < S) (hd : p + S < U.natDegree)
+  (B : Polynomial ℝ) (nb : B ≠ 0) (bb : ∀ (i : ℕ), 0 ≤ B.coeff i) :
+  ¬G103.Poly.Binary
+      ((G103.Poly.liftR U + Polynomial.C a * Polynomial.X ^ p * (1 + Polynomial.X ^ e + Polynomial.X ^ S)) * B)
+'G103.type_I' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.no_binary_product {a : ℝ} (ha : 0 < a) (cubic : a ^ 3 + a = 1) (U V : Polynomial ℤ) (hu : G103.Poly.Bits U)
+  (hv : G103.Poly.Bits V) (u0 : U.coeff 0 = 1) (pal : Polynomial.reflect U.natDegree U = U)
+  (dv : V.natDegree < U.natDegree) (nv : V ≠ 0) (bound : V.support.card ≤ 3 ∨ 4 * V.support.card ≤ 3 * U.support.card)
+  (B : Polynomial ℝ) (nb : B ≠ 0) (bb : ∀ (i : ℕ), 0 ≤ B.coeff i) :
+  ¬G103.Poly.Binary ((G103.Poly.liftR U + Polynomial.C a * G103.Poly.liftR V) * B)
+'G103.no_binary_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.three_light {a : ℝ} (ha : 0 < a) (cubic : a ^ 3 + a = 1) (U V : Polynomial ℤ) (hu : G103.Poly.Bits U)
+  (hv : G103.Poly.Bits V) (u0 : U.coeff 0 = 1) (pal : Polynomial.reflect U.natDegree U = U)
+  (dv : V.natDegree < U.natDegree) (three : V.support.card = 3) (B : Polynomial ℝ) (nb : B ≠ 0)
+  (bb : ∀ (i : ℕ), 0 ≤ B.coeff i) : ¬G103.Poly.Binary ((G103.Poly.liftR U + Polynomial.C a * G103.Poly.liftR V) * B)
+'G103.three_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.ruled_out.{u_1} {a : ℝ} {ι : Type u_1} {m k : ℕ} (ha : G103.Root a) (u : G103.Algebra.ArrayProof a m k ι)
+  (hm : 2 ≤ m) (hk : 0 < k) (bound : k ≤ 3 ∨ 4 * k ≤ 3 * m) : False
+'G103.Algebra.ruled_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.three_only.{u_1} {a : ℝ} {ι : Type u_1} {m : ℕ} (ha : G103.Root a) (u : G103.Algebra.ArrayProof a m 3 ι)
+  (hm : 2 ≤ m) : False
+'G103.Algebra.three_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+def G103.Poly.Bits : G103.Poly.ZP → Prop :=
+fun P => ∀ (i : ℕ), Polynomial.coeff P i = 0 ∨ Polynomial.coeff P i = 1
+@[reducible] def G103.Poly.liftR : G103.Poly.ZP → Polynomial ℝ :=
+fun P => Polynomial.map (Int.castRingHom ℝ) P
+def G103.Poly.Binary : G103.Poly.RP → Prop :=
+fun P => ∀ (i : ℕ), Polynomial.coeff P i = 0 ∨ Polynomial.coeff P i = 1
+def G103.sumWeight : Finset ℤ → Finset ℤ → ℝ → ℝ → (ℤ → ℝ) → ℤ → ℝ :=
+fun H L z a p n => z * ∑ x ∈ H, p (n - x) + z * a * ∑ x ∈ L, p (n - x)
+G103.Poly.mass_eq {U V : G103.Poly.ZP} (hu : G103.Poly.Bits U) (hv : G103.Poly.Bits V) :
+  ↑(Polynomial.eval 1 (G103.Poly.N U V)) =
+    ↑(Polynomial.support U).card ^ 3 + ↑(Polynomial.support U).card * ↑(Polynomial.support V).card ^ 2 +
+      ↑(Polynomial.support V).card ^ 3
+'G103.Poly.mass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.positive_card {F : G103.Poly.ZP} (n : F ≠ 0) : 0 < (Polynomial.support F).card
+'G103.Poly.positive_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.size_u {U V : G103.Poly.ZP} (u0 : Polynomial.coeff U 0 = 1)
+  (dv : Polynomial.natDegree V < Polynomial.natDegree U) : 2 ≤ (Polynomial.support U).card
+'G103.Poly.size_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.dominates {a : ℝ} {U V F : G103.Poly.ZP} {B : G103.Poly.RP} (ha : G103.Root a) (hu : G103.Poly.Bits U)
+  (bb : ∀ (i : ℕ), 0 ≤ Polynomial.coeff B i)
+  (eq : (G103.Poly.liftR U + Polynomial.C a * G103.Poly.liftR V) * B = G103.Poly.liftR F) (i : ℕ) :
+  (G103.Poly.liftR V * B).coeff i ≤ (1 + a ^ 2) * ↑(Polynomial.coeff F i)
+'G103.Poly.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.good {a : ℝ} {U V F : G103.Poly.ZP} {B : G103.Poly.RP} (ha : G103.Root a) (hu : G103.Poly.Bits U)
+  (hv : G103.Poly.Bits V) (dv : Polynomial.natDegree V < Polynomial.natDegree U) (hf : G103.Poly.Bits F)
+  (bb : ∀ (i : ℕ), 0 ≤ Polynomial.coeff B i)
+  (eq : (G103.Poly.liftR U + Polynomial.C a * G103.Poly.liftR V) * B = G103.Poly.liftR F) (hn : G103.Poly.N U V ≠ 0)
+  (s : G103.Poly.Split U V F) (i : ℕ) : G103.Algebra.Col.Good a (decide ((Polynomial.support V).card ≤ 3)) (s.ten i)
+'G103.Poly.good' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.array {a : ℝ} {U V F : G103.Poly.ZP} {B : G103.Poly.RP} (ha : G103.Root a) (hu : G103.Poly.Bits U)
+  (hv : G103.Poly.Bits V) (u0 : Polynomial.coeff U 0 = 1) (pal : Polynomial.reflect (Polynomial.natDegree U) U = U)
+  (dv : Polynomial.natDegree V < Polynomial.natDegree U) (hf : G103.Poly.Bits F) (nf : F ≠ 0)
+  (bb : ∀ (i : ℕ), 0 ≤ Polynomial.coeff B i)
+  (eq : (G103.Poly.liftR U + Polynomial.C a * G103.Poly.liftR V) * B = G103.Poly.liftR F) :
+  Nonempty (G103.Algebra.ArrayProof a (Polynomial.support U).card (Polynomial.support V).card ℕ)
+'G103.Poly.array' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.degrees_spec (a m k H : ℝ) :
+  G103.Algebra.act a G103.Algebra.degrees [H * m ^ 3, H * (m ^ 2 * k), H * (m * k ^ 2), H * k ^ 3] =
+    List.map (fun p => H * G103.Algebra.mon m k p) G103.Algebra.exps
+'G103.Algebra.degrees_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.total_nonneg.{u_1} {a : ℝ} {ι : Type u_1} (ha : G103.Root a) {M : G103.Q} {cap : Bool} {ds : G103.Lin}
+  (passM : G103.Algebra.Pass a cap M) (ok : G103.Algebra.balanced M ds = true) (T : Finset ι) (D : ι → G103.Algebra.Col)
+  (f : ι → G103.Algebra.Exp → ℝ) (g : G103.Algebra.Exp → ℝ) (m k H : ℝ) (hH : 0 < H)
+  (rows : ∀ i ∈ T, G103.Algebra.Col.Good a cap (D i)) (col : ∀ i ∈ T, (D i).vec = List.map (f i) G103.Algebra.exps)
+  (tot : ∀ p ∈ G103.Algebra.exps, ∑ i ∈ T, f i p = H * G103.Algebra.mon m k p)
+  (gram : G103.Algebra.products T f g G103.Algebra.exps) : 0 ≤ G103.Algebra.lin a ds (G103.Algebra.powers m k)
+'G103.Algebra.total_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.balE2 : G103.Algebra.balanced G103.Data.E2 G103.Data.vE2 = true
+'G103.Algebra.balE2' does not depend on any axioms
+G103.Algebra.balE3 : G103.Algebra.balanced G103.Data.E3 G103.Data.vE3 = true
+'G103.Algebra.balE3' does not depend on any axioms
+G103.Algebra.balD4 : G103.Algebra.balanced G103.Data.D4 G103.Data.vD4 = true
+'G103.Algebra.balD4' does not depend on any axioms
+G103.Algebra.balD6 : G103.Algebra.balanced G103.Data.D6 G103.Data.vD6 = true
+'G103.Algebra.balD6' does not depend on any axioms
+G103.Algebra.balD9 : G103.Algebra.balanced G103.Data.D9 G103.Data.vD9 = true
+'G103.Algebra.balD9' does not depend on any axioms
+G103.Algebra.balU4 : G103.Algebra.balanced G103.Data.U4 G103.Data.vU4 = true
+'G103.Algebra.balU4' does not depend on any axioms
+G103.Algebra.balU5 : G103.Algebra.balanced G103.Data.U5 G103.Data.vU5 = true
+'G103.Algebra.balU5' does not depend on any axioms
+G103.Algebra.balU6 : G103.Algebra.balanced G103.Data.U6 G103.Data.vU6 = true
+'G103.Algebra.balU6' does not depend on any axioms
+G103.Algebra.balU7 : G103.Algebra.balanced G103.Data.U7 G103.Data.vU7 = true
+'G103.Algebra.balU7' does not depend on any axioms
+G103.Poly.cell {V : G103.Poly.ZP} (i j : ℕ) : j ∈ G103.Poly.cells V i ↔ Polynomial.coeff V j ≠ 0 ∧ j ≤ i
+'G103.Poly.cell' depends on axioms: [propext, Quot.sound]
+G103.Poly.conv {V : G103.Poly.ZP} (v : G103.Poly.Bits V) (B : G103.Poly.RP) (i : ℕ) :
+  (G103.Poly.liftR V * B).coeff i = ∑ j ∈ G103.Poly.cells V i, Polynomial.coeff B (i - j)
+'G103.Poly.conv' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.pos_conv {V : G103.Poly.ZP} {B : G103.Poly.RP} (v : G103.Poly.Bits V)
+  (bb : ∀ (i : ℕ), 0 ≤ Polynomial.coeff B i) (i : ℕ) : 0 ≤ (G103.Poly.liftR V * B).coeff i
+'G103.Poly.pos_conv' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.flipped_cap {D : ℕ} {V : G103.Poly.ZP} {B : G103.Poly.RP} {b : ℝ} (v : G103.Poly.Bits V)
+  (dv : Polynomial.natDegree V ≤ D) (small : (Polynomial.support V).card ≤ 3) (bb : ∀ (i : ℕ), 0 ≤ Polynomial.coeff B i)
+  (bn : 0 ≤ b) (bound : ∀ (i : ℕ), (G103.Poly.liftR V * B).coeff i ≤ b) (i : ℕ) :
+  2 * (G103.Poly.liftR (Polynomial.reflect D V) * B).coeff i ≤ 3 * b
+'G103.Poly.flipped_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.obstruction.{u_1} {a : ℝ} {ι : Type u_1} {m k : ℕ} (ha : G103.Root a) (u : G103.Algebra.ArrayProof a m k ι)
+  {cap : Bool} {S : G103.Q} {v : G103.Lin} (hp : G103.Algebra.Pass a cap S) (bal : G103.Algebra.balanced S v = true)
+  (hc : cap = true → k ≤ 3) (neg : G103.Algebra.lin a v (G103.Algebra.powers ↑m ↑k) < 0) : False
+'G103.Algebra.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.high_slope.{u_1} {a : ℝ} {ι : Type u_1} {m k : ℕ} (ha : G103.Root a) (u : G103.Algebra.ArrayProof a m k ι)
+  (hk : 0 < k) (slope : 4 * k ≤ 3 * m) : False
+'G103.Algebra.high_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.pow_flip {d : ℕ} {P : G103.Poly.ZP} (n : ℕ) (hp : Polynomial.natDegree P ≤ d) :
+  Polynomial.reflect (n * d) (P ^ n) = Polynomial.reflect d P ^ n
+'G103.Poly.pow_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.valid_deg {p : G103.Algebra.Exp} (inE : p ∈ G103.Algebra.exps) : p.1 + p.2 ≤ 3
+'G103.Poly.valid_deg' depends on axioms: [propext]
+G103.Poly.mono_degree {d n : ℕ} {L T R : G103.Poly.ZP} (l : Polynomial.natDegree L ≤ d) (t : Polynomial.natDegree T ≤ d)
+  (r : Polynomial.natDegree R ≤ d) {p : G103.Algebra.Exp} (hp : p.1 + p.2 ≤ n) :
+  Polynomial.natDegree (G103.Poly.mono L T R n p) ≤ n * d
+'G103.Poly.mono_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.mono_flip {d n : ℕ} {L T : G103.Poly.ZP} (l : Polynomial.natDegree L ≤ d) (t : Polynomial.natDegree T ≤ d)
+  (pal : Polynomial.reflect d L = L) {p : G103.Algebra.Exp} (hp : p.1 + p.2 ≤ n) :
+  Polynomial.reflect (n * d) (G103.Poly.mono L T (Polynomial.reflect d T) n p) =
+    G103.Poly.mono L (Polynomial.reflect d T) T n p
+'G103.Poly.mono_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.mono_prod (L T R : G103.Poly.ZP) {p q : G103.Algebra.Exp} (hp : p.1 + p.2 ≤ 3) (hq : q.1 + q.2 ≤ 3) :
+  G103.Poly.mono L T R 3 p * G103.Poly.mono L R T 3 q = G103.Poly.mono L T R 6 (G103.Algebra.key p q)
+'G103.Poly.mono_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.Split.w_eq {U V F : G103.Poly.ZP} (s : G103.Poly.Split U V F) : G103.Poly.Split.W = s.G * s.R
+'G103.Poly.Split.w_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.Split.bounded {U V F : G103.Poly.ZP} (s : G103.Poly.Split U V F) {p : G103.Algebra.Exp}
+  (hp : p ∈ G103.Algebra.exps) : Polynomial.natDegree (s.column p) ≤ s.width
+'G103.Poly.Split.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.Split.gram {U V F : G103.Poly.ZP} (s : G103.Poly.Split U V F) :
+  G103.Algebra.products (Finset.range (s.width + 1)) s.entry s.base G103.Algebra.exps
+'G103.Poly.Split.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.Split.vec {U V F : G103.Poly.ZP} (s : G103.Poly.Split U V F) (i : ℕ) :
+  (s.ten i).vec = List.map (s.entry i) G103.Algebra.exps
+'G103.Poly.Split.vec' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Cone.safe {a : ℝ} (h : G103.Root a) {f : G103.Cone} (ok : f.good = true) {x y : ℝ} (hx : 0 ≤ x) (hy : 0 ≤ y) :
+  0 ≤ G103.Cone.val a f x y
+'G103.Cone.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Cone.va {a : ℝ} (x y : ℝ) (f g : G103.Cone) :
+  G103.Cone.val a (f.add g) x y = G103.Cone.val a f x y + G103.Cone.val a g x y
+'G103.Cone.va' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Cone.vd {a : ℝ} (x y : ℝ) (f : G103.Cone) : G103.Cone.val a f.dbl x y = 2 * G103.Cone.val a f x y
+'G103.Cone.vd' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Strip.safe0 {a : ℝ} (h : G103.Root a) {p : G103.Strip} (ok : p.trivialOK = true) {x y t : ℝ} (hx : 0 ≤ x)
+  (hy : 0 ≤ y) (ht : 0 ≤ t) (ht' : t ≤ 1) : 0 ≤ G103.Strip.val a p x y t
+'G103.Strip.safe0' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Strip.safe {a : ℝ} (h : G103.Root a) {n : ℕ} {p : G103.Strip} (ok : G103.Strip.good n p = true) {x y t : ℝ}
+  (hx : 0 ≤ x) (hy : 0 ≤ y) (ht : 0 ≤ t) (ht' : t ≤ 1) : 0 ≤ G103.Strip.val a p x y t
+'G103.Strip.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.cubic_incr {x y : ℝ} (hx : 0 ≤ x) (h : x ≤ y) : x ^ 3 + x ≤ y ^ 3 + y
+'G103.cubic_incr' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.isolate {a : ℝ} (h : G103.Root a) : ↑G103.lower / ↑G103.scale ≤ a ∧ a ≤ ↑G103.upper / ↑G103.scale
+'G103.isolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.K.v_zero {a : ℝ} : G103.K.val a G103.K.zero = 0
+'G103.K.v_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.K.v_one {a : ℝ} : G103.K.val a G103.K.one = 1
+'G103.K.v_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.K.v_root {a : ℝ} : G103.K.val a G103.K.root = a
+'G103.K.v_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.K.v_inv {a : ℝ} : G103.K.val a G103.K.inv = 1 + a ^ 2
+'G103.K.v_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.K.v_ofZ {a : ℝ} (n : ℤ) : G103.K.val a (G103.K.ofZ n) = ↑n
+'G103.K.v_ofZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.K.v_plus {a : ℝ} (x y : G103.K) : G103.K.val a (x.plus y) = G103.K.val a x + G103.K.val a y
+'G103.K.v_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.K.v_sub {a : ℝ} (x y : G103.K) : G103.K.val a (x.sub y) = G103.K.val a x - G103.K.val a y
+'G103.K.v_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.K.v_neg {a : ℝ} (x : G103.K) : G103.K.val a x.neg = -G103.K.val a x
+'G103.K.v_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.K.v_times {a : ℝ} (h : G103.Root a) (x y : G103.K) : G103.K.val a (x.times y) = G103.K.val a x * G103.K.val a y
+'G103.K.v_times' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.K.ofZero {a : ℝ} {x : G103.K} (hx : x.isZero = true) : G103.K.val a x = 0
+'G103.K.ofZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.K.bounds {a : ℝ} (h : G103.Root a) : ↑G103.lower ≤ a * ↑G103.scale ∧ a * ↑G103.scale ≤ ↑G103.upper
+'G103.K.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.K.loSpec {a : ℝ} (h : G103.Root a) (x : G103.K) : ↑x.low ≤ G103.K.val a x * ↑G103.scale ^ 2
+'G103.K.loSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.K.cert {a : ℝ} (h : G103.Root a) {x : G103.K} (okx : x.ok = true) : 0 ≤ G103.K.val a x
+'G103.K.cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.K.certPos {a : ℝ} (h : G103.Root a) {x : G103.K} (okx : x.pos = true) : 0 < G103.K.val a x
+'G103.K.certPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.lift_coeff (P : G103.Poly.ZP) (i : ℕ) : (G103.Poly.liftR P).coeff i = ↑(Polynomial.coeff P i)
+'G103.Poly.lift_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.norm_mul {a : ℝ} (h : G103.Root a) (U V : G103.Poly.RP) :
+  (U + Polynomial.C a * V) * G103.Poly.K2 a U V = U ^ 3 + U * V ^ 2 + V ^ 3
+'G103.Poly.norm_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.norm_monic {U V : G103.Poly.ZP} (hu : Polynomial.Monic U)
+  (dv : Polynomial.natDegree V < Polynomial.natDegree U) : Polynomial.Monic (G103.Poly.N U V)
+'G103.Poly.norm_monic' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.break_dvd {a : ℝ} {N P Q R : G103.Poly.ZP} (h : G103.Root a) (mon : Polynomial.Monic N)
+  (dvd :
+    G103.Poly.liftR N ∣
+      G103.Poly.liftR P + Polynomial.C a * G103.Poly.liftR Q + Polynomial.C (a ^ 2) * G103.Poly.liftR R) :
+  N ∣ P ∧ N ∣ Q ∧ N ∣ R
+'G103.Poly.break_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.key_equation {a : ℝ} {U V F : G103.Poly.ZP} {B : G103.Poly.RP} (ha : G103.Root a)
+  (eq : (G103.Poly.liftR U + Polynomial.C a * G103.Poly.liftR V) * B = G103.Poly.liftR F) :
+  G103.Poly.liftR (G103.Poly.N U V) * B = G103.Poly.liftR F * G103.Poly.K2 a (G103.Poly.liftR U) (G103.Poly.liftR V)
+'G103.Poly.key_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.norm_dvd {a : ℝ} {U V F : G103.Poly.ZP} {B : G103.Poly.RP} (ha : G103.Root a) (hu : Polynomial.Monic U)
+  (dv : Polynomial.natDegree V < Polynomial.natDegree U)
+  (eq : (G103.Poly.liftR U + Polynomial.C a * G103.Poly.liftR V) * B = G103.Poly.liftR F) : G103.Poly.N U V ∣ F * U ^ 2
+'G103.Poly.norm_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.edge_D4_0 : G103.Algebra.gapTest true 250000 3 G103.Data.D4 0 = true
+'G103.Algebra.edge_D4_0' depends on axioms: [propext]
+G103.Algebra.edge_D4_1 : G103.Algebra.gapTest true 250000 3 G103.Data.D4 1 = true
+'G103.Algebra.edge_D4_1' depends on axioms: [propext]
+G103.Algebra.edge_D6_0 : G103.Algebra.gapTest true 250000 3 G103.Data.D6 0 = true
+'G103.Algebra.edge_D6_0' depends on axioms: [propext]
+G103.Algebra.edge_D6_1 : G103.Algebra.gapTest true 250000 3 G103.Data.D6 1 = true
+'G103.Algebra.edge_D6_1' depends on axioms: [propext]
+G103.Algebra.edge_D9_0 : G103.Algebra.gapTest true 250000 2 G103.Data.D9 0 = true
+'G103.Algebra.edge_D9_0' depends on axioms: [propext]
+G103.Algebra.edge_D9_1 : G103.Algebra.gapTest true 250000 2 G103.Data.D9 1 = true
+'G103.Algebra.edge_D9_1' depends on axioms: [propext]
+G103.Algebra.edge_E2_0 : G103.Algebra.gapTest true 15500000 4 G103.Data.E2 0 = true
+'G103.Algebra.edge_E2_0' depends on axioms: [propext]
+G103.Algebra.edge_E2_1 : G103.Algebra.gapTest true 15500000 4 G103.Data.E2 1 = true
+'G103.Algebra.edge_E2_1' depends on axioms: [propext]
+G103.Algebra.edge_E3_0 : G103.Algebra.gapTest true 7750000 4 G103.Data.E3 0 = true
+'G103.Algebra.edge_E3_0' depends on axioms: [propext]
+G103.Algebra.edge_E3_1 : G103.Algebra.gapTest true 7750000 4 G103.Data.E3 1 = true
+'G103.Algebra.edge_E3_1' depends on axioms: [propext]
+G103.Algebra.edge_U4_0 : G103.Algebra.gapTest false 0 4 G103.Data.U4 0 = true
+'G103.Algebra.edge_U4_0' depends on axioms: [propext]
+G103.Algebra.edge_U4_1 : G103.Algebra.gapTest false 0 5 G103.Data.U4 1 = true
+'G103.Algebra.edge_U4_1' depends on axioms: [propext]
+G103.Algebra.edge_U5_0 : G103.Algebra.gapTest false 0 13 G103.Data.U5 0 = true
+'G103.Algebra.edge_U5_0' depends on axioms: [propext]
+G103.Algebra.edge_U5_1 : G103.Algebra.gapTest false 0 14 G103.Data.U5 1 = true
+'G103.Algebra.edge_U5_1' depends on axioms: [propext]
+G103.Algebra.edge_U6_0 : G103.Algebra.gapTest false 0 6 G103.Data.U6 0 = true
+'G103.Algebra.edge_U6_0' depends on axioms: [propext]
+G103.Algebra.edge_U6_1 : G103.Algebra.gapTest false 0 7 G103.Data.U6 1 = true
+'G103.Algebra.edge_U6_1' depends on axioms: [propext]
+G103.Algebra.edge_U7_1 : G103.Algebra.gapTest false 0 2 G103.Data.U7 1 = true
+'G103.Algebra.edge_U7_1' depends on axioms: [propext]
+G103.Label.read_q {b e : ℤ} {q : ℤ → ℝ} (supp : ∀ (x : ℤ), q x ≠ 0 → b ≤ x ∧ x ≤ e) (i : ℕ) :
+  Polynomial.coeff (G103.Label.encoding q b e) i = q (b + ↑i)
+'G103.Label.read_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Label.sum_conv {l b e : ℤ} {S : Finset ℤ} {q : ℤ → ℝ} (lo : ∀ x ∈ S, l ≤ x)
+  (supp : ∀ (x : ℤ), q x ≠ 0 → b ≤ x ∧ x ≤ e) (n : ℕ) :
+  (G103.Poly.liftR (G103.Label.indic l S) * G103.Label.encoding q b e).coeff n = G103.Label.readAt S q (l + b + ↑n)
+'G103.Label.sum_conv' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.face_D4_0 : G103.Algebra.litTest true 250000 4 0 G103.Data.D4 0 = true
+'G103.Algebra.face_D4_0' depends on axioms: [propext]
+G103.Algebra.face_D4_1 : G103.Algebra.litTest true 250000 3 0 G103.Data.D4 1 = true
+'G103.Algebra.face_D4_1' depends on axioms: [propext]
+G103.Algebra.face_D6_0 : G103.Algebra.litTest true 250000 2 0 G103.Data.D6 0 = true
+'G103.Algebra.face_D6_0' depends on axioms: [propext]
+G103.Algebra.face_D6_1 : G103.Algebra.litTest true 250000 2 0 G103.Data.D6 1 = true
+'G103.Algebra.face_D6_1' depends on axioms: [propext]
+G103.Algebra.face_D9_0 : G103.Algebra.litTest true 250000 2 0 G103.Data.D9 0 = true
+'G103.Algebra.face_D9_0' depends on axioms: [propext]
+G103.Algebra.face_D9_1 : G103.Algebra.litTest true 250000 2 0 G103.Data.D9 1 = true
+'G103.Algebra.face_D9_1' depends on axioms: [propext]
+G103.Algebra.face_E2_0 : G103.Algebra.litTest true 15500000 5 0 G103.Data.E2 0 = true
+'G103.Algebra.face_E2_0' depends on axioms: [propext]
+G103.Algebra.face_E2_1 : G103.Algebra.litTest true 15500000 5 0 G103.Data.E2 1 = true
+'G103.Algebra.face_E2_1' depends on axioms: [propext]
+G103.Algebra.face_E3_0 : G103.Algebra.litTest true 7750000 4 0 G103.Data.E3 0 = true
+'G103.Algebra.face_E3_0' depends on axioms: [propext]
+G103.Algebra.face_E3_1 : G103.Algebra.litTest true 7750000 4 0 G103.Data.E3 1 = true
+'G103.Algebra.face_E3_1' depends on axioms: [propext]
+G103.Algebra.face_U4_0 : G103.Algebra.litTest false 47100000 4 0 G103.Data.U4 0 = true
+'G103.Algebra.face_U4_0' depends on axioms: [propext]
+G103.Algebra.face_U4_1 : G103.Algebra.litTest false 47100000 3 0 G103.Data.U4 1 = true
+'G103.Algebra.face_U4_1' depends on axioms: [propext]
+G103.Algebra.face_U5_0 : G103.Algebra.litTest false 188625000 24 0 G103.Data.U5 0 = true
+'G103.Algebra.face_U5_0' depends on axioms: [propext]
+G103.Algebra.face_U5_1 : G103.Algebra.litTest false 188625000 24 0 G103.Data.U5 1 = true
+'G103.Algebra.face_U5_1' depends on axioms: [propext]
+G103.Algebra.face_U6_0 : G103.Algebra.litTest false 90900000 5 0 G103.Data.U6 0 = true
+'G103.Algebra.face_U6_0' depends on axioms: [propext]
+G103.Algebra.face_U6_1 : G103.Algebra.litTest false 90900000 6 0 G103.Data.U6 1 = true
+'G103.Algebra.face_U6_1' depends on axioms: [propext]
+G103.Algebra.face_U7_0 : G103.Algebra.litTest false 23250000 3 2 G103.Data.U7 0 = true
+'G103.Algebra.face_U7_0' depends on axioms: [propext]
+G103.Algebra.face_U7_1 : G103.Algebra.litTest false 23250000 3 2 G103.Data.U7 1 = true
+'G103.Algebra.face_U7_1' depends on axioms: [propext]
+G103.Poly.mask_at (S : Finset ℕ) (i : ℕ) : Polynomial.coeff (G103.Poly.mask S) i = if i ∈ S then 1 else 0
+'G103.Poly.mask_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.mask_bits (S : Finset ℕ) : G103.Poly.Bits (G103.Poly.mask S)
+'G103.Poly.mask_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.mask_support (S : Finset ℕ) : Polynomial.support (G103.Poly.mask S) = S
+'G103.Poly.mask_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.as_int {P : G103.Poly.RP} (hp : G103.Poly.Binary P) :
+  P = G103.Poly.liftR (G103.Poly.mask (Polynomial.support P))
+'G103.Poly.as_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.from_actual {a : ℝ} {U V : G103.Poly.ZP} {B : G103.Poly.RP} (ha : G103.Root a) (hu : G103.Poly.Bits U)
+  (hv : G103.Poly.Bits V) (u0 : Polynomial.coeff U 0 = 1) (pal : Polynomial.reflect (Polynomial.natDegree U) U = U)
+  (dv : Polynomial.natDegree V < Polynomial.natDegree U) (nb : B ≠ 0) (bb : ∀ (i : ℕ), 0 ≤ Polynomial.coeff B i)
+  (bin : G103.Poly.Binary ((G103.Poly.liftR U + Polynomial.C a * G103.Poly.liftR V) * B)) :
+  Nonempty (G103.Algebra.ArrayProof a (Polynomial.support U).card (Polynomial.support V).card ℕ)
+'G103.Poly.from_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.lin_nil {a : ℝ} (vs : G103.Lin) : G103.Algebra.lin a vs [] = 0
+'G103.Algebra.lin_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.lin_cons {a : ℝ} (vs : G103.Lin) (x : ℝ) (xs : List ℝ) :
+  G103.Algebra.lin a vs (x :: xs) = G103.K.val a (G103.Algebra.hd vs) * x + G103.Algebra.lin a (List.tail vs) xs
+'G103.Algebra.lin_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.lin_ax {a : ℝ} (h : G103.Root a) (v : G103.K) (vs : G103.Lin) (xs : List ℝ) :
+  G103.Algebra.lin a (G103.Algebra.ax v vs) xs = G103.K.val a v * G103.Algebra.lin a vs xs
+'G103.Algebra.lin_ax' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.lin_comb {a : ℝ} (h : G103.Root a) (p q : G103.K) (us vs : G103.Lin) (xs : List ℝ) :
+  G103.Algebra.lin a (G103.Algebra.comb p q us vs) xs =
+    G103.K.val a p * G103.Algebra.lin a us xs + G103.K.val a q * G103.Algebra.lin a vs xs
+'G103.Algebra.lin_comb' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.qnil {a : ℝ} (M : G103.Q) : G103.Algebra.qeval a M [] = 0
+'G103.Algebra.qnil' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.sq_eval {a : ℝ} (h : G103.Root a) (p : G103.K) (us : G103.Lin) (xs : List ℝ) :
+  G103.Algebra.qeval a (G103.Algebra.sqform p us) xs = G103.K.val a p * G103.Algebra.lin a us xs ^ 2
+'G103.Algebra.sq_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.schur_eval {a : ℝ} (h : G103.Root a) (d : G103.K) (rs : G103.Q) (v : G103.Lin) (xs : List ℝ) :
+  G103.Algebra.qeval a (G103.Algebra.schur d rs v) xs =
+    G103.K.val a d * G103.Algebra.qeval a rs xs - G103.Algebra.lin a v xs ^ 2
+'G103.Algebra.schur_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.eliminate {a : ℝ} (h : G103.Root a) {d : G103.K} {r : G103.Lin} {rs : G103.Q} {x : ℝ} {xs : List ℝ}
+  (hp : d.pos = true) (bad : G103.Algebra.qeval a ((d, r) :: rs) (x :: xs) < 0) :
+  G103.Algebra.qeval a (G103.Algebra.schur d rs r) xs < 0
+'G103.Algebra.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.scale_eval {a : ℝ} (h : G103.Root a) (p : G103.K) (rs : G103.Q) (xs : List ℝ) :
+  G103.Algebra.qeval a (G103.Algebra.qscale p rs) xs = G103.K.val a p * G103.Algebra.qeval a rs xs
+'G103.Algebra.scale_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.add_eval {a : ℝ} (h : G103.Root a) (rs ss : G103.Q) (xs : List ℝ) :
+  G103.Algebra.qeval a (G103.Algebra.add rs ss) xs = G103.Algebra.qeval a rs xs + G103.Algebra.qeval a ss xs
+'G103.Algebra.add_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.lin_transform {a : ℝ} (h : G103.Root a) (vs : G103.Lin) (ws : List G103.Lin) (xs : List ℝ) :
+  G103.Algebra.lin a (G103.Algebra.linMap vs ws) xs = G103.Algebra.lin a vs (G103.Algebra.act a ws xs)
+'G103.Algebra.lin_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.pTerm_eval {a : ℝ} (h : G103.Root a) (n : ℕ) (u v : G103.Lin) (xs : List ℝ) :
+  G103.Algebra.qeval a (G103.Algebra.pTerm n u v) xs =
+    ↑n * (4 * G103.Algebra.lin a u xs ^ 2 + 2 * G103.Algebra.lin a u xs * G103.Algebra.lin a v xs)
+'G103.Algebra.pTerm_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.gap_act {a : ℝ} (h : G103.Root a) (j A P v t k : ℤ) :
+  G103.Algebra.act a (G103.Algebra.gap j) (G103.Algebra.re [k, t, v, P, A, 1]) =
+    [1, 0, ↑j, ↑A, ↑P, 0, ↑v - a * ↑t + (1 + a ^ 2) * ↑k, ↑v - (a + (1 + a ^ 2)) * (↑A - ↑v - ↑t) + (1 + a ^ 2) * ↑j,
+      -a * ↑t + (1 + a ^ 2) * (↑P - ↑t - ↑k)]
+'G103.Algebra.gap_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.gap_ok {a : ℝ} (h : G103.Root a) {cap : Bool} {n R : ℕ} {M : G103.Q} {j : ℤ}
+  (checked : G103.Algebra.gapTest cap n R M j = true) (A P v t k : ℤ) (hw : 0 ≤ ↑v - a * ↑t + (1 + a ^ 2) * ↑k)
+  (bound : cap = true → 2 * (↑v - a * ↑t + (1 + a ^ 2) * ↑k) ≤ 3 * (1 + a ^ 2)) :
+  0 ≤
+    G103.Algebra.qeval a M
+      [1, 0, ↑j, ↑A, ↑P, 0, ↑v - a * ↑t + (1 + a ^ 2) * ↑k, ↑v - (a + (1 + a ^ 2)) * (↑A - ↑v - ↑t) + (1 + a ^ 2) * ↑j,
+        -a * ↑t + (1 + a ^ 2) * (↑P - ↑t - ↑k)]
+'G103.Algebra.gap_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.weight_enter (a : ℝ) (g : G103.Algebra.Exp → ℝ) (u : G103.Algebra.Exp) (d : G103.K)
+  (s : G103.Algebra.Ledger) :
+  G103.Algebra.weight a g (G103.Algebra.enter u d s) = G103.K.val a d * g u + G103.Algebra.weight a g s
+'G103.Algebra.weight_enter' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.weight_zero {s : G103.Algebra.Ledger} (a : ℝ) (g : G103.Algebra.Exp → ℝ)
+  (test : (List.all s fun t => t.2.isZero) = true) : G103.Algebra.weight a g s = 0
+'G103.Algebra.weight_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.offdiag_spec.{u_1} {ι : Type u_1} {T : Finset ι} {f : ι → G103.Algebra.Exp → ℝ} {g : G103.Algebra.Exp → ℝ}
+  (a : ℝ) (u : G103.Algebra.Exp) (ds : G103.Lin) (vs : List G103.Algebra.Exp) (s : G103.Algebra.Ledger)
+  (gram : G103.Algebra.products T f g (u :: vs)) :
+  G103.Algebra.weight a g (G103.Algebra.offdiag u ds vs s) =
+    ∑ i ∈ T, 2 * f i u * G103.Algebra.lin a ds (List.map (f i) vs) + G103.Algebra.weight a g s
+'G103.Algebra.offdiag_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.collect_spec.{u_1} {ι : Type u_1} {T : Finset ι} {f : ι → G103.Algebra.Exp → ℝ} {g : G103.Algebra.Exp → ℝ}
+  (a : ℝ) (M : G103.Q) (us : List G103.Algebra.Exp) (gram : G103.Algebra.products T f g us) :
+  G103.Algebra.weight a g (G103.Algebra.collect M us) = ∑ i ∈ T, G103.Algebra.qeval a M (List.map (f i) us)
+'G103.Algebra.collect_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.lin_sum.{u_1} {ι : Type u_1} (a : ℝ) (T : Finset ι) (f : ι → G103.Algebra.Exp → ℝ) (ds : G103.Lin)
+  (us : List G103.Algebra.Exp) :
+  ∑ i ∈ T, G103.Algebra.lin a ds (List.map (f i) us) = G103.Algebra.lin a ds (List.map (fun u => ∑ i ∈ T, f i u) us)
+'G103.Algebra.lin_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.parity (p : ℤ) : ∃ x, p = 2 * x ∨ p = 2 * x + 1
+'G103.parity' depends on axioms: [propext, Quot.sound]
+G103.det3_even (p q r : ℤ) (h : G103.det3 p q r = 0) : ∃ x y z, p = 2 * x ∧ q = 2 * y ∧ r = 2 * z
+'G103.det3_even' depends on axioms: [propext, Quot.sound]
+G103.det3_zero (p q r : ℤ) (h : G103.det3 p q r = 0) : p = 0 ∧ q = 0 ∧ r = 0
+'G103.det3_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.independent3 {a : ℝ} (h : G103.Root a) {p q r : ℤ} (e : ↑p + ↑q * a + ↑r * a ^ 2 = 0) : p = 0 ∧ q = 0 ∧ r = 0
+'G103.independent3' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Label.off_cast {l x : ℤ} (hx : l ≤ x) : ↑(G103.Label.off l x) = x - l
+'G103.Label.off_cast' depends on axioms: [propext, Quot.sound]
+G103.Label.off_cancel (l : ℤ) (k : ℕ) : G103.Label.off l (l + ↑k) = k
+'G103.Label.off_cancel' depends on axioms: [propext]
+G103.Label.off_inj {l : ℤ} {S : Finset ℤ} (lo : ∀ x ∈ S, l ≤ x) : Set.InjOn (G103.Label.off l) ↑S
+'G103.Label.off_inj' depends on axioms: [propext, Quot.sound]
+G103.Label.count {l : ℤ} {S : Finset ℤ} (lo : ∀ x ∈ S, l ≤ x) :
+  (Polynomial.support (G103.Label.indic l S)).card = S.card
+'G103.Label.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Label.at_label {l : ℤ} {S : Finset ℤ} (lo : ∀ x ∈ S, l ≤ x) (i : ℕ) : i ∈ G103.Label.shifts l S ↔ l + ↑i ∈ S
+'G103.Label.at_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Label.first_mask {l : ℤ} {S : Finset ℤ} (hl : l ∈ S) : Polynomial.coeff (G103.Label.indic l S) 0 = 1
+'G103.Label.first_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Label.deg_mask {r : ℤ} {S : Finset ℤ} (hr : r ∈ S) (hi : ∀ x ∈ S, x ≤ r) (l : ℤ) :
+  Polynomial.natDegree (G103.Label.indic l S) = G103.Label.off l r
+'G103.Label.deg_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Label.below {l r : ℤ} {S : Finset ℤ} (lo : ∀ x ∈ S, l ≤ x) (hi : ∀ x ∈ S, x < r) (lr : l < r) :
+  Polynomial.natDegree (G103.Label.indic l S) < G103.Label.off l r
+'G103.Label.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Label.pal_mask {l r : ℤ} {S : Finset ℤ} (hr : r ∈ S) (lo : ∀ x ∈ S, l ≤ x) (hi : ∀ x ∈ S, x ≤ r)
+  (sym : ∀ x ∈ S, l + r - x ∈ S) :
+  Polynomial.reflect (Polynomial.natDegree (G103.Label.indic l S)) (G103.Label.indic l S) = G103.Label.indic l S
+'G103.Label.pal_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.realSteps_spec {a : ℝ} (h : G103.Root a) {n : ℕ} {M : G103.Q} {post : G103.Q → Bool} (xs : List ℝ)
+  {ys : List ℝ} (len : xs.length = n) (chk : G103.Algebra.realSteps n M post = true)
+  (bad : G103.Algebra.qeval a M (xs ++ ys) < 0) : ∃ S, post S = true ∧ G103.Algebra.qeval a S ys < 0
+'G103.Algebra.realSteps_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.lit_act {a : ℝ} (j A P : ℤ) (y w η ω : ℝ) :
+  G103.Algebra.act a (G103.Algebra.lit j) [ω, η, w, y, ↑P, ↑A, 1] = [1, 1, ↑j, ↑A, ↑P, y, w, η, ω]
+'G103.Algebra.lit_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.extra_ok {a : ℝ} (h : G103.Root a) {cap : Bool} (n : ℕ) (A P : ℤ) (y w η ω : ℝ) (hy : 0 ≤ y)
+  (hy' : y ≤ 1 + a ^ 2) (hw : 0 ≤ w) (hw' : cap = true → 2 * w ≤ 3 * (1 + a ^ 2)) :
+  G103.Algebra.qeval a (G103.Algebra.extra cap n) [ω, η, w, y, ↑P, ↑A, 1] ≤ 0
+'G103.Algebra.extra_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.lit_ok {a : ℝ} (h : G103.Root a) {cap : Bool} {n R depth : ℕ} {M : G103.Q} {j : ℤ}
+  (chk : G103.Algebra.litTest cap n R depth M j = true) (A P : ℤ) (y w η ω : ℝ) (hy : 0 ≤ y) (hy' : y ≤ 1 + a ^ 2)
+  (hw : 0 ≤ w) (hw' : cap = true → 2 * w ≤ 3 * (1 + a ^ 2)) : 0 ≤ G103.Algebra.qeval a M [1, 1, ↑j, ↑A, ↑P, y, w, η, ω]
+'G103.Algebra.lit_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.reflected_le {D : ℕ} {P : G103.Poly.ZP} (d : Polynomial.natDegree P ≤ D) :
+  (Polynomial.reflect D P).natDegree ≤ D
+'G103.Poly.reflected_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.twice (D : ℕ) (P : G103.Poly.ZP) : Polynomial.reflect D (Polynomial.reflect D P) = P
+'G103.Poly.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.sum_coeff {D : ℕ} {P : G103.Poly.ZP} (d : Polynomial.natDegree P ≤ D) :
+  ∑ i ∈ Finset.range (D + 1), Polynomial.coeff P i = Polynomial.eval 1 P
+'G103.Poly.sum_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.eval_flip {D : ℕ} {P : G103.Poly.ZP} (d : Polynomial.natDegree P ≤ D) :
+  Polynomial.eval 1 (Polynomial.reflect D P) = Polynomial.eval 1 P
+'G103.Poly.eval_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.scalar (P Q : G103.Poly.ZP) (D : ℕ) :
+  Polynomial.coeff (P * Polynomial.reflect D Q) D =
+    ∑ i ∈ Finset.range (D + 1), Polynomial.coeff P i * Polynomial.coeff Q i
+'G103.Poly.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.flip_autocorr {D : ℕ} {P Q : G103.Poly.ZP} {E : ℕ} (d : Polynomial.natDegree P ≤ D)
+  (e : Polynomial.natDegree Q ≤ E) :
+  Polynomial.reflect D P * Q * Polynomial.reflect (D + E) (Polynomial.reflect D P * Q) =
+    P * Q * Polynomial.reflect (D + E) (P * Q)
+'G103.Poly.flip_autocorr' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.flip_bits {D : ℕ} {P Q : G103.Poly.ZP} {E : ℕ} (d : Polynomial.natDegree P ≤ D)
+  (e : Polynomial.natDegree Q ≤ E) (bits : G103.Poly.Bits (P * Q)) : G103.Poly.Bits (Polynomial.reflect D P * Q)
+'G103.Poly.flip_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.pair_unique {P Q U : G103.Poly.ZP} (p : G103.Poly.Bits P) (q : G103.Poly.Bits Q) (u : G103.Poly.Bits U)
+  (u0 : Polynomial.coeff U 0 = 1) (eq : P * Q = U * U) : P = U ∧ Q = U
+'G103.Poly.pair_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.mix_eq (a x y : ℝ) (p q r s : ℤ) :
+  G103.Algebra.act a (G103.Algebra.mix p q r s) (G103.Algebra.powers x y) =
+    G103.Algebra.powers (↑p * x + ↑q * y) (↑r * x + ↑s * y)
+'G103.Algebra.mix_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.negmix {a : ℝ} {ds : G103.Lin} (h : G103.Root a) {p q r s : ℤ}
+  (pass : G103.Algebra.negative ds p q r s = true) (m k x y : ℝ) (hx : 0 ≤ x) (hy : 0 < y) (hm : m = ↑p * x + ↑q * y)
+  (hk : k = ↑r * x + ↑s * y) : G103.Algebra.lin a ds (G103.Algebra.powers m k) < 0
+'G103.Algebra.negmix' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.negAt {a : ℝ} {ds : G103.Lin} (h : G103.Root a) {m k : ℤ} (pass : G103.Algebra.testAt ds m k = true) :
+  G103.Algebra.lin a ds (G103.Algebra.powers ↑m ↑k) < 0
+'G103.Algebra.negAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.at22 : G103.Algebra.testAt G103.Data.vE3 2 2 = true
+'G103.Algebra.at22' depends on axioms: [propext]
+G103.Algebra.at23 : G103.Algebra.testAt G103.Data.vE2 2 3 = true
+'G103.Algebra.at23' depends on axioms: [propext]
+G103.Algebra.at33 : G103.Algebra.testAt G103.Data.vE3 3 3 = true
+'G103.Algebra.at33' depends on axioms: [propext]
+G103.Algebra.at43 : G103.Algebra.testAt G103.Data.vD4 4 3 = true
+'G103.Algebra.at43' depends on axioms: [propext]
+G103.Algebra.at53 : G103.Algebra.testAt G103.Data.vD4 5 3 = true
+'G103.Algebra.at53' depends on axioms: [propext]
+G103.Algebra.at63 : G103.Algebra.testAt G103.Data.vD6 6 3 = true
+'G103.Algebra.at63' depends on axioms: [propext]
+G103.Algebra.at73 : G103.Algebra.testAt G103.Data.vD6 7 3 = true
+'G103.Algebra.at73' depends on axioms: [propext]
+G103.Algebra.at83 : G103.Algebra.testAt G103.Data.vD6 8 3 = true
+'G103.Algebra.at83' depends on axioms: [propext]
+G103.Algebra.neg45 : G103.Algebra.negative G103.Data.vU4 5 4 3 3 = true
+'G103.Algebra.neg45' depends on axioms: [propext]
+G103.Algebra.neg56 : G103.Algebra.negative G103.Data.vU5 6 5 3 3 = true
+'G103.Algebra.neg56' depends on axioms: [propext]
+G103.Algebra.neg67 : G103.Algebra.negative G103.Data.vU6 7 6 3 3 = true
+'G103.Algebra.neg67' depends on axioms: [propext]
+G103.Algebra.neg7plus : G103.Algebra.negative G103.Data.vU7 1 7 0 3 = true
+'G103.Algebra.neg7plus' depends on axioms: [propext]
+G103.Algebra.neg9plus : G103.Algebra.negative G103.Data.vD9 1 9 0 3 = true
+'G103.Algebra.neg9plus' depends on axioms: [propext]
+G103.Poly.triple_cap {S : Finset ℕ} {b : ℝ} (f : ℕ → ℝ) (b0 : 0 ≤ b) (size : S.card ≤ 3) (one : ∀ i ∈ S, f i ≤ b)
+  (two : ∀ i ∈ S, ∀ j ∈ S, i ≠ j → f i + f j ≤ b) : 2 * ∑ i ∈ S, f i ≤ 3 * b
+'G103.Poly.triple_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.block_bounded {a : ℝ} (h : G103.Root a) (p d e : G103.K) (t : ℝ) :
+  G103.Cone.val a (G103.Algebra.block true p d e) (1 - t) t =
+    4 * (G103.K.val a d + 3 * (1 + a ^ 2) * t / 2 * G103.K.val a e + (3 * (1 + a ^ 2) * t / 2) ^ 2 * G103.K.val a p)
+'G103.Algebra.block_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.block_free {a : ℝ} (p d e : G103.K) (t : ℝ) :
+  G103.Cone.val a (G103.Algebra.block false p d e) 1 t = G103.K.val a d + t * G103.K.val a e + t ^ 2 * G103.K.val a p
+'G103.Algebra.block_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.panel_eq {a : ℝ} (h : G103.Root a) {cap : Bool} (p l q z v u : G103.K) (x y s w c : ℝ)
+  (hb :
+    ∀ (i j : G103.K),
+      G103.Cone.val a (G103.Algebra.block cap p i j) x y =
+        c * (G103.K.val a i + w * G103.K.val a j + w ^ 2 * G103.K.val a p)) :
+  G103.Strip.val a (G103.Algebra.panel cap p l q z v u) x y s =
+    c *
+      (G103.K.val a p * w ^ 2 + 2 * w * (G103.K.val a l * ((1 + a ^ 2) * s) + G103.K.val a z) +
+        (G103.K.val a q * ((1 + a ^ 2) * s) ^ 2 + 2 * ((1 + a ^ 2) * s) * G103.K.val a v + G103.K.val a u))
+'G103.Algebra.panel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.panel_ok {a : ℝ} (h : G103.Root a) {cap : Bool} {p l q z v u : G103.K} {n : ℕ}
+  (hp : G103.Strip.good n (G103.Algebra.panel cap p l q z v u) = true) {y w : ℝ} (hy : 0 ≤ y) (hy' : y ≤ 1 + a ^ 2)
+  (hw : 0 ≤ w) (hw' : cap = true → 2 * w ≤ 3 * (1 + a ^ 2)) :
+  0 ≤
+    G103.K.val a p * w ^ 2 + 2 * w * (G103.K.val a l * y + G103.K.val a z) +
+      (G103.K.val a q * y ^ 2 + 2 * y * G103.K.val a v + G103.K.val a u)
+'G103.Algebra.panel_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.tile_ok {a : ℝ} (h : G103.Root a) {cap : Bool} {M : G103.Q} {n : ℕ} {xs : List ℤ}
+  (hp : G103.Algebra.tile cap n M xs = true) {y w : ℝ} (hy : 0 ≤ y) (hy' : y ≤ 1 + a ^ 2) (hw : 0 ≤ w)
+  (hw' : cap = true → 2 * w ≤ 3 * (1 + a ^ 2)) : 0 ≤ G103.Algebra.qeval a M (w :: y :: G103.Algebra.re xs)
+'G103.Algebra.tile_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.edge_70 : G103.Algebra.gapTest false 0 3 G103.Data.U7 0 = true
+'G103.Algebra.edge_70' depends on axioms: [propext]
+G103.Algebra.cross_eval {a : ℝ} (h : G103.Root a) (vs ws : G103.Lin) (xs : List ℝ) :
+  G103.Algebra.qeval a (G103.Algebra.cross vs ws) xs = 2 * G103.Algebra.lin a vs xs * G103.Algebra.lin a ws xs
+'G103.Algebra.cross_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.pull_eval {a : ℝ} (h : G103.Root a) (M : G103.Q) (us : List G103.Lin) (xs : List ℝ) :
+  G103.Algebra.qeval a (G103.Algebra.pull M us) xs = G103.Algebra.qeval a M (G103.Algebra.act a us xs)
+'G103.Algebra.pull_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.lval_spec {a : ℝ} (h : G103.Root a) (vs : G103.Lin) (xs : List ℤ) :
+  G103.K.val a (G103.Algebra.lval vs xs) = G103.Algebra.lin a vs (G103.Algebra.re xs)
+'G103.Algebra.lval_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.zz_spec {a : ℝ} (h : G103.Root a) (M : G103.Q) (xs : List ℤ) :
+  G103.K.val a (G103.Algebra.zz M xs) = G103.Algebra.qeval a M (G103.Algebra.re xs)
+'G103.Algebra.zz_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.reading {a : ℝ} {U V F : G103.Poly.ZP} {B : G103.Poly.RP} (ha : G103.Root a)
+  (eq : (G103.Poly.liftR U + Polynomial.C a * G103.Poly.liftR V) * B = G103.Poly.liftR F) (hn : G103.Poly.N U V ≠ 0)
+  (D Z Y X : G103.Poly.ZP) (hz : G103.Poly.N U V * Z = F * (U ^ 2 * D)) (hy : G103.Poly.N U V * Y = F * (U * V * D))
+  (hx : G103.Poly.N U V * X = F * (V ^ 2 * D)) (i : ℕ) :
+  ↑(Polynomial.coeff Z i) - a * ↑(Polynomial.coeff Y i) + (1 + a ^ 2) * ↑(Polynomial.coeff X i) =
+    (G103.Poly.liftR D * B).coeff i
+'G103.Poly.reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.Split.read_y {a : ℝ} {U V F : G103.Poly.ZP} {B : G103.Poly.RP} (s : G103.Poly.Split U V F) (ha : G103.Root a)
+  (eq : (G103.Poly.liftR U + Polynomial.C a * G103.Poly.liftR V) * B = G103.Poly.liftR F) (hn : G103.Poly.N U V ≠ 0)
+  (i : ℕ) : (s.ten i).y a = (G103.Poly.liftR V * B).coeff i
+'G103.Poly.Split.read_y' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.Split.read_w {a : ℝ} {U V F : G103.Poly.ZP} {B : G103.Poly.RP} (s : G103.Poly.Split U V F) (ha : G103.Root a)
+  (eq : (G103.Poly.liftR U + Polynomial.C a * G103.Poly.liftR V) * B = G103.Poly.liftR F) (hn : G103.Poly.N U V ≠ 0)
+  (i : ℕ) : (s.ten i).w a = (G103.Poly.liftR (Polynomial.reflect (Polynomial.natDegree U) V) * B).coeff i
+'G103.Poly.Split.read_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.project_spec (a : ℝ) (d : G103.Algebra.Col) :
+  G103.Algebra.act a G103.Algebra.project (1 :: d.vec) = [1, ↑d.c, ↑d.h, ↑d.A, ↑d.P, d.y a, d.w a, d.η a, d.ω a]
+'G103.Algebra.project_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.pass {a : ℝ} {cap : Bool} {M : G103.Q} {n r s p i j l : ℕ} (ha : G103.Root a)
+  (gap0 : G103.Algebra.gapTest cap n r M 0 = true) (gap1 : G103.Algebra.gapTest cap n s M 1 = true)
+  (lit0 : G103.Algebra.litTest cap p i l M 0 = true) (lit1 : G103.Algebra.litTest cap p j l M 1 = true) :
+  G103.Algebra.Pass a cap M
+'G103.Algebra.pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.passE2 {a : ℝ} (h : G103.Root a) : G103.Algebra.Pass a true G103.Data.E2
+'G103.Algebra.passE2' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.passE3 {a : ℝ} (h : G103.Root a) : G103.Algebra.Pass a true G103.Data.E3
+'G103.Algebra.passE3' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.passD4 {a : ℝ} (h : G103.Root a) : G103.Algebra.Pass a true G103.Data.D4
+'G103.Algebra.passD4' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.passD6 {a : ℝ} (h : G103.Root a) : G103.Algebra.Pass a true G103.Data.D6
+'G103.Algebra.passD6' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.passD9 {a : ℝ} (h : G103.Root a) : G103.Algebra.Pass a true G103.Data.D9
+'G103.Algebra.passD9' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.passU4 {a : ℝ} (h : G103.Root a) : G103.Algebra.Pass a false G103.Data.U4
+'G103.Algebra.passU4' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.passU5 {a : ℝ} (h : G103.Root a) : G103.Algebra.Pass a false G103.Data.U5
+'G103.Algebra.passU5' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.passU6 {a : ℝ} (h : G103.Root a) : G103.Algebra.Pass a false G103.Data.U6
+'G103.Algebra.passU6' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.passU7 {a : ℝ} (h : G103.Root a) : G103.Algebra.Pass a false G103.Data.U7
+'G103.Algebra.passU7' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.pal_factor {U G L : G103.Poly.ZP} (bits : G103.Poly.Bits U) (u0 : Polynomial.coeff U 0 = 1)
+  (pal : Polynomial.reflect (Polynomial.natDegree U) U = U) (e : U = G * L) :
+  Polynomial.reflect (Polynomial.natDegree G) G = G ∧ Polynomial.reflect (Polynomial.natDegree L) L = L
+'G103.Poly.pal_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.remove {F G L T : G103.Poly.ZP} (g0 : G ≠ 0) (cop : IsRelPrime L T)
+  (dvd : G103.Poly.N (G * L) (G * T) ∣ F * (G * L) ^ 2) : G103.Poly.N L T ∣ F
+'G103.Poly.remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.split_exists {a : ℝ} {U V F : G103.Poly.ZP} {B : G103.Poly.RP} (ha : G103.Root a) (hu : G103.Poly.Bits U)
+  (u0 : Polynomial.coeff U 0 = 1) (pal : Polynomial.reflect (Polynomial.natDegree U) U = U)
+  (dv : Polynomial.natDegree V < Polynomial.natDegree U)
+  (eq : (G103.Poly.liftR U + Polynomial.C a * G103.Poly.liftR V) * B = G103.Poly.liftR F) :
+  Nonempty (G103.Poly.Split U V F)
+'G103.Poly.split_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.ray_spec {a : ℝ} (h : G103.Root a) {d t u : G103.K} {n : ℤ} {x : ℝ} (hd : 0 ≤ G103.K.val a d)
+  (hcut : G103.Algebra.ray d t u n = true) (hx : ↑n ≤ x) :
+  0 ≤ G103.K.val a d * x ^ 2 + 2 * x * G103.K.val a t + G103.K.val a u
+'G103.Algebra.ray_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.step_spec {a : ℝ} (h : G103.Root a) {d : G103.K} {r : G103.Lin} {T : G103.Q} {ys : List ℤ} {R : ℕ}
+  {post : G103.Algebra.Check} {x : ℤ} (hd : d.pos = true) (chk : G103.Algebra.step R d r T ys post = true)
+  (bad : G103.Algebra.qeval a ((d, r) :: T) (G103.Algebra.re (x :: ys)) < 0) : post (x :: ys) = true
+'G103.Algebra.step_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.sweep_spec {a : ℝ} (h : G103.Root a) {R j : ℕ} {M : G103.Q} {post : G103.Algebra.Check} (xs : List ℤ)
+  (len : xs.length = j) (chk : G103.Algebra.sweep R j M post = true)
+  (bad : G103.Algebra.qeval a M (G103.Algebra.re (xs ++ [1])) < 0) : post (xs ++ [1]) = true
+'G103.Algebra.sweep_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.sum_bits {F : G103.Poly.ZP} (h : G103.Poly.Bits F) : Polynomial.eval 1 F = ↑(Polynomial.support F).card
+'G103.Poly.sum_bits' depends on axioms: [propext, Quot.sound]
+G103.Poly.norm_flip {L T : G103.Poly.ZP} (t : Polynomial.natDegree T ≤ Polynomial.natDegree L)
+  (p : Polynomial.reflect (Polynomial.natDegree L) L = L) :
+  Polynomial.reflect (3 * Polynomial.natDegree L) (G103.Poly.N L T) =
+    G103.Poly.N L (Polynomial.reflect (Polynomial.natDegree L) T)
+'G103.Poly.norm_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.norm_deg {L T : G103.Poly.ZP} (t : Polynomial.natDegree T ≤ Polynomial.natDegree L) :
+  Polynomial.natDegree (G103.Poly.N L T) ≤ 3 * Polynomial.natDegree L
+'G103.Poly.norm_deg' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.factored (G L T R E : G103.Poly.ZP) {p : G103.Algebra.Exp} (hp : p.1 + p.2 ≤ 3) :
+  G103.Poly.N (G * L) (G * T) * (G103.Poly.mono L T R 3 p * E) =
+    G103.Poly.N L T * E * G103.Poly.mono (G * L) (G * T) (G * R) 3 p
+'G103.Poly.factored' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.Split.scaled {U V F : G103.Poly.ZP} (s : G103.Poly.Split U V F) {p : G103.Algebra.Exp}
+  (hp : p ∈ G103.Algebra.exps) : G103.Poly.N U V * s.column p = F * G103.Poly.mono U V G103.Poly.Split.W 3 p
+'G103.Poly.Split.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.Split.row_c {U V F : G103.Poly.ZP} (s : G103.Poly.Split U V F) (i : ℕ) : (s.ten i).c = Polynomial.coeff F i
+'G103.Poly.Split.row_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.Split.row_h {U V F : G103.Poly.ZP} (s : G103.Poly.Split U V F) (hf : G103.Poly.Bits F) (i : ℕ) :
+  (s.ten i).h = 0 ∨ (s.ten i).h = 1
+'G103.Poly.Split.row_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.Split.sum_cols {U V F : G103.Poly.ZP} (s : G103.Poly.Split U V F) (hu : G103.Poly.Bits U)
+  (hv : G103.Poly.Bits V) (dv : Polynomial.natDegree V < Polynomial.natDegree U)
+  (hn : ↑(Polynomial.eval 1 (G103.Poly.N U V)) ≠ 0) (p : G103.Algebra.Exp) (hp : p ∈ G103.Algebra.exps) :
+  ∑ i ∈ Finset.range (s.width + 1), s.entry i p =
+    G103.Poly.Split.mass U V F * G103.Algebra.mon (↑(Polynomial.support U).card) (↑(Polynomial.support V).card) p
+'G103.Poly.Split.sum_cols' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.mask_le (S : Finset ℕ) (D : ℕ) (h : ∀ i ∈ S, i ≤ D) : Polynomial.natDegree (G103.Poly.mask S) ≤ D
+'G103.mask_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.degrees : List G103.Lin
+'G103.Algebra.degrees' does not depend on any axioms
+G103.Algebra.mon (m k : ℝ) (p : G103.Algebra.Exp) : ℝ
+'G103.Algebra.mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.powers (m k : ℝ) : List ℝ
+'G103.Algebra.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.balanced (M : G103.Q) (ds : G103.Lin) : Bool
+'G103.Algebra.balanced' does not depend on any axioms
+G103.Poly.cells (V : G103.Poly.ZP) (i : ℕ) : Finset ℕ
+'G103.Poly.cells' depends on axioms: [propext, Quot.sound]
+G103.Algebra.ArrayProof.{u_2} (a : ℝ) (m k : ℕ) (ι : Type u_2) : Type u_2
+'G103.Algebra.ArrayProof' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.mono (L T R : G103.Poly.ZP) (n : ℕ) (p : G103.Algebra.Exp) : G103.Poly.ZP
+'G103.Poly.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.Split.R {U V F : G103.Poly.ZP} (s : G103.Poly.Split U V F) : Polynomial ℤ
+'G103.Poly.Split.R' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.Split.W {U V : G103.Poly.ZP} : Polynomial ℤ
+'G103.Poly.Split.W' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.Split.width {U V F : G103.Poly.ZP} (s : G103.Poly.Split U V F) : ℕ
+'G103.Poly.Split.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.Split.column {U V F : G103.Poly.ZP} (s : G103.Poly.Split U V F) (p : G103.Algebra.Exp) : G103.Poly.ZP
+'G103.Poly.Split.column' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.Split.entry {U V F : G103.Poly.ZP} (s : G103.Poly.Split U V F) (i : ℕ) (p : G103.Algebra.Exp) : ℝ
+'G103.Poly.Split.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.Split.base {U V F : G103.Poly.ZP} (s : G103.Poly.Split U V F) (p : G103.Algebra.Exp) : ℝ
+'G103.Poly.Split.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.Split.ten {U V F : G103.Poly.ZP} (s : G103.Poly.Split U V F) (i : ℕ) : G103.Algebra.Col
+'G103.Poly.Split.ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Cone : Type
+'G103.Cone' does not depend on any axioms
+G103.Cone.val (a : ℝ) (f : G103.Cone) (x y : ℝ) : ℝ
+'G103.Cone.val' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Cone.good (f : G103.Cone) : Bool
+'G103.Cone.good' depends on axioms: [propext]
+G103.Cone.add (f g : G103.Cone) : G103.Cone
+'G103.Cone.add' does not depend on any axioms
+G103.Cone.dbl (f : G103.Cone) : G103.Cone
+'G103.Cone.dbl' does not depend on any axioms
+G103.Strip : Type
+'G103.Strip' does not depend on any axioms
+G103.Strip.val (a : ℝ) (p : G103.Strip) (x y t : ℝ) : ℝ
+'G103.Strip.val' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Strip.mid (p : G103.Strip) : G103.Cone
+'G103.Strip.mid' does not depend on any axioms
+G103.Strip.left (p : G103.Strip) : G103.Strip
+'G103.Strip.left' does not depend on any axioms
+G103.Strip.right (p : G103.Strip) : G103.Strip
+'G103.Strip.right' does not depend on any axioms
+G103.Strip.trivialOK (p : G103.Strip) : Bool
+'G103.Strip.trivialOK' depends on axioms: [propext]
+G103.Strip.good : ℕ → G103.Strip → Bool
+'G103.Strip.good' depends on axioms: [propext]
+G103.Root (a : ℝ) : Prop
+'G103.Root' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.scale : ℤ
+'G103.scale' depends on axioms: [propext]
+G103.lower : ℤ
+'G103.lower' does not depend on any axioms
+G103.upper : ℤ
+'G103.upper' does not depend on any axioms
+G103.K : Type
+'G103.K' does not depend on any axioms
+G103.K.zero : G103.K
+'G103.K.zero' does not depend on any axioms
+G103.K.one : G103.K
+'G103.K.one' does not depend on any axioms
+G103.K.root : G103.K
+'G103.K.root' does not depend on any axioms
+G103.K.inv : G103.K
+'G103.K.inv' does not depend on any axioms
+G103.K.ofZ (n : ℤ) : G103.K
+'G103.K.ofZ' does not depend on any axioms
+G103.K.plus (x y : G103.K) : G103.K
+'G103.K.plus' does not depend on any axioms
+G103.K.sub (x y : G103.K) : G103.K
+'G103.K.sub' does not depend on any axioms
+G103.K.neg (x : G103.K) : G103.K
+'G103.K.neg' does not depend on any axioms
+G103.K.times (x y : G103.K) : G103.K
+'G103.K.times' does not depend on any axioms
+G103.K.val (a : ℝ) (x : G103.K) : ℝ
+'G103.K.val' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.K.loAt (n : ℤ) : ℤ
+'G103.K.loAt' does not depend on any axioms
+G103.K.low (x : G103.K) : ℤ
+'G103.K.low' depends on axioms: [propext]
+G103.K.ok (x : G103.K) : Bool
+'G103.K.ok' depends on axioms: [propext]
+G103.K.pos (x : G103.K) : Bool
+'G103.K.pos' depends on axioms: [propext]
+G103.K.isZero (x : G103.K) : Bool
+'G103.K.isZero' does not depend on any axioms
+G103.Data.E2 : G103.Q
+'G103.Data.E2' does not depend on any axioms
+G103.Data.E3 : G103.Q
+'G103.Data.E3' does not depend on any axioms
+G103.Data.D4 : G103.Q
+'G103.Data.D4' does not depend on any axioms
+G103.Data.D6 : G103.Q
+'G103.Data.D6' does not depend on any axioms
+G103.Data.D9 : G103.Q
+'G103.Data.D9' does not depend on any axioms
+G103.Data.U4 : G103.Q
+'G103.Data.U4' does not depend on any axioms
+G103.Data.U5 : G103.Q
+'G103.Data.U5' does not depend on any axioms
+G103.Data.U6 : G103.Q
+'G103.Data.U6' does not depend on any axioms
+G103.Data.U7 : G103.Q
+'G103.Data.U7' does not depend on any axioms
+G103.sumWeight (H L : Finset ℤ) (z a : ℝ) (p : ℤ → ℝ) (n : ℤ) : ℝ
+'G103.sumWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.liftR (P : G103.Poly.ZP) : Polynomial ℝ
+'G103.Poly.liftR' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.N (U V : G103.Poly.ZP) : G103.Poly.ZP
+'G103.Poly.N' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.K2 (a : ℝ) (U V : G103.Poly.RP) : G103.Poly.RP
+'G103.Poly.K2' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Label.encoding (q : ℤ → ℝ) (b e : ℤ) : G103.Poly.RP
+'G103.Label.encoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Label.readAt (S : Finset ℤ) (q : ℤ → ℝ) (z : ℤ) : ℝ
+'G103.Label.readAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.mask (S : Finset ℕ) : G103.Poly.ZP
+'G103.Poly.mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.Binary (P : G103.Poly.RP) : Prop
+'G103.Poly.Binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Lin : Type
+'G103.Lin' does not depend on any axioms
+G103.Q : Type
+'G103.Q' does not depend on any axioms
+G103.Algebra.hd : G103.Lin → G103.K
+'G103.Algebra.hd' does not depend on any axioms
+G103.Algebra.zhd : List ℤ → ℤ
+'G103.Algebra.zhd' does not depend on any axioms
+G103.Algebra.ax (u : G103.K) : G103.Lin → G103.Lin
+'G103.Algebra.ax' does not depend on any axioms
+G103.Algebra.comb (p q : G103.K) : G103.Lin → G103.Lin → G103.Lin
+'G103.Algebra.comb' does not depend on any axioms
+G103.Algebra.lin (a : ℝ) : G103.Lin → List ℝ → ℝ
+'G103.Algebra.lin' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.qeval (a : ℝ) : G103.Q → List ℝ → ℝ
+'G103.Algebra.qeval' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.sqform (p : G103.K) : G103.Lin → G103.Q
+'G103.Algebra.sqform' does not depend on any axioms
+G103.Algebra.schur (p : G103.K) : G103.Q → G103.Lin → G103.Q
+'G103.Algebra.schur' does not depend on any axioms
+G103.Algebra.qscale (p : G103.K) : G103.Q → G103.Q
+'G103.Algebra.qscale' does not depend on any axioms
+G103.Algebra.add : G103.Q → G103.Q → G103.Q
+'G103.Algebra.add' does not depend on any axioms
+G103.Algebra.linMap : G103.Lin → List G103.Lin → G103.Lin
+'G103.Algebra.linMap' does not depend on any axioms
+G103.Algebra.act (a : ℝ) (ws : List G103.Lin) (xs : List ℝ) : List ℝ
+'G103.Algebra.act' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.pTerm (n : ℕ) (u v : G103.Lin) : G103.Q
+'G103.Algebra.pTerm' does not depend on any axioms
+G103.Algebra.gW : G103.Lin
+'G103.Algebra.gW' does not depend on any axioms
+G103.Algebra.gap (j : ℤ) : List G103.Lin
+'G103.Algebra.gap' does not depend on any axioms
+G103.Algebra.capW : G103.Lin
+'G103.Algebra.capW' does not depend on any axioms
+G103.Algebra.gapFin (cap : Bool) (M : G103.Q) (xs : List ℤ) : Bool
+'G103.Algebra.gapFin' depends on axioms: [propext]
+G103.Algebra.gapTest (cap : Bool) (n R : ℕ) (M : G103.Q) (j : ℤ) : Bool
+'G103.Algebra.gapTest' depends on axioms: [propext]
+G103.Algebra.Exp : Type
+'G103.Algebra.Exp' does not depend on any axioms
+G103.Algebra.exps : List G103.Algebra.Exp
+'G103.Algebra.exps' does not depend on any axioms
+G103.Algebra.key (u v : G103.Algebra.Exp) : G103.Algebra.Exp
+'G103.Algebra.key' does not depend on any axioms
+G103.Algebra.Ledger : Type
+'G103.Algebra.Ledger' does not depend on any axioms
+G103.Algebra.enter (u : G103.Algebra.Exp) (d : G103.K) : G103.Algebra.Ledger → G103.Algebra.Ledger
+'G103.Algebra.enter' does not depend on any axioms
+G103.Algebra.offdiag (u : G103.Algebra.Exp) :
+  G103.Lin → List G103.Algebra.Exp → G103.Algebra.Ledger → G103.Algebra.Ledger
+'G103.Algebra.offdiag' does not depend on any axioms
+G103.Algebra.collect : G103.Q → List G103.Algebra.Exp → G103.Algebra.Ledger
+'G103.Algebra.collect' does not depend on any axioms
+G103.Algebra.weight (a : ℝ) (g : G103.Algebra.Exp → ℝ) : G103.Algebra.Ledger → ℝ
+'G103.Algebra.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.products.{u_1} {ι : Type u_1} (T : Finset ι) (f : ι → G103.Algebra.Exp → ℝ) (g : G103.Algebra.Exp → ℝ)
+  (us : List G103.Algebra.Exp) : Prop
+'G103.Algebra.products' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.det3 (p q r : ℤ) : ℤ
+'G103.det3' depends on axioms: [propext]
+G103.Label.off (l x : ℤ) : ℕ
+'G103.Label.off' does not depend on any axioms
+G103.Label.shifts (l : ℤ) (S : Finset ℤ) : Finset ℕ
+'G103.Label.shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Label.indic (l : ℤ) (S : Finset ℤ) : G103.Poly.ZP
+'G103.Label.indic' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.realSteps : ℕ → G103.Q → (G103.Q → Bool) → Bool
+'G103.Algebra.realSteps' depends on axioms: [propext]
+G103.Algebra.lw : G103.Lin
+'G103.Algebra.lw' does not depend on any axioms
+G103.Algebra.ly : G103.Lin
+'G103.Algebra.ly' does not depend on any axioms
+G103.Algebra.top (z : ℤ) : G103.Lin
+'G103.Algebra.top' does not depend on any axioms
+G103.Algebra.lit (j : ℤ) : List G103.Lin
+'G103.Algebra.lit' does not depend on any axioms
+G103.Algebra.extra (cap : Bool) (n : ℕ) : G103.Q
+'G103.Algebra.extra' does not depend on any axioms
+G103.Algebra.litTest (cap : Bool) (n R depth : ℕ) (M : G103.Q) (j : ℤ) : Bool
+'G103.Algebra.litTest' depends on axioms: [propext]
+G103.Poly.ZP : Type
+'G103.Poly.ZP' depends on axioms: [propext, Quot.sound]
+G103.Poly.RP : Type
+'G103.Poly.RP' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.Bits (P : G103.Poly.ZP) : Prop
+'G103.Poly.Bits' depends on axioms: [propext, Quot.sound]
+G103.Algebra.mix (p q r s : ℤ) : List G103.Lin
+'G103.Algebra.mix' depends on axioms: [propext]
+G103.Algebra.negative (ds : G103.Lin) (p q r s : ℤ) : Bool
+'G103.Algebra.negative' depends on axioms: [propext]
+G103.Algebra.testAt (ds : G103.Lin) (m k : ℤ) : Bool
+'G103.Algebra.testAt' depends on axioms: [propext]
+G103.Algebra.block (cap : Bool) (p d e : G103.K) : G103.Cone
+'G103.Algebra.block' does not depend on any axioms
+G103.Algebra.panel (cap : Bool) (p l q z v u : G103.K) : G103.Strip
+'G103.Algebra.panel' does not depend on any axioms
+G103.Algebra.tile (cap : Bool) (n : ℕ) (M : G103.Q) (xs : List ℤ) : Bool
+'G103.Algebra.tile' depends on axioms: [propext]
+G103.Algebra.cross : G103.Lin → G103.Lin → G103.Q
+'G103.Algebra.cross' does not depend on any axioms
+G103.Algebra.pull : G103.Q → List G103.Lin → G103.Q
+'G103.Algebra.pull' does not depend on any axioms
+G103.Algebra.lval : G103.Lin → List ℤ → G103.K
+'G103.Algebra.lval' does not depend on any axioms
+G103.Algebra.zz : G103.Q → List ℤ → G103.K
+'G103.Algebra.zz' does not depend on any axioms
+G103.Algebra.re (xs : List ℤ) : List ℝ
+'G103.Algebra.re' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Col : Type
+'G103.Algebra.Col' does not depend on any axioms
+G103.Algebra.Col.c (d : G103.Algebra.Col) : ℤ
+'G103.Algebra.Col.c' does not depend on any axioms
+G103.Algebra.Col.h (d : G103.Algebra.Col) : ℤ
+'G103.Algebra.Col.h' does not depend on any axioms
+G103.Algebra.Col.A (d : G103.Algebra.Col) : ℤ
+'G103.Algebra.Col.A' does not depend on any axioms
+G103.Algebra.Col.P (d : G103.Algebra.Col) : ℤ
+'G103.Algebra.Col.P' does not depend on any axioms
+G103.Algebra.Col.y (d : G103.Algebra.Col) (a : ℝ) : ℝ
+'G103.Algebra.Col.y' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Col.w (d : G103.Algebra.Col) (a : ℝ) : ℝ
+'G103.Algebra.Col.w' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Col.η (d : G103.Algebra.Col) (a : ℝ) : ℝ
+'G103.Algebra.Col.η' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Col.ω (d : G103.Algebra.Col) (a : ℝ) : ℝ
+'G103.Algebra.Col.ω' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Col.vec (d : G103.Algebra.Col) : List ℝ
+'G103.Algebra.Col.vec' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Col.Good (a : ℝ) (cap : Bool) (d : G103.Algebra.Col) : Prop
+'G103.Algebra.Col.Good' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.project : List G103.Lin
+'G103.Algebra.project' does not depend on any axioms
+G103.Algebra.Pass (a : ℝ) (cap : Bool) (M : G103.Q) : Prop
+'G103.Algebra.Pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Poly.Split (U V F : G103.Poly.ZP) : Type
+'G103.Poly.Split' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.Check : Type
+'G103.Algebra.Check' does not depend on any axioms
+G103.Algebra.ray (d t u : G103.K) (n : ℤ) : Bool
+'G103.Algebra.ray' depends on axioms: [propext]
+G103.Algebra.step (R : ℕ) (d : G103.K) (r : G103.Lin) (T : G103.Q) (ys : List ℤ) (post : G103.Algebra.Check) : Bool
+'G103.Algebra.step' depends on axioms: [propext]
+G103.Algebra.sweep (R : ℕ) : ℕ → G103.Q → G103.Algebra.Check → Bool
+'G103.Algebra.sweep' depends on axioms: [propext]
+G103.Poly.Split.mass (U V F : G103.Poly.ZP) : ℝ
+'G103.Poly.Split.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Data.vE2 : G103.Lin
+'G103.Data.vE2' does not depend on any axioms
+G103.Data.vE3 : G103.Lin
+'G103.Data.vE3' does not depend on any axioms
+G103.Data.vD4 : G103.Lin
+'G103.Data.vD4' does not depend on any axioms
+G103.Data.vD6 : G103.Lin
+'G103.Data.vD6' does not depend on any axioms
+G103.Data.vD9 : G103.Lin
+'G103.Data.vD9' does not depend on any axioms
+G103.Data.vU4 : G103.Lin
+'G103.Data.vU4' does not depend on any axioms
+G103.Data.vU5 : G103.Lin
+'G103.Data.vU5' does not depend on any axioms
+G103.Data.vU6 : G103.Lin
+'G103.Data.vU6' does not depend on any axioms
+G103.Data.vU7 : G103.Lin
+'G103.Data.vU7' does not depend on any axioms

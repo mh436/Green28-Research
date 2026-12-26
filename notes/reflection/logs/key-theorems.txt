@@ -1,0 +1,37 @@
+G103.integer_labels {a : ℝ} (ha : 0 < a) (cubic : a ^ 3 + a = 1) (H L : Finset ℤ) (l r : ℤ) (hl : l ∈ H) (hr : r ∈ H)
+  (hH : ∀ x ∈ H, l ≤ x ∧ x ≤ r) (sym : ∀ x ∈ H, l + r - x ∈ H) (hL : ∀ x ∈ L, l < x ∧ x < r) (hasL : L.Nonempty)
+  (bound : L.card ≤ 3 ∨ 4 * L.card ≤ 3 * H.card) (p : ℤ → ℝ) (nonneg : ∀ (x : ℤ), 0 ≤ p x) (positive : ∃ x, 0 < p x)
+  (finite : ∃ b e, ∀ (x : ℤ), p x ≠ 0 → b ≤ x ∧ x ≤ e) {z : ℝ} (hz : 0 < z) :
+  ¬∃ c, 0 < c ∧ ∀ (n : ℤ), G103.sumWeight H L z a p n = 0 ∨ G103.sumWeight H L z a p n = c
+'G103.integer_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.type_I {a : ℝ} (ha : 0 < a) (cubic : a ^ 3 + a = 1) (U : Polynomial ℤ) (hu : G103.Poly.Bits U) (u0 : U.coeff 0 = 1)
+  (pal : Polynomial.reflect U.natDegree U = U) (p e S : ℕ) (he : 0 < e) (hes : e < S) (hd : p + S < U.natDegree)
+  (B : Polynomial ℝ) (nb : B ≠ 0) (bb : ∀ (i : ℕ), 0 ≤ B.coeff i) :
+  ¬G103.Poly.Binary
+      ((G103.Poly.liftR U + Polynomial.C a * Polynomial.X ^ p * (1 + Polynomial.X ^ e + Polynomial.X ^ S)) * B)
+'G103.type_I' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.no_binary_product {a : ℝ} (ha : 0 < a) (cubic : a ^ 3 + a = 1) (U V : Polynomial ℤ) (hu : G103.Poly.Bits U)
+  (hv : G103.Poly.Bits V) (u0 : U.coeff 0 = 1) (pal : Polynomial.reflect U.natDegree U = U)
+  (dv : V.natDegree < U.natDegree) (nv : V ≠ 0) (bound : V.support.card ≤ 3 ∨ 4 * V.support.card ≤ 3 * U.support.card)
+  (B : Polynomial ℝ) (nb : B ≠ 0) (bb : ∀ (i : ℕ), 0 ≤ B.coeff i) :
+  ¬G103.Poly.Binary ((G103.Poly.liftR U + Polynomial.C a * G103.Poly.liftR V) * B)
+'G103.no_binary_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.three_light {a : ℝ} (ha : 0 < a) (cubic : a ^ 3 + a = 1) (U V : Polynomial ℤ) (hu : G103.Poly.Bits U)
+  (hv : G103.Poly.Bits V) (u0 : U.coeff 0 = 1) (pal : Polynomial.reflect U.natDegree U = U)
+  (dv : V.natDegree < U.natDegree) (three : V.support.card = 3) (B : Polynomial ℝ) (nb : B ≠ 0)
+  (bb : ∀ (i : ℕ), 0 ≤ B.coeff i) : ¬G103.Poly.Binary ((G103.Poly.liftR U + Polynomial.C a * G103.Poly.liftR V) * B)
+'G103.three_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.ruled_out.{u_1} {a : ℝ} {ι : Type u_1} {m k : ℕ} (ha : G103.Root a) (u : G103.Algebra.ArrayProof a m k ι)
+  (hm : 2 ≤ m) (hk : 0 < k) (bound : k ≤ 3 ∨ 4 * k ≤ 3 * m) : False
+'G103.Algebra.ruled_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+G103.Algebra.three_only.{u_1} {a : ℝ} {ι : Type u_1} {m : ℕ} (ha : G103.Root a) (u : G103.Algebra.ArrayProof a m 3 ι)
+  (hm : 2 ≤ m) : False
+'G103.Algebra.three_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+def G103.Poly.Bits : G103.Poly.ZP → Prop :=
+fun P => ∀ (i : ℕ), Polynomial.coeff P i = 0 ∨ Polynomial.coeff P i = 1
+@[reducible] def G103.Poly.liftR : G103.Poly.ZP → Polynomial ℝ :=
+fun P => Polynomial.map (Int.castRingHom ℝ) P
+def G103.Poly.Binary : G103.Poly.RP → Prop :=
+fun P => ∀ (i : ℕ), Polynomial.coeff P i = 0 ∨ Polynomial.coeff P i = 1
+def G103.sumWeight : Finset ℤ → Finset ℤ → ℝ → ℝ → (ℤ → ℝ) → ℤ → ℝ :=
+fun H L z a p n => z * ∑ x ∈ H, p (n - x) + z * a * ∑ x ∈ L, p (n - x)

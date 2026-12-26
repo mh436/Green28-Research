@@ -1,0 +1,209 @@
+[
+  {
+    "interval": [
+      "4",
+      "5"
+    ],
+    "power": [
+      [
+        21802942692,
+        0,
+        -1617060564
+      ],
+      [
+        -2267223192,
+        539020188,
+        0
+      ],
+      [
+        -2039673396,
+        0,
+        0
+      ],
+      [
+        299443880,
+        0,
+        0
+      ]
+    ],
+    "signs": [
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "penalty": 2355000000,
+    "rows": {
+      "00": {
+        "candidates": 14,
+        "prefixes": 38,
+        "max_cut": 4,
+        "patches": 0,
+        "depth": 0,
+        "holes": 1
+      },
+      "01": {
+        "candidates": 23,
+        "prefixes": 55,
+        "max_cut": 8,
+        "patches": 0,
+        "depth": 0,
+        "holes": 0
+      },
+      "10": {
+        "candidates": 62,
+        "prefixes": 8,
+        "max_cut": 8,
+        "patches": 444,
+        "depth": 9,
+        "holes": 0
+      },
+      "11": {
+        "candidates": 64,
+        "prefixes": 8,
+        "max_cut": 8,
+        "patches": 363,
+        "depth": 7,
+        "holes": 0
+      }
+    }
+  },
+  {
+    "interval": [
+      "5",
+      "6"
+    ],
+    "power": [
+      [
+        26242867782,
+        0,
+        -1009304820
+      ],
+      [
+        -1592319402,
+        336434940,
+        0
+      ],
+      [
+        -1972144980,
+        0,
+        0
+      ],
+      [
+        240547414,
+        0,
+        0
+      ]
+    ],
+    "signs": [
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "penalty": 2515000000,
+    "rows": {
+      "00": {
+        "candidates": 67,
+        "prefixes": 151,
+        "max_cut": 16,
+        "patches": 0,
+        "depth": 0,
+        "holes": 1
+      },
+      "01": {
+        "candidates": 60,
+        "prefixes": 151,
+        "max_cut": 16,
+        "patches": 0,
+        "depth": 0,
+        "holes": 0
+      },
+      "10": {
+        "candidates": 184,
+        "prefixes": 13,
+        "max_cut": 32,
+        "patches": 1328,
+        "depth": 11,
+        "holes": 0
+      },
+      "11": {
+        "candidates": 182,
+        "prefixes": 13,
+        "max_cut": 32,
+        "patches": 1143,
+        "depth": 11,
+        "holes": 0
+      }
+    }
+  },
+  {
+    "interval": [
+      "6",
+      "7"
+    ],
+    "power": [
+      [
+        59948702100,
+        0,
+        -1061992296
+      ],
+      [
+        -1858529484,
+        353997432,
+        0
+      ],
+      [
+        -3810316392,
+        0,
+        0
+      ],
+      [
+        399655348,
+        0,
+        0
+      ]
+    ],
+    "signs": [
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "penalty": 9090000000,
+    "rows": {
+      "00": {
+        "candidates": 29,
+        "prefixes": 87,
+        "max_cut": 8,
+        "patches": 0,
+        "depth": 0,
+        "holes": 1
+      },
+      "01": {
+        "candidates": 33,
+        "prefixes": 89,
+        "max_cut": 8,
+        "patches": 0,
+        "depth": 0,
+        "holes": 0
+      },
+      "10": {
+        "candidates": 123,
+        "prefixes": 11,
+        "max_cut": 16,
+        "patches": 878,
+        "depth": 9,
+        "holes": 0
+      },
+      "11": {
+        "candidates": 124,
+        "prefixes": 12,
+        "max_cut": 16,
+        "patches": 841,
+        "depth": 9,
+        "holes": 0
+      }
+    }
+  }
+]

@@ -1,0 +1,25 @@
+Box: 1989 triples, 258 positive and within the row limit
+Exceptional rows, both tests: [(0, 1, 0), (1, 1, 1)]
+Half-weight test: all residuals > -2.73*w
+Positive multiplier: 15 shifts. Norm constant < 695.689040671571  < 696
+Uniform density < 110. Without the two exceptional rows, m < 271000.
+If m >= 600000, the exceptional row count is > M/11000.
+Long energy excess >= 48*beta^2 > 64 for the four forced marks.
+m in [4,4], height <= 6 excluded, 86265 rows checked
+m in [5,5], height <= 9 excluded, 400400 rows checked
+m in [6,7], height <= 13 excluded, 1644300 rows checked
+m in [8,11], height <= 18 excluded, 5812479 rows checked
+m >= 12, height <= 18 excluded, 5812479 rows checked. Differences: [-26369176916403, -33394693461645, -3816042664938, 0]
+Every candidate has a B coefficient of height >= 3, 4, 5, 7 for m >= 4,5,6,8 respectively.
+The 22 independent columns span T(6) with strictly positive coordinates.
+Exact relaxed table: m=6, distinct rows = 26 , maximum height = 14
+Overall scale on T(6) = 644365876000 , count of each required row >= 644365876
+Extra support of Q: 17136124224657 . All 22 equations passed.
+Both possible 2p rows included. The threshold for m=6 at the moment level is 14.
+m = 6 joint score on the unit target: -3768104937378510
+m = 7 joint score on the unit target: -15179387841722220
+m = 8 joint score on the unit target: -3135801148426650
+All 628 matched nonzero triple types have nonnegative price. All 597 row inequalities passed.
+But the table price is -2591556386708488499483013270 , strictly negative. No rearrangement with these alphabets.
+Direct table sums: sum(Q) = sum(Q^2) = sum(|Z|^2) = N = 191376665172000
+Long excess > 64, and 2*(E-N) > 3*(supp Q - N).

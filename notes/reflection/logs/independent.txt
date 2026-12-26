@@ -1,0 +1,30 @@
+m = 2 to 2
+Target polynomial, descending powers: [(62000000, 0, 0), (-60647160, 0, 0), (-438036696, -224990064, 0), (613592982, 0, 674970192)]
+Checked {'boxes': 52, 'extent': 3, 'gap_tests': 25, 'gap_extent': 3, 'triples': 1920, 'admissible': 676}
+m = 3 to 3
+Target polynomial, descending powers: [(31000000, 0, 0), (-78612156, 0, 0), (-224136882, -41365656, 0), (568095336, 0, 124096968)]
+Checked {'boxes': 52, 'extent': 3, 'gap_tests': 19, 'gap_extent': 3, 'triples': 1384, 'admissible': 487}
+m = 4 to 5
+Target polynomial, descending powers: [(2736680, 0, 0), (-19646250, 0, 0), (-23010804, 3138750, 0), (226739952, 0, -9416250)]
+Checked {'boxes': 42, 'extent': 2, 'gap_tests': 15, 'gap_extent': 8, 'triples': 37467, 'admissible': 3828}
+m = 6 to 8
+Target polynomial, descending powers: [(1670838, 0, 0), (-17548356, 0, 0), (-4902588, 2151648, 0), (289757682, 0, -6454944)]
+Checked {'boxes': 23, 'extent': 2, 'gap_tests': 12, 'gap_extent': 5, 'triples': 2190, 'admissible': 521}
+m = 9 to infinity
+Target polynomial, descending powers: [(0, 0, 0), (10974222, -25496148, 4554357), (-2429973, -48970863, 76488444), (209536470, 40989213, 187901802)]
+Checked {'boxes': 16, 'extent': 1, 'gap_tests': 6, 'gap_extent': 4, 'triples': 1708, 'admissible': 373}
+Also checked for k <= 3:
+(2, 1) certificate 3
+(2, 2) certificate 2
+(3, 2) certificate 3
+(4, 2) certificate 3
+(2, 3) certificate 1
+(3, 3) certificate 2
+(4, 3) certificate 3
+(5, 3) certificate 3
+(6, 3) certificate 3
+Unbounded w 4 5 passed [37, 1, 30]
+Unbounded w 5 6 passed [127, 1, 368]
+Unbounded w 6 7 passed [62, 1, 52]
+Unbounded w 7 infinity passed [3, 1, 24]
+All nine scores independently verified.

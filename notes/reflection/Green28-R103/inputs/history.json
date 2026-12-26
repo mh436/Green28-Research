@@ -1,0 +1,34 @@
+{
+  "archive": "Green28-R93-R100-review.zip",
+  "sha256": "abc3abf915c67ef27d7417cd41189f369e3cc1d0f000d804e69c97b37d56e177",
+  "verified": 292,
+  "sources": {
+    "R100": {
+      "archive_entry": "Green28-R100/R100_REPORT.md",
+      "hash": "aba5fbbf9f910c8a39fa6c239178e9cb1f2541e7345f6893db4b036ea96d90dd",
+      "lines": [
+        1,
+        26
+      ],
+      "utf8_lf": "358de4db4946645167bf46372848739eb1d439f121b54e308591471f0efcc548"
+    },
+    "R59": {
+      "archive_entry": "Green28-R100/inputs/base/Green28-R92/inputs/base/Green28-R89/inputs/base/Green28-R86/inputs/base/Green28-R83/inputs/base/Green28-R80/inputs/base/Green28-R77/inputs/base/Green28-R74/inputs/base/Green28-R71/inputs/base/Green28-R68/inputs/base/Green28-R62/inputs/prior/Green28-R59/BASELINE.md",
+      "hash": "128be0ddf964defe01c6a7aea18296434c1e121200e969fb6d57261b6985709c",
+      "lines": [
+        1,
+        19
+      ],
+      "utf8_lf": "d7f60e6b1c717e1de6ea55f9635eda55e780fa39606d39da4d862857de59f1e9"
+    },
+    "R46-guide": {
+      "archive_entry": "Green28-R100/inputs/base/Green28-R92/inputs/base/Green28-R89/inputs/base/Green28-R86/inputs/base/Green28-R83/inputs/base/Green28-R80/inputs/base/Green28-R77/inputs/base/Green28-R74/inputs/base/Green28-R71/inputs/base/Green28-R68/inputs/base/Green28-R62/inputs/prior/Green28-R59/inputs/cubic-ratio/proofs/guide.md",
+      "hash": "cbe8793c8a3eaf382ac304a9e368437870d64ecadb0f660a11025197529ca234",
+      "lines": [
+        1,
+        35
+      ],
+      "utf8_lf": "e130f8faeab7d6f959d6114648fba46db905f54150bf2fff08bbe833fa028952"
+    }
+  }
+}

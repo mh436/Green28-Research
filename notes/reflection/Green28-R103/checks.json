@@ -1,0 +1,307 @@
+{
+  "extra": [
+    {
+      "parameter": 2,
+      "linear": {
+        "ascending": [
+          [
+            1227185964,
+            0,
+            1349940384
+          ],
+          [
+            -876073392,
+            -449980128,
+            0
+          ],
+          [
+            -121294320,
+            0,
+            0
+          ],
+          [
+            124000000,
+            0,
+            0
+          ]
+        ],
+        "at_start": [
+          -18138100,
+          -899960256,
+          1349940384
+        ],
+        "at_end": [
+          -18138100,
+          -899960256,
+          1349940384
+        ]
+      },
+      "cases": {
+        "00": {
+          "candidates": 22,
+          "max_cut": 4,
+          "prefixes": 76,
+          "boxes": 0,
+          "max_depth": 0,
+          "allowed_holes": 22,
+          "zero_holes": 1
+        },
+        "01": {
+          "candidates": 23,
+          "max_cut": 4,
+          "prefixes": 75,
+          "boxes": 0,
+          "max_depth": 0,
+          "allowed_holes": 23,
+          "zero_holes": 0
+        },
+        "10": {
+          "candidates": 15,
+          "max_cut": 8,
+          "prefixes": 5,
+          "boxes": 20,
+          "max_depth": 3,
+          "allowed_holes": 0,
+          "zero_holes": 0
+        },
+        "11": {
+          "candidates": 15,
+          "max_cut": 8,
+          "prefixes": 5,
+          "boxes": 22,
+          "max_depth": 3,
+          "allowed_holes": 0,
+          "zero_holes": 0
+        }
+      },
+      "mutation": "caught"
+    },
+    {
+      "parameter": 3,
+      "linear": {
+        "ascending": [
+          [
+            1136190672,
+            0,
+            248193936
+          ],
+          [
+            -448273764,
+            -82731312,
+            0
+          ],
+          [
+            -157224312,
+            0,
+            0
+          ],
+          [
+            62000000,
+            0,
+            0
+          ]
+        ],
+        "at_start": [
+          50350572,
+          -248193936,
+          248193936
+        ],
+        "at_end": [
+          50350572,
+          -248193936,
+          248193936
+        ]
+      },
+      "cases": {
+        "00": {
+          "candidates": 22,
+          "max_cut": 4,
+          "prefixes": 62,
+          "boxes": 0,
+          "max_depth": 0,
+          "allowed_holes": 21,
+          "zero_holes": 1
+        },
+        "01": {
+          "candidates": 16,
+          "max_cut": 4,
+          "prefixes": 58,
+          "boxes": 0,
+          "max_depth": 0,
+          "allowed_holes": 15,
+          "zero_holes": 0
+        },
+        "10": {
+          "candidates": 13,
+          "max_cut": 4,
+          "prefixes": 5,
+          "boxes": 15,
+          "max_depth": 1,
+          "allowed_holes": 0,
+          "zero_holes": 0
+        },
+        "11": {
+          "candidates": 12,
+          "max_cut": 4,
+          "prefixes": 5,
+          "boxes": 13,
+          "max_depth": 1,
+          "allowed_holes": 0,
+          "zero_holes": 0
+        }
+      },
+      "mutation": "caught"
+    },
+    {
+      "parameter": 7,
+      "linear": {
+        "ascending": [
+          [
+            4157738748,
+            638815194,
+            3665700684
+          ],
+          [
+            -76271922,
+            -1008961830,
+            1509987312
+          ],
+          [
+            189670404,
+            -503329104,
+            70979466
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "at_start": [
+          12917685090,
+          -31087043712,
+          17713605702
+        ],
+        "at_end": null
+      },
+      "cases": {
+        "00": {
+          "candidates": 2,
+          "prefixes": 12,
+          "max_cut": 2,
+          "patches": 0,
+          "depth": 0,
+          "holes": 1
+        },
+        "01": {
+          "candidates": 1,
+          "prefixes": 13,
+          "max_cut": 2,
+          "patches": 0,
+          "depth": 0,
+          "holes": 0
+        },
+        "10": {
+          "candidates": 24,
+          "prefixes": 6,
+          "max_cut": 4,
+          "patches": 86,
+          "depth": 7,
+          "holes": 0
+        },
+        "11": {
+          "candidates": 24,
+          "prefixes": 6,
+          "max_cut": 4,
+          "patches": 88,
+          "depth": 7,
+          "holes": 0
+        }
+      },
+      "mutation": "caught"
+    }
+  ],
+  "small": [
+    [
+      1,
+      2,
+      [
+        -777604,
+        956288,
+        -478144
+      ]
+    ],
+    [
+      2,
+      2,
+      [
+        14918688,
+        -73538944,
+        73538944
+      ]
+    ],
+    [
+      2,
+      3,
+      [
+        -14972008,
+        8370000,
+        -5580000
+      ]
+    ],
+    [
+      2,
+      4,
+      [
+        -6220832,
+        7650304,
+        -3825152
+      ]
+    ],
+    [
+      3,
+      2,
+      [
+        -18138100,
+        -899960256,
+        1349940384
+      ]
+    ],
+    [
+      3,
+      3,
+      [
+        50350572,
+        -248193936,
+        248193936
+      ]
+    ],
+    [
+      3,
+      4,
+      [
+        -8991488,
+        25110000,
+        -18832500
+      ]
+    ],
+    [
+      3,
+      5,
+      [
+        -74770636,
+        31387500,
+        -18832500
+      ]
+    ],
+    [
+      3,
+      6,
+      [
+        -20995308,
+        25819776,
+        -12909888
+      ]
+    ]
+  ]
+}

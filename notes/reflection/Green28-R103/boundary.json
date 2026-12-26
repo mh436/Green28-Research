@@ -1,0 +1,47 @@
+{
+  "archive_hashed_files": 292,
+  "compared_audit_scores": 5,
+  "gram_grid_points": 294,
+  "relaxed_hole": [
+    -5214882,
+    4522342,
+    4522342
+  ],
+  "oversize_w": [
+    3973580,
+    6120330,
+    -17642472
+  ],
+  "outside_tail": [
+    10528241760,
+    -23534803530,
+    15280885332
+  ],
+  "denominator_example": {
+    "C": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      4,
+      4,
+      1,
+      0,
+      1,
+      4,
+      3,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "denominator": [
+      1,
+      2,
+      1
+    ],
+    "columns": 10
+  }
+}

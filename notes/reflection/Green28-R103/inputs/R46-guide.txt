@@ -1,0 +1,35 @@
+# 证明导航 · Guide to the arguments
+
+[返回总览 · Overview](../README.md) · [论文附录 A · Appendix A](../../../papers/two-four/paper.pdf#page=17) · [检查程序 · Checks](../checks/)
+
+以下按证明的依赖次序排列。各页保留局部记号。例如 [R47 早段递推](r47/chain.md)中的 $D$ 是步长，本页用 $\delta$ 表示这个步长，$D$ 始终表示第一枚的点数跨度。第二枚的正概率种数和每个和的表示数始终不限。
+
+This guide gives the hypotheses and the main arguments in English. The linked calculations are in Chinese. Some pages use local notation. Here $D$ denotes the span of the first die, and $\delta$ denotes a step size. No step bounds the number of probabilities on the second die or the number of representations of any sum.
+
+## 1. 第一枚用两种概率 · Two values on the first die
+
+Translate the least label of each die to zero and divide each set of probabilities by its largest entry. The least and greatest sums each have one representation. Each of the four endpoint weights must be maximal, since replacing a smaller one by a larger one would exceed the common sum probability. In polynomial language,
+
+$$
+C=(U+aV)B,\qquad 0<a<1,\qquad C_i\in\{0,1\}.
+$$
+
+The binary masks $U,V$ mark the larger and smaller probabilities of the first die. The second die has weights in $[0,1]$. The two factors have both endpoint coefficients equal to one.
+
+**R43.** [Appendix A](../../../papers/two-four/src/beyond.tex) uses integral reflections to constrain the first two coefficients below the leading term of the minimal polynomial of $a$. **Only when the degree is three** does this leave just $a^3+a=1$. For the cubic calculation see [三次归约](r44/cubic-input.md).
+
+**R44.** In this cubic case the smaller-probability labels cannot be symmetric under reflection around their own midpoint. One must distinguish reflecting an integral common factor, which gives a new pair of nonnegative dice, from reflecting the product over conjugates, which guarantees only a binary product. The last step recovers asymmetry of the original labels from autocorrelation.
+
+[双向输入](r44/arrival.md) · [首差](r44/first.md) · [短端单独先到](r44/short.md) · [严格上界](r44/sixth.md) · [镜面对称的排除](r44/reflection.md)
+
+**R45.** Compare the first mismatch between a translated large-weight mask and a small-weight mask at each end. The indices at which the two discrepancies first affect a product coefficient can coincide even when the labels differ. In the three-label case the smaller internal gap satisfies $d<2p-q$, where $p<q$ are the distances of the small labels from the nearer and farther ends.
+
+[配对规则](r45/setup.md) · [两端同时少一项](r45/first.md) · [平方项](r45/square.md) · [同步首差](r45/coordinate.md) · [延迟接触](r45/late.md) · [长端先到](r45/long.md)
+
+三位置的专门计算 · Specialization to three labels — [第一种正差](r45/three.md) · [第二种正差](r45/three-second.md) · [提前到达](r45/three-early.md) · [同时负差](r45/three-negative.md) · [长端单独到达](r45/three-long.md)
+
+## 2. 小概率恰好出现三次 · Exactly three smaller-probability labels
+
+**R46.** From now on assume both the cubic condition and exactly three such labels. Their pairwise distances determine their gaps up to reversal. Combining this with the asymmetry argument makes the common factor reciprocal. In the two surviving cases the large-weight mask $U$ is reciprocal too. We may now compare the actual factors with their simultaneous reflections.
+
+[单端先到](r46/solo.md) · [甲支](r46/first.md) · [乙支](r46/second.md) · [内部单位](r46/inner.md) · [同步比较](r46/sync.md) · [两型表](r46/positive.md) · [I 型](r46/positive-i.md) · [II 型](r46/positive-ii.md) · [共同限制](r46/chain.md)

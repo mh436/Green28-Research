@@ -1,0 +1,26 @@
+# Green28 R93–R100　跨过第四个普通单位的间距界
+
+## 结论
+
+在下述实际 I 型里，第一枚骰子最大概率的前三个位置 \(0,g,v\) 必须满足
+\[
+\boxed{\displaystyle
+ v\ \ge\ \max\left\{2g+7,\ \min\left(3g-2S-d+1,\
+                 \left\lceil\frac{5g+4e+1}{2}\right\rceil\right)\right\}.}
+\]
+特别地，\(g\ge4S+2d-2\) 时 \(v\ge\lceil5g/2\rceil\)。若 \(g\ge4S+2d+4e-1\)，第二方向的一项已成为两者中较小者，可直接用 \(v\ge\lceil(5g+4e+1)/2\rceil\)。随 g 增长有统一比例限制。原猜想和 I 型的完整排除都仍开放。
+
+## 适用假设
+
+延续[上一批](inputs/base/Green28-R92/R92_REPORT.md)的分支划分。两枚独立有限整数标签骰子的和在其支撑上均匀。第一枚恰有两种正概率，较小的只有三个标签，小与大的比 \(a\in(0,1)\) 满足 \(a^3+a=1\)，第二枚取值数、标签间距和每行表示数均不受限。按既有归约选 I 型的短端，平移并缩放后实际二值积为
+\[
+        (U+aX^pP)B,\quad P=1+X^e+X^S,\qquad
+        b=2r,\quad e=b+d,\quad S=b+2d,\quad r,d\in\mathbb N_{>0}.
+\]
+U 为关于 \(D=2p+r+S\) 反射不变的普通单位指示，B 非负。只在短端用 \(Z_i=[B_i=1]\)，绝不要求 B 自反。早期已排 \(g=S\)，余下 \(g>S,\ r\ne d,\ v>2g\)。实际入口和精度见[R89 前两节](inputs/base/Green28-R92/inputs/base/Green28-R89/proofs/entry.md)，其中最后的旧反设不沿用。令
+\[
+ \delta=v-2g,\quad x=g-S,\quad h=1-a,\quad
+ T=PZ,\quad F=P^2Z,\quad G=(1+X^S+X^{2S})Z,\quad
+ L=G/U,\quad W=(1-X^b)L,\quad H=T/U,\quad Y=F/U^2 .
+\]
+R96、R97、R98、R99 的 q 只表示 \(\delta\)。级数负指标置零，\(c_i=B_{p+i}\) 在 i 为负时仍可能为 1。\(i<p\) 才用 \(W_i\) 是真实 \(2p+i\) 行与另一二值行之差，按 \(Y_i\) 非零激活真实行。
